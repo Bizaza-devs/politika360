@@ -5,102 +5,48 @@
 <title>Politika360 – plakát 1: szlogen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Schibsted+Grotesk:wght@400..800&display=block" rel="stylesheet">
 <link rel="stylesheet" href="poster.css">
 <style>
-  .p1 { background: var(--p360-navy-900); color: var(--p360-white); }
-  .p1 .brand .num { color: var(--p360-coral-500); }
+  .p1 h1 { margin-top: 48mm; }
+  .p1 h1 span.line { display: block; white-space: nowrap; }
+  .p1 .not { font-weight: 500; font-size: 79pt; line-height: 1.08; letter-spacing: -0.03em; }
+  .p1 .do { font-size: 112pt; line-height: 1.08; letter-spacing: -0.045em; }
+  /* The pause between the two sentences. */
+  .p1 .do.first { margin-top: 48mm; }
+  .p1 .do .mark { background-size: 100% 76%; background-position: 50% 70%; }
 
-  .p1 h1 {
-    margin-top: 22mm;
-    font-size: 72pt;
-  }
-  .p1 h1 span { display: block; }
-  .p1 h1 .not { color: var(--p360-navy-300); }
-  .p1 h1 .do { margin-top: 7mm; }
-
-  /* The 360° ring, drawn from the logo geometry, holding the QR in its centre. */
-  .ring {
+  .p1 .lede {
     position: absolute;
-    left: 50%;
-    top: 176mm;
-    width: 214mm;
-    height: 214mm;
-    transform: translateX(-50%);
+    left: 20mm;
+    bottom: 47mm;
+    width: 160mm;
+    font-size: 24pt;
+    line-height: 1.32;
   }
-  .ring svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-  .ring .qr {
-    position: absolute;
-    left: 50%; top: 50%;
-    width: 76mm; height: 76mm;
-    transform: translate(-50%, -50%);
-    padding: 0;
-  }
-  .ring .scan {
-    position: absolute;
-    left: 0; right: 0;
-    top: calc(50% + 42mm);
-    text-align: center;
-    font-size: 13pt;
-    font-weight: 500;
-    color: var(--p360-navy-100);
-  }
-
-  /* Pötty, the mascot (brand/mascot). Its body is almost exactly the poster navy,
-     so a brightness lift keeps the silhouette readable on the dark background. */
-  .mascot {
-    position: absolute;
-    left: 182mm;
-    top: 88mm;
-    width: 100mm;
-    height: 100mm;
-    filter: brightness(1.5);
-  }
-
-  .p1 footer {
-    margin-top: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 12mm;
-    font-size: 13pt;
-    line-height: 1.4;
-    color: var(--p360-navy-100);
-  }
-  .p1 footer p { max-width: 120mm; }
-  .p1 footer .url { color: var(--p360-white); font-size: 14pt; white-space: nowrap; }
 </style>
 </head>
 <body>
 <main class="poster p1">
   <div class="brand">
-    <img src="../../brand/logo-mark-light.svg" alt="">
-    <span><span class="word">Politika</span><span class="num">360</span></span>
+    <img src="../../brand/logo-mark.svg" alt="">
+    <span>Politika360</span>
   </div>
 
-  <h1 class="display">
-    <span class="not">Nem mondjuk meg,<br>kire szavazz.</span>
-    <span class="do">Megmutatjuk,<br>miről szól.</span>
+  <h1>
+    <span class="line not">Nem mondjuk meg,</span>
+    <span class="line not">kire szavazz.</span>
+    <span class="line do first">Megmutatjuk,</span>
+    <span class="line do"><span class="mark">miről szól.</span></span>
   </h1>
-  <img class="mascot" src="../../brand/mascot/wave.png" alt="Pötty, a Politika360 kabalája integet">
 
-  <div class="ring">
-    <svg viewBox="0 0 64 64" aria-hidden="true">
-      <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
-        <path d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/>
-        <path d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/>
-        <path d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/>
-      </g>
-      <circle cx="32" cy="8" r="3" fill="#ff6b57"/>
-    </svg>
-    <div class="qr"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
-    <div class="scan">Olvasd be a kamerával</div>
+  <p class="lede">Politikai hírek röviden, 16–25 éveseknek.<br>Koppints egy aláhúzott fogalomra, vagy jelöld&nbsp;ki: ellenőrzött magyarázatot kapsz.</p>
+
+  <div class="cta">
+    <p class="how">Olvasd be a kamerával</p>
+    <p class="url">bizaza-devs.github.io/politika360</p>
   </div>
-
-  <footer>
-    <p>Magyar és európai politika röviden, vizuálisan, több nézőpontból. 16–25 éveseknek.</p>
-    <span class="url">bizaza-devs.github.io/politika360</span>
-  </footer>
+  <div class="scan"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
 </main>
 </body>
 </html>

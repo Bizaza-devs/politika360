@@ -1,9 +1,9 @@
 // Politika360 posters: build QR, render each poster-N.html to PDF (A3) + PNG preview,
-// then check that the QR decodes from both the bare SVG and every rendered poster.
+// then check fonts, overflow, and that the QR decodes from the bare SVG and every poster.
 //
 // Usage (from design/posters/):  npm install && node export.mjs
 // Needs an installed Chrome or Edge (playwright-core drives the system browser).
-import { readdir, writeFile } from "node:fs/promises";
+import { mkdir, readdir, writeFile } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 import QRCode from "qrcode";
@@ -14,9 +14,11 @@ import { chromium } from "playwright-core";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(HERE, "out");
 const QR_URL = "https://bizaza-devs.github.io/politika360/";
-const NAVY = "#0b1f3a";
+const INK = "#141a2e";
 // A3 at 96 css px per inch: 297 x 420 mm
 const VIEWPORT = { width: 1123, height: 1588 };
+// PNG preview scale (2 = 2246 x 3176 px, about 192 dpi at A3)
+const PNG_SCALE = 2;
 
 function decode(pngBuffer) {
   const png = PNG.sync.read(pngBuffer);
@@ -31,17 +33,15 @@ async function launch() {
   throw new Error("No Chrome or Edge found for headless rendering.");
 }
 
-// 1) QR as SVG: navy modules on white, 4-module quiet zone, error correction M.
+// 1) QR as SVG: ink modules on white, 4-module quiet zone, error correction M.
 const svg = await QRCode.toString(QR_URL, {
   type: "svg",
   errorCorrectionLevel: "M",
   margin: 4,
-  color: { dark: NAVY, light: "#ffffff" },
+  color: { dark: INK, light: "#ffffff" },
 });
 await writeFile(path.join(HERE, "qr.svg"), svg);
 console.log("qr.svg written for", QR_URL);
-
-const { mkdir } = await import("node:fs/promises");
 await mkdir(OUT, { recursive: true });
 
 const browser = await launch();
@@ -61,31 +61,46 @@ let failures = 0;
 const posters = (await readdir(HERE)).filter((f) => /^poster-\d+\.html$/.test(f)).sort();
 for (const file of posters) {
   const name = file.replace(/\.html$/, "");
-  const page = await browser.newPage({ viewport: VIEWPORT, deviceScaleFactor: 1 });
+  const page = await browser.newPage({ viewport: VIEWPORT, deviceScaleFactor: PNG_SCALE });
   await page.goto(pathToFileURL(path.join(HERE, file)).href, { waitUntil: "networkidle" });
-  await page.evaluate(() => document.fonts.ready);
+  // posterReady: optional promise for posters that draw something after the fonts load.
+  await page.evaluate(async () => { await document.fonts.ready; await window.posterReady; });
 
-  const fontsOk = await page.evaluate(() =>
-    document.fonts.check('700 40px "Space Grotesk"') && document.fonts.check('400 16px "Inter"'));
-  // Content taller than the A3 sheet shows up as poster scrollHeight > clientHeight.
-  const overflow = await page.evaluate(() => {
-    const p = document.querySelector(".poster");
-    return p.scrollHeight - p.clientHeight;
+  // fonts.check() is also true for families that never loaded, so inspect the faces.
+  const missing = await page.evaluate(() => ["Schibsted Grotesk", "Newsreader"].filter((family) =>
+    ![...document.fonts].some((f) => f.family.replaceAll('"', "") === family && f.status === "loaded")));
+
+  // Nothing may leave the sheet, and absolutely placed text blocks must not collide.
+  const problems = await page.evaluate(() => {
+    const sheet = document.querySelector(".poster").getBoundingClientRect();
+    const found = [];
+    for (const el of document.querySelectorAll(".poster h1 .line, .poster h1, .poster p, .poster .note, .poster .scan, .poster .phone")) {
+      const r = el.getBoundingClientRect();
+      if (r.right > sheet.right + 0.5 || r.bottom > sheet.bottom + 0.5 || el.scrollHeight > el.clientHeight + 2 && el.clientHeight > 0 && getComputedStyle(el).overflow === "hidden") {
+        found.push(`off sheet or clipped: ${el.tagName.toLowerCase()}.${el.className} "${el.textContent.trim().slice(0, 30)}"`);
+      }
+    }
+    const blocks = [...document.querySelectorAll(".poster > h1, .poster > .news, .poster > .note, .poster > .lede, .poster > .cta, .poster > .scan, .poster > .phone, .poster > .side")];
+    for (let i = 0; i < blocks.length; i++) {
+      for (let j = i + 1; j < blocks.length; j++) {
+        const a = blocks[i].getBoundingClientRect();
+        const b = blocks[j].getBoundingClientRect();
+        if (a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom) {
+          found.push(`overlap: .${blocks[i].className || blocks[i].tagName} / .${blocks[j].className || blocks[j].tagName}`);
+        }
+      }
+    }
+    return found;
   });
 
   await page.pdf({ path: path.join(OUT, `${name}.pdf`), preferCSSPageSize: true, printBackground: true });
-  await page.screenshot({ path: path.join(OUT, `${name}.png`), fullPage: false });
+  const shot = await page.screenshot({ path: path.join(OUT, `${name}.png`), fullPage: false });
+  const got = decode(shot);
 
-  // QR check on a sharper render of the whole poster, as a phone camera would see it.
-  const hi = await browser.newPage({ viewport: VIEWPORT, deviceScaleFactor: 2 });
-  await hi.goto(pathToFileURL(path.join(HERE, file)).href, { waitUntil: "networkidle" });
-  await hi.evaluate(() => document.fonts.ready);
-  const got = decode(await hi.screenshot());
-  await hi.close();
-
-  const ok = fontsOk && overflow <= 0 && got === QR_URL;
+  const ok = !missing.length && !problems.length && got === QR_URL;
   if (!ok) failures++;
-  console.log(`${name}: pdf+png done | fonts ${fontsOk ? "ok" : "MISSING"} | overflow ${overflow}px | QR ${got ?? "NOT FOUND"}`);
+  console.log(`${name}: pdf+png done | fonts ${missing.length ? "MISSING " + missing.join(", ") : "ok"} | layout ${problems.length ? "PROBLEMS" : "ok"} | QR ${got ?? "NOT FOUND"}`);
+  for (const p of problems) console.log("   -", p);
   await page.close();
 }
 

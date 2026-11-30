@@ -1,5 +1,6 @@
-/* Politika360 posters – shared print styles (A3 portrait, 297 × 420 mm).
-   Colours and fonts come from brand/tokens.css; only print-specific sizes live here. */
+/* Politika360 posters v2 – shared print styles (A3 portrait, 297 × 420 mm).
+   Colours and fonts come from brand/tokens.css; only print-specific sizes live here.
+   One idea: the highlighter. Marker yellow only ever means "this is selected". */
 @import url("../../brand/tokens.css");
 
 @page { size: 297mm 420mm; margin: 0; }
@@ -14,9 +15,10 @@ html, body {
 }
 
 body {
-  font-family: var(--p360-font-body);
-  color: var(--p360-navy-900);
-  font-feature-settings: "ss01", "cv11";
+  background: var(--p360-paper);
+  color: var(--p360-ink);
+  font-family: var(--p360-font-text);
+  font-optical-sizing: auto;
   text-rendering: geometricPrecision;
 }
 
@@ -25,50 +27,56 @@ body {
   width: 297mm;
   height: 420mm;
   overflow: hidden;
-  padding: 22mm;
-  display: flex;
-  flex-direction: column;
+  padding: 20mm;
 }
 
-/* Wordmark: "Politika" 600 + "360" 700 */
 .brand {
   display: flex;
   align-items: center;
-  gap: 4mm;
-  font-family: var(--p360-font-display);
-  font-size: 22pt;
-  letter-spacing: -0.01em;
-  line-height: 1;
-}
-.brand img { width: 13mm; height: 13mm; display: block; }
-.brand .word { font-weight: 600; }
-.brand .num { font-weight: 700; }
-.brand .dot {
-  display: inline-block;
-  width: 2.2mm; height: 2.2mm;
-  margin-left: 0.6mm;
-  border-radius: 50%;
-  background: var(--p360-coral-500);
-  vertical-align: baseline;
-}
-
-.display {
-  font-family: var(--p360-font-display);
+  gap: 3.5mm;
+  font-family: var(--p360-font-head);
   font-weight: 700;
+  font-size: 23pt;
+  line-height: 1;
+  letter-spacing: -0.015em;
+}
+.brand img { display: block; width: 14mm; height: 14mm; }
+
+h1 {
+  font-family: var(--p360-font-head);
+  font-weight: 800;
   letter-spacing: -0.035em;
-  line-height: 0.98;
+  line-height: 1.02;
 }
 
-.url {
-  font-family: var(--p360-font-display);
-  font-weight: 500;
-  letter-spacing: -0.005em;
+/* A hand-drawn highlighter stroke behind a phrase. The negative margin lets the
+   pen overshoot the words without moving them. */
+.mark {
+  white-space: nowrap;
+  padding: 0 0.13em;
+  margin: 0 -0.13em;
+  background: url("marker-a.svg") 50% 66% / 100% 80% no-repeat;
 }
+.mark.b { background-image: url("marker-b.svg"); }
 
-/* QR tile: the SVG already carries a 4-module white quiet zone. */
-.qr {
-  background: #fff;
-  border-radius: 4mm;
-  display: block;
+/* Footer: short text on the left, QR in the bottom-right corner on every poster.
+   qr.svg carries its own 4-module quiet zone (4/37 of the box); the box is pulled
+   out by exactly that much so the dark modules sit on the page margins. */
+.scan {
+  position: absolute;
+  right: 11.2mm;
+  bottom: 11.2mm;
+  width: 81.4mm;
+  height: 81.4mm;
 }
-.qr img { display: block; width: 100%; height: 100%; }
+.scan img { display: block; width: 100%; height: 100%; }
+
+.cta {
+  position: absolute;
+  left: 20mm;
+  bottom: 20mm;
+  font-family: var(--p360-font-head);
+  line-height: 1.35;
+}
+.cta .how { font-weight: 700; font-size: 18pt; letter-spacing: -0.01em; }
+.cta .url { font-weight: 500; font-size: 15pt; color: var(--p360-ink-soft); white-space: nowrap; }

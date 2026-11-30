@@ -2,176 +2,207 @@
 <html lang="hu">
 <head>
 <meta charset="utf-8">
-<title>Politika360 – plakát 3: Minden oldalról</title>
+<title>Politika360 – plakát 3: Minden hír, minden szó</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Schibsted+Grotesk:wght@400..800&display=block" rel="stylesheet">
 <link rel="stylesheet" href="poster.css">
 <style>
-  .p3 { background: var(--p360-white); color: var(--p360-navy-900); padding-bottom: 0; }
+  /* Fact check (2026-11-30), all from the Council of the EU:
+     - special European Council, 26-27 November 2026: leaders discussed the 2028-2034 budget
+       (total amount, split between priorities) and will return to it
+       https://www.consilium.europa.eu/hu/meetings/european-council/2026/11/26-27/
+     - 11 November 2026: Council and Parliament agreed on the 2027 annual budget,
+       EUR 199.7 bn commitments and EUR 211.5 bn payments; definition of commitments
+       https://www.consilium.europa.eu/hu/press/press-releases/2026/11/11/eu-budget-for-2027-council-and-parliament-reach-agreement/
+     The phone-plan example is an illustration, not part of the source. */
+  .p3 h1 { margin-top: 16mm; font-size: 86pt; line-height: 1.03; }
 
-  .p3 h1 { margin-top: 20mm; font-size: 70pt; }
-  .p3 .lede {
-    margin-top: 7mm;
-    font-size: 16pt;
-    line-height: 1.4;
-    color: var(--p360-text-muted);
-    max-width: 210mm;
-  }
-
-  /* Three equal viewpoints (BRAND.md › Nézőpont-blokk): same width, same tone,
-     alphabetical order, no party colours. Each icon highlights one of the logo's three arcs. */
-  .views {
-    margin-top: 14mm;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 7mm;
-  }
-  .view { display: flex; flex-direction: column; }
-  .view .icon { width: 19mm; height: 19mm; margin-left: 2mm; display: block; }
-  .bubble {
-    position: relative;
-    margin-top: 5mm;
-    background: var(--p360-navy-100);
-    border-radius: 7mm;
-    padding: 7mm 7mm 8mm;
-    flex: 1;
-  }
-  .bubble::before {          /* speech-bubble tail pointing up to the icon */
-    content: "";
+  .phone {
     position: absolute;
-    top: -3.4mm; left: 8mm;
-    width: 7mm; height: 7mm;
-    background: inherit;
-    transform: rotate(45deg);
-    border-radius: 1mm;
+    left: 20mm;
+    top: 152mm;
+    width: 120mm;
+    height: 248mm;
+    padding: 3.2mm;
+    border-radius: 17mm;
+    background: var(--p360-ink);
   }
-  .bubble h2 {
-    position: relative;
-    font-family: var(--p360-font-display);
-    font-weight: 600;
-    font-size: 18pt;
-    letter-spacing: -0.01em;
-  }
-  .bubble p {
-    position: relative;
-    margin-top: 4mm;
-    font-size: 14.5pt;
-    line-height: 1.5;
-    color: var(--p360-navy-800);
-  }
+  /* Side buttons complete the silhouette. */
+  .key { position: absolute; width: 1.4mm; background: var(--p360-ink); border-radius: 1mm; }
+  .key.k1 { left: -1.1mm; top: 40mm; height: 13mm; }
+  .key.k2 { left: -1.1mm; top: 57mm; height: 13mm; }
+  .key.k3 { right: -1.1mm; top: 48mm; height: 21mm; }
 
-  .p3 .note {
-    margin-top: 9mm;
-    font-size: 13pt;
-    color: var(--p360-text-muted);
+  .screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 14mm;
+    background: var(--p360-paper);
   }
-
-  /* Quiz band */
-  .quiz {
-    margin: auto -22mm 0;
-    background: var(--p360-navy-900);
-    color: var(--p360-white);
-    padding: 16mm 22mm 20mm;
+  .status {
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
-    gap: 12mm;
-    position: relative;
-  }
-  .quiz > div { position: relative; }
-  .quiz h2 { font-size: 44pt; }
-  /* Pötty cheering next to the streak; brightness lift so the navy body reads on navy. */
-  .quiz .mascot {
-    position: absolute;
-    left: 139mm;
-    top: 10mm;
-    width: 76mm;
-    height: 76mm;
-    filter: brightness(1.5);
-  }
-  .streak { margin-top: 9mm; display: flex; gap: 3mm; }
-  .streak span {
-    width: 13mm; height: 13mm;
-    border-radius: 50%;
-    border: 0.6mm solid var(--p360-navy-500);
-    display: grid; place-items: center;
-  }
-  .streak .done { background: var(--p360-white); border-color: var(--p360-white); }
-  .streak .done svg { width: 7mm; height: 7mm; }
-  .streak .now { border-color: var(--p360-coral-500); border-width: 0.9mm; }
-  .quiz .sub { margin-top: 6mm; font-size: 13pt; line-height: 1.4; color: var(--p360-navy-100); max-width: 140mm; }
-  .btn {
-    display: inline-block;
-    margin-top: 8mm;
-    padding: 4mm 9mm;
-    border-radius: 999px;
-    background: var(--p360-coral-500);
-    color: var(--p360-navy-900);
-    font-family: var(--p360-font-display);
+    align-items: center;
+    height: 11mm;
+    padding: 1mm 9mm 0;
+    font-family: var(--p360-font-head);
     font-weight: 700;
-    font-size: 16pt;
+    font-size: 10pt;
   }
-  .quiz .qrbox { text-align: center; flex: none; }
-  .quiz .qr { width: 52mm; height: 52mm; }
-  .quiz .url { display: block; margin-top: 4mm; font-size: 11pt; color: var(--p360-navy-100); }
+  .island {
+    position: absolute;
+    left: 50%;
+    top: 3mm;
+    width: 30mm;
+    height: 7mm;
+    margin-left: -15mm;
+    border-radius: 4mm;
+    background: var(--p360-ink);
+  }
+  .battery { position: relative; width: 7mm; height: 3.4mm; border: 0.35mm solid var(--p360-ink); border-radius: 0.8mm; }
+  .battery::before { content: ""; position: absolute; inset: 0.4mm 1.5mm 0.4mm 0.4mm; background: var(--p360-ink); border-radius: 0.3mm; }
+
+  .apphead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3mm 6.5mm 0;
+    padding-bottom: 3mm;
+    border-bottom: 0.7mm solid var(--p360-ink);
+    font-family: var(--p360-font-head);
+  }
+  .apphead .name { display: flex; align-items: center; gap: 1.8mm; font-weight: 800; font-size: 13pt; letter-spacing: -0.015em; }
+  .apphead img { width: 7mm; height: 7mm; }
+  .apphead time { font-size: 9pt; color: var(--p360-ink-soft); }
+
+  .item { margin: 0 6.5mm; padding: 4.5mm 0 4.8mm; }
+  .item + .item { border-top: 0.3mm solid var(--p360-mist); }
+  .item .meta { font-family: var(--p360-font-head); font-size: 8.5pt; color: var(--p360-ink-soft); }
+  .item h2 {
+    margin-top: 1mm;
+    font-family: var(--p360-font-head);
+    font-weight: 800;
+    font-size: 15.5pt;
+    line-height: 1.14;
+    letter-spacing: -0.018em;
+  }
+  .item p.text { margin-top: 2mm; font-size: 13pt; line-height: 1.42; }
+
+  /* Pre-marked, explainable term: pale marker on the lower part of the line. */
+  .term { box-shadow: inset 0 -0.42em 0 rgba(255, 225, 74, 0.75); }
+
+  /* The reader's own selection, with touch handles. */
+  .sel { position: relative; }
+  .sel.mark { margin: 0 0.7mm; padding: 0 0.5mm; background-size: 100% 100%; background-position: 50% 50%; }
+  .sel::before, .sel::after {
+    content: "";
+    position: absolute;
+    width: 0.5mm;
+    top: 4%;
+    bottom: 4%;
+    background: var(--p360-ink);
+  }
+  .sel::before { left: -0.25mm; }
+  .sel::after { right: -0.25mm; }
+  .sel i, .sel b { position: absolute; width: 2.2mm; height: 2.2mm; border-radius: 50%; background: var(--p360-ink); }
+  .sel i { left: -1.1mm; top: calc(4% - 1.8mm); }
+  .sel b { right: -1.1mm; bottom: calc(4% - 1.8mm); }
+
+  /* Explanation sheet sliding up from the bottom. */
+  .sheet {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 3mm 6.5mm 7mm;
+    border-top: 0.5mm solid var(--p360-ink);
+    border-radius: 7mm 7mm 0 0;
+    background: var(--p360-note);
+    /* Flat shadow: a blurred one would be rasterised in the print PDF. */
+    box-shadow: 0 -1.3mm 0 rgba(20, 26, 46, 0.07);
+  }
+  .grab { width: 15mm; height: 1.3mm; margin: 0 auto 3.5mm; border-radius: 1mm; background: var(--p360-ink); opacity: 0.35; }
+  .sheet h2 { font-family: var(--p360-font-head); font-weight: 800; font-size: 17pt; letter-spacing: -0.02em; line-height: 1.1; }
+  .sheet h3 { margin-top: 3.2mm; font-family: var(--p360-font-head); font-weight: 700; font-size: 9.5pt; }
+  .sheet p { font-size: 12.5pt; line-height: 1.34; }
+  .sheet p.ex { font-style: italic; }
+  .sheet p.src { margin-top: 3.5mm; font-family: var(--p360-font-head); font-size: 8.5pt; color: var(--p360-ink-soft); }
+
+  /* The right column hangs from the top of the phone and ends with the QR at its foot. */
+  .side {
+    position: absolute;
+    left: 155mm;
+    right: 20mm;
+    top: 154mm;
+  }
+  .side .lede { font-size: 27pt; line-height: 1.32; }
+  .p3 .cta { left: 155mm; bottom: 94mm; }
 </style>
 </head>
 <body>
 <main class="poster p3">
   <div class="brand">
     <img src="../../brand/logo-mark.svg" alt="">
-    <span><span class="word">Politika</span><span class="num">360</span><span class="dot"></span></span>
+    <span>Politika360</span>
   </div>
 
-  <h1 class="display">Kezdődjön később<br>a tanítás?</h1>
-  <p class="lede">Minden oldalról megnézzük: három nézőpont, egyforma hosszan. Hogy melyik győz meg, az a te dolgod.</p>
+  <h1>Minden hír.<br>Minden szó<br>elmagyarázva.</h1>
 
-  <section class="views">
-    <div class="view">
-      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#9fb0c8" d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/><path stroke="#9fb0c8" d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/><path stroke="#0b1f3a" d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/></g></svg>
-      <div class="bubble">
-        <h2>Az alvás felől</h2>
-        <p>Kamaszkorban később jön az álmosság, ezért sokan kialvatlanul ülnek be az első órára. Ha később kezdődik a nap, több idő jut alvásra, és reggel is jobban lehet figyelni.</p>
-      </div>
-    </div>
-    <div class="view">
-      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#9fb0c8" d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/><path stroke="#0b1f3a" d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/><path stroke="#9fb0c8" d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/></g></svg>
-      <div class="bubble">
-        <h2>A családok felől</h2>
-        <p>Sok szülő korán kezd dolgozni, és a kisebb testvéreket is el kell vinni valahová. Ha az iskola később indul, a reggeli menetrendet és az iskolabuszokat is át kell szervezni.</p>
-      </div>
-    </div>
-    <div class="view">
-      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#0b1f3a" d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/><path stroke="#9fb0c8" d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/><path stroke="#9fb0c8" d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/></g></svg>
-      <div class="bubble">
-        <h2>Az iskolák felől</h2>
-        <p>Ha később kezdődik a nap, később is ér véget, így kevesebb idő marad edzésre, különórára vagy diákmunkára. A tanárok beosztását és a termeket is újra kell tervezni.</p>
-      </div>
-    </div>
-  </section>
+  <div class="phone">
+    <span class="key k1"></span><span class="key k2"></span><span class="key k3"></span>
+    <div class="screen">
+      <div class="status"><span>7:45</span><span class="battery"></span></div>
+      <span class="island"></span>
 
-  <p class="note">A nézőpontok ábécérendben, egyforma terjedelemben. Párt és pártszín nélkül.</p>
-
-  <section class="quiz">
-    <img class="mascot" src="../../brand/mascot/cheer.png" alt="Pötty, a Politika360 kabalája ünnepel">
-    <div>
-      <h2 class="display">Napi 5 kérdés.<br>Bírod a streaket?</h2>
-      <div class="streak" aria-hidden="true">
-        <span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="now"></span>
-        <span></span>
+      <div class="apphead">
+        <span class="name"><img src="../../brand/logo-mark.svg" alt="">Politika360</span>
+        <time datetime="2026-11-30">hétfő, november 30.</time>
       </div>
-      <p class="sub">A kérdések a témakártyákból jönnek. Nem a véleményedet kérdezzük, hanem azt, mit tudsz.</p>
-      <span class="btn">Kezdd el a mai kvízt</span>
+
+      <article class="item">
+        <p class="meta">EU, november 26–27.</p>
+        <h2>Az uniós vezetők a 2028–2034-es költségvetésről egyeztettek</h2>
+        <p class="text">A brüsszeli csúcson a teljes összegről és a pénz elosztásáról is szó volt.</p>
+      </article>
+
+      <article class="item">
+        <p class="meta">EU, november 26.</p>
+        <h2>Jelöltet javasoltak az Európai Központi Bank élére</h2>
+        <p class="text">Az Európai Tanács Pablo Hernández de Cost javasolja elnöknek.</p>
+      </article>
+
+      <article class="item">
+        <p class="meta">EU, november 11.</p>
+        <h2>Megállapodás született az EU 2027-es költségvetéséről</h2>
+        <p class="text">A&nbsp;Tanács és a Parlament 199,7 milliárd euró <span class="mark sel"><i></i>kötelezettségvállalásról<b></b></span> és 211,5 milliárd euró <span class="term">kifizetésről</span> egyezett meg.</p>
+      </article>
+
+      <section class="sheet">
+        <div class="grab"></div>
+        <h2>kötelezettségvállalás</h2>
+        <h3>Röviden</h3>
+        <p>Jogilag kötelező ígéret: az EU pénzt ad egy több évig tartó feladatra.</p>
+        <h3>Példa</h3>
+        <p class="ex">Kétéves telefon-előfizetés: most vállalod az egészet, de havonta fizeted.</p>
+        <h3>Hogyan függ össze</h3>
+        <p>A <span class="term">kifizetés</span> az a pénz, amely az idei és a korábbi ígéretek alapján tényleg kimegy.</p>
+        <p class="src">Forrás: consilium.europa.eu, 2026. november 11.</p>
+      </section>
     </div>
-    <div class="qrbox">
-      <div class="qr"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
-      <span class="url">bizaza-devs.github.io/politika360</span>
-    </div>
-  </section>
+  </div>
+
+  <div class="side">
+    <p class="lede">Rövid hírek egy helyen. Koppints egy aláhúzott kifejezésre, vagy jelöld&nbsp;ki, és alulról felcsúszik a&nbsp;magyarázat.</p>
+  </div>
+
+  <div class="cta">
+    <p class="how">Olvasd be a kamerával</p>
+    <p class="url">bizaza-devs.github.io/politika360</p>
+  </div>
+  <div class="scan"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
 </main>
 </body>
 </html>

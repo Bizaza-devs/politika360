@@ -2,150 +2,189 @@
 <html lang="hu">
 <head>
 <meta charset="utf-8">
-<title>Politika360 – plakát 2: Miért érint ez téged?</title>
+<title>Politika360 – plakát 2: Jelöld ki, amit nem értesz</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Schibsted+Grotesk:wght@400..800&display=block" rel="stylesheet">
 <link rel="stylesheet" href="poster.css">
 <style>
-  /* Fact check (2026-11-30): "Roam like at home" since June 2017, extended to 2032,
-     also in IS/LI/NO, operators may apply a fair-use limit on data.
-     Sources: digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers,
-              consilium.europa.eu/en/policies/consumer-protection-call-text-and-surf/ */
-  .p2 { background: var(--p360-navy-50); color: var(--p360-navy-900); }
+  /* Fact check (2026-11-30), source: Council of the EU, "Minősített többség"
+     (page last updated 2026-02-23):
+     https://www.consilium.europa.eu/hu/council-eu/how-does-the-council-vote/qualified-majority/
+     - most frequently used voting method in the Council; about 80 % of EU legislation
+     - at least 55 % of member states (15 of 27) AND at least 65 % of the EU population
+     - these thresholds apply to proposals from the Commission or the High Representative */
+  .p2 h1 { margin-top: 17mm; font-size: 80pt; }
 
-  .p2 h1 { margin-top: 20mm; font-size: 62pt; max-width: 250mm; }
-  .p2 .lede {
-    margin-top: 7mm;
-    font-size: 16pt;
-    line-height: 1.4;
-    color: var(--p360-text-muted);
-    max-width: 200mm;
+  .p2 .news {
+    position: absolute;
+    left: 20mm;
+    top: 123mm;
+    width: 112mm;
+    font-size: 31pt;
+    line-height: 1.36;
+  }
+  .p2 .news .src { margin-top: 9mm; }
+
+  .src {
+    font-family: var(--p360-font-head);
+    font-size: 10.5pt;
+    line-height: 1.45;
+    color: var(--p360-ink-soft);
   }
 
-  /* Topic card, as in the app (BRAND.md › Témakártya), scaled for print */
-  .card {
-    margin-top: 14mm;
-    background: var(--p360-white);
-    border-radius: 10mm;
-    padding: 15mm 15mm 12mm;
-    box-shadow: 0 0.5mm 1mm rgb(7 20 38 / 0.06), 0 4mm 12mm rgb(7 20 38 / 0.08);
+  /* The reader's own selection: full marker plus the two touch selection handles. */
+  .sel { position: relative; }
+  .sel.mark { background-size: 100% 100%; background-position: 50% 50%; }
+  .sel::before, .sel::after {
+    content: "";
+    position: absolute;
+    width: 0.9mm;
+    background: var(--p360-ink);
+    top: 7%;
+    bottom: 5%;
   }
-  .card .top { display: flex; justify-content: space-between; align-items: center; }
-  .pill {
-    display: inline-block;
-    padding: 2mm 5mm;
-    border-radius: 999px;
-    background: var(--p360-navy-100);
-    color: var(--p360-navy-800);
-    font-size: 11pt;
-    font-weight: 600;
+  .sel::before { left: -0.45mm; }
+  .sel::after { right: -0.45mm; }
+  .sel i, .sel b {
+    position: absolute;
+    width: 3.8mm;
+    height: 3.8mm;
+    border-radius: 50%;
+    background: var(--p360-ink);
   }
-  .seg {
-    display: inline-flex;
-    padding: 1mm;
-    border-radius: 999px;
-    border: 0.35mm solid var(--p360-navy-100);
-    font-size: 10pt;
-    font-weight: 500;
-    color: var(--p360-text-muted);
-  }
-  .seg span { padding: 1.4mm 4mm; border-radius: 999px; }
-  .seg .on { background: var(--p360-navy-900); color: var(--p360-white); }
+  .sel i { left: -1.9mm; top: calc(7% - 3mm); }
+  .sel b { right: -1.9mm; bottom: calc(5% - 3mm); }
 
-  .card h2 {
-    margin-top: 8mm;
-    font-family: var(--p360-font-display);
-    font-weight: 600;
-    font-size: 35pt;
-    line-height: 1.06;
+  /* Margin note: a sheet of note paper beside the article. */
+  .note {
+    position: absolute;
+    left: 147mm;
+    top: 118mm;
+    width: 130mm;
+    padding: 9mm 10mm 8mm;
+    background: var(--p360-note);
+  }
+  .note h2 {
+    font-family: var(--p360-font-head);
+    font-weight: 800;
+    font-size: 25pt;
     letter-spacing: -0.02em;
+    line-height: 1.1;
   }
-  .card .summary {
-    margin-top: 7mm;
-    font-size: 16.5pt;
-    line-height: 1.5;
-    max-width: 225mm;
-  }
-
-  .why {
-    margin-top: 10mm;
-    background: var(--p360-coral-100);
-    border-left: 2.4mm solid var(--p360-coral-500);
-    border-radius: 2mm 5mm 5mm 2mm;
-    padding: 7mm 9mm 7mm 8mm;
-  }
-  .why h3 {
-    font-family: var(--p360-font-display);
+  .note h3 {
+    margin-top: 6mm;
+    margin-bottom: 1mm;
+    font-family: var(--p360-font-head);
     font-weight: 700;
-    font-size: 22pt;
-    letter-spacing: -0.01em;
+    font-size: 13pt;
   }
-  .why p { margin-top: 3.5mm; font-size: 16.5pt; line-height: 1.5; }
+  .note p.body { font-size: 17pt; line-height: 1.33; }
+  .note p.ex { font-style: italic; }
 
-  .source {
-    margin-top: 10mm;
-    display: flex;
-    align-items: center;
-    gap: 3mm;
-    font-size: 11.5pt;
-    color: var(--p360-text-muted);
+  .dots {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 2.6mm 0;
+    margin-top: 3mm;
+    justify-items: start;
   }
-  .source svg { width: 5.5mm; height: 5.5mm; flex: none; }
+  .dots span {
+    width: 7.6mm;
+    height: 7.6mm;
+    border-radius: 50%;
+    border: 0.55mm solid var(--p360-ink);
+  }
+  .dots span.on { background: var(--p360-ink); }
 
-  .p2 footer {
-    margin-top: auto;
-    display: flex;
-    align-items: center;
-    gap: 10mm;
+  .bar {
+    margin-top: 5mm;
+    height: 8.5mm;
+    border: 0.55mm solid var(--p360-ink);
   }
-  .p2 footer .qr { width: 52mm; height: 52mm; flex: none; }
-  .p2 footer .cta {
-    font-family: var(--p360-font-display);
-    font-weight: 600;
-    font-size: 24pt;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
+  .bar i { display: block; width: 65%; height: 100%; background: var(--p360-ink); }
+
+  .cap {
+    margin-top: 2mm;
+    font-family: var(--p360-font-head);
+    font-size: 12pt;
+    line-height: 1.35;
   }
-  .p2 footer .url { margin-top: 3mm; font-size: 13pt; color: var(--p360-text-muted); }
+  .note .src { margin-top: 6mm; font-size: 10.5pt; }
+
+  .leader { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+  .p2 .lede {
+    position: absolute;
+    left: 20mm;
+    bottom: 47mm;
+    width: 150mm;
+    font-size: 21pt;
+    line-height: 1.32;
+  }
 </style>
 </head>
 <body>
 <main class="poster p2">
   <div class="brand">
     <img src="../../brand/logo-mark.svg" alt="">
-    <span><span class="word">Politika</span><span class="num">360</span><span class="dot"></span></span>
+    <span>Politika360</span>
   </div>
 
-  <h1 class="display">Mi köze az EU-nak a&nbsp;mobilnetedhez?</h1>
-  <p class="lede">Egy témakártya az appból: 30 másodperc alatt elolvasod, és ott a forrás is.</p>
+  <h1>Jelöld ki,<br>amit nem értesz.</h1>
 
-  <article class="card">
-    <div class="top">
-      <span class="pill">EU-szabály</span>
-      <span class="seg" aria-hidden="true"><span class="on">30 mp</span><span>2 perc</span><span>Részletes</span></span>
-    </div>
-    <h2>Roaming: az EU-ban otthoni áron telefonálsz és netezel</h2>
-    <p class="summary">2017 júniusa óta nincs roamingfelár az Európai Unióban. Ha egy másik uniós országban telefonálsz, SMS-t küldesz vagy netezel, ugyanúgy a csomagodból fogy, mint itthon. A szabály 2032-ig érvényes, és Izlandon, Liechtensteinben és Norvégiában is működik.</p>
-
-    <section class="why">
-      <h3>Miért érint ez téged?</h3>
-      <p>Osztálykirándulás Bécsbe, nyár az Adrián, Erasmus Spanyolországban: a megszokott csomagoddal mész. Ha korlátlan vagy nagyon olcsó a neted, a szolgáltató külföldön adatkorlátot szabhat, ezt indulás előtt nézd meg. Svájcra és az Egyesült Királyságra a szabály nem vonatkozik.</p>
-    </section>
-
-    <div class="source">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
-      <span>Forrás: Európai Bizottság, Európai Unió Tanácsa (europa.eu). Ellenőrizve: 2026. november 30.</span>
-    </div>
+  <article class="news">
+    <p>Az EU Tanácsában a&nbsp;tagállamok miniszterei szavaznak az&nbsp;uniós jogszabályokról. Többnyire <span class="mark sel" id="term"><i></i>minősített többséggel<b></b></span> döntenek: a&nbsp;jogszabályok mintegy 80&nbsp;százalékát így fogadják el.</p>
+    <p class="src">Forrás: consilium.europa.eu</p>
   </article>
 
-  <footer>
-    <div class="qr"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
-    <div>
-      <p class="cta">Minden téma így kezdődik.<br>Olvasd be, és lapozz tovább.</p>
-      <p class="url">bizaza-devs.github.io/politika360</p>
+  <aside class="note">
+    <h2>minősített többség</h2>
+
+    <h3>Röviden</h3>
+    <p class="body">A javaslat akkor megy át, ha egyszerre két feltétel teljesül: elég sok ország szavaz mellette, és ezekben elég sok ember él.</p>
+
+    <h3>Példa</h3>
+    <p class="body ex">Egy 20 osztályos iskolában: legalább 11 osztály mond igent, és ezekbe jár a diákok legalább 65&nbsp;százaléka.</p>
+
+    <h3>Ábra: mindkettő kell hozzá</h3>
+    <div class="dots" role="img" aria-label="27 kör, ebből 15 kitöltve">
+      <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+      <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
     </div>
-  </footer>
+    <p class="cap">legalább 15 ország a 27-ből (55%)</p>
+    <div class="bar" role="img" aria-label="Sáv, 65 százalékig kitöltve"><i></i></div>
+    <p class="cap">bennük él az uniós lakosság legalább 65%-a</p>
+
+    <p class="src">A Bizottság és a külügyi főképviselő javaslataira igaz.<br>Forrás: consilium.europa.eu, „Minősített többség”.<br>Ellenőrizve: 2026. 11. 30.</p>
+  </aside>
+
+  <p class="lede">A hírek fontos kifejezéseit aláhúztuk. Koppints rá, vagy jelöld ki: megkapod röviden, példával, és&nbsp;ha&nbsp;segít, ábrával.</p>
+
+  <div class="cta">
+    <p class="how">Olvasd be a kamerával</p>
+    <p class="url">bizaza-devs.github.io/politika360</p>
+  </div>
+  <div class="scan"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
+
+  <svg class="leader" aria-hidden="true"><path fill="none" stroke="#141a2e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </main>
+<script>
+  // Pen line from the marked phrase to its note, measured after the web fonts settle.
+  window.posterReady = document.fonts.ready.then(() => {
+    const poster = document.querySelector(".poster").getBoundingClientRect();
+    const term = document.getElementById("term").getBoundingClientRect();
+    const note = document.querySelector(".note").getBoundingClientRect();
+    // Runs only through the gutter between the article and the note, never across text.
+    const x1 = term.right - poster.left + 14;
+    const y1 = term.top - poster.top + term.height * 0.5;
+    const x2 = note.left - poster.left - 7;
+    const y2 = y1 - 22;
+    document.querySelector(".leader path").setAttribute("d",
+      `M ${x1} ${y1} C ${x1 + (x2 - x1) * 0.35} ${y1 + 4}, ${x1 + (x2 - x1) * 0.6} ${y2 - 2}, ${x2} ${y2} ` +
+      `M ${x2 - 13} ${y2 - 8} L ${x2} ${y2} L ${x2 - 12} ${y2 + 9}`);
+  });
+</script>
 </body>
 </html>
