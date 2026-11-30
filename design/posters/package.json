@@ -1,0 +1,15 @@
+{
+  "name": "politika360-posters",
+  "private": true,
+  "type": "module",
+  "description": "Poster export: QR generation, PDF + PNG rendering via headless Chrome, QR decode check.",
+  "scripts": {
+    "export": "node export.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "playwright-core": "^1.50.0",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4"
+  }
+}

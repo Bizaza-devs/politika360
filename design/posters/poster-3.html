@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Politika360 – plakát 3: Minden oldalról</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="poster.css">
+<style>
+  .p3 { background: var(--p360-white); color: var(--p360-navy-900); padding-bottom: 0; }
+
+  .p3 h1 { margin-top: 20mm; font-size: 70pt; }
+  .p3 .lede {
+    margin-top: 7mm;
+    font-size: 16pt;
+    line-height: 1.4;
+    color: var(--p360-text-muted);
+    max-width: 210mm;
+  }
+
+  /* Three equal viewpoints (BRAND.md › Nézőpont-blokk): same width, same tone,
+     alphabetical order, no party colours. Each icon highlights one of the logo's three arcs. */
+  .views {
+    margin-top: 14mm;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7mm;
+  }
+  .view { display: flex; flex-direction: column; }
+  .view .icon { width: 19mm; height: 19mm; margin-left: 2mm; display: block; }
+  .bubble {
+    position: relative;
+    margin-top: 5mm;
+    background: var(--p360-navy-100);
+    border-radius: 7mm;
+    padding: 7mm 7mm 8mm;
+    flex: 1;
+  }
+  .bubble::before {          /* speech-bubble tail pointing up to the icon */
+    content: "";
+    position: absolute;
+    top: -3.4mm; left: 8mm;
+    width: 7mm; height: 7mm;
+    background: inherit;
+    transform: rotate(45deg);
+    border-radius: 1mm;
+  }
+  .bubble h2 {
+    position: relative;
+    font-family: var(--p360-font-display);
+    font-weight: 600;
+    font-size: 18pt;
+    letter-spacing: -0.01em;
+  }
+  .bubble p {
+    position: relative;
+    margin-top: 4mm;
+    font-size: 14.5pt;
+    line-height: 1.5;
+    color: var(--p360-navy-800);
+  }
+
+  .p3 .note {
+    margin-top: 9mm;
+    font-size: 13pt;
+    color: var(--p360-text-muted);
+  }
+
+  /* Quiz band */
+  .quiz {
+    margin: auto -22mm 0;
+    background: var(--p360-navy-900);
+    color: var(--p360-white);
+    padding: 16mm 22mm 20mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12mm;
+    position: relative;
+  }
+  .quiz > div { position: relative; }
+  .quiz h2 { font-size: 44pt; }
+  /* Pötty cheering next to the streak; brightness lift so the navy body reads on navy. */
+  .quiz .mascot {
+    position: absolute;
+    left: 139mm;
+    top: 10mm;
+    width: 76mm;
+    height: 76mm;
+    filter: brightness(1.5);
+  }
+  .streak { margin-top: 9mm; display: flex; gap: 3mm; }
+  .streak span {
+    width: 13mm; height: 13mm;
+    border-radius: 50%;
+    border: 0.6mm solid var(--p360-navy-500);
+    display: grid; place-items: center;
+  }
+  .streak .done { background: var(--p360-white); border-color: var(--p360-white); }
+  .streak .done svg { width: 7mm; height: 7mm; }
+  .streak .now { border-color: var(--p360-coral-500); border-width: 0.9mm; }
+  .quiz .sub { margin-top: 6mm; font-size: 13pt; line-height: 1.4; color: var(--p360-navy-100); max-width: 140mm; }
+  .btn {
+    display: inline-block;
+    margin-top: 8mm;
+    padding: 4mm 9mm;
+    border-radius: 999px;
+    background: var(--p360-coral-500);
+    color: var(--p360-navy-900);
+    font-family: var(--p360-font-display);
+    font-weight: 700;
+    font-size: 16pt;
+  }
+  .quiz .qrbox { text-align: center; flex: none; }
+  .quiz .qr { width: 52mm; height: 52mm; }
+  .quiz .url { display: block; margin-top: 4mm; font-size: 11pt; color: var(--p360-navy-100); }
+</style>
+</head>
+<body>
+<main class="poster p3">
+  <div class="brand">
+    <img src="../../brand/logo-mark.svg" alt="">
+    <span><span class="word">Politika</span><span class="num">360</span><span class="dot"></span></span>
+  </div>
+
+  <h1 class="display">Kezdődjön később<br>a tanítás?</h1>
+  <p class="lede">Minden oldalról megnézzük: három nézőpont, egyforma hosszan. Hogy melyik győz meg, az a te dolgod.</p>
+
+  <section class="views">
+    <div class="view">
+      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#9fb0c8" d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/><path stroke="#9fb0c8" d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/><path stroke="#0b1f3a" d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/></g></svg>
+      <div class="bubble">
+        <h2>Az alvás felől</h2>
+        <p>Kamaszkorban később jön az álmosság, ezért sokan kialvatlanul ülnek be az első órára. Ha később kezdődik a nap, több idő jut alvásra, és reggel is jobban lehet figyelni.</p>
+      </div>
+    </div>
+    <div class="view">
+      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#9fb0c8" d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/><path stroke="#0b1f3a" d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/><path stroke="#9fb0c8" d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/></g></svg>
+      <div class="bubble">
+        <h2>A családok felől</h2>
+        <p>Sok szülő korán kezd dolgozni, és a kisebb testvéreket is el kell vinni valahová. Ha az iskola később indul, a reggeli menetrendet és az iskolabuszokat is át kell szervezni.</p>
+      </div>
+    </div>
+    <div class="view">
+      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#0b1f3a" d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/><path stroke="#9fb0c8" d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/><path stroke="#9fb0c8" d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/></g></svg>
+      <div class="bubble">
+        <h2>Az iskolák felől</h2>
+        <p>Ha később kezdődik a nap, később is ér véget, így kevesebb idő marad edzésre, különórára vagy diákmunkára. A tanárok beosztását és a termeket is újra kell tervezni.</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="note">A nézőpontok ábécérendben, egyforma terjedelemben. Párt és pártszín nélkül.</p>
+
+  <section class="quiz">
+    <img class="mascot" src="../../brand/mascot/cheer.png" alt="Pötty, a Politika360 kabalája ünnepel">
+    <div>
+      <h2 class="display">Napi 5 kérdés.<br>Bírod a streaket?</h2>
+      <div class="streak" aria-hidden="true">
+        <span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="now"></span>
+        <span></span>
+      </div>
+      <p class="sub">A kérdések a témakártyákból jönnek. Nem a véleményedet kérdezzük, hanem azt, mit tudsz.</p>
+      <span class="btn">Kezdd el a mai kvízt</span>
+    </div>
+    <div class="qrbox">
+      <div class="qr"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
+      <span class="url">bizaza-devs.github.io/politika360</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

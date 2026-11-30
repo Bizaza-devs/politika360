@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Politika360 – plakát 2: Miért érint ez téged?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="poster.css">
+<style>
+  /* Fact check (2026-11-30): "Roam like at home" since June 2017, extended to 2032,
+     also in IS/LI/NO, operators may apply a fair-use limit on data.
+     Sources: digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers,
+              consilium.europa.eu/en/policies/consumer-protection-call-text-and-surf/ */
+  .p2 { background: var(--p360-navy-50); color: var(--p360-navy-900); }
+
+  .p2 h1 { margin-top: 20mm; font-size: 62pt; max-width: 250mm; }
+  .p2 .lede {
+    margin-top: 7mm;
+    font-size: 16pt;
+    line-height: 1.4;
+    color: var(--p360-text-muted);
+    max-width: 200mm;
+  }
+
+  /* Topic card, as in the app (BRAND.md › Témakártya), scaled for print */
+  .card {
+    margin-top: 14mm;
+    background: var(--p360-white);
+    border-radius: 10mm;
+    padding: 15mm 15mm 12mm;
+    box-shadow: 0 0.5mm 1mm rgb(7 20 38 / 0.06), 0 4mm 12mm rgb(7 20 38 / 0.08);
+  }
+  .card .top { display: flex; justify-content: space-between; align-items: center; }
+  .pill {
+    display: inline-block;
+    padding: 2mm 5mm;
+    border-radius: 999px;
+    background: var(--p360-navy-100);
+    color: var(--p360-navy-800);
+    font-size: 11pt;
+    font-weight: 600;
+  }
+  .seg {
+    display: inline-flex;
+    padding: 1mm;
+    border-radius: 999px;
+    border: 0.35mm solid var(--p360-navy-100);
+    font-size: 10pt;
+    font-weight: 500;
+    color: var(--p360-text-muted);
+  }
+  .seg span { padding: 1.4mm 4mm; border-radius: 999px; }
+  .seg .on { background: var(--p360-navy-900); color: var(--p360-white); }
+
+  .card h2 {
+    margin-top: 8mm;
+    font-family: var(--p360-font-display);
+    font-weight: 600;
+    font-size: 35pt;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+  }
+  .card .summary {
+    margin-top: 7mm;
+    font-size: 16.5pt;
+    line-height: 1.5;
+    max-width: 225mm;
+  }
+
+  .why {
+    margin-top: 10mm;
+    background: var(--p360-coral-100);
+    border-left: 2.4mm solid var(--p360-coral-500);
+    border-radius: 2mm 5mm 5mm 2mm;
+    padding: 7mm 9mm 7mm 8mm;
+  }
+  .why h3 {
+    font-family: var(--p360-font-display);
+    font-weight: 700;
+    font-size: 22pt;
+    letter-spacing: -0.01em;
+  }
+  .why p { margin-top: 3.5mm; font-size: 16.5pt; line-height: 1.5; }
+
+  .source {
+    margin-top: 10mm;
+    display: flex;
+    align-items: center;
+    gap: 3mm;
+    font-size: 11.5pt;
+    color: var(--p360-text-muted);
+  }
+  .source svg { width: 5.5mm; height: 5.5mm; flex: none; }
+
+  .p2 footer {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10mm;
+  }
+  .p2 footer .qr { width: 52mm; height: 52mm; flex: none; }
+  .p2 footer .cta {
+    font-family: var(--p360-font-display);
+    font-weight: 600;
+    font-size: 24pt;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  .p2 footer .url { margin-top: 3mm; font-size: 13pt; color: var(--p360-text-muted); }
+</style>
+</head>
+<body>
+<main class="poster p2">
+  <div class="brand">
+    <img src="../../brand/logo-mark.svg" alt="">
+    <span><span class="word">Politika</span><span class="num">360</span><span class="dot"></span></span>
+  </div>
+
+  <h1 class="display">Mi köze az EU-nak a&nbsp;mobilnetedhez?</h1>
+  <p class="lede">Egy témakártya az appból: 30 másodperc alatt elolvasod, és ott a forrás is.</p>
+
+  <article class="card">
+    <div class="top">
+      <span class="pill">EU-szabály</span>
+      <span class="seg" aria-hidden="true"><span class="on">30 mp</span><span>2 perc</span><span>Részletes</span></span>
+    </div>
+    <h2>Roaming: az EU-ban otthoni áron telefonálsz és netezel</h2>
+    <p class="summary">2017 júniusa óta nincs roamingfelár az Európai Unióban. Ha egy másik uniós országban telefonálsz, SMS-t küldesz vagy netezel, ugyanúgy a csomagodból fogy, mint itthon. A szabály 2032-ig érvényes, és Izlandon, Liechtensteinben és Norvégiában is működik.</p>
+
+    <section class="why">
+      <h3>Miért érint ez téged?</h3>
+      <p>Osztálykirándulás Bécsbe, nyár az Adrián, Erasmus Spanyolországban: a megszokott csomagoddal mész. Ha korlátlan vagy nagyon olcsó a neted, a szolgáltató külföldön adatkorlátot szabhat, ezt indulás előtt nézd meg. Svájcra és az Egyesült Királyságra a szabály nem vonatkozik.</p>
+    </section>
+
+    <div class="source">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+      <span>Forrás: Európai Bizottság, Európai Unió Tanácsa (europa.eu). Ellenőrizve: 2026. november 30.</span>
+    </div>
+  </article>
+
+  <footer>
+    <div class="qr"><img src="qr.svg" alt="QR-kód: bizaza-devs.github.io/politika360"></div>
+    <div>
+      <p class="cta">Minden téma így kezdődik.<br>Olvasd be, és lapozz tovább.</p>
+      <p class="url">bizaza-devs.github.io/politika360</p>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

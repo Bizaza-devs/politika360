@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Politika360 tokens (source of truth: /brand/tokens.css) */
+@theme {
+  --color-navy-950: #071426;
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #13294b;
+  --color-navy-700: #1e3a64;
+  --color-navy-500: #4a6285;
+  --color-navy-300: #9fb0c8;
+  --color-navy-100: #e6ecf5;
+  --color-navy-50: #f4f7fb;
+  --color-coral-600: #e8523f;
+  --color-coral-500: #ff6b57;
+  --color-coral-200: #ffc7bd;
+  --color-coral-100: #ffe4df;
+  --color-muted: #5b6b82;
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 22px;
+  --shadow-card: 0 1px 2px rgb(7 20 38 / 0.06), 0 8px 24px rgb(7 20 38 / 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-navy-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-coral-500);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@keyframes p360-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes p360-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.p360-spin { animation: p360-spin 18s linear infinite; }
+.p360-float { animation: p360-float 5s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .p360-spin, .p360-float { animation: none; }
+}

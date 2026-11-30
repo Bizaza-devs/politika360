@@ -1,0 +1,74 @@
+/* Politika360 posters – shared print styles (A3 portrait, 297 × 420 mm).
+   Colours and fonts come from brand/tokens.css; only print-specific sizes live here. */
+@import url("../../brand/tokens.css");
+
+@page { size: 297mm 420mm; margin: 0; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 297mm;
+  height: 420mm;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font-family: var(--p360-font-body);
+  color: var(--p360-navy-900);
+  font-feature-settings: "ss01", "cv11";
+  text-rendering: geometricPrecision;
+}
+
+.poster {
+  position: relative;
+  width: 297mm;
+  height: 420mm;
+  overflow: hidden;
+  padding: 22mm;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Wordmark: "Politika" 600 + "360" 700 */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 4mm;
+  font-family: var(--p360-font-display);
+  font-size: 22pt;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+.brand img { width: 13mm; height: 13mm; display: block; }
+.brand .word { font-weight: 600; }
+.brand .num { font-weight: 700; }
+.brand .dot {
+  display: inline-block;
+  width: 2.2mm; height: 2.2mm;
+  margin-left: 0.6mm;
+  border-radius: 50%;
+  background: var(--p360-coral-500);
+  vertical-align: baseline;
+}
+
+.display {
+  font-family: var(--p360-font-display);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.url {
+  font-family: var(--p360-font-display);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+}
+
+/* QR tile: the SVG already carries a 4-module white quiet zone. */
+.qr {
+  background: #fff;
+  border-radius: 4mm;
+  display: block;
+}
+.qr img { display: block; width: 100%; height: 100%; }
