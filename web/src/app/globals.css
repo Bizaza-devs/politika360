@@ -17,6 +17,11 @@
 html {
   scroll-padding-top: 1.5rem;
 }
+/* Never scroll sideways: the hero numeral, the ribbon and the avatar may draw past their boxes. */
+html,
+body {
+  overflow-x: clip;
+}
 
 body {
   background: var(--color-paper);
@@ -139,7 +144,47 @@ body {
   transform: translate(calc(-50% + 2px), calc(-100% - 8px));
 }
 
+/* HERO: deep ink night with a fine grain and a huge outlined "360" cropped at the edge. */
+.hero-night {
+  background-color: #0d1222;
+  background-image:
+    radial-gradient(1200px 500px at 85% -10%, rgb(255 225 74 / 0.10), transparent 60%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.hero-night .term-mark {
+  color: inherit;
+  background-image: linear-gradient(176deg, transparent 0 70%, var(--color-marker) 70% 92%, transparent 92%);
+}
+.hero-night .term-mark[data-active] {
+  color: var(--color-ink);
+  background-color: var(--color-marker);
+  background-image: none;
+}
+.hero-numeral {
+  position: absolute;
+  right: -0.08em;
+  bottom: -0.28em;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(220px, 34vw, 520px);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.09);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Headline ribbon */
+@keyframes p360-ticker {
+  to { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: p360-ticker 70s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
   .term-mark[data-active].draw { animation: none; }
   .note-panel, .term-mark { transition: none; }
 }

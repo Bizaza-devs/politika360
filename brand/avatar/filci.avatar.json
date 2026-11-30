@@ -1,0 +1,38 @@
+{
+  "name": "Filci",
+  "body": {
+    "primary": { "type": "capsule", "width": 190, "height": 220, "depth": 180, "roundness": 1 },
+    "nodes": [
+      {
+        "color": "#141a2e",
+        "surface": { "type": "cylinder", "width": 206, "height": 70, "depth": 196, "roundness": 0.8, "morphRoundness": 0.2 },
+        "position": [0, -98, 0],
+        "rotation": [0, 0, 0]
+      },
+      {
+        "color": "#141a2e",
+        "surface": { "type": "cube", "width": 20, "height": 86, "depth": 18, "roundness": 0.9 },
+        "position": [104, -62, 20],
+        "rotation": [0, 0, 0]
+      },
+      {
+        "color": "#141a2e",
+        "surface": { "type": "sphere", "width": 64, "height": 30, "depth": 56, "roundness": 1 },
+        "position": [-44, 108, 12],
+        "rotation": [0, 0, 0]
+      },
+      {
+        "color": "#141a2e",
+        "surface": { "type": "sphere", "width": 64, "height": 30, "depth": 56, "roundness": 1 },
+        "position": [44, 108, 12],
+        "rotation": [0, 0, 0]
+      }
+    ]
+  },
+  "colors": { "body": "#ffe14a", "eyes": "#141a2e" },
+  "style": { "outline": { "enabled": true, "color": "#141a2e", "width": 4, "opacity": 1 } },
+  "face": {
+    "eyes": { "width": 1, "height": 1, "gap": 1, "shiftY": 0.08 },
+    "perspective": 1
+  }
+}

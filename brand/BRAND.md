@@ -1,4 +1,4 @@
-# Politika360 – arculat v2 (2026-11-30)
+# Politika360 – arculat v3 (2026-11-30)
 
 **Mi ez:** hírgyűjtő 16–25 éveseknek. Röviden közli, mi történt; ha valamit nem értesz, kijelölöd, és elmagyarázza (példa, ábra, összefüggés).
 **Szlogen:** „Nem mondjuk meg, kire szavazz. Megmutatjuk, miről szól.”
@@ -28,10 +28,19 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 ## Logó
 - Három egyforma ív (három nézőpont) + a résben egy filcsárga pont tinta körvonallal (te, aki kijelölöd). `logo-mark.svg`.
 
+## v3: a főoldal szerkezete
+- **Hero** éjkék (`#0d1222`, finom szemcse, óriás körvonalas „360” a sarokban): a történet, amiről most a legtöbb lap írt, óriási Schibsted címmel, alatta a **lefedettség-sáv** (13 cella, a megíró lapok filcsárgán gyúlnak ki, betöltéskor animálva), számlálók, Filci.
+- **Hírszalag** a legfrissebb címekkel (egérrel megállítható).
+- **Friss hírek 13 lapból**: összevont történetek, kis lefedettség-csík, lapnevek a saját cikkükre linkelve.
+- **A hét hírei, elmagyarázva**: saját rövid hírek, minden fogalom kijelölhető.
+- A lapokat soha nem címkézzük politikailag; a lefedettség maga mutatja, ki írt róla.
+
 ## A jelölés kinézete
 - Előre jelölt, magyarázható kifejezés: halvány filcsárga aláhúzás (alsó 35%), kattintásra/érintésre teljes filc.
 - Saját kijelölés: teljes filc, enyhén szabálytalan széllel (mintha kézzel húztad volna).
 - Magyarázat: margójegyzet a szöveg mellett (asztali), alulról felcsúszó lap (telefon). Részei: **Röviden**, **Példa**, **Ábra** (ha van), **Hogyan függ össze**, forrás.
 
-## Kabala
-- Pötty (`mascot/`) csak a magyarázat betöltésekor jelenik meg (gondolkodik). Máshol nem.
+## Kabala: Filci (v3, 2026-11-30)
+- Saját karakter az Avatar Labbal (`avatar/filci.avatar.json`): egy kis kiemelő filc. Filcsárga kapszulatest, tintakék kupak csiptetővel, két kis tintakék láb, tintakék körvonal. A Studio link: `avatar/link.txt`.
+- Hol él: a **fiókgombban** (követi az egeret; mentéskor ünnepel), a fiók panelben, a hero sarkában, és a magyarázó jegyzetben (gondolkodik, amíg „keres”).
+- Renderelés: `@bible-strong/avatar-react` (MIT). A régi Pötty (`mascot/`) nyugdíjba ment: túl közel volt a Studio saját kék gömbjéhez.

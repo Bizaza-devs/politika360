@@ -33,7 +33,27 @@ export interface Explain {
   sources: { publisher: string; url: string }[];
 }
 
-export type Segment = { kind: "text"; text: string } | { kind: "term"; text: string; id: string };
+export interface FeedReport {
+  outlet: string;
+  title: string;
+  url: string;
+  published: string;
+}
+
+export interface FeedStory {
+  title: string;
+  latest: string;
+  reports: FeedReport[];
+}
+
+export interface Feed {
+  fetchedAt: string;
+  outlets: { id: string; name: string; url: string }[];
+  failed: { id: string; error: string }[];
+  stories: FeedStory[];
+}
+
+export type Segment ={ kind: "text"; text: string } | { kind: "term"; text: string; id: string };
 
 /** Splits "a [[minősített többség|minositett-tobbseg]] kell" into text and term segments. */
 export function parseMarked(paragraph: string): Segment[] {
@@ -46,6 +66,43 @@ export function parseMarked(paragraph: string): Segment[] {
     last = m.index! + m[0].length;
   }
   if (last < paragraph.length) out.push({ kind: "text", text: paragraph.slice(last) });
+  return out;
+}
+
+/**
+ * Marks known terms inside a plain headline (longest match first, case-insensitive),
+ * so headlines from other outlets become explainable too.
+ */
+export function markTerms(title: string, explains: Record<string, Explain>): Segment[] {
+  const cands = Object.values(explains)
+    .flatMap((e) => [e.term, ...(e.aliases ?? [])].map((c) => ({ c, id: e.id })))
+    .filter((x) => x.c.length >= 4)
+    .sort((a, b) => b.c.length - a.c.length);
+  const lower = title.toLocaleLowerCase("hu");
+  const taken: { start: number; end: number; id: string }[] = [];
+  for (const { c, id } of cands) {
+    const needle = c.toLocaleLowerCase("hu");
+    let from = 0;
+    for (;;) {
+      const i = lower.indexOf(needle, from);
+      if (i < 0) break;
+      const end = i + needle.length;
+      const boundaryBefore = i === 0 || !/\p{L}/u.test(lower[i - 1]);
+      if (boundaryBefore && !taken.some((t) => i < t.end && end > t.start) && !taken.some((t) => t.id === id)) {
+        taken.push({ start: i, end, id });
+      }
+      from = end;
+    }
+  }
+  taken.sort((a, b) => a.start - b.start);
+  const out: Segment[] = [];
+  let last = 0;
+  for (const t of taken) {
+    if (t.start > last) out.push({ kind: "text", text: title.slice(last, t.start) });
+    out.push({ kind: "term", text: title.slice(t.start, t.end), id: t.id });
+    last = t.end;
+  }
+  if (last < title.length) out.push({ kind: "text", text: title.slice(last) });
   return out;
 }
 

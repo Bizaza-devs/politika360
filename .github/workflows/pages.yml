@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths: ["web/**", "content/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
+  # Rebuild every 30 minutes so the headline feed from the 13 outlets stays fresh.
+  schedule:
+    - cron: "7,37 * * * *"
 
 permissions:
   contents: read
@@ -29,7 +32,7 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
       - run: npm ci
-      - run: npm run build
+      - run: npm run build  # prebuild: sync content + fetch the outlet feeds
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

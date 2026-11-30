@@ -4,15 +4,19 @@
   "private": true,
   "scripts": {
     "sync": "node scripts/sync-content.mjs",
-    "predev": "node scripts/sync-content.mjs",
+    "predev": "node scripts/sync-content.mjs && node scripts/fetch-feeds.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/sync-content.mjs",
+    "prebuild": "node scripts/sync-content.mjs && node scripts/fetch-feeds.mjs",
     "build": "next build",
     "start": "npx serve out",
-    "lint": "eslint"
+    "lint": "eslint",
+    "feeds": "node scripts/fetch-feeds.mjs"
   },
   "dependencies": {
+    "@bible-strong/avatar-react": "^1.3.0",
+    "fast-xml-parser": "^5.12.1",
     "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",

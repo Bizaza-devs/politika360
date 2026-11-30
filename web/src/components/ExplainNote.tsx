@@ -1,12 +1,15 @@
 "use client";
 
-import { X } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Bookmark, BookmarkCheck, X } from "lucide-react";
 import type { Explain, NewsItem } from "@/lib/types";
 import { Diagram } from "./Diagram";
-import { asset } from "@/lib/asset";
+import { Filci } from "./Filci";
+import { isSaved, SAVED_EVENT, toggleSaved } from "@/lib/saved";
 
 export type NoteState =
   | { kind: "empty" }
+  | { kind: "thinking"; text: string }
   | { kind: "explain"; explain: Explain }
   | { kind: "unknown"; text: string; suggestions: Explain[] };
 
@@ -18,33 +21,49 @@ type Props = {
   onClose: () => void;
 };
 
+const quote = (t: string) => `„${t.length > 60 ? t.slice(0, 57) + "…" : t}”`;
+
 export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Props) {
   if (state.kind === "empty") {
     return (
-      <div className="px-6 py-7 text-ink-soft">
-        <p className="font-head text-[15px] font-semibold text-ink">Itt jelenik meg a magyarázat.</p>
-        <p className="mt-2 font-text text-[16px] leading-relaxed">
-          Jelölj ki egy szót vagy mondatot a hírekben, vagy koppints egy{" "}
-          <span className="term-mark">aláhúzott kifejezésre</span>.
-        </p>
+      <div className="flex items-start gap-3 px-6 py-7">
+        <Filci state="idle" size={64} settleAfterMs={4000} />
+        <div>
+          <p className="font-head text-[16px] font-bold">Itt jelenik meg a magyarázat.</p>
+          <p className="mt-1.5 font-text text-[16px] leading-relaxed text-ink-soft">
+            Jelölj ki egy szót vagy mondatot, vagy koppints egy <span className="term-mark">aláhúzott kifejezésre</span>.
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (state.kind === "thinking") {
+    return (
+      <div className="px-6 py-6" aria-live="polite" aria-busy="true">
+        <Head title={quote(state.text)} onClose={onClose} />
+        <div className="mt-4 flex items-center gap-3">
+          <Filci state="thinking" size={72} />
+          <p className="font-text text-[17px] italic">Gondolkodom…</p>
+        </div>
       </div>
     );
   }
 
   if (state.kind === "unknown") {
     return (
-      <div className="px-6 py-6">
-        <Head title={`„${state.text.length > 60 ? state.text.slice(0, 57) + "…" : state.text}”`} onClose={onClose} />
+      <div className="px-6 py-6" aria-live="polite">
+        <Head title={quote(state.text)} onClose={onClose} />
         <div className="mt-4 flex items-start gap-3">
-          <img src={asset("/mascot/think.webp")} alt="" width={56} height={56} className="-mt-1 h-14 w-14 shrink-0" />
+          <Filci state="curious" size={72} className="-mt-1 shrink-0" />
           <p className="font-text text-[16px] leading-relaxed">
-            Erre még nincs ellenőrzött magyarázatunk. Az élő AI-magyarázat az app indulásával jön, és az is csak forrással
+            Erre még nincs ellenőrzött magyarázatom. Az élő AI-magyarázat az app indulásával jön, és az is csak forrással
             válaszol.
           </p>
         </div>
         {state.suggestions.length > 0 && (
           <>
-            <p className="mt-5 font-head text-[13px] font-semibold">Ebben a hírben ezeket már elmagyaráztuk:</p>
+            <p className="mt-5 font-head text-[13px] font-semibold">Itt ezeket már elmagyaráztam:</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {state.suggestions.map((s) => (
                 <li key={s.id}>
@@ -64,12 +83,11 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
   return (
     <article className="px-6 py-6" aria-live="polite">
       <Head title={e.term} onClose={onClose} />
-
       <p className="mt-4 font-text text-[17px] leading-[1.55]">{e.short}</p>
 
       <section className="mt-5">
         <h4 className="font-head text-[13px] font-semibold">Például</h4>
-        <p className="mt-1 font-text text-[16px] italic leading-[1.55] text-ink">{e.example}</p>
+        <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{e.example}</p>
       </section>
 
       {e.diagram && <Diagram d={e.diagram} />}
@@ -80,8 +98,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         {e.connections && e.connections.length > 0 && (
           <ul className="mt-3 flex flex-wrap gap-2">
             {e.connections.map((c) => {
-              const target = c.newsSlug ? news.find((n) => n.slug === c.newsSlug) : null;
-              if (c.newsSlug && !target) return null;
+              if (c.newsSlug && !news.some((n) => n.slug === c.newsSlug)) return null;
               return (
                 <li key={c.label}>
                   <button
@@ -97,18 +114,44 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         )}
       </section>
 
-      <p className="mt-6 border-t border-ink/15 pt-3 text-[12px] text-ink-soft">
-        Forrás:{" "}
-        {e.sources.map((s, i) => (
-          <span key={s.url}>
-            {i > 0 && ", "}
-            <a href={s.url} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
-              {s.publisher}
-            </a>
-          </span>
-        ))}
-      </p>
+      <div className="mt-6 flex items-center justify-between gap-3 border-t border-ink/15 pt-3">
+        <p className="text-[12px] text-ink-soft">
+          Forrás:{" "}
+          {e.sources.map((s, i) => (
+            <span key={s.url}>
+              {i > 0 && ", "}
+              <a href={s.url} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
+                {s.publisher}
+              </a>
+            </span>
+          ))}
+        </p>
+        <SaveButton id={e.id} term={e.term} />
+      </div>
     </article>
+  );
+}
+
+function SaveButton({ id, term }: { id: string; term: string }) {
+  const [saved, setSaved] = useState(false);
+  useEffect(() => {
+    const sync = () => setSaved(isSaved(id));
+    sync();
+    window.addEventListener(SAVED_EVENT, sync);
+    return () => window.removeEventListener(SAVED_EVENT, sync);
+  }, [id]);
+  return (
+    <button
+      type="button"
+      onClick={() => toggleSaved(id, term)}
+      aria-pressed={saved}
+      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border-[1.5px] border-ink px-3 py-1 font-head text-[13px] font-bold ${
+        saved ? "bg-marker" : "bg-paper hover:bg-marker"
+      }`}
+    >
+      {saved ? <BookmarkCheck className="h-4 w-4" aria-hidden /> : <Bookmark className="h-4 w-4" aria-hidden />}
+      {saved ? "Elmentve" : "Mentés"}
+    </button>
   );
 }
 

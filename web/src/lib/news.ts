@@ -1,7 +1,7 @@
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { Explain, NewsItem } from "./types";
+import type { Explain, Feed, NewsItem } from "./types";
 
 const root = join(process.cwd(), "src", "content");
 
@@ -26,6 +26,12 @@ export function getExplains(): Record<string, Explain> {
     out[e.id] = e;
   }
   return out;
+}
+
+/** Headlines gathered from news outlets at build time (scripts/fetch-feeds.mjs). */
+export function getFeed(): Feed | null {
+  const p = join(root, "feed.json");
+  return existsSync(p) ? readJson<Feed>("feed.json") : null;
 }
 
 /** Newest news date, formatted for the masthead, e.g. "hétfő, november 30." */
