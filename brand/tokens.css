@@ -1,0 +1,58 @@
+/* Politika360 – design tokens (v1, 2026-11-30)
+   Semleges: sötétkék + fehér + korall. Pártszín (narancs, zöld, piros-fehér-zöld, kék-sárga stb.) nem használható kiemelésre. */
+:root {
+  /* Sötétkék (alap) */
+  --p360-navy-950: #071426;
+  --p360-navy-900: #0b1f3a; /* fő háttér sötét felületen, fő szövegszín világoson */
+  --p360-navy-800: #13294b;
+  --p360-navy-700: #1e3a64;
+  --p360-navy-500: #4a6285;
+  --p360-navy-300: #9fb0c8;
+  --p360-navy-100: #e6ecf5;
+  --p360-navy-50:  #f4f7fb;
+
+  /* Korall (egyetlen kiemelőszín) */
+  --p360-coral-600: #e8523f;
+  --p360-coral-500: #ff6b57; /* gomb, kiemelés, a „te” pont a logón */
+  --p360-coral-200: #ffc7bd;
+  --p360-coral-100: #ffe4df;
+
+  --p360-white: #ffffff;
+  --p360-text-muted: #5b6b82; /* világos háttéren, AA */
+
+  /* Kontrasztszabály:
+     - korall gombon a szöveg SÖTÉTKÉK (#0b1f3a, 5.6:1), soha nem fehér (2.9:1, elbukik)
+     - sötétkéken a korall szöveg rendben (5.6:1), fehér 16:1 */
+
+  /* Betűk – mindkettő latin-ext, ő/ű rendben */
+  --p360-font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --p360-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Méretlépcső (rem) */
+  --p360-text-xs: 0.75rem;
+  --p360-text-sm: 0.875rem;
+  --p360-text-base: 1rem;
+  --p360-text-lg: 1.125rem;
+  --p360-text-xl: 1.375rem;
+  --p360-text-2xl: 1.75rem;
+  --p360-text-3xl: 2.25rem;
+  --p360-text-4xl: 3rem;
+  --p360-text-5xl: 4rem;
+
+  /* Formák */
+  --p360-radius-sm: 8px;
+  --p360-radius-md: 14px;
+  --p360-radius-lg: 22px;   /* témakártya */
+  --p360-radius-pill: 999px;
+  --p360-shadow-card: 0 1px 2px rgb(7 20 38 / 0.06), 0 8px 24px rgb(7 20 38 / 0.08);
+
+  /* Térköz: 4-es rács */
+  --p360-space-1: 4px;
+  --p360-space-2: 8px;
+  --p360-space-3: 12px;
+  --p360-space-4: 16px;
+  --p360-space-6: 24px;
+  --p360-space-8: 32px;
+  --p360-space-12: 48px;
+  --p360-space-16: 64px;
+}
