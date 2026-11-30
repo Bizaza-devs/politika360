@@ -24,8 +24,8 @@ import { getAllTopics } from "@/lib/content";
 import { asset } from "@/lib/asset";
 
 // Which topic the hero phone and the try-it card show.
-const HERO_SLUG = "eu-mindennapok";
-const SAMPLE_SLUG = "eu-mindennapok";
+const HERO_SLUG = "eu-a-mindennapokban";
+const SAMPLE_SLUG = "eu-a-mindennapokban";
 
 const steps = [
   {
@@ -144,7 +144,7 @@ export default function Home() {
                 alt="Pötty, a Politika360 kabalája integet"
                 width={512}
                 height={512}
-                className="p360-float absolute -bottom-10 -left-2 w-36 sm:-left-8 sm:w-44"
+                className="p360-float absolute -bottom-8 -left-4 w-40 drop-shadow-xl sm:-left-10 sm:w-52 lg:-left-20 lg:w-60"
               />
             </div>
           </div>
