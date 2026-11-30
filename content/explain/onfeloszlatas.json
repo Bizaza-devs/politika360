@@ -1,0 +1,39 @@
+{
+  "id": "onfeloszlatas",
+  "term": "képviselő-testület feloszlása",
+  "aliases": [
+    "képviselő-testület feloszlása",
+    "feloszlása",
+    "feloszlatta magát",
+    "feloszlás",
+    "önfeloszlatás",
+    "feloszlatás"
+  ],
+  "short": "A helyi képviselő-testület saját döntésével megszünteti a megbízatását, ezért új választást kell tartani.",
+  "example": "Mint amikor egy diákönkormányzat tagjai úgy érzik, nem tudnak együtt dolgozni, és közösen lemondanak, hogy az iskola újraválaszthassa a testületet.",
+  "why": "Nyírmadán ezért kellett a polgármestert és a képviselőket is újraválasztani. A Nemzeti Választási Iroda mindkét szavazás okaként a feloszlást jelölte meg.",
+  "connections": [
+    {
+      "label": "Önkormányzat",
+      "termId": "onkormanyzat"
+    },
+    {
+      "label": "Időközi választás",
+      "termId": "idokozi-valasztas"
+    },
+    {
+      "label": "Időközi választások november 29-én",
+      "newsSlug": "2026-11-29-idokozi-valasztasok"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Mötv.",
+      "url": "https://njt.hu/jogszabaly/2011-189-00-00"
+    },
+    {
+      "publisher": "Nemzeti Választási Iroda",
+      "url": "https://vtr.valasztas.hu/ionk/idokozi-valasztasok"
+    }
+  ]
+}

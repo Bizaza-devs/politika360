@@ -1,0 +1,36 @@
+{
+  "id": "minimalber",
+  "term": "minimálbér",
+  "aliases": [
+    "minimálbért",
+    "minimálbér",
+    "minimálbérre",
+    "minimálbéren",
+    "minimálbér kétszereséig",
+    "minimálbér dupláját",
+    "minimálbér kétszeresénél"
+  ],
+  "short": "A legkisebb bruttó bér, amelyet egy teljes munkaidős munkáért a törvény szerint fizetni kell.",
+  "example": "Ha nagykorúként teljes munkaidőben dolgozol egy boltban, a munkáltató nem fizethet kevesebbet a minimálbérnél. Részmunkaidőben arányosan kevesebb jár.",
+  "why": "A kormány szerint 2027-ben a bruttó minimálbér 347 ezer forint lesz. Az új adójóváírás ehhez igazodik: aki a kétszeresénél, 694 ezer forintnál kevesebbet keres, kevesebb szja-t fizet.",
+  "connections": [
+    {
+      "label": "Személyi jövedelemadó",
+      "termId": "szja"
+    },
+    {
+      "label": "Adójóváírás",
+      "termId": "adojovairas"
+    },
+    {
+      "label": "Családi pótlék és szja 2027-től",
+      "newsSlug": "2026-11-24-csaladi-potlek-szja-2027"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

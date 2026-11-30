@@ -1,0 +1,54 @@
+{
+  "id": "vagyonado",
+  "term": "vagyonadó",
+  "aliases": [
+    "vagyonadó",
+    "vagyonadót",
+    "vagyonadóról",
+    "vagyonadóval",
+    "milliárdos vagyonokra"
+  ],
+  "short": "Olyan adó, amelyet nem a jövedelem, hanem a meglévő vagyon (például ingatlan, cégrész, megtakarítás) után kell fizetni.",
+  "example": "Ha két ember ugyanannyit keres, de az egyiknek sok bérlakása is van, vagyonadót csak ő fizetne, és csak akkor, ha a vagyona átlépi a határt.",
+  "why": "Magyarországon 2027-től az 1 milliárd forint feletti nettó vagyon után kell fizetni: az adóalap első 100 milliárdjára évi 1, afölött 1,5 százalékot. Kisebb vagyon esetén nem kell vagyonadót fizetni.",
+  "connections": [
+    {
+      "label": "Adóalap",
+      "termId": "adoalap"
+    },
+    {
+      "label": "Adókulcs",
+      "termId": "adokulcs"
+    },
+    {
+      "label": "Vagyonadó és társasági adó",
+      "newsSlug": "2026-11-24-vagyonado-tarsasagi-ado"
+    }
+  ],
+  "diagram": {
+    "type": "bars",
+    "title": "Vagyonadó-kulcsok 2027-től",
+    "items": [
+      {
+        "label": "Nettó vagyon 1 milliárd Ft-ig",
+        "value": 0
+      },
+      {
+        "label": "Az 1 milliárd feletti rész első 100 milliárdja",
+        "value": 1
+      },
+      {
+        "label": "Az e fölötti rész",
+        "value": 1.5
+      }
+    ],
+    "unit": "% / év",
+    "source": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+  },
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

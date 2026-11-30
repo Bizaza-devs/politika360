@@ -1,0 +1,64 @@
+{
+  "id": "politikai-veto",
+  "term": "politikai vétó (megfontolásra visszaküldés)",
+  "aliases": [
+    "politikai vétóval",
+    "politikai vétó",
+    "politikai vétót",
+    "megfontolásra visszaküldte",
+    "megfontolásra",
+    "visszaküldött",
+    "visszaküldte",
+    "visszadobta"
+  ],
+  "short": "A köztársasági elnök nem írja alá a törvényt, hanem észrevételekkel visszaküldi az Országgyűlésnek, hogy gondolja át. Egy törvénnyel ezt egyszer teheti meg.",
+  "example": "Mint amikor a tanár nem pontozza le a beadandódat, hanem megjegyzésekkel visszaadja: átírhatod, de ha biztos vagy benne, változatlanul is beadhatod újra.",
+  "why": "Baka András így küldte vissza november 13-án a politikusok vagyonosodási vizsgálatáról szóló törvényt. Az Országgyűlés november 24-én változtatás nélkül újra elfogadta.",
+  "connections": [
+    {
+      "label": "Köztársasági elnök",
+      "termId": "koztarsasagi-elnok"
+    },
+    {
+      "label": "Előzetes normakontroll",
+      "termId": "elozetes-normakontroll"
+    },
+    {
+      "label": "Újra megszavazták a vagyonosodási vizsgálatot",
+      "newsSlug": "2026-11-24-vagyonosodasi-vizsgalat-ujra-elfogadva"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Mi történik egy törvénnyel a megszavazás után?",
+    "items": [
+      {
+        "label": "Az Országgyűlés elfogadja"
+      },
+      {
+        "label": "A köztársasági elnök 5 napon belül dönt",
+        "note": "aláírja, visszaküldi vagy az AB-hoz fordul"
+      },
+      {
+        "label": "Politikai vétó: vissza a parlamentnek",
+        "note": "egy törvénnyel egyszer"
+      },
+      {
+        "label": "Az Országgyűlés újra tárgyalja és szavaz"
+      },
+      {
+        "label": "Aláírás és kihirdetés a Magyar Közlönyben"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "publisher": "Sándor-palota",
+      "url": "https://www.sandorpalota.hu/hu/sandor-palota-kozlemenye-kozvagyon-vedelmet-es-kozbizalom-helyreallitasat-szolgalo-egyes"
+    }
+  ]
+}

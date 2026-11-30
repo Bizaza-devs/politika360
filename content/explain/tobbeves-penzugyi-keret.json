@@ -1,0 +1,61 @@
+{
+  "id": "tobbeves-penzugyi-keret",
+  "term": "többéves pénzügyi keret",
+  "aliases": [
+    "többéves pénzügyi keretről",
+    "többéves pénzügyi keret",
+    "többéves pénzügyi keretet",
+    "MFF",
+    "hosszú távú költségvetés",
+    "hosszú távú költségvetéséről",
+    "hétéves költségvetés",
+    "hétéves költségvetését"
+  ],
+  "short": "Az EU hétéves költségvetési terve. Megszabja, legfeljebb mennyit költhet az unió évente, és milyen fő területekre.",
+  "example": "Mint egy hosszú zsebpénz-megállapodás a szüleiddel: előre rögzítitek, évente nagyjából mennyi jár és mire mehet, a havi részleteket pedig évente pontosítjátok.",
+  "why": "Az éves uniós költségvetéseknek, például a 2027-esnek, ezen a kereten belül kell maradniuk. A 2028–2034-es keretről most folynak a tárgyalások; ebből fizetik többek között az Erasmus+-t, a kutatást és a felzárkózási támogatásokat.",
+  "connections": [
+    {
+      "label": "Saját források",
+      "termId": "sajat-forras"
+    },
+    {
+      "label": "Egyhangúság",
+      "termId": "egyhangusag"
+    },
+    {
+      "label": "Kötelezettségvállalás és kifizetés",
+      "termId": "kotelezettsegvallalas"
+    },
+    {
+      "label": "EU-csúcs a hosszú távú költségvetésről",
+      "newsSlug": "2026-11-26-eu-csucs-hosszu-tavu-koltsegvetes"
+    }
+  ],
+  "diagram": {
+    "type": "bars",
+    "title": "Mennyit fizetnének be átlagosan a tagállamok? (Costa javaslata)",
+    "items": [
+      {
+        "label": "Jelenlegi szint",
+        "value": 0.8
+      },
+      {
+        "label": "Costa javaslata 2028–2034-re",
+        "value": 0.82
+      }
+    ],
+    "unit": "% a bruttó nemzeti jövedelemből",
+    "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/21/multiannual-financial-framework-president-costa-s-proposal/"
+  },
+  "sources": [
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/21/multiannual-financial-framework-president-costa-s-proposal/"
+    },
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/"
+    }
+  ]
+}

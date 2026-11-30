@@ -1,0 +1,39 @@
+{
+  "id": "alaptorveny",
+  "term": "Alaptörvény",
+  "aliases": [
+    "Alaptörvény",
+    "Alaptörvénnyel",
+    "Alaptörvényt",
+    "Alaptörvény-ellenes",
+    "alaptörvény-ellenesség",
+    "alkotmány"
+  ],
+  "short": "Magyarország alkotmánya: a legfontosabb jogszabály, amelynek minden más törvénynek meg kell felelnie.",
+  "example": "Mint az iskola alapító okirata: a házirend nem írhat elő olyat, ami ezzel ellentétes. Ha mégis, a házirendet kell megváltoztatni.",
+  "why": "A köztársasági elnök az Alaptörvény 6. cikke alapján küldhet vissza törvényt vagy fordulhat az Alkotmánybírósághoz. Az Alaptörvény módosításához az összes képviselő kétharmada kell; a 17. módosítás indokolása szerint egy új alkotmány előkészítése is folyamatban van.",
+  "connections": [
+    {
+      "label": "Alkotmánybíróság",
+      "termId": "alkotmanybirosag"
+    },
+    {
+      "label": "Köztársasági elnök",
+      "termId": "koztarsasagi-elnok"
+    },
+    {
+      "label": "Zárószavazás",
+      "termId": "zaroszavazas"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény 17. módosítás, indokolás",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2026-17-K4-00"
+    }
+  ]
+}

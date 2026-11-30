@@ -1,33 +1,37 @@
-# Politika360 – arculat (v1, 2026-11-30)
+# Politika360 – arculat v2 (2026-11-30)
 
+**Mi ez:** hírgyűjtő 16–25 éveseknek. Röviden közli, mi történt; ha valamit nem értesz, kijelölöd, és elmagyarázza (példa, ábra, összefüggés).
 **Szlogen:** „Nem mondjuk meg, kire szavazz. Megmutatjuk, miről szól.”
-**Célcsoport:** 16–25 évesek. Hang: tegező, rövid mondatok, nincs szleng-erőltetés, nincs kioktatás.
+**Hang:** tegező, rövid mondatok, tárgyszerű. Hírnél semmi vélemény; magyarázatnál barátságos, de nem gyerekes.
 
-## Logó
-- `logo-mark.svg` (világos háttérre), `logo-mark-light.svg` (sötétkékre).
-- Három egyforma ív = három nézőpont, egyik sem kiemelt. A korall pont a résben = te, aki kívülről rálátsz. Együtt egy 360°-os kör.
-- Szóvédjegy: **Politika**360 — „Politika” Space Grotesk 600, „360” Space Grotesk 700 korallban (sötét háttéren) vagy sötétkékben + korall pont (világoson).
-- Védőtér: a jel magasságának 25%-a. Minimum méret: 24 px.
+## Az egyetlen ötlet: a kiemelő filc
+Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelőszín a **filcsárga**, és mindig ugyanazt jelenti: *ezt ki lehet jelölni / ez ki van jelölve*. Máshol nem használjuk díszítésre.
 
 ## Színek → `tokens.css`
-| Szerep | Szín |
-|---|---|
-| Alap sötét | Sötétkék `#0b1f3a` |
-| Alap világos | Fehér `#ffffff`, halvány `#f4f7fb` |
-| Kiemelés (egyetlen) | Korall `#ff6b57` |
-| Másodlagos szöveg | `#5b6b82` |
+| Név | Hex | Mire |
+|---|---|---|
+| Tinta | `#141a2e` | szöveg, logó, vonalak |
+| Halvány tinta | `#4b5368` | másodlagos szöveg |
+| Papír | `#ffffff` | oldal |
+| Köd | `#edeff3` | csendes felületek |
+| Filc | `#ffe14a` | kijelölés, jelölt szöveg, fókusz, a logó pontja |
+| Jegyzet | `#fff8d6` | a magyarázat-jegyzet háttere |
 
-Szabályok:
-- **Pártszín tilos** kiemelésre: narancs, zöld, piros-fehér-zöld trikolór mint díszítés, kék-sárga EU-n kívül. Az EU-zászló csak EU-témánál, tárgyként.
-- Korall gombon a szöveg **sötétkék**, nem fehér (kontraszt).
-- Egy képernyőn egy korall fókuszpont.
+- Pártszín tilos. A v1 korallja kikerült, mert közel volt egy párt narancsához.
+- Filcen soha nincs fehér szöveg; a filc mindig tinta szöveg mögött van.
 
 ## Betűk
-- Címsor: **Space Grotesk** (600/700). Szöveg: **Inter** (400/500/600). Mindkettő Google Fonts, latin-ext (ő, ű).
+- **Schibsted Grotesk** (egy hírkiadónak tervezett grotesk): címek, felület. 600–800.
+- **Newsreader** (hírolvasásra tervezett serif): hírszöveg, magyarázatok. 400–600, dőlt a példáknál.
+- Nincs csupa nagybetűs felirat, nincs egy szó kiemelése a címben.
 
-## UI-elemek
-- **Témakártya:** 22 px lekerekítés, fehér felület, felül kategória-címke (pill), cím, 30 mp-es összefoglaló, alul a „Miért érint ez téged?” blokk korall bal szegéllyel, legalul forrás-sor (ikon + intézmény neve).
-- **Nézőpont-blokk:** 2–3 egyforma szürke-kék oszlop, azonos szélesség, ábécé- vagy véletlen sorrend; soha nem színezzük pártszínre.
-- **Hossz-váltó:** szegmentált kapcsoló: `30 mp` · `2 perc` · `Részletes`.
-- **Gomb:** elsődleges = korall háttér + sötétkék szöveg, pill forma; másodlagos = sötétkék körvonal.
-- Ikonok: Lucide (1.75 px vonal).
+## Logó
+- Három egyforma ív (három nézőpont) + a résben egy filcsárga pont tinta körvonallal (te, aki kijelölöd). `logo-mark.svg`.
+
+## A jelölés kinézete
+- Előre jelölt, magyarázható kifejezés: halvány filcsárga aláhúzás (alsó 35%), kattintásra/érintésre teljes filc.
+- Saját kijelölés: teljes filc, enyhén szabálytalan széllel (mintha kézzel húztad volna).
+- Magyarázat: margójegyzet a szöveg mellett (asztali), alulról felcsúszó lap (telefon). Részei: **Röviden**, **Példa**, **Ábra** (ha van), **Hogyan függ össze**, forrás.
+
+## Kabala
+- Pötty (`mascot/`) csak a magyarázat betöltésekor jelenik meg (gondolkodik). Máshol nem.

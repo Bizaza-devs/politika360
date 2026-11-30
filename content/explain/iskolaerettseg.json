@@ -1,0 +1,31 @@
+{
+  "id": "iskolaerettseg",
+  "term": "iskolaérettség",
+  "aliases": [
+    "iskolaérettség",
+    "iskolaérettségét",
+    "iskolaérett",
+    "iskolakezdés",
+    "iskolakezdést",
+    "iskolaérettség megítélésében"
+  ],
+  "short": "Azt jelenti, hogy egy gyerek testileg, lelkileg és a tanuláshoz szükséges képességekben is készen áll-e az első osztályra.",
+  "example": "Egy hatéves gyerek lehet, hogy már betűzget, de még nehezen ül egy helyben 45 percig. Ilyenkor merül fel, hogy jobb-e neki még egy év óvoda.",
+  "why": "A kormány javaslata szerint erről a szülő és az óvodavezető közösen döntene, bizonytalanság esetén a pedagógiai szakszolgálat segítene. Ez csak akkor lesz szabály, ha az Országgyűlés elfogadja.",
+  "connections": [
+    {
+      "label": "Törvényjavaslat",
+      "termId": "torvenyjavaslat"
+    },
+    {
+      "label": "Javaslatok az iskolakezdésről és a tankönyvekről",
+      "newsSlug": "2026-11-24-torvenyjavaslatok-iskolakezdes-tankonyv"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/az-egeszsegugyet-az-oktatast-a-gazdasagot-erinto-torvenyjavaslatokat-terjesztett-be-a-kormany"
+    }
+  ]
+}

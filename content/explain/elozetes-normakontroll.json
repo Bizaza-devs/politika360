@@ -1,0 +1,38 @@
+{
+  "id": "elozetes-normakontroll",
+  "term": "előzetes normakontroll",
+  "aliases": [
+    "előzetes normakontrollra",
+    "előzetes normakontroll",
+    "előzetes normakontrollt",
+    "alkotmányossági vétó",
+    "alkotmányossági vétóval"
+  ],
+  "short": "Az Alkotmánybíróság még a kihirdetés előtt megvizsgálja, hogy egy elfogadott, de alá nem írt törvény ellentétes-e az Alaptörvénnyel.",
+  "example": "Mintha a dolgozatod beadása előtt megkérnél egy tanárt, hogy nézze át, megfelel-e a szabályoknak, még mielőtt jegyet kapna.",
+  "why": "Ezt alkotmányossági vétónak is hívják. Az AB 30 napon belül dönt; ha alaptörvény-ellenesnek találja a törvényt, az elnök nem írhatja alá, és a parlamentnek újra kell tárgyalnia, ha nem, az elnöknek alá kell írnia.",
+  "connections": [
+    {
+      "label": "Alkotmánybíróság",
+      "termId": "alkotmanybirosag"
+    },
+    {
+      "label": "Politikai vétó",
+      "termId": "politikai-veto"
+    },
+    {
+      "label": "Újra megszavazták a vagyonosodási vizsgálatot",
+      "newsSlug": "2026-11-24-vagyonosodasi-vizsgalat-ujra-elfogadva"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "publisher": "Alkotmánybíróság",
+      "url": "https://alkotmanybirosag.hu/ugyadatlap/?id=FFAB84CDE36D671BC1258EAB006067EA"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "altalanos-vita",
+  "term": "általános vita",
+  "aliases": [
+    "általános vita",
+    "általános vitán",
+    "általános vitában",
+    "részletes vita",
+    "bizottsági szakasz"
+  ],
+  "short": "A parlamenti tárgyalás első nagy szakasza: a képviselők arról vitatkoznak, jó-e egy törvényjavaslat alapötlete.",
+  "example": "Mint amikor az osztály először arról beszél, hogy egyáltalán legyen-e kirándulás, és csak utána arról, hová és mennyiért.",
+  "why": "A kormány november 24-én benyújtott javaslatai is ezzel kezdik az útjukat. Utána jönnek a módosító javaslatok és a bizottsági szakasz, végül a zárószavazás.",
+  "connections": [
+    {
+      "label": "Törvényjavaslat",
+      "termId": "torvenyjavaslat"
+    },
+    {
+      "label": "Zárószavazás",
+      "termId": "zaroszavazas"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Házszabály (10/2014. OGY határozat)",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-10-30-41"
+    }
+  ]
+}

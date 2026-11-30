@@ -1,0 +1,35 @@
+{
+  "id": "sajat-forras",
+  "term": "saját források",
+  "aliases": [
+    "saját forrásokból",
+    "saját források",
+    "saját forrás",
+    "új saját források",
+    "új saját forrásokat",
+    "saját bevételek"
+  ],
+  "short": "Az EU bevételei, amelyekből a költségvetését fizeti: például a vámok, a tagállamok befizetései és néhány külön bevétel.",
+  "example": "Ha az osztálypénzt nemcsak a szülők befizetése adja, hanem a sütivásár bevétele is, kevesebbet kell kérni a családoktól. Az új saját források ugyanezt tennék a tagállami befizetésekkel.",
+  "why": "Costa javaslata öt új bevételi forrást tartalmaz, többek között a nagy cégek digitális szolgáltatásaiból, a nem újrahasznosított elektronikai hulladékból és a dohánytermékekből. A meglévőkkel együtt ezek évi mintegy 60 milliárd eurót hozhatnak.",
+  "connections": [
+    {
+      "label": "Többéves pénzügyi keret",
+      "termId": "tobbeves-penzugyi-keret"
+    },
+    {
+      "label": "Bruttó nemzeti jövedelem",
+      "termId": "gni"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/21/multiannual-financial-framework-president-costa-s-proposal/"
+    },
+    {
+      "publisher": "Európai Bizottság",
+      "url": "https://commission.europa.eu/strategy-and-policy/eu-budget/long-term-eu-budget/2021-2027/revenue/own-resources_en"
+    }
+  ]
+}

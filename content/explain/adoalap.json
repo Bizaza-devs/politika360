@@ -1,0 +1,30 @@
+{
+  "id": "adoalap",
+  "term": "adóalap",
+  "aliases": [
+    "adóalap",
+    "adóalapja",
+    "adóalapot",
+    "alapja",
+    "adó alapja"
+  ],
+  "short": "Az az összeg, amely után az adót kiszámolják. Az adó = adóalap × adókulcs.",
+  "example": "Ha egy jövedelemből 2 ezer forint adómentes, és 10 ezer forintot kaptál, akkor csak 8 ezer forint az adóalap; ezt szorozzák meg a kulccsal.",
+  "why": "A vagyonadó alapja a törvény szerint értékelt, tartozásokkal csökkentett vagyon 1 milliárd forint feletti része. Ezért egy 1,5 milliárdos vagyonnál csak 500 millió forint után kell adózni.",
+  "connections": [
+    {
+      "label": "Adókulcs",
+      "termId": "adokulcs"
+    },
+    {
+      "label": "Vagyonadó",
+      "termId": "vagyonado"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

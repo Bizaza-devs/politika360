@@ -1,0 +1,31 @@
+{
+  "id": "adojovairas",
+  "term": "adójóváírás",
+  "aliases": [
+    "adójóváírás",
+    "adójóváírást",
+    "adójóváírásnak",
+    "adójóváírásnak köszönhetően",
+    "adó-visszatérítés",
+    "visszatérítést"
+  ],
+  "short": "Olyan kedvezmény, amellyel az állam a befizetendő adó egy részét elengedi vagy visszaadja.",
+  "example": "Mintha a menzán a havi számlából automatikusan levonnák a kedvezményt: kevesebbet fizetsz, pedig az ár papíron ugyanaz.",
+  "why": "2027-től adójóváírást kap, akinek a havi bevétele nem éri el a bruttó 694 ezer forintot. Így a minimálbéren dolgozók tényleges szja-ja 9 százalék lesz, a kedvezmény pedig a fizetés növekedésével fokozatosan elfogy.",
+  "connections": [
+    {
+      "label": "Személyi jövedelemadó",
+      "termId": "szja"
+    },
+    {
+      "label": "Minimálbér",
+      "termId": "minimalber"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

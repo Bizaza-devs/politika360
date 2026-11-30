@@ -1,0 +1,39 @@
+{
+  "id": "koltsegvetes",
+  "term": "költségvetés (állami)",
+  "aliases": [
+    "költségvetés",
+    "költségvetését",
+    "költségvetésről",
+    "költségvetés végrehajtását",
+    "központi költségvetés",
+    "2027-es költségvetés"
+  ],
+  "short": "Az állam egyéves pénzügyi terve: mennyi bevételre számít (főleg adókból), és mire költ (például oktatás, egészségügy, nyugdíj).",
+  "example": "Mint egy családi terv: befolyik a fizetés, és előre eldöntitek, mennyi megy lakbérre, ételre, utazásra, és mennyi marad félre.",
+  "why": "A családi pótlék, a nyugdíjak és az adók változásai a 2027-es költségvetés sarokpontjai. Ha az állam többet költ, mint amennyi bevétele van, hiány keletkezik, amelyet hitelből kell fedezni.",
+  "connections": [
+    {
+      "label": "Családi pótlék",
+      "termId": "csaladi-potlek"
+    },
+    {
+      "label": "Személyi jövedelemadó",
+      "termId": "szja"
+    },
+    {
+      "label": "Vagyonadó",
+      "termId": "vagyonado"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    },
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "eu-tanacsa",
+  "term": "az EU Tanácsa",
+  "aliases": [
+    "EU Tanácsa",
+    "EU Tanácsának",
+    "EU Tanácsában",
+    "Európai Unió Tanácsa",
+    "Miniszterek Tanácsa",
+    "a Tanács",
+    "Tanácsnak"
+  ],
+  "short": "A tagállamok minisztereiből álló testület. Az Európai Parlamenttel együtt fogadja el az uniós jogszabályokat és az éves költségvetést.",
+  "example": "Ha a mezőgazdaságról van szó, a 27 agrárminiszter ül össze, ha a pénzügyekről, a 27 pénzügyminiszter. Mint egy diákparlament, ahová témánként más osztályképviselők jönnek.",
+  "why": "A metánrendelet, a gyógyszerreform és a 2027-es költségvetés is csak akkor lehet érvényes, ha a Tanács is jóváhagyja. Legtöbbször minősített többséggel dönt.",
+  "connections": [
+    {
+      "label": "Európai Parlament",
+      "termId": "europai-parlament"
+    },
+    {
+      "label": "Minősített többség",
+      "termId": "minositett-tobbseg"
+    },
+    {
+      "label": "Trilógus",
+      "termId": "trilogus"
+    },
+    {
+      "label": "Európai Tanács",
+      "termId": "europai-tanacs"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Európai Unió",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_hu"
+    },
+    {
+      "publisher": "Az EU Tanácsa",
+      "url": "https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/qualified-majority/"
+    }
+  ]
+}

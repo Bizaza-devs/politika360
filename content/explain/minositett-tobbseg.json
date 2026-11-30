@@ -1,0 +1,56 @@
+{
+  "id": "minositett-tobbseg",
+  "term": "minősített többség",
+  "aliases": [
+    "minősített többséggel",
+    "minősített többségű",
+    "minősített többségi",
+    "minősített többséget",
+    "QMV"
+  ],
+  "short": "Az EU Tanácsának leggyakoribb szavazási szabálya: egy döntéshez a tagállamok legalább 55 százaléka (27-ből 15) kell, és ezeknek az EU lakosságának legalább 65 százalékát kell képviselniük.",
+  "example": "Mintha egy iskolai döntéshez nemcsak az osztályok többsége kellene, hanem az is, hogy ezekbe az osztályokba járjon a diákok majdnem kétharmada. Így sem a sok kis osztály, sem néhány nagy nem dönthet egyedül.",
+  "why": "Az uniós jogszabályok nagyjából 80 százalékát így fogadják el. Az EKB elnökét is minősített többséggel nevezi ki az Európai Tanács, ezért egy-két ország egyedül nem tudja megakadályozni a kinevezést; ehhez legalább négy tagállam kell.",
+  "connections": [
+    {
+      "label": "Egyhangúság",
+      "termId": "egyhangusag"
+    },
+    {
+      "label": "Az EU Tanácsa",
+      "termId": "eu-tanacsa"
+    },
+    {
+      "label": "Új EKB-elnököt jelöltek",
+      "newsSlug": "2026-11-26-ekb-elnok-jeloles"
+    }
+  ],
+  "diagram": {
+    "type": "bars",
+    "title": "Mikor megy át egy döntés?",
+    "items": [
+      {
+        "label": "A tagállamok aránya",
+        "value": 55,
+        "note": "legalább 15 ország a 27-ből"
+      },
+      {
+        "label": "Az EU lakosságának aránya",
+        "value": 65,
+        "note": "ennyit kell képviselniük az igen szavazóknak"
+      }
+    ],
+    "unit": "%",
+    "source": "https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/qualified-majority/"
+  },
+  "sources": [
+    {
+      "publisher": "Az EU Tanácsa",
+      "url": "https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/qualified-majority/"
+    },
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+    }
+  ]
+}

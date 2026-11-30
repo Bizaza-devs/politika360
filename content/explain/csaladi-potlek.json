@@ -1,0 +1,51 @@
+{
+  "id": "csaladi-potlek",
+  "term": "családi pótlék",
+  "aliases": [
+    "családi pótlék",
+    "családi pótlékot",
+    "családi pótlékok",
+    "családi pótlékát",
+    "emelt családi pótlék",
+    "emelt összegű pótlékokat"
+  ],
+  "short": "Havi állami pénzbeli támogatás a gyereket nevelő családoknak.",
+  "example": "A szülők gyerekenként havonta kapnak egy összeget, amit például tankönyvre, cipőre vagy buszbérletre költhetnek.",
+  "why": "2027. január 1-től az általános havi összeg 14 800 forintról 29 600 forintra nő, és a megemelt pótlékokat is megduplázzák. Már a januárban utalt, decemberre járó összeg is a magasabb lesz.",
+  "connections": [
+    {
+      "label": "Költségvetés",
+      "termId": "koltsegvetes"
+    },
+    {
+      "label": "Személyi jövedelemadó",
+      "termId": "szja"
+    },
+    {
+      "label": "Családi pótlék és szja 2027-től",
+      "newsSlug": "2026-11-24-csaladi-potlek-szja-2027"
+    }
+  ],
+  "diagram": {
+    "type": "bars",
+    "title": "A családi pótlék általános havi összege",
+    "items": [
+      {
+        "label": "2026",
+        "value": 14800
+      },
+      {
+        "label": "2027-től",
+        "value": 29600
+      }
+    ],
+    "unit": "Ft / hó",
+    "source": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+  },
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

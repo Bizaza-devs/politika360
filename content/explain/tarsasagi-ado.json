@@ -1,0 +1,31 @@
+{
+  "id": "tarsasagi-ado",
+  "term": "társasági adó (tao)",
+  "aliases": [
+    "társasági adó",
+    "társasági adót",
+    "társasági adója",
+    "társasági adóját",
+    "tao",
+    "társaságiadó-kulcs"
+  ],
+  "short": "A cégek nyereségét terhelő adó.",
+  "example": "Ha egy kávézó egy évben 10 millió forint bevételből 2 millió forint nyereséget termel, a társasági adót nagyjából ebből a 2 millióból számolják, nem a teljes bevételből.",
+  "why": "Magyarországon az általános kulcs 9 százalék marad, a nagyvállalatokra 2027-től 15 százalék vonatkozik. Közben a kutatás-fejlesztési adókedvezmény az elszámolható költségek 10 százalékáról 20 százalékára nő.",
+  "connections": [
+    {
+      "label": "Adókulcs",
+      "termId": "adokulcs"
+    },
+    {
+      "label": "Vagyonadó és társasági adó",
+      "newsSlug": "2026-11-24-vagyonado-tarsasagi-ado"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

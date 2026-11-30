@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Politika360 logó">
-  <!-- Három egyforma ív = három nézőpont, egyik sem kiemelt. A korall pont a résben = te, aki kívülről rálátsz. -->
-  <g fill="none" stroke="#0b1f3a" stroke-width="6" stroke-linecap="round">
+  <!-- v2: three equal arcs = three viewpoints; the highlighter-yellow dot in the gap = you, marking what you want explained. -->
+  <g fill="none" stroke="#141a2e" stroke-width="6" stroke-linecap="round">
     <path d="M36.99 8.53 A24 24 0 0 1 54.83 39.42"/>
     <path d="M49.83 48.06 A24 24 0 0 1 14.17 48.06"/>
     <path d="M9.17 39.42 A24 24 0 0 1 27.01 8.53"/>
   </g>
-  <circle cx="32" cy="8" r="4.5" fill="#ff6b57"/>
+  <circle cx="32" cy="8" r="5.5" fill="#ffe14a" stroke="#141a2e" stroke-width="2"/>
 </svg>

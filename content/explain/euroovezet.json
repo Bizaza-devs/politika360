@@ -1,0 +1,35 @@
+{
+  "id": "euroovezet",
+  "term": "euróövezet",
+  "aliases": [
+    "euróövezetnek",
+    "euróövezet",
+    "euróövezetben",
+    "euróövezeti",
+    "eurózóna",
+    "eurót használó országok"
+  ],
+  "short": "Azok az EU-tagállamok, amelyek az eurót használják hivatalos pénzként.",
+  "example": "Ha Pozsonyból Bécsbe utazol, nem kell pénzt váltanod, mert mindkét helyen euróval fizetsz. Magyarországon viszont forinttal.",
+  "why": "Magyarország EU-tag, de nem tagja az euróövezetnek, ezért itt a forint a hivatalos pénz. Az EKB elnökének kinevezése így elsősorban az eurót használó országok monetáris politikáját érinti.",
+  "connections": [
+    {
+      "label": "Európai Központi Bank",
+      "termId": "ekb"
+    },
+    {
+      "label": "Új EKB-elnököt jelöltek",
+      "newsSlug": "2026-11-26-ekb-elnok-jeloles"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Európai Unió",
+      "url": "https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_hu"
+    },
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+    }
+  ]
+}

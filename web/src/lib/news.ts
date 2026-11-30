@@ -1,0 +1,37 @@
+import "server-only";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import type { Explain, NewsItem } from "./types";
+
+const root = join(process.cwd(), "src", "content");
+
+function readJson<T>(...parts: string[]): T {
+  return JSON.parse(readFileSync(join(root, ...parts), "utf8")) as T;
+}
+
+export function getNews(): NewsItem[] {
+  const indexPath = join(root, "news", "index.json");
+  if (!existsSync(indexPath)) return [];
+  const slugs = readJson<string[]>("news", "index.json");
+  return slugs.map((slug) => readJson<NewsItem>("news", `${slug}.json`));
+}
+
+export function getExplains(): Record<string, Explain> {
+  const dir = join(root, "explain");
+  if (!existsSync(dir)) return {};
+  const out: Record<string, Explain> = {};
+  for (const file of readdirSync(dir)) {
+    if (!file.endsWith(".json")) continue;
+    const e = readJson<Explain>("explain", file);
+    out[e.id] = e;
+  }
+  return out;
+}
+
+/** Newest news date, formatted for the masthead, e.g. "hétfő, november 30." */
+export function editionDate(news: NewsItem[]): string {
+  const newest = news.map((n) => n.date).sort().at(-1) ?? new Date().toISOString().slice(0, 10);
+  return new Intl.DateTimeFormat("hu-HU", { weekday: "long", month: "long", day: "numeric", timeZone: "Europe/Budapest" }).format(
+    new Date(`${newest}T12:00:00Z`),
+  );
+}

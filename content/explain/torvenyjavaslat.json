@@ -1,0 +1,43 @@
+{
+  "id": "torvenyjavaslat",
+  "term": "törvényjavaslat",
+  "aliases": [
+    "törvényjavaslat",
+    "törvényjavaslatot",
+    "törvényjavaslatai",
+    "törvényjavaslatokat",
+    "javaslatok",
+    "benyújtott"
+  ],
+  "short": "Egy törvény tervezete, amelyet benyújtanak az Országgyűlésnek. Csak akkor lesz belőle törvény, ha a képviselők megszavazzák.",
+  "example": "Mint egy diákönkormányzati indítvány az új házirendre: amíg nem szavazták meg, csak javaslat.",
+  "why": "Törvényjavaslatot a kormány, a köztársasági elnök, egy országgyűlési bizottság vagy bármelyik képviselő benyújthat. A kormány november 24-i javaslatai az iskolakezdésről és a tankönyvekről most ezen az úton indulnak el.",
+  "connections": [
+    {
+      "label": "Általános vita",
+      "termId": "altalanos-vita"
+    },
+    {
+      "label": "Zárószavazás",
+      "termId": "zaroszavazas"
+    },
+    {
+      "label": "Javaslatok az iskolakezdésről és a tankönyvekről",
+      "newsSlug": "2026-11-24-torvenyjavaslatok-iskolakezdes-tankonyv"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "publisher": "Nemzeti Jogszabálytár – Házszabály (10/2014. OGY határozat)",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-10-30-41"
+    },
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/az-egeszsegugyet-az-oktatast-a-gazdasagot-erinto-torvenyjavaslatokat-terjesztett-be-a-kormany"
+    }
+  ]
+}

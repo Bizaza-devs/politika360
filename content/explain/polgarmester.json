@@ -1,0 +1,39 @@
+{
+  "id": "polgarmester",
+  "term": "polgármester",
+  "aliases": [
+    "polgármester",
+    "polgármestert",
+    "polgármesterré",
+    "polgármesteri",
+    "polgármester-választás",
+    "polgármester halála"
+  ],
+  "short": "Egy település vezetője, akit közvetlenül a helyi lakosok választanak. Ő vezeti a képviselő-testület munkáját és képviseli a települést.",
+  "example": "Ha a faluban új buszmegálló vagy játszótér kell, a polgármester viszi a képviselő-testület elé, és ő tárgyal róla a település nevében.",
+  "why": "Kölcsén és Nyírmadán is új polgármestert kellett választani. Az általános önkormányzati választást ötévente tartják; aki időközi választáson nyer, a ciklus végéig marad.",
+  "connections": [
+    {
+      "label": "Önkormányzat",
+      "termId": "onkormanyzat"
+    },
+    {
+      "label": "Időközi választás",
+      "termId": "idokozi-valasztas"
+    },
+    {
+      "label": "Időközi választások november 29-én",
+      "newsSlug": "2026-11-29-idokozi-valasztasok"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Mötv.",
+      "url": "https://njt.hu/jogszabaly/2011-189-00-00"
+    },
+    {
+      "publisher": "Nemzeti Választási Iroda",
+      "url": "https://vtr.valasztas.hu/onk2024"
+    }
+  ]
+}

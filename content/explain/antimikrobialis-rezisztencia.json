@@ -1,0 +1,35 @@
+{
+  "id": "antimikrobialis-rezisztencia",
+  "term": "antimikrobiális rezisztencia",
+  "aliases": [
+    "antimikrobiális rezisztencia",
+    "antibiotikum-rezisztencia",
+    "rezisztencia",
+    "antimikrobiális",
+    "antimikrobiális szer",
+    "rezisztens baktériumok"
+  ],
+  "short": "Amikor a baktériumok és más kórokozók ellenállóvá válnak az ellenük használt gyógyszerekkel, például az antibiotikumokkal szemben, és ezek már nem hatnak.",
+  "example": "Ha valaki vírus okozta megfázásra szed antibiotikumot, vagy idő előtt abbahagyja a kúrát, azzal segítheti, hogy a baktériumok hozzászokjanak a gyógyszerhez.",
+  "why": "Ezért lesz az új uniós szabályok szerint minden antimikrobiális szer receptköteles, és ezért kapnak a cégek ösztönzőt, például egy év plusz adatvédelmet, új antibiotikumok fejlesztéséért.",
+  "connections": [
+    {
+      "label": "Rendelet",
+      "termId": "rendelet"
+    },
+    {
+      "label": "Irányelv",
+      "termId": "iranyelv"
+    },
+    {
+      "label": "Uniós gyógyszerreform",
+      "newsSlug": "2026-11-25-eu-gyogyszerreform"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Európai Parlament",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48970/new-rules-for-the-eu-s-pharmaceutical-sector"
+    }
+  ]
+}

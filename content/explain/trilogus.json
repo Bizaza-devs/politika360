@@ -1,0 +1,65 @@
+{
+  "id": "trilogus",
+  "term": "trilógus",
+  "aliases": [
+    "trilógusban",
+    "trilógus",
+    "trilógusok",
+    "ideiglenes megállapodás",
+    "ideiglenes megállapodást",
+    "háromoldalú tárgyalás"
+  ],
+  "short": "Nem hivatalos tárgyalás az Európai Parlament, az EU Tanácsa és az Európai Bizottság képviselői között, hogy egy jogszabály szövegéről gyorsabban megállapodjanak.",
+  "example": "Mint amikor a szülők, a tanárok és a diákok képviselői egy asztalhoz ülnek, hogy az új házirendről kompromisszumot kössenek, mielőtt mindenki külön megszavazza.",
+  "why": "A metánszabályokról november 19-én ilyen ideiglenes megállapodás született. Ez még nem végleges: a Parlamentnek és a Tanácsnak is formálisan el kell fogadnia.",
+  "connections": [
+    {
+      "label": "Európai Parlament",
+      "termId": "europai-parlament"
+    },
+    {
+      "label": "Az EU Tanácsa",
+      "termId": "eu-tanacsa"
+    },
+    {
+      "label": "Rendelet",
+      "termId": "rendelet"
+    },
+    {
+      "label": "Halasztják a metánszabályok egy részét",
+      "newsSlug": "2026-11-19-metan-rendelet-halasztas"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Hogyan lesz egy uniós jogszabály?",
+    "items": [
+      {
+        "label": "A Bizottság javaslatot tesz"
+      },
+      {
+        "label": "A Parlament és a Tanács kialakítja az álláspontját"
+      },
+      {
+        "label": "Trilógus: ideiglenes megállapodás",
+        "note": "nem hivatalos tárgyalás"
+      },
+      {
+        "label": "A Parlament és a Tanács formálisan jóváhagyja"
+      },
+      {
+        "label": "Kihirdetés, majd hatálybalépés"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Az EU Tanácsa",
+      "url": "https://www.consilium.europa.eu/en/council-eu/decision-making/ordinary-legislative-procedure/"
+    },
+    {
+      "publisher": "Az EU Tanácsa",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/methane-regulation-eu-agrees-targeted-amendment-to-safeguard-security-of-supply/"
+    }
+  ]
+}

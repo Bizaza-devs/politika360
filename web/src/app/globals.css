@@ -1,62 +1,145 @@
 @import "tailwindcss";
 
-/* Politika360 tokens (source of truth: /brand/tokens.css) */
+/* Politika360 v2 tokens (source of truth: /brand/tokens.css). One idea: the highlighter. */
 @theme {
-  --color-navy-950: #071426;
-  --color-navy-900: #0b1f3a;
-  --color-navy-800: #13294b;
-  --color-navy-700: #1e3a64;
-  --color-navy-500: #4a6285;
-  --color-navy-300: #9fb0c8;
-  --color-navy-100: #e6ecf5;
-  --color-navy-50: #f4f7fb;
-  --color-coral-600: #e8523f;
-  --color-coral-500: #ff6b57;
-  --color-coral-200: #ffc7bd;
-  --color-coral-100: #ffe4df;
-  --color-muted: #5b6b82;
+  --color-ink: #141a2e;
+  --color-ink-soft: #4b5368;
+  --color-paper: #ffffff;
+  --color-mist: #edeff3;
+  --color-marker: #ffe14a;
+  --color-marker-deep: #e3b800;
+  --color-note: #fff8d6;
 
-  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-
-  --radius-card: 22px;
-  --shadow-card: 0 1px 2px rgb(7 20 38 / 0.06), 0 8px 24px rgb(7 20 38 / 0.08);
+  --font-head: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-text: var(--font-newsreader), ui-serif, Georgia, serif;
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 1.5rem;
 }
 
 body {
-  background: #ffffff;
-  color: var(--color-navy-900);
-  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-head);
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4 {
-  font-family: var(--font-display);
-  letter-spacing: -0.02em;
+::selection {
+  background: var(--color-marker);
+  color: var(--color-ink);
+}
+
+/* The user's own explained selection (CSS Custom Highlight API). */
+::highlight(p360) {
+  background-color: var(--color-marker);
+  color: var(--color-ink);
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-coral-500);
+  outline: 3px solid var(--color-ink);
   outline-offset: 2px;
-  border-radius: 6px;
+  box-shadow: 0 0 0 6px var(--color-marker);
+  border-radius: 2px;
 }
 
-@keyframes p360-spin {
-  to { transform: rotate(360deg); }
+/* Pre-marked, explainable term: a thin highlighter stroke along the bottom. Full marker when open. */
+.term-mark {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 0 0.08em;
+  margin: 0 -0.08em;
+  border-radius: 0.18em 0.32em 0.22em 0.4em;
+  background-image: linear-gradient(176deg, transparent 0 64%, var(--color-marker) 64% 94%, transparent 94%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 160ms ease-out;
 }
-@keyframes p360-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+.term-mark:hover {
+  background-image: linear-gradient(176deg, transparent 0 40%, var(--color-marker) 40% 96%, transparent 96%);
 }
-.p360-spin { animation: p360-spin 18s linear infinite; }
-.p360-float { animation: p360-float 5s ease-in-out infinite; }
+.term-mark[data-active] {
+  background-image: none;
+  background-color: var(--color-marker);
+}
+
+/* Marker behind a heading in the note: hand-drawn feel via uneven radii + slight skew. */
+.marker-static {
+  background: var(--color-marker);
+  padding: 0 0.18em;
+  border-radius: 0.2em 0.5em 0.3em 0.6em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* First paint: the demo term gets "drawn" once. The only non-user-triggered motion on the page. */
+@keyframes p360-draw {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+.term-mark[data-active].draw {
+  background-color: transparent;
+  background-image: linear-gradient(var(--color-marker), var(--color-marker));
+  background-size: 100% 100%;
+  animation: p360-draw 900ms 400ms cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+
+.note-paper {
+  background: var(--color-note);
+  border-top: 2px solid var(--color-ink);
+}
+@media (min-width: 1024px) {
+  .note-paper {
+    border: 2px solid var(--color-ink);
+    border-radius: 2px 2px 14px 2px;
+  }
+}
+.note-panel {
+  transition: transform 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.chip {
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-paper);
+}
+.chip:hover {
+  background: var(--color-marker);
+}
+.chip-news {
+  border-style: dashed;
+}
+
+.explain-btn {
+  position: fixed;
+  z-index: 50;
+  transform: translate(-50%, calc(-100% - 10px));
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.85rem;
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-marker);
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--color-ink);
+}
+.explain-btn:active {
+  box-shadow: 1px 1px 0 var(--color-ink);
+  transform: translate(calc(-50% + 2px), calc(-100% - 8px));
+}
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .p360-spin, .p360-float { animation: none; }
+  .term-mark[data-active].draw { animation: none; }
+  .note-panel, .term-mark { transition: none; }
 }

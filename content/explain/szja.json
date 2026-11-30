@@ -1,0 +1,57 @@
+{
+  "id": "szja",
+  "term": "személyi jövedelemadó (szja)",
+  "aliases": [
+    "személyi jövedelemadó",
+    "személyi jövedelemadót",
+    "személyi jövedelemadójukból",
+    "szja",
+    "SZJA",
+    "szja-kulcs",
+    "jövedelemadó"
+  ],
+  "short": "Az az adó, amelyet a munkából és más jövedelemből kell fizetni az államnak. Általános kulcsa Magyarországon 15 százalék.",
+  "example": "Kedvezmények nélkül egy bruttó 300 ezer forintos fizetésből 45 ezer forint az szja, mert 300 ezer × 15% = 45 ezer.",
+  "why": "2027-től a minimálbért (bruttó 347 ezer forint) terhelő tényleges kulcs 9 százalékra csökken, és a minimálbér kétszereséig fokozatosan nő vissza 15 százalékra. Ezt adójóváírással érik el.",
+  "connections": [
+    {
+      "label": "Adójóváírás",
+      "termId": "adojovairas"
+    },
+    {
+      "label": "Minimálbér",
+      "termId": "minimalber"
+    },
+    {
+      "label": "Adókulcs",
+      "termId": "adokulcs"
+    },
+    {
+      "label": "Családi pótlék és szja 2027-től",
+      "newsSlug": "2026-11-24-csaladi-potlek-szja-2027"
+    }
+  ],
+  "diagram": {
+    "type": "bars",
+    "title": "Tényleges szja-kulcs 2027-től",
+    "items": [
+      {
+        "label": "Bruttó 347 ezer Ft (minimálbér)",
+        "value": 9
+      },
+      {
+        "label": "Bruttó 694 ezer Ft felett",
+        "value": 15,
+        "note": "közte fokozatosan nő"
+      }
+    ],
+    "unit": "%",
+    "source": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+  },
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gni",
+  "term": "bruttó nemzeti jövedelem (GNI)",
+  "aliases": [
+    "bruttó nemzeti jövedelmük",
+    "bruttó nemzeti jövedelmének",
+    "bruttó nemzeti jövedelem",
+    "bruttó nemzeti jövedelméhez",
+    "GNI",
+    "GNI-arányos"
+  ],
+  "short": "Egy ország lakóinak és cégeinek egy év alatt megszerzett összes jövedelme, a külföldről kapott jövedelmet is beleértve. Azt mutatja, mekkora egy ország gazdasága.",
+  "example": "Ha az osztálykasszába mindenki a zsebpénze ugyanakkora százalékát teszi be, aki több zsebpénzt kap, többet fizet. Az EU-ban a tagállami befizetések egy része így, a GNI arányában számolódik.",
+  "why": "Az uniós költségvetést gyakran a GNI százalékában adják meg: a 2027-es éves költségvetés 0,99 százalék. Costa javaslatában a tagállami befizetés átlagosan 0,80-ról 0,82 százalékra nőne.",
+  "connections": [
+    {
+      "label": "Saját források",
+      "termId": "sajat-forras"
+    },
+    {
+      "label": "Többéves pénzügyi keret",
+      "termId": "tobbeves-penzugyi-keret"
+    },
+    {
+      "label": "Elfogadták az EU 2027-es költségvetését",
+      "newsSlug": "2026-11-25-eu-2027-es-eves-koltsegvetes"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Európai Parlament",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48969/2027-eu-budget-focus-on-research-connectivity-and-civil-protection"
+    },
+    {
+      "publisher": "Európai Bizottság",
+      "url": "https://commission.europa.eu/strategy-and-policy/eu-budget/long-term-eu-budget/2021-2027/revenue/own-resources_en"
+    }
+  ]
+}

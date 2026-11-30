@@ -1,0 +1,56 @@
+{
+  "id": "kotelezettsegvallalas",
+  "term": "kötelezettségvállalás és kifizetés",
+  "aliases": [
+    "kötelezettségvállalást",
+    "kötelezettségvállalás",
+    "kötelezettségvállalások",
+    "kötelezettségvállalási előirányzat",
+    "kifizetés",
+    "kifizetést",
+    "kifizetési előirányzat"
+  ],
+  "short": "Az EU költségvetésében két fő szám van. A kötelezettségvállalás azt mutatja, mennyit ígér oda az EU (az adott évre vagy későbbre), a kifizetés pedig azt, mennyi pénz ténylegesen ki is megy.",
+  "example": "Ha júniusban jelentkezel egy augusztusi táborra, a döntés és a fizetés nem ugyanakkor történik. Az EU is sok projektet évekre előre vállal, és részletekben fizet.",
+  "why": "Ezért lehet egy évben a kifizetés (2027-ben 211,5 milliárd euró) nagyobb, mint a kötelezettségvállalás (199,7 milliárd euró): közben a korábbi évek vállalásait is fizetik.",
+  "connections": [
+    {
+      "label": "Többéves pénzügyi keret",
+      "termId": "tobbeves-penzugyi-keret"
+    },
+    {
+      "label": "Egyeztető eljárás",
+      "termId": "egyezteto-eljaras"
+    },
+    {
+      "label": "Elfogadták az EU 2027-es költségvetését",
+      "newsSlug": "2026-11-25-eu-2027-es-eves-koltsegvetes"
+    }
+  ],
+  "diagram": {
+    "type": "bars",
+    "title": "Az EU 2027-es költségvetése",
+    "items": [
+      {
+        "label": "Kötelezettségvállalás",
+        "value": 199.7
+      },
+      {
+        "label": "Kifizetés",
+        "value": 211.5
+      }
+    ],
+    "unit": "milliárd euró",
+    "source": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48969/2027-eu-budget-focus-on-research-connectivity-and-civil-protection"
+  },
+  "sources": [
+    {
+      "publisher": "Európai Parlament",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48969/2027-eu-budget-focus-on-research-connectivity-and-civil-protection"
+    },
+    {
+      "publisher": "Az EU Tanácsa",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/eu-budget-for-2027-council-gives-final-green-light/"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "adokulcs",
+  "term": "adókulcs",
+  "aliases": [
+    "adókulcs",
+    "adókulcsa",
+    "adókulcsot",
+    "adókulcsok",
+    "kulcs",
+    "kulcsa"
+  ],
+  "short": "Az adó mértéke százalékban: megmutatja, az adóalap hányad részét kell befizetni.",
+  "example": "Ha az adókulcs 10 százalék és az adóalap 1000 forint, akkor 100 forint adót fizetsz.",
+  "why": "Egy adón belül több kulcs is lehet. A vagyonadónál az első 100 milliárd forintra 1, felette 1,5 százalék; a társasági adónál az általános kulcs 9, a nagyvállalatoké 2027-től 15 százalék.",
+  "connections": [
+    {
+      "label": "Adóalap",
+      "termId": "adoalap"
+    },
+    {
+      "label": "Társasági adó",
+      "termId": "tarsasagi-ado"
+    },
+    {
+      "label": "Személyi jövedelemadó",
+      "termId": "szja"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kata",
+  "term": "kata (kisadózók tételes adója)",
+  "aliases": [
+    "katát",
+    "kata",
+    "katás",
+    "katások",
+    "katázhatnak",
+    "katásként",
+    "kisadózók tételes adója"
+  ],
+  "short": "Kisvállalkozóknak szóló adózási forma: havonta egy fix összeget fizetsz, és ez több más adót és járulékot helyettesít.",
+  "example": "Ha egyéni vállalkozóként weboldalakat készítesz, nem kell minden számla után külön adót számolnod: havonta egy fix összeget fizetsz.",
+  "why": "2027-től az egyéni vállalkozók katásként ismét számlázhatnak cégeknek is. A főállású katások havi adója 100 ezer forint lesz (a csak magánszemélyeknek dolgozóké 2027-ben 75 ezer), a mellékállásúaké 50 ezer marad.",
+  "connections": [
+    {
+      "label": "Személyi jövedelemadó",
+      "termId": "szja"
+    },
+    {
+      "label": "Családi pótlék és szja 2027-től",
+      "newsSlug": "2026-11-24-csaladi-potlek-szja-2027"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Magyarország Kormánya",
+      "url": "https://kormany.hu/hirek/megszavazta-az-orszaggyules-a-csaladi-potlek-es-a-nyugdijminimum-emeleset"
+    }
+  ]
+}

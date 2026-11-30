@@ -1,0 +1,43 @@
+{
+  "id": "alkotmanybirosag",
+  "term": "Alkotmánybíróság",
+  "aliases": [
+    "Alkotmánybíróság",
+    "Alkotmánybírósághoz",
+    "Alkotmánybíróságnak",
+    "Alkotmánybíróságtól",
+    "AB",
+    "alkotmánybírák"
+  ],
+  "short": "Az a testület, amely azt vizsgálja, hogy a jogszabályok megfelelnek-e az Alaptörvénynek. Ha nem, megsemmisítheti őket, vagy megakadályozhatja a kihirdetésüket.",
+  "example": "Mint egy játékvezető: ő nem játszik, de ha valaki a szabálykönyvvel ellentétes lépést tesz, lefújja.",
+  "why": "A köztársasági elnök november 9-én az állami vagyon védelméről szóló törvényt küldte ide (ügyszám: I/02909/2026). A 2026-os alkotmánymódosítás szerint a testület 15 tagú, az új tagok 9 évre kapnak megbízatást.",
+  "connections": [
+    {
+      "label": "Előzetes normakontroll",
+      "termId": "elozetes-normakontroll"
+    },
+    {
+      "label": "Alaptörvény",
+      "termId": "alaptorveny"
+    },
+    {
+      "label": "Köztársasági elnök",
+      "termId": "koztarsasagi-elnok"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alkotmánybíróság",
+      "url": "https://alkotmanybirosag.hu/ugyadatlap/?id=FFAB84CDE36D671BC1258EAB006067EA"
+    },
+    {
+      "publisher": "Alkotmánybíróság",
+      "url": "https://alkotmanybirosag.hu/alkotmanybirosagi-torveny/"
+    },
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény 17. módosítás, indokolás",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2026-17-K4-00"
+    }
+  ]
+}

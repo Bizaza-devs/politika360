@@ -1,0 +1,40 @@
+{
+  "id": "europai-tanacs",
+  "term": "Európai Tanács",
+  "aliases": [
+    "Európai Tanácsnak",
+    "Európai Tanácsban",
+    "Európai Tanácsot",
+    "EU-csúcs",
+    "uniós csúcs",
+    "rendkívüli csúcs",
+    "EUCO"
+  ],
+  "short": "Az EU tagállamainak állam- és kormányfőiből álló testület. Kijelöli az unió fő irányait, de törvényeket nem fogad el.",
+  "example": "Olyan, mint amikor az iskolák igazgatói évente leülnek, és eldöntik, merre menjen a tankerület; a házirendek szövegét viszont nem ők írják meg.",
+  "why": "Itt születik politikai döntés a hosszú távú költségvetésről és a legfontosabb kinevezésekről, például az EKB elnökéről. Ne keverd össze az EU Tanácsával, ahol a szakminiszterek ülnek.",
+  "connections": [
+    {
+      "label": "Az EU Tanácsa",
+      "termId": "eu-tanacsa"
+    },
+    {
+      "label": "Többéves pénzügyi keret",
+      "termId": "tobbeves-penzugyi-keret"
+    },
+    {
+      "label": "EU-csúcs a 2028–2034-es költségvetésről",
+      "newsSlug": "2026-11-26-eu-csucs-hosszu-tavu-koltsegvetes"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Európai Unió",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-council_hu"
+    },
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/"
+    }
+  ]
+}

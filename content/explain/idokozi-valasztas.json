@@ -1,0 +1,39 @@
+{
+  "id": "idokozi-valasztas",
+  "term": "időközi választás",
+  "aliases": [
+    "időközi választást",
+    "időközi választás",
+    "időközi választások",
+    "időközi önkormányzati választás",
+    "időközi önkormányzati választást",
+    "időközi"
+  ],
+  "short": "Olyan választás, amelyet a rendes választások között tartanak, mert egy tisztség megüresedett.",
+  "example": "Ha az osztálytitkár év közben elköltözik, nem vártok a következő tanévig: új titkárt választotok.",
+  "why": "November 29-én három településen tartottak ilyet. Oka lehet a képviselő vagy a polgármester halála, lemondása vagy a képviselő-testület feloszlása; a megválasztott jelölt a ciklus végéig tölti be a tisztséget.",
+  "connections": [
+    {
+      "label": "Polgármester",
+      "termId": "polgarmester"
+    },
+    {
+      "label": "Képviselő-testület feloszlása",
+      "termId": "onfeloszlatas"
+    },
+    {
+      "label": "Időközi választások november 29-én",
+      "newsSlug": "2026-11-29-idokozi-valasztasok"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Választási Iroda",
+      "url": "https://vtr.valasztas.hu/ionk/idokozi-valasztasok"
+    },
+    {
+      "publisher": "Nemzeti Jogszabálytár – Ve.",
+      "url": "https://njt.hu/jogszabaly/2013-36-00-00"
+    }
+  ]
+}

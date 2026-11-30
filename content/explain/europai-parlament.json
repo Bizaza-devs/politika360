@@ -1,0 +1,44 @@
+{
+  "id": "europai-parlament",
+  "term": "Európai Parlament",
+  "aliases": [
+    "Európai Parlamentnek",
+    "Európai Parlamentben",
+    "Európai Parlamenttel",
+    "Európai Parlamentet",
+    "EP",
+    "EP-képviselők",
+    "uniós parlament"
+  ],
+  "short": "Az EU egyetlen közvetlenül választott intézménye: 720 képviselőjét ötévente választják az uniós polgárok.",
+  "example": "Az EP-választáson Magyarország 21 képviselőt választ. Ha betöltötted a 18. évet, te is szavazhatsz.",
+  "why": "Az EU Tanácsával együtt fogadja el a legtöbb uniós jogszabályt és az éves költségvetést. A 2027-es költségvetés és a gyógyszerreform is az ő szavazásán ment át novemberben.",
+  "connections": [
+    {
+      "label": "Az EU Tanácsa",
+      "termId": "eu-tanacsa"
+    },
+    {
+      "label": "Trilógus",
+      "termId": "trilogus"
+    },
+    {
+      "label": "Elfogadták az EU 2027-es költségvetését",
+      "newsSlug": "2026-11-25-eu-2027-es-eves-koltsegvetes"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Európai Unió",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_hu"
+    },
+    {
+      "publisher": "Nemzeti Választási Iroda",
+      "url": "https://vtr.valasztas.hu/ep2024"
+    },
+    {
+      "publisher": "Európai Parlament",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48969/2027-eu-budget-focus-on-research-connectivity-and-civil-protection"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "onkormanyzat",
+  "term": "önkormányzat",
+  "aliases": [
+    "önkormányzat",
+    "önkormányzati",
+    "önkormányzatok",
+    "helyi önkormányzat",
+    "képviselő-testület",
+    "képviselő-testületet"
+  ],
+  "short": "Egy település vagy kerület saját vezetése: a választott képviselő-testület és a polgármester, akik a helyi ügyekben döntenek.",
+  "example": "Ők döntenek például arról, hogyan újítsák fel a helyi utakat és játszótereket, vagy mikor legyen a falunap.",
+  "why": "Az időközi választások is önkormányzati választások: egy-egy település vezetését egészítik ki vagy választják újra. Nyírmadán a teljes képviselő-testületet újraválasztották.",
+  "connections": [
+    {
+      "label": "Polgármester",
+      "termId": "polgarmester"
+    },
+    {
+      "label": "Képviselő-testület feloszlása",
+      "termId": "onfeloszlatas"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Mötv.",
+      "url": "https://njt.hu/jogszabaly/2011-189-00-00"
+    },
+    {
+      "publisher": "Nemzeti Választási Iroda",
+      "url": "https://vtr.valasztas.hu/onk2024"
+    }
+  ]
+}

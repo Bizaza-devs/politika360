@@ -1,0 +1,35 @@
+{
+  "id": "ekb",
+  "term": "Európai Központi Bank (EKB)",
+  "aliases": [
+    "Európai Központi Bank",
+    "Európai Központi Bankot",
+    "Európai Központi Bank élére",
+    "EKB",
+    "EKB elnöke",
+    "ECB"
+  ],
+  "short": "Az euróövezet központi bankja. Az igazgatósága hajtja végre az euróövezet monetáris politikáját, vagyis azt, hogy mennyi pénz forogjon és mennyibe kerüljön a hitel.",
+  "example": "Ha az árak gyorsan nőnek, és ugyanannyi zsebpénzből kevesebb üdítőt tudsz venni, a központi bank drágíthatja a hitelt, hogy lassuljon a drágulás. Az eurót használó országokban ezt az EKB teszi.",
+  "why": "Az EKB elnöke 8 évre kap megbízatást, és nem választható újra, ezért a mostani jelölés hosszú időre szól. Magyarország nem használja az eurót, de a gazdasága sok szálon kötődik az euróövezethez.",
+  "connections": [
+    {
+      "label": "Euróövezet",
+      "termId": "euroovezet"
+    },
+    {
+      "label": "Minősített többség",
+      "termId": "minositett-tobbseg"
+    },
+    {
+      "label": "Új EKB-elnököt jelöltek",
+      "newsSlug": "2026-11-26-ekb-elnok-jeloles"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Az Európai Tanács",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+    }
+  ]
+}

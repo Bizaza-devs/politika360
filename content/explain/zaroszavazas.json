@@ -1,0 +1,37 @@
+{
+  "id": "zaroszavazas",
+  "term": "zárószavazás",
+  "aliases": [
+    "zárószavazás",
+    "zárószavazáson",
+    "zárószavazást",
+    "zárószavazáskor"
+  ],
+  "short": "Az utolsó szavazás egy törvényjavaslatról: ekkor dől el, hogy a teljes szöveg törvény lesz-e.",
+  "example": "Mint a végső szavazás a szalagavató időpontjáról, miután minden javaslatot átbeszéltetek.",
+  "why": "A legtöbb törvényhez a jelen lévő képviselők többsége elég, a sarkalatos törvényekhez a jelen lévők kétharmada, az Alaptörvény módosításához pedig az összes képviselő kétharmada kell.",
+  "connections": [
+    {
+      "label": "Általános vita",
+      "termId": "altalanos-vita"
+    },
+    {
+      "label": "Alaptörvény",
+      "termId": "alaptorveny"
+    },
+    {
+      "label": "Családi pótlék és szja 2027-től",
+      "newsSlug": "2026-11-24-csaladi-potlek-szja-2027"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Nemzeti Jogszabálytár – Alaptörvény",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "publisher": "Nemzeti Jogszabálytár – Házszabály (10/2014. OGY határozat)",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-10-30-41"
+    }
+  ]
+}

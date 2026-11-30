@@ -1,0 +1,51 @@
+{
+  "id": "iranyelv",
+  "term": "irányelv",
+  "aliases": [
+    "irányelvből",
+    "irányelvet",
+    "irányelv",
+    "irányelvvel",
+    "uniós irányelv",
+    "átültetés"
+  ],
+  "short": "Olyan uniós jogszabály, amely egy célt ír elő, de a tagállamok maguk döntik el, milyen saját szabállyal érik el, egy határidőn belül.",
+  "example": "A tanár kiadja, hogy péntekig készülj egy kiselőadással a klímaváltozásról, de hogy prezentáció vagy poszter lesz, azt te döntöd el.",
+  "why": "A gyógyszercsomag egy rendeletből és egy irányelvből áll. Az irányelvet a tagállamoknak, így Magyarországnak is a saját jogába kell átültetnie.",
+  "connections": [
+    {
+      "label": "Rendelet",
+      "termId": "rendelet"
+    },
+    {
+      "label": "Uniós gyógyszerreform",
+      "newsSlug": "2026-11-25-eu-gyogyszerreform"
+    }
+  ],
+  "diagram": {
+    "type": "flow",
+    "title": "Rendelet vagy irányelv?",
+    "items": [
+      {
+        "label": "Az EU elfogadja a jogszabályt"
+      },
+      {
+        "label": "Rendelet: azonnal érvényes minden tagállamban",
+        "note": "nem kell nemzeti törvény"
+      },
+      {
+        "label": "Irányelv: a tagállam saját szabályt alkot",
+        "note": "egy megadott határidőn belül"
+      },
+      {
+        "label": "Irányelvnél a hazai szabály vonatkozik rád"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Európai Unió",
+      "url": "https://european-union.europa.eu/institutions-law-budget/law/types-legislation_hu"
+    }
+  ]
+}

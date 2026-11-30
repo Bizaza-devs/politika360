@@ -4,7 +4,7 @@
 
 **"We don't tell you who to vote for. We show you what it's about."**
 
-Politika360 is an AI-powered app concept that explains Hungarian and European Union politics to 16–25 year olds: short, visual, sourced, and from more than one side. School project, 2026.
+Politika360 is a political news app for 16–25 year olds. It reports Hungarian and EU politics briefly and neutrally, and when you don't understand something, you **highlight it and it gets explained**: in plain words, with an everyday example, a small chart when that helps, and how it connects to other news. School project, 2026.
 
 **Live landing page:** https://bizaza-devs.github.io/politika360/
 
@@ -12,10 +12,12 @@ Politika360 is an AI-powered app concept that explains Hungarian and European Un
 
 | Path | What |
 |---|---|
-| `web/` | Next.js 16 + Tailwind 4 landing page (static export to GitHub Pages): hero, how it works, an interactive topic card, features, neutrality and methodology, pricing, FAQ, waitlist, and a page for schools |
-| `content/topics/` | 12 topic cards (JSON): three summary lengths, "why it matters to you", balanced viewpoints, 5 quiz questions and official sources each. Schema: `content/SCHEMA.md` |
-| `content/eu-countries.json` | Data for the EU map: 27 member states, political system and current leaders, verified 2026-11-30 |
-| `brand/` | Design tokens, logo, brand guide, and the mascot "Pötty" (generated with Higgsfield) |
+| `web/` | Next.js 16 + Tailwind 4 site (static export to GitHub Pages). The front page is the live news feed: select any text and an explanation note opens (CSS Custom Highlight API), plus a page for schools |
+| `content/news/` | News items: short neutral reports with an official primary source and links to news sites. Schema: `content/SCHEMA-hirek.md` |
+| `content/explain/` | Explanations for highlighted terms: short definition, everyday example, optional chart, how it connects, sources |
+| `content/topics/` | v1 topic cards, now background material for the explanations |
+| `content/eu-countries.json` | EU member states, political system and leaders, verified 2026-11-30 |
+| `brand/` | Brand v2 (the highlighter: ink + highlighter yellow, Schibsted Grotesk + Newsreader), logo, mascot "Pötty" |
 | `design/posters/` | Three A3 posters with a QR code (HTML source, PDF, PNG) |
 | `docs/iskola/` | The school project document (Hungarian): market research, personas, budget, risks |
 
@@ -39,4 +41,4 @@ npm run build    # static export to web/out
 
 ## Status
 
-Prototype. The landing page and content are done; the app MVP (swipeable feed, AI Q&A with Supabase auth) is the next step.
+Prototype. Pre-written, verified explanations cover the marked terms; live AI explanations for any other selection (with sources) come with the app MVP.
