@@ -24,6 +24,7 @@ import { Ticker } from "./Ticker";
 import { Joey } from "./Joey";
 import { StoryArticle } from "./StoryArticle";
 import { StoryRow } from "./StoryRow";
+import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
 
 const tz = "Europe/Budapest";
 const dateFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", timeZone: tz });
@@ -31,7 +32,7 @@ const timeFmt = new Intl.DateTimeFormat("hu-HU", { hour: "2-digit", minute: "2-d
 const dayFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", timeZone: tz });
 const HL = "p360";
 const CATEGORIES: Category[] = ["Magyarország", "EU", "Világ"];
-const ROWS_SHOWN = 15;
+const ROWS_STEP = 10;
 
 type Tab = "Mind" | Category;
 
@@ -63,7 +64,8 @@ export function NewsReader({ news, explains, feed }: Props) {
   const [sheetOpen, setSheetOpen] = useState(false);
   const [pending, setPending] = useState<{ x: number; y: number; text: string; range: Range } | null>(null);
   const [tab, setTab] = useState<Tab>("Mind");
-  const [allRows, setAllRows] = useState(false);
+  const [rowLimit, setRowLimit] = useState(ROWS_STEP);
+  const liveSeq = useRef(0);
   const rootRef = useRef<HTMLDivElement>(null);
   const noteRef = useRef<HTMLDivElement>(null);
   const thinkTimer = useRef<number | undefined>(undefined);
@@ -82,7 +84,7 @@ export function NewsReader({ news, explains, feed }: Props) {
   const inTab = (c: Category) => tab === "Mind" || c === tab;
   const writtenShown = written.filter((s) => inTab(writeUp(s)!.category));
   const rowsInTab = headlines.filter((s) => inTab(s.category));
-  const rowsShown = allRows ? rowsInTab : rowsInTab.slice(0, ROWS_SHOWN);
+  const rowsShown = rowsInTab.slice(0, rowLimit);
   const newsShown = news.filter((n) => inTab(n.category));
   const count = (c: Tab) =>
     c === "Mind" ? stories.length + news.length : stories.filter((s) => (writeUp(s)?.category ?? s.category) === c).length + news.filter((n) => n.category === c).length;
@@ -179,6 +181,8 @@ export function NewsReader({ news, explains, feed }: Props) {
       };
     } else if (newsItem) {
       context = { title: newsItem.headline, sources: [{ publisher: newsItem.source.publisher, url: newsItem.source.url }] };
+    } else if (story) {
+      context = { title: story.title, sources: story.reports.map((r) => ({ publisher: plainName(r.outlet), url: r.url })) };
     }
 
     const scope = storyEl ?? el?.closest("article, li, section");
@@ -197,24 +201,43 @@ export function NewsReader({ news, explains, feed }: Props) {
     window.getSelection()?.removeAllRanges();
     setPending(null);
     if (hit) return show({ kind: "explain", explain: hit, context });
-    if (context?.note || context?.why) return show({ kind: "context", text, context, suggestions: storyTerms });
+    if ((context?.note || context?.why) && ai) return show({ kind: "context", text, context, suggestions: storyTerms });
 
     const near = scope
       ? Array.from(new Set(Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")).map((t) => t.dataset.term!)))
           .map((id) => allExplains[id])
           .filter(Boolean)
       : [];
-    // Joey thinks for a moment, then says honestly that this one is not covered yet.
+    const unknown: NoteState = { kind: "unknown", text, suggestions: near.slice(0, 6), written: Boolean(story) };
     show({ kind: "thinking", text });
     window.dispatchEvent(new CustomEvent("p360:thinking", { detail: true }));
     window.clearTimeout(thinkTimer.current);
-    thinkTimer.current = window.setTimeout(() => {
+    const done = (state: NoteState) => {
       window.dispatchEvent(new CustomEvent("p360:thinking", { detail: false }));
-      setNote({ kind: "unknown", text, suggestions: near.slice(0, 6), written: Boolean(story) });
-    }, 1100);
+      setNote(state);
+    };
+
+    // Nothing pre-written fits: ask the live explainer (if deployed) with the sentence around the selection.
+    if (EXPLAIN_API) {
+      const seq = ++liveSeq.current;
+      const around = el?.closest<HTMLElement>("[data-para], p, h1, h3, h4");
+      requestLive({
+        text,
+        storyId: story?.id ?? newsItem?.slug,
+        title: context?.title,
+        paragraph: around?.innerText ?? "",
+      }).then((r) => {
+        if (seq !== liveSeq.current) return; // a newer selection replaced this one
+        done(r.ok ? { kind: "live", text, live: r.data, context } : { ...unknown, reason: r.message || undefined });
+      });
+      return;
+    }
+    // Joey thinks for a moment, then says honestly that this one is not covered yet.
+    thinkTimer.current = window.setTimeout(() => done(unknown), 1100);
   };
 
   const close = () => {
+    liveSeq.current++; // ignore a live answer that arrives after closing
     setSheetOpen(false);
     setNote({ kind: "empty" });
     paint(null);
@@ -347,7 +370,7 @@ export function NewsReader({ news, explains, feed }: Props) {
               aria-pressed={tab === t}
               onClick={() => {
                 setTab(t);
-                setAllRows(false);
+                setRowLimit(ROWS_STEP);
               }}
               className={`shrink-0 rounded-full px-4 py-1.5 font-head text-[14px] font-bold ${
                 tab === t ? "bg-ink text-paper" : "text-ink hover:bg-mist"
@@ -441,14 +464,13 @@ export function NewsReader({ news, explains, feed }: Props) {
                 ))}
               </ol>
             )}
-            {rowsInTab.length > ROWS_SHOWN && (
+            {rowsInTab.length > rowLimit && (
               <button
                 type="button"
-                aria-expanded={allRows}
-                onClick={() => setAllRows((v) => !v)}
+                onClick={() => setRowLimit((n) => n + ROWS_STEP)}
                 className="mt-4 rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker"
               >
-                {allRows ? "Kevesebb hír" : `Még ${rowsInTab.length - ROWS_SHOWN} hír`}
+                Továbbiak <span className="font-semibold text-ink-soft">({rowsInTab.length - rowLimit})</span>
               </button>
             )}
           </section>

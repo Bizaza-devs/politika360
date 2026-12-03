@@ -1,0 +1,11 @@
+{
+  "name": "politika360-explain-worker",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker that explains a selected piece of text in the context of its article, using Gemini. The API key lives only in a Worker secret.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  }
+}

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Bookmark, BookmarkCheck, Sparkles, X } from "lucide-react";
 import type { Explain, NewsItem } from "@/lib/types";
+import type { LiveExplanation } from "@/lib/liveExplain";
 import { Diagram } from "./Diagram";
 import { Joey } from "./Joey";
 import { isSaved, SAVED_EVENT, toggleSaved } from "@/lib/saved";
@@ -21,7 +22,8 @@ export type NoteState =
   | { kind: "thinking"; text: string }
   | { kind: "explain"; explain: Explain; context?: NoteContext }
   | { kind: "context"; text: string; context: NoteContext; suggestions: Explain[] }
-  | { kind: "unknown"; text: string; suggestions: Explain[]; written?: boolean };
+  | { kind: "live"; text: string; live: LiveExplanation; context?: NoteContext }
+  | { kind: "unknown"; text: string; suggestions: Explain[]; written?: boolean; reason?: string };
 
 type Props = {
   state: NoteState;
@@ -67,7 +69,9 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         <div className="mt-4 flex items-start gap-3">
           <Joey state="curious" size={72} className="-mt-1 shrink-0" />
           <p className="font-text text-[16px] leading-relaxed">
-            {state.written
+            {state.reason
+              ? state.reason
+              : state.written
               ? "Erre a részre még nincs magyarázatom. Ezt a hírt még nem írtuk ki; a kiírt hírekben bármit kijelölhetsz, és a cikk összefüggésében magyarázom el."
               : "Erre még nincs magyarázatom. Az ellenőrzött fogalmakat és a kiírt hírek szövegét már el tudom magyarázni."}
           </p>
@@ -87,6 +91,40 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
           </>
         )}
       </div>
+    );
+  }
+
+  if (state.kind === "live") {
+    const { live, context: c } = state;
+    return (
+      <article className="px-6 py-6" aria-live="polite">
+        <Head title={live.term} onClose={onClose} />
+        <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink/25 px-2.5 py-0.5 font-head text-[12px] font-semibold text-ink-soft">
+          <Sparkles className="h-3.5 w-3.5" aria-hidden /> Élő AI-magyarázat, nem ellenőriztük kézzel
+        </p>
+        {live.inContext && (
+          <section className="mt-4">
+            <h4 className="font-head text-[13px] font-semibold">Ebben a hírben</h4>
+            <p className="mt-1 font-text text-[17px] leading-[1.55]">{live.inContext}</p>
+          </section>
+        )}
+        <section className={live.inContext ? "mt-5" : "mt-4"}>
+          <h4 className="font-head text-[13px] font-semibold">Általában</h4>
+          <p className="mt-1 font-text text-[16px] leading-[1.55]">{live.inGeneral}</p>
+        </section>
+        {live.example && (
+          <section className="mt-5">
+            <h4 className="font-head text-[13px] font-semibold">Például</h4>
+            <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{live.example}</p>
+          </section>
+        )}
+        {c?.title && (
+          <p className="mt-5 font-head text-[13px] text-ink-soft">
+            Ebben a hírben: <span className="text-ink">{c.title}</span>
+          </p>
+        )}
+        {c && c.sources.length > 0 && <Sources label="A hírről írt:" sources={c.sources} />}
+      </article>
     );
   }
 

@@ -54,6 +54,29 @@ async function selectText(page: Page, selector: string, mode: "node" | "lead-in"
 
 const note = (page: Page) => page.getByRole("complementary", { name: "Magyarázat" });
 
+const WORKER = "https://explain.test/explain";
+type WorkerReply = { status?: number; body?: unknown; delayMs?: number; abort?: boolean };
+
+/** Fakes the explain Worker (CORS preflight included). Returns the request bodies it received. */
+async function mockWorker(page: Page, reply: WorkerReply) {
+  const bodies: Record<string, unknown>[] = [];
+  await page.unroute(WORKER);
+  await page.route(WORKER, async (route) => {
+    const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "content-type", "access-control-allow-methods": "POST, OPTIONS" };
+    if (route.request().method() === "OPTIONS") return route.fulfill({ status: 204, headers: cors });
+    bodies.push(route.request().postDataJSON());
+    if (reply.delayMs) await new Promise((r) => setTimeout(r, reply.delayMs));
+    if (reply.abort) return route.abort("failed");
+    return route.fulfill({ status: reply.status ?? 200, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(reply.body ?? {}) });
+  });
+  return bodies;
+}
+
+// By default the Worker is "not configured", like a fresh deployment without the secret.
+test.beforeEach(async ({ page }) => {
+  await mockWorker(page, { status: 503, body: { error: "not_configured", message: "A magyarázó szolgáltatás még nincs beállítva." } });
+});
+
 test.describe("pages load cleanly", () => {
   for (const path of ["./", "./iskolaknak/"]) {
     test(`no console errors or broken requests on ${path}`, async ({ page }) => {
@@ -194,7 +217,6 @@ test.describe("explanations", () => {
     await selectText(page, 'section[aria-labelledby="friss"] li time');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     const panel = note(page);
-    await expect(panel.getByText("Gondolkodom…")).toBeVisible();
     await expect(panel.getByText(/még nincs magyarázatom/)).toBeVisible();
     const chip = panel.locator("button.chip").first();
     if (await chip.count()) {
@@ -332,16 +354,64 @@ test.describe("sections and sources", () => {
     await expect(page.getByText(/Most nem érhető el: Telex/)).toBeVisible();
   });
 
-  test("the headline list shows more on request", async ({ page }) => {
+  test("the headline list shows 10 at a time, newest first, with a Továbbiak button", async ({ page }) => {
     await page.goto("./");
     const rows = page.locator('section[aria-labelledby="friss"] li');
-    const more = page.getByRole("button", { name: /^Még \d+ hír$/ });
-    if ((await more.count()) === 0) test.skip(true, "not enough headlines in this data");
-    const before = await rows.count();
+    await expect(rows).toHaveCount(10);
+    const more = page.getByRole("button", { name: /^Továbbiak/ });
     await more.click();
-    expect(await rows.count()).toBeGreaterThan(before);
-    await page.getByRole("button", { name: "Kevesebb hír" }).click();
-    await expect(rows).toHaveCount(before);
+    expect(await rows.count()).toBeGreaterThan(10);
+    const times = await page.$$eval('section[aria-labelledby="friss"] li time', (ts) => ts.map((t) => t.getAttribute("datetime")!));
+    expect(times).toEqual([...times].sort().reverse());
+    // Switching tabs starts again from 10.
+    await page.getByRole("navigation", { name: "Rovatok" }).getByRole("button", { name: /^Mind/ }).click();
+    expect(await rows.count()).toBeLessThanOrEqual(10);
+  });
+});
+
+test.describe("live explanations (explain Worker, mocked)", () => {
+  const select = (page: Page) => selectText(page, 'section[aria-labelledby="friss"] li time');
+
+  test("when nothing pre-written fits, Joey thinks and shows the Worker's answer in context", async ({ page }) => {
+    const bodies = await mockWorker(page, {
+      delayMs: 600,
+      body: { term: "Időpont", inGeneral: "Egy hír megjelenésének ideje, óra és perc pontossággal.", inContext: "Itt azt mutatja, mikor írt a hírről utoljára egy lap.", example: "Például 09:21 azt jelenti, reggel kilenc óra huszonegy perc." },
+    });
+    await page.goto("./");
+    await select(page);
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    const panel = note(page);
+    await expect(panel.getByText("Gondolkodom…")).toBeVisible();
+    await expect(panel.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
+    await expect(panel.getByRole("heading", { level: 3 })).toHaveText("Időpont");
+    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(panel.getByRole("heading", { name: "Általában" })).toBeVisible();
+    await expect(panel.getByRole("heading", { name: "Például" })).toBeVisible();
+    await expect(panel.getByText("A hírről írt:")).toBeVisible();
+    expect(bodies).toHaveLength(1);
+    expect(bodies[0]).toMatchObject({ text: expect.any(String), storyId: expect.stringMatching(/^s-/), title: expect.any(String) });
+  });
+
+  test("pre-written explanations come first: no Worker call for a known term", async ({ page }) => {
+    const bodies = await mockWorker(page, { body: {} });
+    await page.goto("./");
+    await selectText(page, '[data-term="kata"]');
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByText("Forrás:")).toBeVisible();
+    expect(bodies).toHaveLength(0);
+  });
+
+  test("rate limits show the Worker's message; failures fall back to the honest answer", async ({ page }) => {
+    await mockWorker(page, { status: 429, body: { error: "rate_limited", message: "Túl sok kérés egyszerre. Próbáld újra egy perc múlva." } });
+    await page.goto("./");
+    await select(page);
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByText("Túl sok kérés egyszerre. Próbáld újra egy perc múlva.")).toBeVisible();
+
+    await mockWorker(page, { abort: true });
+    await select(page);
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByText(/még nincs magyarázatom/)).toBeVisible();
   });
 });
 
