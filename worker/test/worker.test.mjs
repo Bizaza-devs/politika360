@@ -1,0 +1,136 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { corsHeaders, MemoryCache, validateInput, validateOutput, WindowLimiter } from "../src/logic.mjs";
+import { handle } from "../src/index.mjs";
+
+const ORIGIN = "https://bizaza-devs.github.io";
+const answer = { term: "Európai Unió", inGeneral: "Huszonhét európai ország szövetsége, amely közös szabályokat hoz.", inContext: "Itt az uniós támogatásokról van szó.", example: "" };
+
+/** A fake Gemini endpoint that counts calls. */
+function gemini(responses = []) {
+  const calls = [];
+  const impl = async (url, init) => {
+    calls.push({ url, init });
+    const r = responses.shift() ?? { body: { candidates: [{ content: { parts: [{ text: JSON.stringify(answer) }] } }] } };
+    return new Response(JSON.stringify(r.body), { status: r.status ?? 200 });
+  };
+  return { impl, calls };
+}
+
+let n = 0;
+const req = (body, { origin = ORIGIN, method = "POST", path = "/explain", ip = "1.2.3.4" } = {}) =>
+  new Request(`https://w.example${path}`, {
+    method,
+    headers: { "content-type": "application/json", ...(origin ? { origin } : {}), "cf-connecting-ip": ip },
+    body: method === "POST" ? JSON.stringify(body ?? { text: `EU ${++n}`, storyId: "s-1" }) : undefined,
+  });
+
+const env = (extra = {}) => ({ ALLOWED_ORIGIN: ORIGIN, GEMINI_API_KEY: "test-key", DAILY_CAP: "100", ...extra });
+
+test("validateInput accepts a normal selection and trims context", () => {
+  const v = validateInput({ text: "  EU ", storyId: "s-abc", title: "Cím", paragraph: "x".repeat(5000) });
+  assert.ok(v.ok);
+  assert.equal(v.value.text, "EU");
+  assert.equal(v.value.paragraph.length, 1500);
+});
+
+test("validateInput rejects empty, too long and malformed input", () => {
+  assert.equal(validateInput(null).ok, false);
+  assert.equal(validateInput({ text: "x" }).ok, false);
+  assert.equal(validateInput({ text: "y".repeat(161) }).ok, false);
+  assert.equal(validateInput({ text: "EU", storyId: "<script>" }).ok, false);
+});
+
+test("corsHeaders allows only the configured origin", () => {
+  assert.equal(corsHeaders(ORIGIN, ORIGIN)["access-control-allow-origin"], ORIGIN);
+  assert.equal(corsHeaders("https://evil.example", ORIGIN), null);
+  assert.equal(corsHeaders(null, ORIGIN), null);
+});
+
+test("WindowLimiter allows the limit per window, then blocks until the window resets", () => {
+  const l = new WindowLimiter(2, 1000);
+  assert.ok(l.hit("ip", 0));
+  assert.ok(l.hit("ip", 10));
+  assert.ok(!l.hit("ip", 20));
+  assert.ok(l.hit("other", 20));
+  assert.ok(l.hit("ip", 1000));
+});
+
+test("MemoryCache expires entries and evicts the oldest", () => {
+  const c = new MemoryCache(2, 100);
+  c.set("a", 1, 0);
+  c.set("b", 2, 0);
+  c.set("c", 3, 0);
+  assert.equal(c.get("a", 0), null);
+  assert.equal(c.get("b", 50), 2);
+  assert.equal(c.get("b", 200), null);
+});
+
+test("validateOutput keeps the useful fields and rejects empty answers", () => {
+  assert.deepEqual(validateOutput({ ...answer, example: "" }), { term: answer.term, inGeneral: answer.inGeneral, inContext: answer.inContext });
+  assert.throws(() => validateOutput({ term: "EU", inGeneral: "rövid" }));
+});
+
+test("handle: 403 for other origins, 204 preflight, 405 for GET, 404 for other paths", async () => {
+  assert.equal((await handle(req(undefined, { origin: "https://evil.example" }), env(), null, { cache: null })).status, 403);
+  assert.equal((await handle(req(undefined, { origin: null }), env(), null, { cache: null })).status, 403);
+  const pre = await handle(new Request("https://w.example/explain", { method: "OPTIONS", headers: { origin: ORIGIN } }), env(), null, { cache: null });
+  assert.equal(pre.status, 204);
+  assert.equal(pre.headers.get("access-control-allow-origin"), ORIGIN);
+  assert.equal((await handle(req(undefined, { method: "GET" }), env(), null, { cache: null })).status, 405);
+  assert.equal((await handle(req(undefined, { path: "/" }), env(), null, { cache: null })).status, 404);
+});
+
+test("handle: 503 not_configured without the secret, 400 on bad input", async () => {
+  const r = await handle(req(), env({ GEMINI_API_KEY: "" }), null, { cache: null });
+  assert.equal(r.status, 503);
+  assert.equal((await r.json()).error, "not_configured");
+  const bad = await handle(req({ text: "" }), env(), null, { cache: null });
+  assert.equal(bad.status, 400);
+  assert.equal((await bad.json()).error, "invalid_input");
+});
+
+test("handle: explains, sends the key only in a header, then answers repeats from cache", async () => {
+  const g = gemini();
+  const body = { text: "uniós forrás", storyId: "s-cache", title: "Cím", paragraph: "Bekezdés" };
+  const first = await handle(req(body), env(), null, { fetchImpl: g.impl, cache: null });
+  assert.equal(first.status, 200);
+  const data = await first.json();
+  assert.equal(data.term, answer.term);
+  assert.equal(data.cached, false);
+  assert.equal(g.calls[0].init.headers["x-goog-api-key"], "test-key");
+  assert.ok(!g.calls[0].url.includes("test-key"));
+  const again = await (await handle(req(body), env(), null, { fetchImpl: g.impl, cache: null })).json();
+  assert.equal(again.cached, true);
+  assert.equal(g.calls.length, 1);
+});
+
+test("handle: per-IP rate limit answers 429 with retry-after", async () => {
+  const limiter = { limit: async () => ({ success: false }) };
+  const r = await handle(req(), env({ PER_IP: limiter }), null, { fetchImpl: gemini().impl, cache: null });
+  assert.equal(r.status, 429);
+  assert.equal(r.headers.get("retry-after"), "60");
+  assert.equal(r.headers.get("access-control-allow-origin"), ORIGIN);
+});
+
+test("handle: the daily cap (KV) stops Gemini calls", async () => {
+  const store = new Map();
+  const kv = { get: async (k) => store.get(k) ?? null, put: async (k, v) => void store.set(k, v) };
+  const g = gemini();
+  const e = env({ USAGE: kv, DAILY_CAP: "2", PER_IP: { limit: async () => ({ success: true }) } });
+  assert.equal((await handle(req(), e, null, { fetchImpl: g.impl, cache: null })).status, 200);
+  assert.equal((await handle(req(), e, null, { fetchImpl: g.impl, cache: null })).status, 200);
+  const capped = await handle(req(), e, null, { fetchImpl: g.impl, cache: null });
+  assert.equal(capped.status, 503);
+  assert.equal((await capped.json()).error, "daily_cap");
+  assert.equal(g.calls.length, 2);
+});
+
+test("handle: an upstream error becomes a clear 502 without leaking details", async () => {
+  const g = gemini([{ status: 500, body: { error: "boom test-key" } }]);
+  const r = await handle(req(), env({ PER_IP: { limit: async () => ({ success: true }) } }), null, { fetchImpl: g.impl, cache: null });
+  assert.equal(r.status, 502);
+  const text = await r.text();
+  assert.ok(!text.includes("test-key"));
+  assert.match(text, /upstream_error/);
+});

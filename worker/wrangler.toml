@@ -1,0 +1,27 @@
+# Politika360 on-demand explanations. Setup: see ../README.md, "Live explanations (Cloudflare Worker)".
+name = "politika360-explain"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+# The only site allowed to call this Worker (CORS).
+ALLOWED_ORIGIN = "https://bizaza-devs.github.io"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+# Gemini calls per day for the whole site; after that the Worker answers 503 until midnight UTC.
+DAILY_CAP = "400"
+
+# Per-IP limit: 6 new explanations per minute per visitor (counted per Cloudflare location).
+[[ratelimits]]
+name = "PER_IP"
+namespace_id = "36001"
+[ratelimits.simple]
+limit = 6
+period = 60
+
+# Daily global counter. Create it with `npx wrangler kv namespace create USAGE`
+# and paste the printed id here. Without it the Worker still runs, with a per-instance count only.
+# [[kv_namespaces]]
+# binding = "USAGE"
+# id = "PASTE_THE_ID_HERE"
+
+# GEMINI_API_KEY is a secret: set it with `npx wrangler secret put GEMINI_API_KEY`. Never put it in this file.
