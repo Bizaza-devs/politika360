@@ -37,6 +37,9 @@ jobs:
           cache-dependency-path: web/package-lock.json
       - run: npm ci
       - run: npm run build # prebuild copies content/ and data/articles.json; postbuild fixes prefetch paths
+        env:
+          # Public URL of the explain Worker (repository variable, not a secret). Empty = live explanations off.
+          NEXT_PUBLIC_EXPLAIN_API: ${{ vars.EXPLAIN_API_URL }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
