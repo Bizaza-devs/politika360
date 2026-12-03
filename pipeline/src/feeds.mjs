@@ -1,0 +1,89 @@
+// Fetching and parsing the outlets' public RSS/Atom feeds, plus the "is this political?" filter.
+import { XMLParser } from "fast-xml-parser";
+
+export const USER_AGENT = "Politika360-pipeline/2.0 (+https://github.com/Bizaza-devs/politika360)";
+
+const parser = new XMLParser({ ignoreAttributes: false, textNodeName: "#text", cdataPropName: false });
+const text = (v) => (v == null ? "" : typeof v === "object" ? String(v["#text"] ?? "") : String(v)).trim();
+
+/** Strips tags and the common HTML entities, collapses whitespace. */
+export const decode = (s) =>
+  s
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&amp;/g, "&")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&[lr]dquo;/g, '"')
+    .replace(/&hellip;/g, "…")
+    .replace(/\s+/g, " ")
+    .trim();
+
+/** Parses one RSS 2.0 or Atom document into plain items. `lead` is kept in memory only (AI input), never stored. */
+export function parseFeed(xml, outletId) {
+  const doc = parser.parse(xml);
+  const raw = doc?.rss?.channel?.item ?? doc?.feed?.entry ?? [];
+  return (Array.isArray(raw) ? raw : [raw])
+    .map((it) => {
+      const link = Array.isArray(it.link) ? it.link.find((l) => !l["@_rel"] || l["@_rel"] === "alternate") ?? it.link[0] : it.link;
+      const date = new Date(text(it.pubDate ?? it.published ?? it.updated ?? it["dc:date"]));
+      return {
+        outlet: outletId,
+        title: decode(text(it.title)),
+        url: (text(link?.["@_href"] ?? link) || text(it.guid)).trim(),
+        published: Number.isNaN(date.getTime()) ? null : date.toISOString(),
+        lead: decode(text(it.description ?? it.summary)).slice(0, 500),
+      };
+    })
+    .filter((it) => it.title && isHttpUrl(it.url) && it.published);
+}
+
+/** True for a well-formed http(s) URL. One malformed link in a feed must not crash the whole run. */
+function isHttpUrl(s) {
+  try {
+    return ["http:", "https:"].includes(new URL(s).protocol);
+  } catch {
+    return false;
+  }
+}
+
+/** One polite GET per outlet per run. Never throws: a failing outlet is reported, the others go on. */
+export async function fetchOutlet(outlet, { timeoutMs = 15000, fetchImpl = fetch } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetchImpl(outlet.url, {
+      signal: ctrl.signal,
+      headers: { "user-agent": USER_AGENT, accept: "application/rss+xml, application/atom+xml, application/xml, text/xml" },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return { ok: true, items: parseFeed(await res.text(), outlet.id) };
+  } catch (e) {
+    return { ok: false, error: String(e?.message ?? e), items: [] };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// A headline counts as political if a keyword starts a word in its title or lead.
+const POLITICS = [
+  "kormány", "miniszter", "államtitkár", "országgyűlés", "parlament", "képviselő", "frakció", "ellenzék",
+  "párt", "fidesz", "tisza", "mi hazánk", "momentum", "választás", "népszavazás",
+  "törvény", "alaptörvény", "alkotmány", "rendelet", "közlöny", "költségvetés", "adó", "vagyonadó", "minimálbér",
+  "államfő", "köztársasági elnök", "magyar péter", "orbán", "polgármester", "önkormányzat", "legfőbb ügyész",
+  "európai unió", "uniós", "brüsszel", "európai bizottság", "európai parlament", "európai tanács", "von der leyen",
+  "szankció", "nagykövet", "külügy", "kormányszóvivő", "kormányinfó", "interpelláció", "vétó",
+];
+// Short abbreviations must match as whole words ("eu" must not match "euró").
+const WHOLE_WORDS = ["eu", "dk", "kdnp", "mkkp", "nato"];
+const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const POLITICS_RE = new RegExp(
+  `(?:^|[^\\p{L}])(?:(?:${POLITICS.map(escape).join("|")})|(?:${WHOLE_WORDS.join("|")})(?!\\p{L}))`,
+  "iu",
+);
+
+// Sections that are never political news, even when a keyword matches (e.g. a club's "elnök").
+const OFF_TOPIC_PATH = /\/(sport|foci|sztarvilag|sztar|eletmod|kultura|tech|tudomany|auto|gasztro|utazas|horoszkop)\//i;
+
+export const isPolitical = (it) => !OFF_TOPIC_PATH.test(new URL(it.url).pathname) && POLITICS_RE.test(`${it.title} ${it.lead}`);

@@ -1,0 +1,16 @@
+{
+  "name": "politika360-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Fetches political headlines from 13 Hungarian outlets, groups them into stories and adds neutral Gemini explanations. Writes ../data/articles.json.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "update": "node src/run.mjs",
+    "update:env": "node --env-file=.env src/run.mjs",
+    "update:no-ai": "node src/run.mjs --no-ai",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  }
+}

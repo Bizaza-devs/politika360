@@ -1,11 +1,16 @@
-// Copies the shared content (../content) into src/content so the app can import it at build time.
+// Copies the shared content (../content) into src/content so the app can import it at build time,
+// and the pipeline's ../data/articles.json next to it. The articles file is also published at
+// <site>/data/articles.json so anyone can reuse or check the data.
+// ARTICLES_FILE overrides the articles source (the e2e tests use a fixture).
 import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const src = join(here, "..", "..", "content");
 const dest = join(here, "..", "src", "content");
+const articles = resolve(process.env.ARTICLES_FILE ?? join(here, "..", "..", "data", "articles.json"));
+const publicData = join(here, "..", "public", "data");
 
 if (!existsSync(src)) {
   console.error(`sync-content: missing ${src}`);
@@ -14,4 +19,13 @@ if (!existsSync(src)) {
 rmSync(dest, { recursive: true, force: true });
 mkdirSync(dest, { recursive: true });
 cpSync(src, dest, { recursive: true, filter: (p) => !p.endsWith(".md") });
-console.log("sync-content: copied ../content -> src/content");
+
+rmSync(publicData, { recursive: true, force: true });
+if (existsSync(articles)) {
+  cpSync(articles, join(dest, "articles.json"));
+  mkdirSync(publicData, { recursive: true });
+  cpSync(articles, join(publicData, "articles.json"));
+  console.log(`sync-content: copied ../content and ${articles}`);
+} else {
+  console.warn(`sync-content: ${articles} not found; the live feed will be empty (run the pipeline: cd pipeline && npm run update)`);
+}

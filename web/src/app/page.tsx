@@ -14,7 +14,7 @@ export default function Home() {
 
   return (
     <>
-      <Header date={dateFmt.format(feed ? new Date(feed.fetchedAt) : new Date())} />
+      <Header date={dateFmt.format(feed ? new Date(feed.generatedAt) : new Date())} />
       <main id="hirek" className="flex-1">
         <NewsReader news={news} explains={explains} feed={feed} />
 
@@ -34,6 +34,7 @@ export default function Home() {
                   <ul className="mt-3 space-y-2.5 font-text text-[17px] leading-snug">
                     <li>Félóránként összegyűjtjük a címeket 13 lapból, és egybevonjuk, ami ugyanarról szól.</li>
                     <li>A lapokra linkelünk, a cikkeiket nem másoljuk.</li>
+                    <li>A fontosabb hírekhez a Gemini AI semleges összefoglalót és fogalommagyarázatot ír a lapok címei és bevezetői alapján. Ezt mindig jelöljük, és nem másol szöveget.</li>
                     <li>A saját rövid híreink hivatalos forrásra épülnek, a magyarázatok ellenőrzöttek.</li>
                     <li>Minden tartalom és a lapok listája nyilvános a GitHubon.</li>
                   </ul>

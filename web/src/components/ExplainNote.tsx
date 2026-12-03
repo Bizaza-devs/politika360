@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bookmark, BookmarkCheck, X } from "lucide-react";
+import { Bookmark, BookmarkCheck, Sparkles, X } from "lucide-react";
 import type { Explain, NewsItem } from "@/lib/types";
 import { Diagram } from "./Diagram";
 import { Filci } from "./Filci";
@@ -83,18 +83,33 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
   return (
     <article className="px-6 py-6" aria-live="polite">
       <Head title={e.term} onClose={onClose} />
+      {e.ai && (
+        <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink/25 px-2.5 py-0.5 font-head text-[12px] font-semibold text-ink-soft">
+          <Sparkles className="h-3.5 w-3.5" aria-hidden /> AI-magyarázat, nem ellenőriztük kézzel
+        </p>
+      )}
       <p className="mt-4 font-text text-[17px] leading-[1.55]">{e.short}</p>
 
-      <section className="mt-5">
-        <h4 className="font-head text-[13px] font-semibold">Például</h4>
-        <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{e.example}</p>
-      </section>
+      {e.example && (
+        <section className="mt-5">
+          <h4 className="font-head text-[13px] font-semibold">Például</h4>
+          <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{e.example}</p>
+        </section>
+      )}
 
       {e.diagram && <Diagram d={e.diagram} />}
 
+      {e.storyTitle && (
+        <section className="mt-5">
+          <h4 className="font-head text-[13px] font-semibold">Ebben a hírben szerepel</h4>
+          <p className="mt-1 font-text text-[16px] leading-[1.55]">{e.storyTitle}</p>
+        </section>
+      )}
+
+      {(e.why || (e.connections && e.connections.length > 0)) && (
       <section className="mt-5">
         <h4 className="font-head text-[13px] font-semibold">Hogyan függ össze?</h4>
-        <p className="mt-1 font-text text-[16px] leading-[1.55]">{e.why}</p>
+        {e.why && <p className="mt-1 font-text text-[16px] leading-[1.55]">{e.why}</p>}
         {e.connections && e.connections.length > 0 && (
           <ul className="mt-3 flex flex-wrap gap-2">
             {e.connections.map((c) => {
@@ -113,10 +128,11 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
           </ul>
         )}
       </section>
+      )}
 
       <div className="mt-6 flex items-center justify-between gap-3 border-t border-ink/15 pt-3">
         <p className="text-[12px] text-ink-soft">
-          Forrás:{" "}
+          {e.ai ? "A hírről írt:" : "Forrás:"}{" "}
           {e.sources.map((s, i) => (
             <span key={s.url}>
               {i > 0 && ", "}
