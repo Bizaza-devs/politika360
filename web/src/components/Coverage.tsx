@@ -5,6 +5,8 @@ import { motion, useReducedMotion } from "motion/react";
 type Props = {
   outlets: { id: string; name: string }[];
   reported: string[];
+  /** Sources the pipeline could not reach this time: drawn dashed, never counted as "did not report". */
+  failed?: string[];
   size?: "lg" | "sm";
   tone?: "night" | "paper";
 };
@@ -13,10 +15,11 @@ type Props = {
  * Which of the outlets covered a story: one cell per outlet, lit in highlighter yellow when it did.
  * The signature element of the site ("every side of the story"); outlets are never labelled politically.
  */
-export function Coverage({ outlets, reported, size = "sm", tone = "paper" }: Props) {
+export function Coverage({ outlets, reported, failed = [], size = "sm", tone = "paper" }: Props) {
   const reduce = useReducedMotion();
   const set = new Set(reported);
-  const label = `${reported.length} lap írt róla a ${outlets.length}-ból`;
+  const down = new Set(failed);
+  const label = `${reported.length} forrás írt róla a ${outlets.length}-ból`;
 
   if (size === "sm") {
     return (
@@ -24,7 +27,16 @@ export function Coverage({ outlets, reported, size = "sm", tone = "paper" }: Pro
         {outlets.map((o) => (
           <span
             key={o.id}
-            className={`h-3 w-[7px] rounded-[2px] ${set.has(o.id) ? "bg-marker ring-1 ring-ink/70" : tone === "night" ? "bg-white/15" : "bg-ink/12"}`}
+            title={down.has(o.id) ? `${o.name.replace(/­/g, "")}: most nem elérhető` : o.name.replace(/­/g, "")}
+            className={`h-3 w-[7px] rounded-[2px] ${
+              set.has(o.id)
+                ? "bg-marker ring-1 ring-ink/70"
+                : down.has(o.id)
+                  ? "border border-dashed border-ink/40"
+                  : tone === "night"
+                    ? "bg-white/15"
+                    : "bg-ink/12"
+            }`}
           />
         ))}
       </span>
@@ -43,7 +55,11 @@ export function Coverage({ outlets, reported, size = "sm", tone = "paper" }: Pro
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.35 + i * 0.045, type: "spring", stiffness: 260, damping: 24 }}
               className={`relative flex h-11 items-end sm:h-14 overflow-hidden rounded-md px-1.5 pb-1.5 font-head text-[11.5px] font-semibold leading-[1.1] ${
-                on ? "text-ink" : tone === "night" ? "text-white/45 ring-1 ring-inset ring-white/15" : "text-ink-soft ring-1 ring-inset ring-ink/15"
+                on
+                  ? "text-ink"
+                  : tone === "night"
+                    ? `text-white/45 ring-1 ring-inset ${down.has(o.id) ? "ring-white/30 [border-style:dashed] border border-white/30" : "ring-white/15"}`
+                    : "text-ink-soft ring-1 ring-inset ring-ink/15"
               }`}
             >
               {on && (
@@ -56,7 +72,8 @@ export function Coverage({ outlets, reported, size = "sm", tone = "paper" }: Pro
                 />
               )}
               <span className="relative">{o.name}</span>
-              <span className="sr-only">{on ? " – írt róla" : " – nem írt róla"}</span>
+              {!on && down.has(o.id) && <span className="relative ml-auto self-start text-[10px] font-normal">n.&nbsp;e.</span>}
+              <span className="sr-only">{on ? " – írt róla" : down.has(o.id) ? " – most nem elérhető" : " – nem írt róla"}</span>
             </motion.li>
           );
         })}

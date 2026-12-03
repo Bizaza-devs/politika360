@@ -35,6 +35,8 @@ export interface Explain {
   ai?: boolean;
   /** For AI explanations: the headline of the story the term came from. */
   storyTitle?: string;
+  /** For AI explanations: what the term means in that story. */
+  inContext?: string;
 }
 
 export interface FeedReport {
@@ -44,17 +46,30 @@ export interface FeedReport {
   published: string;
 }
 
-/** A key term explained by the pipeline (Gemini), shown next to its story. */
+export type Category = NewsItem["category"];
+export type SourceGroup = "hu" | "eu" | "world";
+
+/** A key term explained by the pipeline (Gemini), highlighted in its story. */
 export interface AiTerm {
   term: string;
+  /** The exact text in the story body to highlight; missing when the model's form was not found. */
+  surface?: string;
   explanation: string;
+  /** What the term means in this particular story. */
+  inContext?: string;
   example?: string;
 }
 
-/** Neutral AI description of a story, generated from the outlets' headlines and leads (pipeline/). */
+/** A story written out by the pipeline from the sources' headlines and leads (see /pipeline). */
 export interface StoryAi {
-  category: NewsItem["category"];
-  summary: string[];
+  v: number;
+  category: Category;
+  headline: string;
+  lede: string;
+  body: string[];
+  /** One plain-language context note per body paragraph: what it means and why it matters. */
+  notes: string[];
+  why?: string;
   terms: AiTerm[];
   model: string;
   generatedAt: string;
@@ -63,12 +78,21 @@ export interface StoryAi {
 
 export interface FeedStory {
   id: string;
+  group: SourceGroup;
+  category: Category;
   title: string;
   latest: string;
   firstSeen?: string;
-  category?: NewsItem["category"];
   reports: FeedReport[];
+  /** Present only for stories in the current write-up format. */
   ai?: StoryAi;
+}
+
+export interface Outlet {
+  id: string;
+  name: string;
+  url: string;
+  group: SourceGroup;
 }
 
 /** data/articles.json, written by the pipeline (see /pipeline and /README.md). */
@@ -76,29 +100,62 @@ export interface Feed {
   version: number;
   generatedAt: string;
   windowHours: number;
-  outlets: { id: string; name: string; url: string }[];
+  outlets: Outlet[];
   failed: { id: string; error: string }[];
   stories: FeedStory[];
 }
 
-/** Turns a story's AI terms into note-ready explanations, keyed "ai:<storyId>:<n>". */
+/** The written-out version of a story, if the pipeline produced one in the current format. */
+export const writeUp = (s: FeedStory): StoryAi | null => (s.ai && s.ai.v === 2 && Array.isArray(s.ai.body) ? s.ai : null);
+
+export const aiTermId = (storyId: string, n: number) => `ai:${storyId}:${n}`;
+
+/** Turns written-out stories' terms into note-ready explanations, keyed "ai:<storyId>:<n>". */
 export function aiExplains(stories: FeedStory[], outletName: (id: string) => string): Record<string, Explain> {
   const out: Record<string, Explain> = {};
   for (const s of stories) {
-    s.ai?.terms.forEach((t, n) => {
-      const id = `ai:${s.id}:${n}`;
+    const ai = writeUp(s);
+    ai?.terms.forEach((t, n) => {
+      const id = aiTermId(s.id, n);
       out[id] = {
         id,
         term: t.term,
+        aliases: t.surface && t.surface !== t.term ? [t.surface] : undefined,
         short: t.explanation,
         example: t.example ?? "",
         why: "",
         ai: true,
-        storyTitle: s.title,
+        inContext: t.inContext,
+        storyTitle: ai.headline,
         sources: s.reports.map((r) => ({ publisher: outletName(r.outlet), url: r.url })),
       };
     });
   }
+  return out;
+}
+
+/**
+ * Splits a written-out paragraph into text and term segments, highlighting each term's
+ * surface form once per story (at its first occurrence). `used` tracks terms already marked.
+ */
+export function markAiTerms(paragraph: string, storyId: string, terms: AiTerm[], used: Set<number>): Segment[] {
+  const hits: { start: number; end: number; n: number }[] = [];
+  terms.forEach((t, n) => {
+    if (!t.surface || used.has(n)) return;
+    const i = paragraph.indexOf(t.surface);
+    if (i < 0 || hits.some((h) => i < h.end && i + t.surface!.length > h.start)) return;
+    hits.push({ start: i, end: i + t.surface.length, n });
+    used.add(n);
+  });
+  hits.sort((a, b) => a.start - b.start);
+  const out: Segment[] = [];
+  let last = 0;
+  for (const h of hits) {
+    if (h.start > last) out.push({ kind: "text", text: paragraph.slice(last, h.start) });
+    out.push({ kind: "term", text: paragraph.slice(h.start, h.end), id: aiTermId(storyId, h.n) });
+    last = h.end;
+  }
+  if (last < paragraph.length) out.push({ kind: "text", text: paragraph.slice(last) });
   return out;
 }
 

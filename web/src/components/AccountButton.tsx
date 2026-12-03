@@ -3,13 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { X } from "lucide-react";
-import { Filci, type FilciState } from "./Filci";
+import { Joey, type JoeyState } from "./Joey";
 import { getSaved, SAVED_EVENT, toggleSaved, type Saved } from "@/lib/saved";
 
-/** The account entry: Filci lives here. Reacts when you save a highlight; opens your saved list. */
+/** The account entry: Joey lives here. Reacts when you save a highlight; opens your saved list. */
 export function AccountButton() {
   const [open, setOpen] = useState(false);
-  const [mood, setMood] = useState<FilciState>("idle");
+  const [mood, setMood] = useState<JoeyState>("idle");
   const [saved, setSaved] = useState<Saved[]>([]);
   const timer = useRef<number | undefined>(undefined);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -64,7 +64,7 @@ export function AccountButton() {
         className="flex items-center gap-2 rounded-full border-2 border-ink bg-paper py-0.5 pl-0.5 pr-3 font-head text-[14px] font-bold shadow-[2px_2px_0_var(--color-ink)] transition-transform active:translate-x-px active:translate-y-px"
       >
         <span className="flex h-9 w-9 items-center justify-center overflow-visible rounded-full bg-mist">
-          <Filci state={mood} size={34} followPointer label="Filci, a fiókod" />
+          <Joey state={mood} size={34} followPointer label="Joey, a fiókod" />
         </span>
         Fiókom
         {saved.length > 0 && (
@@ -84,12 +84,12 @@ export function AccountButton() {
             className="absolute right-0 top-[calc(100%+10px)] z-50 w-[300px] origin-top-right rounded-2xl border-2 border-ink bg-paper p-5 shadow-[5px_5px_0_var(--color-ink)]"
           >
             <div className="flex items-start justify-between">
-              <Filci state={saved.length ? "happy" : "curious"} size={88} />
+              <Joey state={saved.length ? "happy" : "curious"} size={88} />
               <button onClick={() => setOpen(false)} aria-label="Bezárás" className="rounded p-1 text-ink-soft hover:text-ink">
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <p className="mt-2 font-head text-[18px] font-extrabold">Szia, Filci vagyok.</p>
+            <p className="mt-2 font-head text-[18px] font-extrabold">Szia, Joey vagyok.</p>
             <p className="mt-1 font-text text-[15px] leading-snug text-ink-soft">
               Itt gyűjtöm, amit elmentettél. A bejelentkezés az app indulásával jön; addig csak ebben a böngészőben
               őrzöm.

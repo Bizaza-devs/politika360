@@ -31,7 +31,15 @@ export function getExplains(): Record<string, Explain> {
 /** Stories from the 13 outlets, written by the pipeline to data/articles.json and copied in by sync-content. */
 export function getFeed(): Feed | null {
   const p = join(root, "articles.json");
-  return existsSync(p) ? readJson<Feed>("articles.json") : null;
+  if (!existsSync(p)) return null;
+  const feed = readJson<Feed>("articles.json");
+  // Files written before the EU/world sources (version 1) have no groups or categories:
+  // everything in them came from the Hungarian outlets.
+  return {
+    ...feed,
+    outlets: feed.outlets.map((o) => ({ ...o, group: o.group ?? "hu" })),
+    stories: feed.stories.map((s) => ({ ...s, group: s.group ?? "hu", category: s.category ?? "Magyarország" })),
+  };
 }
 
 /** Newest news date, formatted for the masthead, e.g. "hétfő, november 30." */
