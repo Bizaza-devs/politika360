@@ -1,86 +1,138 @@
 {
- "version": 1,
- "generatedAt": "2026-12-03T08:06:55.241Z",
+ "version": 2,
+ "generatedAt": "2026-12-03T09:03:27.486Z",
  "windowHours": 48,
  "outlets": [
   {
    "id": "telex",
    "name": "Telex",
-   "url": "https://telex.hu"
+   "url": "https://telex.hu",
+   "group": "hu"
   },
   {
    "id": "444",
    "name": "444",
-   "url": "https://444.hu"
+   "url": "https://444.hu",
+   "group": "hu"
   },
   {
    "id": "hvg",
    "name": "HVG",
-   "url": "https://hvg.hu"
+   "url": "https://hvg.hu",
+   "group": "hu"
   },
   {
    "id": "24hu",
    "name": "24.hu",
-   "url": "https://24.hu"
+   "url": "https://24.hu",
+   "group": "hu"
   },
   {
    "id": "klubradio",
    "name": "Klubrádió",
-   "url": "https://www.klubradio.hu"
+   "url": "https://www.klubradio.hu",
+   "group": "hu"
   },
   {
    "id": "magyarnemzet",
    "name": "Magyar Nemzet",
-   "url": "https://magyarnemzet.hu"
+   "url": "https://magyarnemzet.hu",
+   "group": "hu"
   },
   {
    "id": "magyarhirlap",
    "name": "Magyar Hírlap",
-   "url": "https://www.magyarhirlap.hu"
+   "url": "https://www.magyarhirlap.hu",
+   "group": "hu"
   },
   {
    "id": "origo",
    "name": "Origo",
-   "url": "https://www.origo.hu"
+   "url": "https://www.origo.hu",
+   "group": "hu"
   },
   {
    "id": "vg",
    "name": "Világ­gazdaság",
-   "url": "https://www.vg.hu"
+   "url": "https://www.vg.hu",
+   "group": "hu"
   },
   {
    "id": "index",
    "name": "Index",
-   "url": "https://index.hu"
+   "url": "https://index.hu",
+   "group": "hu"
   },
   {
    "id": "portfolio",
    "name": "Portfolio",
-   "url": "https://www.portfolio.hu"
+   "url": "https://www.portfolio.hu",
+   "group": "hu"
   },
   {
    "id": "hang",
    "name": "Magyar Hang",
-   "url": "https://hang.hu"
+   "url": "https://hang.hu",
+   "group": "hu"
   },
   {
    "id": "euronews",
    "name": "Euronews",
-   "url": "https://hu.euronews.com"
-  }
- ],
- "failed": [
+   "url": "https://hu.euronews.com",
+   "group": "hu"
+  },
   {
-   "id": "telex",
-   "error": "HTTP 403"
+   "id": "europarl",
+   "name": "Európai Parlament",
+   "url": "https://www.europarl.europa.eu/news/hu",
+   "group": "eu"
+  },
+  {
+   "id": "consilium",
+   "name": "Az EU Tanácsa",
+   "url": "https://www.consilium.europa.eu/hu/",
+   "group": "eu"
+  },
+  {
+   "id": "commission",
+   "name": "Európai Bizottság",
+   "url": "https://ec.europa.eu/commission/presscorner/home/hu",
+   "group": "eu"
+  },
+  {
+   "id": "bbc",
+   "name": "BBC",
+   "url": "https://www.bbc.com/news/world",
+   "group": "world"
+  },
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/world",
+   "group": "world"
+  },
+  {
+   "id": "dw",
+   "name": "DW",
+   "url": "https://www.dw.com/en/world",
+   "group": "world"
+  },
+  {
+   "id": "france24",
+   "name": "France 24",
+   "url": "https://www.france24.com/en/",
+   "group": "world"
   }
  ],
+ "failed": [],
  "stories": [
   {
    "id": "s-b0e4a08d93",
+   "group": "hu",
    "title": "Újraindul a nyomozás az Elios-ügyben",
-   "latest": "2026-12-03T07:46:27.000Z",
+   "latest": "2026-12-03T07:49:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "24hu",
@@ -90,29 +142,133 @@
     },
     {
      "outlet": "klubradio",
-     "title": "Újraiindítják a nyomozást az Elios-ügyben",
+     "title": "Újraindítják a nyomozást az Elios-ügyben",
      "url": "http://www.klubradio.hu/hirek/ujraiinditjak-nyomozast-az-elios-ugyben-166068",
      "published": "2026-12-03T07:31:00.000Z"
     },
     {
      "outlet": "index",
      "title": "Újraindítják a nyomozást az Elios-ügyben",
-     "url": "http://index.hu/belfold/2026/12/03/ugyeszseg-fejes-peter-elios-ugy-nyomozas-ujrainditas/",
+     "url": "https://index.hu/belfold/2026/12/03/ugyeszseg-fejes-peter-elios-ugy-nyomozas-ujrainditas/",
      "published": "2026-12-03T07:41:00.000Z"
     },
     {
-     "outlet": "vg",
-     "title": "Újra reflektorfényben az Elios-ügy: nyolc év után nyitják újra a Tiborcz-féle közvilágítási nyomozást",
-     "url": "https://www.vg.hu/kozelet/2026/12/elios-ugyeszseg-nyomozas-tiborcz-istvan-ujraindul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-03T07:46:27.000Z"
+     "outlet": "telex",
+     "title": "A Legfőbb Ügyészség újraindítja a nyomozást az Elios-ügyben",
+     "url": "https://telex.hu/belfold/2026/12/03/a-legfobb-ugyeszseg-ujrainditja-a-nyomozast-az-elios-ugyben-tiborcz-istvan",
+     "published": "2026-12-03T07:46:26.000Z"
+    },
+    {
+     "outlet": "portfolio",
+     "title": "Újraindítja a nyomozást a legfőbb ügyész az Orbán Viktor vejéhez köthető ügyben",
+     "url": "https://www.portfolio.hu/gazdasag/20261203/ujrainditja-a-nyomozast-a-legfobb-ugyesz-az-orban-viktor-vejehez-kotheto-ugyben-880956",
+     "published": "2026-12-03T07:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fbd39cf3f3",
+   "group": "hu",
+   "title": "Meghalt Glatz Ferenc, volt miniszter és akadémikus",
+   "latest": "2026-12-03T08:09:02.000Z",
+   "firstSeen": "2026-12-03T07:45:05.920Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Meghalt Glatz Ferenc, volt miniszter és akadémikus",
+     "url": "https://index.hu/belfold/2026/12/03/meghalt-glatz-ferenc-miniszter-tortenesz/",
+     "published": "2026-12-03T07:37:00.000Z"
+    },
+    {
+     "outlet": "portfolio",
+     "title": "Meghalt Glatz Ferenc",
+     "url": "https://www.portfolio.hu/gazdasag/20261203/meghalt-glatz-ferenc-880954",
+     "published": "2026-12-03T07:40:00.000Z"
+    },
+    {
+     "outlet": "telex",
+     "title": "Meghalt Glatz Ferenc Széchenyi-díjas történész, az MTA korábbi elnöke",
+     "url": "https://telex.hu/techtud/2026/12/03/meghalt-glatz-ferenc-tortenesz",
+     "published": "2026-12-03T08:06:33.000Z"
+    },
+    {
+     "outlet": "origo",
+     "title": "Meghalt Glatz Ferenc, a Magyar Tudományos Akadémia korábbi elnöke, Magyarország egykori művelődési minisztere",
+     "url": "https://www.origo.hu/itthon/2026/12/glatz-ferenc-meghalt",
+     "published": "2026-12-03T08:09:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ef982ca407",
+   "group": "hu",
+   "title": "Magyar Péter fogadta a BYD vezérigazgatóját, bővülhet a komáromi buszgyár és a magyar beszállítói kör",
+   "latest": "2026-12-03T04:39:00.000Z",
+   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Magyar Péter fogadta a BYD vezérigazgatóját, bővülhet a komáromi buszgyár és a magyar beszállítói kör",
+     "url": "https://index.hu/belfold/2026/12/02/magyar-peter-byd-vezerigazgato-wang-chuanfu-talalkozo/",
+     "published": "2026-12-02T19:33:00.000Z"
+    },
+    {
+     "outlet": "origo",
+     "title": "A BYD vezérigazgatójával találkozott Magyar Péter",
+     "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-byd-vezerigazgatojaval-talalkozott",
+     "published": "2026-12-02T19:41:10.000Z"
+    },
+    {
+     "outlet": "telex",
+     "title": "A BYD vezérével találkozott Magyar Péter, a komáromi buszgyár bővítéséről is volt szó",
+     "url": "https://telex.hu/gazdasag/2026/12/02/byd-magyar-peter-egyuttmukodes-talalkozo-egyeztetes",
+     "published": "2026-12-02T20:18:29.000Z"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Magyar Péter a BYD vezérével találkozott",
+     "url": "http://www.klubradio.hu/hirek/magyar-peter-a-byd-vezerevel-talalkozott-166063",
+     "published": "2026-12-03T04:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d8f3ddd7ae",
+   "group": "hu",
+   "title": "Az új legfőbb ügyész azt ígéri, nem fog együtt szotyolázni Magyar Péterrel a lelátón - a HVG interjúja Fejes Péterrel",
+   "latest": "2026-12-03T06:48:47.000Z",
+   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Az új legfőbb ügyész azt ígéri, nem fog együtt szotyolázni Magyar Péterrel a lelátón - a HVG interjúja Fejes Péterrel",
+     "url": "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+     "published": "2026-12-03T05:00:00.000Z"
+    },
+    {
+     "outlet": "telex",
+     "title": "Nem fog focimeccseken Magyar Péterrel szotyizni, ígéri a novemberben megválasztott legfőbb ügyész",
+     "url": "https://telex.hu/belfold/2026/12/03/fejes-peter-legfobb-ugyesz-magyar-peter-nvvh",
+     "published": "2026-12-03T05:42:57.000Z"
+    },
+    {
+     "outlet": "444",
+     "title": "Fejes Péter legfőbb ügyész azt ígéri, nem fog a miniszterelnökkel focistadionok lelátóján szotyizgatni",
+     "url": "https://444.hu/2026/12/03/fejes-peter-legfobb-ugyesz-azt-igeri-nem-fog-a-miniszterelnokkel-focistadionok-lelatojan-szotyizgatni?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-03T06:48:47.000Z"
     }
    ]
   },
   {
    "id": "s-5325884def",
+   "group": "hu",
    "title": "Szijjártóék 53 milliót fizettek, hogy Rogán lekerüljön az amerikai szankciós listáról",
    "latest": "2026-12-02T17:08:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "klubradio",
@@ -133,12 +289,6 @@
      "published": "2026-12-02T14:20:27.000Z"
     },
     {
-     "outlet": "444",
-     "title": "Szijjártóék 53 millió forintot fizettek egy amerikai ügyvédi irodának, hogy Rogán Antal lekerüljön a szankciós listáról",
-     "url": "https://444.hu/2026/12/02/szijjartoek-53-millio-forintot-fizettek-egy-amerikai-ugyvedi-irodanak-hogy-rogan-antal-lekeruljon-a-szankcios-listarol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-02T15:30:19.000Z"
-    },
-    {
      "outlet": "hang",
      "title": "Velkey: 53 milliót fizettek ki azért, hogy Rogán lekerüljön a szankciós listáról",
      "url": "https://hang.hu/belfold/velkey-laszlo-53-milliot-fizettek-ki-azert-hogy-rogan-antal-lekeruljon-az-amerikai-szankcios-listarol-194351",
@@ -147,28 +297,46 @@
    ]
   },
   {
+   "id": "s-83dd9cf93a",
+   "group": "hu",
+   "title": "Elveszhet a kata adótartozás miatt",
+   "latest": "2026-12-03T08:38:12.000Z",
+   "firstSeen": "2026-12-03T08:06:55.241Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Elveszhet a kata adótartozás miatt",
+     "url": "https://magyarhirlap.hu/gazdasag/20261203-elveszhet-a-kata-adotartozas-miatt",
+     "published": "2026-12-03T08:06:00.000Z"
+    },
+    {
+     "outlet": "telex",
+     "title": "Elveszítheti a katázás lehetőségét, akinek adótartozása van az év végén",
+     "url": "https://telex.hu/gazdasag/2026/12/03/nav-adotartozas-kata",
+     "published": "2026-12-03T08:38:12.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-f0893a7d65",
-   "title": "Magyar Péter: Az Orbán-kormány még az óvodásoknak szánt pénzt is pártpolitikai alapon osztotta szét",
+   "group": "hu",
+   "title": "Magyar Péter bemutatott egy táblázatot, ami szerint Hankó Balázsék pártpolitikai alapon osztották ki az óvodáknak szánt támogatásokat",
    "latest": "2026-12-02T16:21:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
+    {
+     "outlet": "telex",
+     "title": "Magyar Péter bemutatott egy táblázatot, ami szerint Hankó Balázsék pártpolitikai alapon osztották ki az óvodáknak szánt támogatásokat",
+     "url": "https://telex.hu/belfold/2026/12/02/magyar-peter-hanko-balazs-nka-tamogatasok",
+     "published": "2026-12-02T15:25:13.000Z"
+    },
     {
      "outlet": "hvg",
      "title": "Magyar Péter: Az Orbán-kormány még az óvodásoknak szánt pénzt is pártpolitikai alapon osztotta szét",
      "url": "https://hvg.hu/itthon/20261202_magyar-peter-hanko-balazs-lopas-ovodasok",
      "published": "2026-12-02T15:28:57.000Z"
-    },
-    {
-     "outlet": "444",
-     "title": "Magyar Péter: Óvodásoktól lopott Hankó Balázs",
-     "url": "https://444.hu/2026/12/02/magyar-peter-ovodasoktol-lopott-hanko-balazs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-02T15:38:14.000Z"
-    },
-    {
-     "outlet": "index",
-     "title": "Pártpolitikai alapon oszthatott szét Hankó Balázs minisztériuma pénzt óvodáknak, vizsgálatot ígért Magyar Péter",
-     "url": "http://index.hu/belfold/2026/12/02/magyar-peter-ovodak-fidesz-kozpenz-hanko-balazs/",
-     "published": "2026-12-02T15:43:00.000Z"
     },
     {
      "outlet": "hang",
@@ -185,41 +353,39 @@
    ]
   },
   {
-   "id": "s-ef982ca407",
-   "title": "Magyar Péter fogadta a BYD vezérigazgatóját, bővülhet a komáromi buszgyár és a magyar beszállítói kör",
-   "latest": "2026-12-03T04:39:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-e52d636d8a",
+   "group": "hu",
+   "title": "Ukrán aranykonvoj: rendkívüli bejelentést tesz Fejes Péter legfőbb ügyész csütörtök reggel",
+   "latest": "2026-12-03T08:14:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "index",
-     "title": "Magyar Péter fogadta a BYD vezérigazgatóját, bővülhet a komáromi buszgyár és a magyar beszállítói kör",
-     "url": "http://index.hu/belfold/2026/12/02/magyar-peter-byd-vezerigazgato-wang-chuanfu-talalkozo/",
-     "published": "2026-12-02T19:33:00.000Z"
-    },
-    {
-     "outlet": "origo",
-     "title": "A BYD vezérigazgatójával találkozott Magyar Péter",
-     "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-byd-vezerigazgatojaval-talalkozott",
-     "published": "2026-12-02T19:41:10.000Z"
+     "outlet": "vg",
+     "title": "Ukrán aranykonvoj: rendkívüli bejelentést tesz Fejes Péter legfőbb ügyész csütörtök reggel",
+     "url": "https://www.vg.hu/kozelet/2026/12/ukran-aranykonvoj-fejes-peter-ugyesz-sajtotajekoztato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-02T20:49:44.000Z"
     },
     {
      "outlet": "klubradio",
-     "title": "Magyar Péter a BYD vezérével találkozott",
-     "url": "http://www.klubradio.hu/hirek/magyar-peter-a-byd-vezerevel-talalkozott-166063",
-     "published": "2026-12-03T04:39:00.000Z"
+     "title": "Az ügyészség felelősségét is vizsgálják az ukrán aranykonvoj feltartóztatása miatt",
+     "url": "http://www.klubradio.hu/hirek/az-ugyeszseg-felelosseget-is-vizsgaljak-az-ukran-aranykonvoj-feltartoztatasa-miatt-166072",
+     "published": "2026-12-03T08:14:00.000Z"
     }
    ]
   },
   {
    "id": "s-862e948539",
+   "group": "hu",
    "title": "A tiszás képviselő „kis Mauglikként” hivatkozott a nem szobatiszta és beszélni sem tudó iskolát kezdő gyerekekre",
    "latest": "2026-12-03T07:59:38.000Z",
    "firstSeen": "2026-12-03T08:06:55.241Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "A tiszás képviselő „kis Mauglikként” hivatkozott a nem szobatiszta és beszélni sem tudó iskolát kezdő gyerekekre",
-     "url": "http://index.hu/belfold/2026/12/02/maugli-parlament-altalanos-vita-oktatasi-es-gyermekugyi-torvenyek-modositas-goroghne-bocskai-eva/",
+     "url": "https://index.hu/belfold/2026/12/02/maugli-parlament-altalanos-vita-oktatasi-es-gyermekugyi-torvenyek-modositas-goroghne-bocskai-eva/",
      "published": "2026-12-02T18:55:00.000Z"
     },
     {
@@ -231,90 +397,56 @@
    ]
   },
   {
-   "id": "s-fbd39cf3f3",
-   "title": "Meghalt Glatz Ferenc, volt miniszter és akadémikus",
-   "latest": "2026-12-03T07:40:00.000Z",
-   "firstSeen": "2026-12-03T07:45:05.920Z",
+   "id": "s-10f21ae427",
+   "group": "hu",
+   "title": "Beindult a magyarázkodás: Göröghné Bocskai Éva szerint mindenki félreértette a Mauglizást",
+   "latest": "2026-12-03T07:04:12.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "index",
-     "title": "Meghalt Glatz Ferenc, volt miniszter és akadémikus",
-     "url": "http://index.hu/belfold/2026/12/03/meghalt-glatz-ferenc-miniszter-tortenesz/",
-     "published": "2026-12-03T07:37:00.000Z"
+     "outlet": "origo",
+     "title": "Beindult a magyarázkodás: Göröghné Bocskai Éva szerint mindenki félreértette a Mauglizást",
+     "url": "https://www.origo.hu/belpol/2026/12/goroghne-bocskai-eva-magyarazkodas-felreertes-maugli",
+     "published": "2026-12-02T20:19:52.000Z"
     },
     {
-     "outlet": "portfolio",
-     "title": "Meghalt Glatz Ferenc",
-     "url": "https://www.portfolio.hu/gazdasag/20261203/meghalt-glatz-ferenc-880954",
-     "published": "2026-12-03T07:40:00.000Z"
+     "outlet": "telex",
+     "title": "Sajnálja Göröghné Bocskai Éva, ha félreérthető volt, amikor Mauglikról beszélt az iskolaérettség parlamenti vitáján",
+     "url": "https://telex.hu/belfold/2026/12/03/goroghne-bocskai-eva-mauglik-iskolaerettseg-parlamenti-vita",
+     "published": "2026-12-03T07:04:12.000Z"
     }
    ]
   },
   {
-   "id": "s-d8f3ddd7ae",
-   "title": "Az új legfőbb ügyész azt ígéri, nem fog együtt szotyolázni Magyar Péterrel a lelátón - a HVG interjúja Fejes Péterrel",
-   "latest": "2026-12-03T06:48:47.000Z",
+   "id": "s-9ea38e9fd0",
+   "group": "hu",
+   "title": "„A lelkiismereti szabadság nem írhatja felül a beteg jogait” – a miniszterelnök után az egészségügyi miniszter is visszautasította a katolikus püspökök állásfoglalását",
+   "latest": "2026-12-03T06:59:40.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Az új legfőbb ügyész azt ígéri, nem fog együtt szotyolázni Magyar Péterrel a lelátón - a HVG interjúja Fejes Péterrel",
-     "url": "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
-     "published": "2026-12-03T05:00:00.000Z"
-    },
     {
      "outlet": "444",
-     "title": "Fejes Péter legfőbb ügyész azt ígéri, nem fog a miniszterelnökkel focistadionok lelátóján szotyizgatni",
-     "url": "https://444.hu/2026/12/03/fejes-peter-legfobb-ugyesz-azt-igeri-nem-fog-a-miniszterelnokkel-focistadionok-lelatojan-szotyizgatni?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-03T06:48:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-73761a30b6",
-   "title": "Pegasus-botrány Lengyelországban",
-   "latest": "2026-12-03T06:28:24.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Pegasus-botrány Lengyelországban",
-     "url": "https://magyarhirlap.hu/kulfold/20261202-pegasus-botrany-lengyelorszagban",
-     "published": "2026-12-02T19:42:00.000Z"
+     "title": "„A lelkiismereti szabadság nem írhatja felül a beteg jogait” – a miniszterelnök után az egészségügyi miniszter is visszautasította a katolikus püspökök állásfoglalását",
+     "url": "https://444.hu/2026/12/03/a-lelkiismereti-szabadsag-nem-irhatja-felul-a-beteg-jogait-a-miniszterelnok-utan-az-egeszsegugyi-miniszter-is-visszautasitotta-a-katolikus-puspokok-allasfoglalasat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-03T05:22:31.000Z"
     },
     {
-     "outlet": "euronews",
-     "title": "Rubio támogatja a lengyel tervet, hogy már Ukrajna felett lelőjék a NATO felé tartó orosz rakétákat",
-     "url": "https://hu.euronews.com/2026/12/03/rubio-tamogatja-a-lengyel-tervet-hogy-lelojek-az-ukrajna-feletti-orosz-raketakat",
-     "published": "2026-12-03T06:28:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a8645d56c8",
-   "title": "„Ez az új kommunizmus, amikor az egyház szabadságát megsértik” – visszadobta a labdát a KDNP Magyar Péternek",
-   "latest": "2026-12-03T06:03:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "„Ez az új kommunizmus, amikor az egyház szabadságát megsértik” – visszadobta a labdát a KDNP Magyar Péternek",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-egyhaz-kdnp-retvari-puspok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-03T05:54:53.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Rétvári: Ez az új kommunizmus, amikor az egyház szabadságát megsértik és a vallásos emberek hitét semmibe veszik",
-     "url": "http://www.klubradio.hu/hirek/retvari-ez-az-uj-kommunizmus-amikor-az-egyhaz-szabadsagat-megsertik-es-a-vallasos-emberek-hitet-semmibe-veszik-166065",
-     "published": "2026-12-03T06:03:00.000Z"
+     "outlet": "telex",
+     "title": "A lelkiismereti szabadság nem írhatja felül a beteg jogait – Hegedűs Zsolt is reagált a katolikus egyház állásfoglalására",
+     "url": "https://telex.hu/belfold/2026/12/03/a-lelkiismereti-szabadsag-nem-irhatja-felul-a-beteg-jogait-hegedus-is-reagalt-a-katolikus-egyhaz-allasfoglalasara",
+     "published": "2026-12-03T06:59:40.000Z"
     }
    ]
   },
   {
    "id": "s-d242fbab0e",
+   "group": "hu",
    "title": "A korábban a KDNP-s Süli János által elnökölt alapítványnál razziázott a NAV",
    "latest": "2026-12-02T22:03:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "444",
@@ -337,10 +469,34 @@
    ]
   },
   {
+   "id": "s-a8645d56c8",
+   "group": "hu",
+   "title": "„Ez az új kommunizmus, amikor az egyház szabadságát megsértik” – visszadobta a labdát a KDNP Magyar Péternek",
+   "latest": "2026-12-03T06:03:00.000Z",
+   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "„Ez az új kommunizmus, amikor az egyház szabadságát megsértik” – visszadobta a labdát a KDNP Magyar Péternek",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-egyhaz-kdnp-retvari-puspok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T05:54:53.000Z"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Rétvári: Ez az új kommunizmus, amikor az egyház szabadságát megsértik és a vallásos emberek hitét semmibe veszik",
+     "url": "http://www.klubradio.hu/hirek/retvari-ez-az-uj-kommunizmus-amikor-az-egyhaz-szabadsagat-megsertik-es-a-vallasos-emberek-hitet-semmibe-veszik-166065",
+     "published": "2026-12-03T06:03:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-79a6339a4a",
+   "group": "hu",
    "title": "Vészjósló figyelmeztetést küldött Amerika a NATO-nak: Marco Rubio szerint aggasztó jelei vannak annak, hogy az orosz–ukrán háború átterjedhet más országokra",
    "latest": "2026-12-03T05:21:43.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "vg",
@@ -357,52 +513,316 @@
    ]
   },
   {
-   "id": "s-83dd9cf93a",
-   "title": "Elveszhet a kata adótartozás miatt",
-   "latest": "2026-12-03T08:06:00.000Z",
-   "firstSeen": "2026-12-03T08:06:55.241Z",
+   "id": "s-1e575b178f",
+   "group": "hu",
+   "title": "Soha ilyen brutális módon nem fenyegetett még meg Magyar Péter állami vezetőt: ez volt a bűne - „Vergődés helyett az önéletrajzomat frissíteném”",
+   "latest": "2026-12-03T09:00:15.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "magyarhirlap",
-     "title": "Elveszhet a kata adótartozás miatt",
-     "url": "https://magyarhirlap.hu/gazdasag/20261203-elveszhet-a-kata-adotartozas-miatt",
-     "published": "2026-12-03T08:06:00.000Z"
+     "outlet": "vg",
+     "title": "Soha ilyen brutális módon nem fenyegetett még meg Magyar Péter állami vezetőt: ez volt a bűne - „Vergődés helyett az önéletrajzomat frissíteném”",
+     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-allami-szamvevoszek-elnok-windisch-laszlo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T09:00:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-98c6f0e594",
+   "group": "hu",
+   "title": "A Tiszában egyszer Magyar Péter egyedül ment szembe a frakciójával, minden ötödik szavazásnál megosztott a Fidesz",
+   "latest": "2026-12-03T09:00:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "A Tiszában egyszer Magyar Péter egyedül ment szembe a frakciójával, minden ötödik szavazásnál megosztott a Fidesz",
+     "url": "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+     "published": "2026-12-03T09:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-077a1bd613",
+   "group": "hu",
+   "title": "Elnézést kért a tiszás képviselő, aki „kis Mauglikként” hivatkozott gyerekekre, szerinte félreértették a szavait",
+   "latest": "2026-12-03T08:57:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Elnézést kért a tiszás képviselő, aki „kis Mauglikként” hivatkozott gyerekekre, szerinte félreértették a szavait",
+     "url": "https://index.hu/belfold/2026/12/03/goroghne-bocskai-eva-tisza-part-kepviselo-parlament-vita-maugli-ovoda/",
+     "published": "2026-12-03T08:57:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ec6b4e8bcb",
+   "group": "hu",
+   "title": "Hatalmas akciót hajtott végre a NAV: egymilliárdos vagyont zároltak a nyomozók",
+   "latest": "2026-12-03T08:56:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Hatalmas akciót hajtott végre a NAV: egymilliárdos vagyont zároltak a nyomozók",
+     "url": "https://www.portfolio.hu/unios-forrasok/20261203/hatalmas-akciot-hajtott-vegre-a-nav-egymilliardos-vagyont-zaroltak-a-nyomozok-880978",
+     "published": "2026-12-03T08:56:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-97943eeb54",
+   "group": "hu",
+   "title": "Több mint 36 millió forintot költhet ügyvédekre a Tisza-frakció",
+   "latest": "2026-12-03T08:54:08.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Több mint 36 millió forintot költhet ügyvédekre a Tisza-frakció",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/tisza-frakcio-kormany-ugyved?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T08:54:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c279ec75e2",
+   "group": "hu",
+   "title": "Brüsszelhez fordult az olajóriás: nekimennek az extraprofitadónak",
+   "latest": "2026-12-03T08:52:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Brüsszelhez fordult az olajóriás: nekimennek az extraprofitadónak",
+     "url": "https://www.portfolio.hu/unios-forrasok/20261203/brusszelhez-fordult-az-olajorias-nekimennek-az-extraprofitadonak-880976",
+     "published": "2026-12-03T08:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b6af20a763",
+   "group": "hu",
+   "title": "Tisza-kormány: több mint száz feljelentés jöhet a titkosszolgálati átvilágítás során, fontos meghallgatásokat tart a parlament",
+   "latest": "2026-12-03T08:45:00.000Z",
+   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Tisza-kormány: több mint száz feljelentés jöhet a titkosszolgálati átvilágítás során, fontos meghallgatásokat tart a parlament",
+     "url": "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-tobb-mint-szaz-feljelentes-johet-a-titkosszolgalati-atvilagitas-soran-fontos-meghallgatasokat-tart-a-parlament-880948",
+     "published": "2026-12-03T08:45:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-083bd1fe91",
+   "group": "hu",
+   "title": "Fejes Péter: Korábban megszüntetett nyomozások indulhatnak újra a közeljövőben",
+   "latest": "2026-12-03T08:45:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Fejes Péter: Korábban megszüntetett nyomozások indulhatnak újra a közeljövőben",
+     "url": "https://www.portfolio.hu/gazdasag/20261203/fejes-peter-korabban-megszuntetett-nyomozasok-indulhatnak-ujra-a-kozeljovoben-880974",
+     "published": "2026-12-03T08:45:00.000Z"
     }
    ]
   },
   {
    "id": "s-f2c50ab039",
+   "group": "hu",
    "title": "NATO-tagállam partjainál akciózhatott Ukrajna, visszakaphatja a sztárfegyvert Kijev - Háborús híreink csütörtökön",
-   "latest": "2026-12-03T08:01:00.000Z",
+   "latest": "2026-12-03T08:44:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "EU",
    "reports": [
     {
      "outlet": "portfolio",
      "title": "NATO-tagállam partjainál akciózhatott Ukrajna, visszakaphatja a sztárfegyvert Kijev - Háborús híreink csütörtökön",
      "url": "https://www.portfolio.hu/global/20261203/nato-tagallam-partjainal-akciozhatott-ukrajna-visszakaphatja-a-sztarfegyvert-kijev-haborus-hireink-csutortokon-880922",
-     "published": "2026-12-03T08:01:00.000Z"
+     "published": "2026-12-03T08:44:00.000Z"
     }
    ]
   },
   {
-   "id": "s-33c3de6ba4",
+   "id": "s-2724164f5d",
+   "group": "hu",
+   "title": "Orbán Anita új alapokra helyezné Magyarország és Ukrajna kapcsolatait, de a részletekkel egyelőre adós a kormány",
+   "latest": "2026-12-03T08:38:48.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Orbán Anita új alapokra helyezné Magyarország és Ukrajna kapcsolatait, de a részletekkel egyelőre adós a kormány",
+     "url": "https://www.vg.hu/kozelet/2026/12/ukrajna-orban-anita-kulkapcsolatok-karpatalja?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T08:38:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8cecadb402",
+   "group": "hu",
+   "title": "Aggódnak a magyarországi akkugyártók a kormány keménykedése miatt",
+   "latest": "2026-12-03T08:37:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Aggódnak a magyarországi akkugyártók a kormány keménykedése miatt",
+     "url": "https://www.portfolio.hu/gazdasag/20261203/aggodnak-a-magyarorszagi-akkugyartok-a-kormany-kemenykedese-miatt-880968",
+     "published": "2026-12-03T08:37:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-621de00b6e",
+   "group": "hu",
+   "title": "Újraindult a nyomozás a Tiborcz Istvánhoz kötődő Elios-ügyben, amit még a 2010-es évek végén szabotáltak el",
+   "latest": "2026-12-03T08:31:26.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Újraindult a nyomozás a Tiborcz Istvánhoz kötődő Elios-ügyben, amit még a 2010-es évek végén szabotáltak el",
+     "url": "https://444.hu/2026/12/03/ujraindult-a-nyomozas-a-tiborcz-istvanhoz-kotodo-elios-ugyben-amit-meg-a-2010-es-evek-vegen-szaboltaltak-el?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-03T08:31:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2e6e439fc6",
+   "group": "hu",
+   "title": "Gyilkos társasházi csaták, behálózott idős lakók: miért olyan nehéz leváltani egy dörzsölt közös képviselőt?",
+   "latest": "2026-12-03T08:30:33.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Gyilkos társasházi csaták, behálózott idős lakók: miért olyan nehéz leváltani egy dörzsölt közös képviselőt?",
+     "url": "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+     "published": "2026-12-03T08:30:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6c98bf99f7",
+   "group": "hu",
+   "title": "A Klubrádió példájával érvelt a tiszás képviselő a nemzetközi szabályozás mellett",
+   "latest": "2026-12-03T08:21:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "A Klubrádió példájával érvelt a tiszás képviselő a nemzetközi szabályozás mellett",
+     "url": "http://www.klubradio.hu/adasok/a-klubradio-peldajaval-ervelt-a-tiszas-kepviselo-a-nemzetkozi-szabalyozas-mellett-166069",
+     "published": "2026-12-03T08:21:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0157fde67d",
+   "group": "hu",
+   "title": "Figyelmeztet a NAV: ezt tegye, hogy ne essen ki a kedvezményes adózásból",
+   "latest": "2026-12-03T08:18:50.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Figyelmeztet a NAV: ezt tegye, hogy ne essen ki a kedvezményes adózásból",
+     "url": "https://magyarnemzet.hu/gazdasag/2026/12/figyelmeztet-a-nav-ezt-tegye-hogy-ne-essen-ki-a-kedvezmenyes-adozasbol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T08:18:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6fbfde556b",
+   "group": "hu",
+   "title": "Több száz milliárd forintot mozgatott meg a kormány az éjszaka",
+   "latest": "2026-12-03T08:18:29.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Több száz milliárd forintot mozgatott meg a kormány az éjszaka",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/tobb-szaz-milliard-forintot-mozgatott-meg-a-kormany-az-ejszaka?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T08:18:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5747a83267",
+   "group": "hu",
+   "title": "Az euró bevezetése új szerepet adhat az MNB hatalmas vagyonának",
+   "latest": "2026-12-03T08:02:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Az euró bevezetése új szerepet adhat az MNB hatalmas vagyonának",
+     "url": "http://www.klubradio.hu/hirek/az-euro-bevezetese-uj-szerepet-adhat-az-mnb-hatalmas-vagyonanak-166071",
+     "published": "2026-12-03T08:02:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8c9bc9954d",
+   "group": "hu",
+   "title": "Rengeteg az ellentmondás az Nvidia-vezér és a jogi igazgató nyilatkozatában, állítják az amerikai képviselők a meghallgatások után",
+   "latest": "2026-12-03T08:01:49.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Rengeteg az ellentmondás az Nvidia-vezér és a jogi igazgató nyilatkozatában, állítják az amerikai képviselők a meghallgatások után",
+     "url": "https://telex.hu/kulfold/2026/12/03/rengeteg-az-ellentmondas-az-nvidia-vezer-nyilatkozataban-allitjak-az-ot-meghallgato-kepviselok",
+     "published": "2026-12-03T08:01:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-904a3da0a9",
+   "group": "hu",
    "title": "A legfőbb ügyész elárulta, hogy az Elios-ügy mellett az aranykonvoj- és Szőlő utca-ügyben is belső vizsgálat indul",
    "latest": "2026-12-03T07:53:00.000Z",
-   "firstSeen": "2026-12-03T08:06:55.241Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "A legfőbb ügyész elárulta, hogy az Elios-ügy mellett az aranykonvoj- és Szőlő utca-ügyben is belső vizsgálat indul",
-     "url": "http://index.hu/belfold/2026/12/03/legfobb-ugyesz-fejes-peter-interju-aranykonvoj-szolo-utcai-javitointezet-ugyeszseg/",
+     "url": "https://index.hu/belfold/2026/12/03/legfobb-ugyesz-fejes-peter-interju-aranykonvoj-szolo-utcai-javitointezet-ugyeszseg/",
      "published": "2026-12-03T07:53:00.000Z"
     }
    ]
   },
   {
    "id": "s-04e40580ba",
+   "group": "hu",
    "title": "Radnai Márk is bevédte a kérdések elől megfutamodó Nagy Ervint",
    "latest": "2026-12-03T07:50:07.000Z",
    "firstSeen": "2026-12-03T08:06:55.241Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "magyarnemzet",
@@ -413,42 +833,32 @@
    ]
   },
   {
-   "id": "s-b6af20a763",
-   "title": "Tisza-kormány: több mint száz feljelentés jöhet a titkosszolgálati átvilágítás során, fontos meghallgatásokat tart a parlament",
-   "latest": "2026-12-03T07:49:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-70f4fc025e",
+   "group": "hu",
+   "title": "Újra reflektorfényben az Elios-ügy: nyolc év után nyitják újra a Tiborcz-féle közvilágítási nyomozást",
+   "latest": "2026-12-03T07:46:27.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "portfolio",
-     "title": "Tisza-kormány: több mint száz feljelentés jöhet a titkosszolgálati átvilágítás során, fontos meghallgatásokat tart a parlament",
-     "url": "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-tobb-mint-szaz-feljelentes-johet-a-titkosszolgalati-atvilagitas-soran-fontos-meghallgatasokat-tart-a-parlament-880948",
-     "published": "2026-12-03T07:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-41acbd5542",
-   "title": "Újraindítja a nyomozást a legfőbb ügyész az Orbán Viktor vejéhez köthető ügyben",
-   "latest": "2026-12-03T07:49:00.000Z",
-   "firstSeen": "2026-12-03T08:06:55.241Z",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Újraindítja a nyomozást a legfőbb ügyész az Orbán Viktor vejéhez köthető ügyben",
-     "url": "https://www.portfolio.hu/gazdasag/20261203/ujrainditja-a-nyomozast-a-legfobb-ugyesz-az-orban-viktor-vejehez-kotheto-ugyben-880956",
-     "published": "2026-12-03T07:49:00.000Z"
+     "outlet": "vg",
+     "title": "Újra reflektorfényben az Elios-ügy: nyolc év után nyitják újra a Tiborcz-féle közvilágítási nyomozást",
+     "url": "https://www.vg.hu/kozelet/2026/12/elios-ugyeszseg-nyomozas-tiborcz-istvan-ujraindul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-03T07:46:27.000Z"
     }
    ]
   },
   {
    "id": "s-d3d9eeed66",
-   "title": "„Másnap reggel az asztalon lenne a lemondása” – saját oldalán szedték szét Göröghné Bocskai Évát a Mauglizás után",
+   "group": "hu",
+   "title": "„Másnap reggel az asztalon lenne a lemondása” – saját oldalán szedték szét Göröghné Bocskai Évát a mauglizás után",
    "latest": "2026-12-03T07:37:22.000Z",
    "firstSeen": "2026-12-03T07:45:05.920Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "magyarnemzet",
-     "title": "„Másnap reggel az asztalon lenne a lemondása” – saját oldalán szedték szét Göröghné Bocskai Évát a Mauglizás után",
+     "title": "„Másnap reggel az asztalon lenne a lemondása” – saját oldalán szedték szét Göröghné Bocskai Évát a mauglizás után",
      "url": "https://magyarnemzet.hu/belfold/2026/12/goroghne-bocskai-eva-radics-bela-maugli?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-03T07:37:22.000Z"
     }
@@ -456,9 +866,11 @@
   },
   {
    "id": "s-7a0ad1759f",
+   "group": "hu",
    "title": "Bennett elutasította kisebbségi kormány létrehozását",
    "latest": "2026-12-03T07:36:00.000Z",
    "firstSeen": "2026-12-03T07:45:05.920Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "magyarhirlap",
@@ -470,9 +882,11 @@
   },
   {
    "id": "s-ee5a8d85da",
+   "group": "hu",
    "title": "Az Elios és az Országos Roma Önkormányzat ügyében is elrendelte az eljárás folytatását a Legfőbb Ügyészség",
    "latest": "2026-12-03T07:34:10.000Z",
    "firstSeen": "2026-12-03T07:45:05.920Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "hvg",
@@ -484,9 +898,11 @@
   },
   {
    "id": "s-61f53dd4b8",
+   "group": "hu",
    "title": "Francesca, köszönjük!",
    "latest": "2026-12-03T07:29:01.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "magyarnemzet",
@@ -498,9 +914,11 @@
   },
   {
    "id": "s-219e27928b",
+   "group": "hu",
    "title": "Meglepő vallomás az osztrákoktól, ezt akarják igazából Magyarországtól: nem csak az uniós pénz, a szegedi BYD-gyár is kell nekik – a német autóipar már tönkrement",
    "latest": "2026-12-03T07:18:37.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "EU",
    "reports": [
     {
      "outlet": "vg",
@@ -512,9 +930,11 @@
   },
   {
    "id": "s-15413398a2",
+   "group": "hu",
    "title": "„A joggal vissza lehet élni” – Varga Csaba a jogállamiságról és Magyarország mai helyzetéről is beszélt az Origónak adott exkluzív interjúban",
    "latest": "2026-12-03T07:03:28.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "origo",
@@ -526,9 +946,11 @@
   },
   {
    "id": "s-8bdff2b71e",
+   "group": "hu",
    "title": "Figyelmeztették Európa egyik leggazdagabb országában a magyarokat: így készüljenek fel a vészhelyzetre – 72 órára kell tartalékolnia a lakosságnak",
    "latest": "2026-12-03T07:01:59.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "vg",
@@ -540,9 +962,11 @@
   },
   {
    "id": "s-bb4f2c358d",
+   "group": "hu",
    "title": "Ordas nagy kamu Magyar Péter bejelentése – így terelné el a botrányairól a figyelmet a Tisza-kormány a Fidesz szerint",
    "latest": "2026-12-03T06:40:40.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "magyarnemzet",
@@ -553,24 +977,12 @@
    ]
   },
   {
-   "id": "s-66377f0618",
-   "title": "Az amerikai hatóságok letartóztattak egy orosz tudósítót Washingtonban",
-   "latest": "2026-12-03T06:35:32.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "24hu",
-     "title": "Az amerikai hatóságok letartóztattak egy orosz tudósítót Washingtonban",
-     "url": "https://24.hu/kulfold/2026/12/03/amerika-oroszoroszag-ujsagiro-letartoztatas/",
-     "published": "2026-12-03T06:35:32.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-eff46d8680",
+   "group": "hu",
    "title": "Ez aztán a fordulat: Magyarország újabb uniós hitelért áll sorba, ebből már Ukrajna is kaphat – az Európai Bizottság hozta nyilvánosságra a fejleményt",
    "latest": "2026-12-03T06:34:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "EU",
    "reports": [
     {
      "outlet": "vg",
@@ -581,10 +993,28 @@
    ]
   },
   {
+   "id": "s-73761a30b6",
+   "group": "hu",
+   "title": "Rubio támogatja a lengyel tervet, hogy már Ukrajna felett lelőjék a NATO felé tartó orosz rakétákat",
+   "latest": "2026-12-03T06:28:24.000Z",
+   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Rubio támogatja a lengyel tervet, hogy már Ukrajna felett lelőjék a NATO felé tartó orosz rakétákat",
+     "url": "https://hu.euronews.com/2026/12/03/rubio-tamogatja-a-lengyel-tervet-hogy-lelojek-az-ukrajna-feletti-orosz-raketakat",
+     "published": "2026-12-03T06:28:24.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-be867a6c96",
+   "group": "hu",
    "title": "Sokkoló jelentés került elő, kiderült az igazság az uniós pénzekről: ezért ennyire fontos Bécsnek a Tisza-kormány – minden Magyarországon elköltött euró hatszoros hasznot hajt Ausztriának",
    "latest": "2026-12-03T06:12:15.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "EU",
    "reports": [
     {
      "outlet": "vg",
@@ -596,9 +1026,11 @@
   },
   {
    "id": "s-23a04db644",
+   "group": "hu",
    "title": "Pedro Sánchez tagadja, hogy köze lenne a kormányzatát érintő korrupciós nyomozások elszabotálásához",
    "latest": "2026-12-03T06:07:23.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "444",
@@ -610,9 +1042,11 @@
   },
   {
    "id": "s-16e2ac2bf5",
+   "group": "hu",
    "title": "NATO-főtitkár: Oroszország hosszú távú fenyegetést jelent a transzatlanti biztonságra",
    "latest": "2026-12-03T06:07:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "magyarhirlap",
@@ -623,24 +1057,40 @@
    ]
   },
   {
-   "id": "s-e86311acf0",
-   "title": "Az utolsó pillanatban dőlhet be az izraeli kormányalakítás - Megint akciózik az egyik legnagyobb párt elnöke",
-   "latest": "2026-12-03T06:07:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-adce9ddbed",
+   "group": "hu",
+   "title": "Magyar Péter visszaszólt az isztambuli egyezményt kritizáló püspöki konferenciának",
+   "latest": "2026-12-02T14:06:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "portfolio",
-     "title": "Az utolsó pillanatban dőlhet be az izraeli kormányalakítás - Megint akciózik az egyik legnagyobb párt elnöke",
-     "url": "https://www.portfolio.hu/global/20261203/az-utolso-pillanatban-dolhet-be-az-izraeli-kormanyalakitas-megint-akciozik-az-egyik-legnagyobb-part-elnoke-880930",
-     "published": "2026-12-03T06:07:00.000Z"
+     "outlet": "telex",
+     "title": "Magyar Péter visszaszólt az isztambuli egyezményt kritizáló püspöki konferenciának",
+     "url": "https://telex.hu/belfold/2026/12/02/magyar-peter-reakcio-isztambuli-egyezmeny-katolikus-puspoki-konferencia",
+     "published": "2026-12-02T13:44:21.000Z"
+    },
+    {
+     "outlet": "hvg",
+     "title": "Visszautasítja Magyar Péter a püspökök Isztambuli Egyezményt kritizáló állásfoglalását",
+     "url": "https://hvg.hu/itthon/20261202_magyar-peter-magar-katolikus-puspoki-konferencia-isztambuli-egyezmeny-kritika-gender-allasfoglalas",
+     "published": "2026-12-02T13:54:42.000Z"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Magyar Péter visszaszólt a Magyar Katolikus Püspöki Konferenciának",
+     "url": "http://www.klubradio.hu/hirek/magyar-peter-visszaszolt-a-magyar-katolikus-puspoki-konferencianak-166050",
+     "published": "2026-12-02T14:06:00.000Z"
     }
    ]
   },
   {
    "id": "s-e1ae0c80f3",
+   "group": "hu",
    "title": "Zsarolás miatt őrizetbe vették Orosz Mihály Zoltán volt érpataki polgármestert",
    "latest": "2026-12-02T14:02:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "hvg",
@@ -663,52 +1113,12 @@
    ]
   },
   {
-   "id": "s-0ca855d977",
-   "title": "Öveket becsatolni: most jön a Mikulás-rali",
-   "latest": "2026-12-03T06:00:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Öveket becsatolni: most jön a Mikulás-rali",
-     "url": "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488",
-     "published": "2026-12-03T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4560badf29",
-   "title": "Megszólalt Washington erős embere: semmi baj nincs azzal, ha a NATO lelövi az orosz fegyvereket",
-   "latest": "2026-12-03T05:59:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Megszólalt Washington erős embere: semmi baj nincs azzal, ha a NATO lelövi az orosz fegyvereket",
-     "url": "https://www.portfolio.hu/global/20261203/megszolalt-washington-eros-embere-semmi-baj-nincs-azzal-ha-a-nato-lelovi-az-orosz-fegyvereket-880926",
-     "published": "2026-12-03T05:59:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-70705b85f7",
-   "title": "Oroszország súlyos váddal állt elő: egy balkáni állam területéről indíthattak dróntámadást",
-   "latest": "2026-12-03T05:56:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Oroszország súlyos váddal állt elő: egy balkáni állam területéről indíthattak dróntámadást",
-     "url": "https://www.portfolio.hu/global/20261203/oroszorszag-sulyos-vaddal-allt-elo-egy-balkani-allam-teruleterol-indithattak-drontamadast-880924",
-     "published": "2026-12-03T05:56:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-1c0582f1ed",
+   "group": "hu",
    "title": "Nyilvános üzengetéssé fajult az izraeli kormányalakítás: egymásnak esett Eisenkot és Netanjahu",
    "latest": "2026-12-03T05:55:17.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "magyarnemzet",
@@ -720,9 +1130,11 @@
   },
   {
    "id": "s-3ca0236614",
+   "group": "hu",
    "title": "Változhatnak a névadás szabályai: a nyelvészek kezébe kerülhet az anyakönyveztethető nevek kiválasztása",
    "latest": "2026-12-03T05:45:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "origo",
@@ -733,24 +1145,28 @@
    ]
   },
   {
-   "id": "s-b332f38537",
+   "id": "s-82db28e70a",
+   "group": "hu",
    "title": "Újraoszthatják a több százmilliárdos kórházüzemeltetési megbízásokat",
    "latest": "2026-12-03T05:39:00.000Z",
-   "firstSeen": "2026-12-03T08:06:55.241Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Újraoszthatják a több százmilliárdos kórházüzemeltetési megbízásokat",
-     "url": "http://index.hu/belfold/2026/12/03/korhazak-uzemeltetes-kozpontositas-kozbeszerzes/",
+     "url": "https://index.hu/belfold/2026/12/03/korhazak-uzemeltetes-kozpontositas-kozbeszerzes/",
      "published": "2026-12-03T05:39:00.000Z"
     }
    ]
   },
   {
    "id": "s-589b7fd93f",
+   "group": "hu",
    "title": "A fideszest legyőző óvodások és a világ legjobb befektetője",
    "latest": "2026-12-03T05:35:28.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "444",
@@ -762,9 +1178,11 @@
   },
   {
    "id": "s-6225767f36",
+   "group": "hu",
    "title": "Betiltja az EU a beleegyezés nélküli digitális levetkőztetést lehetővé tevő alkalmazásokat",
    "latest": "2026-12-03T05:28:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "EU",
    "reports": [
     {
      "outlet": "magyarhirlap",
@@ -775,24 +1193,12 @@
    ]
   },
   {
-   "id": "s-9ea38e9fd0",
-   "title": "„A lelkiismereti szabadság nem írhatja felül a beteg jogait” – a miniszterelnök után az egészségügyi miniszter is visszautasította a katolikus püspökök állásfoglalását",
-   "latest": "2026-12-03T05:22:31.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "„A lelkiismereti szabadság nem írhatja felül a beteg jogait” – a miniszterelnök után az egészségügyi miniszter is visszautasította a katolikus püspökök állásfoglalását",
-     "url": "https://444.hu/2026/12/03/a-lelkiismereti-szabadsag-nem-irhatja-felul-a-beteg-jogait-a-miniszterelnok-utan-az-egeszsegugyi-miniszter-is-visszautasitotta-a-katolikus-puspokok-allasfoglalasat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-03T05:22:31.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-7d1fdab042",
+   "group": "hu",
    "title": "Amerika rábólintott : Ukrajna területén is lelőhetik az orosz drónokat, de most a németek ellenkeznek",
    "latest": "2026-12-03T05:10:58.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "magyarnemzet",
@@ -804,9 +1210,11 @@
   },
   {
    "id": "s-360ece65c3",
+   "group": "hu",
    "title": "Most már egyértelmű: fellázadt egy teljes magyar megye Kapitány István széltornyai ellen – újabb falu jelentette be, hogy népszavazást fog kezdeményezni",
    "latest": "2026-12-03T05:10:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "vg",
@@ -818,9 +1226,11 @@
   },
   {
    "id": "s-ffb5b24010",
+   "group": "hu",
    "title": "A fekete-tengeri hajózás biztonságáról tárgyalt a román és a bolgár államfő",
    "latest": "2026-12-03T05:08:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Világ",
    "reports": [
     {
      "outlet": "magyarhirlap",
@@ -832,9 +1242,11 @@
   },
   {
    "id": "s-2554d8452a",
+   "group": "hu",
    "title": "Nem az európai baloldalnak van vége, hanem a centrum van válságban",
    "latest": "2026-12-03T05:00:21.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "444",
@@ -846,9 +1258,11 @@
   },
   {
    "id": "s-a17b31ccef",
+   "group": "hu",
    "title": "Védjen meg téged a Fidesz!",
    "latest": "2026-12-03T05:00:00.000Z",
    "firstSeen": "2026-12-03T07:30:04.488Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "hang",
@@ -859,246 +1273,730 @@
    ]
   },
   {
-   "id": "s-a4adec6a9f",
-   "title": "Havasi Bertalan szerint a kormány kötelessége volt, hogy levetesse Rogán Antalt az amerikai szankciós listáról",
-   "latest": "2026-12-02T20:52:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-464dea15aa",
+   "group": "eu",
+   "title": "Statement by Commissioner Dombrovskis at the JURI Committee presenting the 2026 annual overview report on simplification, implementation and enforcement",
+   "latest": "2026-12-03T08:31:06.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
    "reports": [
     {
-     "outlet": "hvg",
-     "title": "Havasi Bertalan szerint a kormány kötelessége volt, hogy levetesse Rogán Antalt az amerikai szankciós listáról",
-     "url": "https://hvg.hu/itthon/20261202_havasi-bertalan-kormany-kotelesseg-tizmilliok-levetet-rogan-antal-amerika-szankcio-lista",
-     "published": "2026-12-02T16:39:02.000Z"
+     "outlet": "commission",
+     "title": "Statement by Commissioner Dombrovskis at the JURI Committee presenting the 2026 annual overview report on simplification, implementation and enforcement",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2674",
+     "published": "2026-12-03T08:31:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ee15e7aad2",
+   "group": "eu",
+   "title": "Press release - Road safety: deal to revise the technical inspections rules for vehicles",
+   "latest": "2026-12-02T22:33:01.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "europarl",
+     "title": "Press release - Road safety: deal to revise the technical inspections rules for vehicles",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49185/",
+     "published": "2026-12-02T22:33:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d4123b09f7",
+   "group": "eu",
+   "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+   "latest": "2026-12-02T17:44:48.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672",
+     "published": "2026-12-02T17:44:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a4b5c8c14d",
+   "group": "eu",
+   "title": "Statement by President von der Leyen at the European Tech Creators Summit",
+   "latest": "2026-12-02T17:38:44.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Statement by President von der Leyen at the European Tech Creators Summit",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+     "published": "2026-12-02T17:38:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b780b4876b",
+   "group": "eu",
+   "title": "Remarks by Commissioner Zaharieva on the European Research Area Act",
+   "latest": "2026-12-02T11:50:21.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Remarks by Commissioner Zaharieva on the European Research Area Act",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
+     "published": "2026-12-02T11:50:21.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-05096571b7",
+   "group": "eu",
+   "title": "Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting",
+   "latest": "2026-12-02T11:10:06.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2666",
+     "published": "2026-12-02T11:10:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-33e58697cc",
+   "group": "eu",
+   "title": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+   "latest": "2026-12-02T10:10:19.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+     "published": "2026-12-02T10:10:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-efdc0cc613",
+   "group": "eu",
+   "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
+   "latest": "2026-12-02T10:05:53.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+     "published": "2026-12-02T10:05:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6e50142c6b",
+   "group": "eu",
+   "title": "Daily News 02 / 12 / 2026",
+   "latest": "2026-12-02T09:53:42.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Daily News 02 / 12 / 2026",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2662",
+     "published": "2026-12-02T09:53:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-532d56230f",
+   "group": "eu",
+   "title": "Commission mobilises European private sector expertise for future Global Gateway investments",
+   "latest": "2026-12-02T09:41:14.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Commission mobilises European private sector expertise for future Global Gateway investments",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2660",
+     "published": "2026-12-02T09:41:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-24dac4e9f2",
+   "group": "eu",
+   "title": "Commission adopts first action plan to support women in research, innovation and startups",
+   "latest": "2026-12-02T08:49:35.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Commission adopts first action plan to support women in research, innovation and startups",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
+     "published": "2026-12-02T08:49:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9cc4e0c2f3",
+   "group": "eu",
+   "title": "Press release - Deal on new EU energy infrastructure rules to lower energy prices",
+   "latest": "2026-12-02T01:03:01.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "europarl",
+     "title": "Press release - Deal on new EU energy infrastructure rules to lower energy prices",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49177/",
+     "published": "2026-12-02T01:03:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e913c95bc7",
+   "group": "eu",
+   "title": "Press release - EP President and group leaders in Vilnius ahead of Lithuania’s presidency",
+   "latest": "2026-12-01T14:31:26.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "europarl",
+     "title": "Press release - EP President and group leaders in Vilnius ahead of Lithuania’s presidency",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49182/",
+     "published": "2026-12-01T14:31:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3b994d5a22",
+   "group": "eu",
+   "title": "Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services",
+   "latest": "2026-12-01T09:18:49.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "europarl",
+     "title": "Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/",
+     "published": "2026-12-01T09:18:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6b959d29c9",
+   "group": "world",
+   "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+   "latest": "2026-12-03T08:35:13.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+     "published": "2026-12-02T16:30:06.000Z"
     },
     {
-     "outlet": "klubradio",
-     "title": "Havasi Rogán esetéről: Egy szankciós listáról levétel nemzetbiztonsági érdek",
-     "url": "http://www.klubradio.hu/hirek/havasi-rogan-eseterol-egy-szankcios-listarol-levetel-nemzetbiztonsagi-erdek-166060",
-     "published": "2026-12-02T20:52:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7948c5db88",
-   "title": "Többségi részesedést akar Magyar kormánya Mészáros bankjában",
-   "latest": "2026-12-03T04:51:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Többségi részesedést akar Magyar kormánya Mészáros bankjában",
-     "url": "http://www.klubradio.hu/adasok/tobbsegi-reszesedest-akar-magyar-kormanya-meszaros-bankjaban-166064",
-     "published": "2026-12-03T04:51:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d9ec2f7ee1",
-   "title": "„Nem Mauglik, hanem gyerekek” – sorra érkeznek a reakciók a tiszás képviselő kijelentésére",
-   "latest": "2026-12-03T04:45:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "origo",
-     "title": "„Nem Mauglik, hanem gyerekek” – sorra érkeznek a reakciók a tiszás képviselő kijelentésére",
-     "url": "https://www.origo.hu/belpol/2026/12/maugli-gyerek-reakcio-goroghne-bocskai-eva-kijelentes",
-     "published": "2026-12-03T04:45:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1c002abceb",
-   "title": "Még a héten társadalmi egyeztetésre bocsátják az alkotmányozást",
-   "latest": "2026-12-02T12:44:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Még a héten társadalmi egyeztetésre bocsátják az alkotmányozást",
-     "url": "http://www.klubradio.hu/hirek/meg-a-heten-tarsadalmi-egyeztetesre-bocsatjak-az-alkotmanyozast-166040",
-     "published": "2026-12-02T11:11:00.000Z"
+     "outlet": "bbc",
+     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T00:15:42.000Z"
     },
     {
-     "outlet": "hvg",
-     "title": "Magyar Péter: Megkezdődik a társadalmi egyeztetés az alkotmányozásról",
-     "url": "https://hvg.hu/itthon/20261202_tarsadalmi-egyeztetes-alkotmanyozas-folyamata-jogszabalyjavaslat-magyar-peter",
-     "published": "2026-12-02T11:14:21.000Z"
+     "outlet": "guardian",
+     "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+     "published": "2026-12-03T08:35:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-799e1d9f2a",
+   "group": "world",
+   "title": "Scrap 50% turnout rule for public sector pay strike, business secretary told",
+   "latest": "2026-12-03T08:37:38.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Scrap 50% turnout rule for public sector pay strike, business secretary told",
+     "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
+     "published": "2026-12-03T08:37:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ced92de142",
+   "group": "world",
+   "title": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+   "latest": "2026-12-03T08:26:07.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+     "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+     "published": "2026-12-03T08:26:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-87977144a7",
+   "group": "world",
+   "title": "🔴 Israeli MPs break from leader Naftali Bennett to enter coalition talks with Eisenkot",
+   "latest": "2026-12-03T08:03:29.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "🔴 Israeli MPs break from leader Naftali Bennett to enter coalition talks with Eisenkot",
+     "url": "https://www.france24.com/en/middle-east/20261203-israeli-mps-break-from-leader-naftali-bennett-to-enter-coalition-talks-with-eisenkot",
+     "published": "2026-12-03T08:03:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c52cbcabea",
+   "group": "world",
+   "title": "Prince Harry denied taxpayer-funded UK police protection",
+   "latest": "2026-12-03T07:58:28.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Prince Harry denied taxpayer-funded UK police protection",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/02/prince-harry-denied-taxpayer-funded-uk-police-protection-duke-sussex",
+     "published": "2026-12-03T07:58:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3d4765a637",
+   "group": "world",
+   "title": "Queensland to limit public service workers’ compensation claims for psychological injury under new laws",
+   "latest": "2026-12-03T07:50:22.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Queensland to limit public service workers’ compensation claims for psychological injury under new laws",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
+     "published": "2026-12-03T07:50:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-af94afe2f9",
+   "group": "world",
+   "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
+   "latest": "2026-12-03T07:17:04.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/03/abc-ombudsman-to-investigate-victorian-election-night-coverage-greens-complaint",
+     "published": "2026-12-03T07:17:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-19af242b35",
+   "group": "world",
+   "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+   "latest": "2026-12-03T07:16:28.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+     "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T07:16:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e50affc235",
+   "group": "world",
+   "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+   "latest": "2026-12-03T07:15:29.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+     "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T07:15:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5947d2a42f",
+   "group": "world",
+   "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+   "latest": "2026-12-03T07:02:53.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+     "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+     "published": "2026-12-03T07:02:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-99e6d0f3c6",
+   "group": "world",
+   "title": "Nepal confirms thousands more deaths from August floods",
+   "latest": "2026-12-03T06:21:46.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T06:21:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-21299dd984",
+   "group": "world",
+   "title": "How much influence does China have over Southeast Asia's billionaires?",
+   "latest": "2026-12-03T06:07:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "dw",
+     "title": "How much influence does China have over Southeast Asia's billionaires?",
+     "url": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-03T06:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fea63f6295",
+   "group": "world",
+   "title": "Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?",
+   "latest": "2026-12-03T06:00:43.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?",
+     "url": "https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england",
+     "published": "2026-12-03T06:00:43.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9979ffa933",
+   "group": "world",
+   "title": "UK petrol prices fall by record 16p a litre in November",
+   "latest": "2026-12-03T06:00:42.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "UK petrol prices fall by record 16p a litre in November",
+     "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november",
+     "published": "2026-12-03T06:00:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-934f4dfaa1",
+   "group": "world",
+   "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comment",
+   "latest": "2026-12-03T05:37:16.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comment",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
+     "published": "2026-12-03T05:37:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9f48f43b71",
+   "group": "world",
+   "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+   "latest": "2026-12-02T21:28:11.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+     "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T20:42:41.000Z"
     },
     {
-     "outlet": "hang",
-     "title": "Magyar Péter: Elindítjuk az alkotmányozási folyamatot",
-     "url": "https://hang.hu/belfold/magyar-peter-elinditjuk-az-alkotmanyozasi-folyamatot-194338",
-     "published": "2026-12-02T12:44:00.000Z"
+     "outlet": "france24",
+     "title": "Over 100 feared dead on migrant boat off Mauritania",
+     "url": "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
+     "published": "2026-12-02T21:28:11.000Z"
     }
    ]
   },
   {
-   "id": "s-233751f468",
-   "title": "Hegedűs Zsolt nem támogatja, hogy a gyógyszerészek lelkiismereti okokra hivatkozva megtagadhassák a sürgősségi fogamzásgátló kiadását",
-   "latest": "2026-12-03T04:29:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-3e722a9b33",
+   "group": "world",
+   "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+   "latest": "2026-12-03T05:11:47.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "hvg",
-     "title": "Hegedűs Zsolt nem támogatja, hogy a gyógyszerészek lelkiismereti okokra hivatkozva megtagadhassák a sürgősségi fogamzásgátló kiadását",
-     "url": "https://hvg.hu/itthon/20261203_hegedus-zsolt-gyogyszereszek-lelkiismereti-ok-surgossegi-fogamzasgatlo-puspoki-konferencia",
-     "published": "2026-12-03T04:29:00.000Z"
+     "outlet": "bbc",
+     "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+     "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T05:11:47.000Z"
     }
    ]
   },
   {
-   "id": "s-695bbf335f",
-   "title": "Bekapcsolva felejtett mikrofonok, kis híján meghiúsult ülések, készen kapott beszédek – ilyen a tiszás kőprofizmus + videók",
-   "latest": "2026-12-03T04:20:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-bec0b31d31",
+   "group": "world",
+   "title": "AI boom in Europe could create as much annual pollution as Belgium",
+   "latest": "2026-12-03T05:00:44.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "magyarnemzet",
-     "title": "Bekapcsolva felejtett mikrofonok, kis híján meghiúsult ülések, készen kapott beszédek – ilyen a tiszás kőprofizmus + videók",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/tiszas-koprofizmus-bizottsagok-mikrofon?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-03T04:20:00.000Z"
+     "outlet": "guardian",
+     "title": "AI boom in Europe could create as much annual pollution as Belgium",
+     "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+     "published": "2026-12-03T05:00:44.000Z"
     }
    ]
   },
   {
-   "id": "s-71f7bdb4f1",
-   "title": "Ez a semmiből jött: Magyar Péter bejelentést tett a BYD-ról, miután tárgyalt a kínai csúcsvezetővel – ez már nem csak a szegedi gyárról szól",
-   "latest": "2026-12-02T20:16:53.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-56152db95f",
+   "group": "world",
+   "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+   "latest": "2026-12-03T05:00:42.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "vg",
-     "title": "Ez a semmiből jött: Magyar Péter bejelentést tett a BYD-ról, miután tárgyalt a kínai csúcsvezetővel – ez már nem csak a szegedi gyárról szól",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/magyar-peter-byd-bejelentes-szegedi-gyar-kina-targyalas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-02T19:11:22.000Z"
+     "outlet": "guardian",
+     "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+     "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+     "published": "2026-12-03T05:00:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b58e718f34",
+   "group": "world",
+   "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
+   "latest": "2026-12-03T05:00:41.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
+     "url": "https://www.theguardian.com/world/2026/dec/03/czech-christmas-carp-tradition-risk-politicians-consider-banning-sale-of-live-fish-to-public",
+     "published": "2026-12-03T05:00:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dc00521067",
+   "group": "world",
+   "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+   "latest": "2026-12-03T04:58:52.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+     "published": "2026-12-03T04:58:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1d960bcdb9",
+   "group": "world",
+   "title": "Woman accused of helping Dezi Freeman says she answers to the name Empress and asks magistrate to pass on regards to Trump",
+   "latest": "2026-12-03T04:46:29.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Woman accused of helping Dezi Freeman says she answers to the name Empress and asks magistrate to pass on regards to Trump",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
+     "published": "2026-12-03T04:46:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b573fa8c88",
+   "group": "world",
+   "title": "Norway ousts Nobel Peace Prize chair in rare move",
+   "latest": "2026-12-03T04:17:36.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Norway ousts Nobel Peace Prize chair in rare move",
+     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T04:17:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-258130861f",
+   "group": "world",
+   "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
+   "latest": "2026-12-03T03:53:58.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
+     "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
+     "published": "2026-12-03T03:53:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3290a6c3b1",
+   "group": "world",
+   "title": "Trump condemns decision to strip John Wayne's name from California airport",
+   "latest": "2026-12-03T03:46:06.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Trump condemns decision to strip John Wayne's name from California airport",
+     "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T03:46:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b1cf2c3ab8",
+   "group": "world",
+   "title": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
+   "latest": "2026-12-02T19:43:00.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
+     "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
+     "published": "2026-12-02T17:05:21.000Z"
     },
     {
-     "outlet": "444",
-     "title": "Magyar Péter Szijjártó főnökével tárgyalt",
-     "url": "https://444.hu/2026/12/02/magyar-peter-szijjarto-fonokevel-targyalt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-02T20:16:53.000Z"
+     "outlet": "dw",
+     "title": "US Congress seeks further 'Epstein files' release",
+     "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-02T19:43:00.000Z"
     }
    ]
   },
   {
-   "id": "s-7f956f0686",
-   "title": "A Tisza döntésképtelensége veszélyezteti a vidéki vállalkozásokat",
-   "latest": "2026-12-03T04:10:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-f6da29eccc",
+   "group": "world",
+   "title": "Afghans face deportation from US despite fears for their safety",
+   "latest": "2026-12-03T03:32:31.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "magyarnemzet",
-     "title": "A Tisza döntésképtelensége veszélyezteti a vidéki vállalkozásokat",
-     "url": "https://magyarnemzet.hu/gazdasag/2026/12/leader-nagy-istvan-donteskeptelenseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-03T04:10:00.000Z"
+     "outlet": "bbc",
+     "title": "Afghans face deportation from US despite fears for their safety",
+     "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T03:32:31.000Z"
     }
    ]
   },
   {
-   "id": "s-5abbd415b0",
-   "title": "Indulhat az alkotmányozás, Magyar New Dealt hirdetett, Kövér a sátánt okolja a bukásért – Newscast",
-   "latest": "2026-12-03T04:00:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-6e50bde381",
+   "group": "world",
+   "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+   "latest": "2026-12-03T03:00:38.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "hvg",
-     "title": "Indulhat az alkotmányozás, Magyar New Dealt hirdetett, Kövér a sátánt okolja a bukásért – Newscast",
-     "url": "https://hvg.hu/itthon/20261203_indulhat-az-alkotmanyozas-magyar-new-dealt-hirdetett-kover-a-satant-okolja-a-bukasert-newscast",
-     "published": "2026-12-03T04:00:00.000Z"
+     "outlet": "guardian",
+     "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+     "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+     "published": "2026-12-03T03:00:38.000Z"
     }
    ]
   },
   {
-   "id": "s-55a80e4407",
-   "title": "A KDNP visszautasítja Magyar Péter „katolikus püspököket támadó nyilatkozatát”",
-   "latest": "2026-12-02T19:56:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "id": "s-e88f22cd09",
+   "group": "world",
+   "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
+   "latest": "2026-12-03T02:59:55.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "hvg",
-     "title": "A KDNP visszautasítja Magyar Péter „katolikus püspököket támadó nyilatkozatát”",
-     "url": "https://hvg.hu/itthon/20261202_magyar-peter-katolikus-puspoki-konferencia-isztambuli-egyezmeny-kdnp",
-     "published": "2026-12-02T16:51:15.000Z"
-    },
-    {
-     "outlet": "index",
-     "title": "„Nem utasítgathat papokat és püspököket” – a KDNP szerint Magyar Péter átlépett egy határt",
-     "url": "http://index.hu/belfold/2026/12/02/katolikus-puspokok-nyilatkozat-magyar-peter-biralat-retvari-bence-kdnp/",
-     "published": "2026-12-02T19:56:00.000Z"
+     "outlet": "guardian",
+     "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+     "published": "2026-12-03T02:59:55.000Z"
     }
    ]
   },
   {
-   "id": "s-46b127dea1",
-   "title": "Orbán és a szamárbőr",
-   "latest": "2026-12-02T19:53:00.000Z",
-   "firstSeen": "2026-12-03T08:06:55.241Z",
+   "id": "s-c16909f591",
+   "group": "world",
+   "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "latest": "2026-12-03T02:48:06.000Z",
+   "firstSeen": "2026-12-03T09:03:27.486Z",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "hang",
-     "title": "Orbán és a szamárbőr",
-     "url": "https://hang.hu/magyar-hang-plusz/orban-es-a-szamarbor-194308",
-     "published": "2026-12-02T17:00:00.000Z"
-    },
-    {
-     "outlet": "hvg",
-     "title": "Megszünteti a kormány Orbán Stratégiai Tanácsadó Testületét",
-     "url": "https://hvg.hu/itthon/20261202_kozlony-rezsikompenzacio-strategiai-tanacsado-testulet-megszuntetes",
-     "published": "2026-12-02T19:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-04904989e0",
-   "title": "Már nyomoz a NAV a Kínából milliárdokért rendelt nem szabályos, azbesztes, túlárazott, és végül sosem használt kazánok ügyében",
-   "latest": "2026-12-03T03:02:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Már nyomoz a NAV a Kínából milliárdokért rendelt nem szabályos, azbesztes, túlárazott, és végül sosem használt kazánok ügyében",
-     "url": "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
-     "published": "2026-12-03T03:02:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7300bd2a4c",
-   "title": "Kövér László élesen bírálta a Tiszát, szerinte 36 év bűneit torolta meg a sátán rajtunk",
-   "latest": "2026-12-02T18:05:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Kövér László élesen bírálta a Tiszát, szerinte 36 év bűneit torolta meg a sátán rajtunk",
-     "url": "http://index.hu/belfold/2026/12/02/kover-laszlo-interju-civil-osszefogas-forum-magyar-peter-satan/",
-     "published": "2026-12-02T17:35:00.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Kövér szerint 36 év mulasztásait, hibáit, bűneit torolta meg rajtuk a sátán",
-     "url": "http://www.klubradio.hu/hirek/kover-szerint-36-ev-mulasztasait-hibait-buneit-torolta-meg-rajtuk-a-satan-166058",
-     "published": "2026-12-02T18:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-54b5324cdd",
-   "title": "Elsírta magát a parlamentben, kigúnyolta a propaganda, most a Vidék- és Településfejlesztési Bizottság elnöke lett Göröghné Bocskai Éva",
-   "latest": "2026-12-02T17:17:00.000Z",
-   "firstSeen": "2026-12-03T08:06:55.241Z",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Elsírta magát a parlamentben, kigúnyolta a propaganda, most a Vidék- és Településfejlesztési Bizottság elnöke lett Göröghné Bocskai Éva",
-     "url": "https://hvg.hu/itthon/20261201_goroghne-bocskai-eva-orszaggyules-videk-es-telepulesfejlesztesi-bizottsag-elnok",
-     "published": "2026-12-01T16:10:38.000Z"
-    },
-    {
-     "outlet": "index",
-     "title": "Bizottsági elnökké választották a tiszás képviselőt, aki elsírta magát a parlamentben",
-     "url": "http://index.hu/belfold/2026/12/02/goroghne-bocskai-eva-tisza-part-videk-es-telepulesfejlesztesi-bizottsag-elnok/",
-     "published": "2026-12-02T17:17:00.000Z"
+     "outlet": "guardian",
+     "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "published": "2026-12-03T02:48:06.000Z"
     }
    ]
   }
