@@ -26,6 +26,17 @@ test("parseFeed reads RSS items and drops ones without a link or date", () => {
   assert.match(items[0].lead, /Bevezető/);
 });
 
+test("parseFeed drops items with malformed or non-http links instead of failing", () => {
+  const xml = `<rss><channel>
+    <item><title>Rossz link</title><link>http://exa mple .hu/[x</link><pubDate>Wed, 03 Dec 2026 06:00:00 GMT</pubDate></item>
+    <item><title>Nem web</title><link>javascript:alert(1)</link><pubDate>Wed, 03 Dec 2026 06:00:00 GMT</pubDate></item>
+    <item><title>A kormány döntött</title><link>https://ok.hu/1</link><pubDate>Wed, 03 Dec 2026 06:00:00 GMT</pubDate></item>
+  </channel></rss>`;
+  const items = parseFeed(xml, "a");
+  assert.deepEqual(items.map((i) => i.url), ["https://ok.hu/1"]);
+  assert.doesNotThrow(() => items.forEach(isPolitical));
+});
+
 test("parseFeed reads Atom entries with link href", () => {
   const xml = `<feed><entry><title>EU-csúcs Brüsszelben</title><link rel="alternate" href="https://b.hu/x"/>
     <updated>2026-12-02T10:00:00Z</updated><summary>Rövid</summary></entry></feed>`;

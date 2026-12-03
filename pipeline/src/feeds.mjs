@@ -36,7 +36,16 @@ export function parseFeed(xml, outletId) {
         lead: decode(text(it.description ?? it.summary)).slice(0, 500),
       };
     })
-    .filter((it) => it.title && /^https?:\/\//.test(it.url) && it.published);
+    .filter((it) => it.title && isHttpUrl(it.url) && it.published);
+}
+
+/** True for a well-formed http(s) URL. One malformed link in a feed must not crash the whole run. */
+function isHttpUrl(s) {
+  try {
+    return ["http:", "https:"].includes(new URL(s).protocol);
+  } catch {
+    return false;
+  }
 }
 
 /** One polite GET per outlet per run. Never throws: a failing outlet is reported, the others go on. */
