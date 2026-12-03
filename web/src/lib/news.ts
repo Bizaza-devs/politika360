@@ -28,10 +28,10 @@ export function getExplains(): Record<string, Explain> {
   return out;
 }
 
-/** Headlines gathered from news outlets at build time (scripts/fetch-feeds.mjs). */
+/** Stories from the 13 outlets, written by the pipeline to data/articles.json and copied in by sync-content. */
 export function getFeed(): Feed | null {
-  const p = join(root, "feed.json");
-  return existsSync(p) ? readJson<Feed>("feed.json") : null;
+  const p = join(root, "articles.json");
+  return existsSync(p) ? readJson<Feed>("articles.json") : null;
 }
 
 /** Newest news date, formatted for the masthead, e.g. "hétfő, november 30." */

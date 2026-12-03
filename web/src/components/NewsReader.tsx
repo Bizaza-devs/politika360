@@ -1,14 +1,15 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { Highlighter } from "lucide-react";
-import { markTerms, matchExplain, parseMarked, type Explain, type Feed, type NewsItem, type Segment } from "@/lib/types";
+import { aiExplains, markTerms, matchExplain, parseMarked, type Explain, type Feed, type NewsItem, type Segment } from "@/lib/types";
 import { ExplainNote, type NoteState } from "./ExplainNote";
 import { Coverage } from "./Coverage";
 import { CountUp } from "./CountUp";
 import { Ticker } from "./Ticker";
 import { Filci } from "./Filci";
+import { StoryExplainer } from "./StoryExplainer";
 
 const tz = "Europe/Budapest";
 const dateFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", timeZone: tz });
@@ -37,9 +38,12 @@ export function NewsReader({ news, explains, feed }: Props) {
   const noteRef = useRef<HTMLDivElement>(null);
   const thinkTimer = useRef<number | undefined>(undefined);
 
-  const outletName = (id: string) => feed?.outlets.find((o) => o.id === id)?.name ?? id;
-  const stories = feed?.stories ?? [];
+  const outletName = useCallback((id: string) => feed?.outlets.find((o) => o.id === id)?.name ?? id, [feed]);
+  const stories = useMemo(() => feed?.stories ?? [], [feed]);
   const lead = stories[0];
+  // Checked explanations win over the pipeline's AI ones when both exist.
+  const aiMap = useMemo(() => aiExplains(stories, (id) => outletName(id).replace(/­/g, "")), [stories, outletName]);
+  const allExplains = useMemo(() => ({ ...aiMap, ...explains }), [aiMap, explains]);
 
   const paint = (range: Range | null) => {
     if (typeof CSS === "undefined" || !("highlights" in CSS)) return;
@@ -62,14 +66,14 @@ export function NewsReader({ news, explains, feed }: Props) {
 
   const openTerm = useCallback(
     (id: string, el?: Element | null) => {
-      const e = explains[id];
+      const e = allExplains[id];
       if (!e) return;
       clearActive();
       (el ?? document.querySelector(`[data-term="${id}"]`))?.setAttribute("data-active", "");
       paint(null);
       show({ kind: "explain", explain: e });
     },
-    [explains, show],
+    [allExplains, show],
   );
 
   // The account panel (Filci) can open a saved term.
@@ -111,7 +115,7 @@ export function NewsReader({ news, explains, feed }: Props) {
     const touched = scope
       ? Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")).find((el) => range.intersectsNode(el))
       : null;
-    const hit = (touched && explains[touched.dataset.term!]) || matchExplain(text, explains);
+    const hit = (touched && allExplains[touched.dataset.term!]) || matchExplain(text, explains) || matchExplain(text, aiMap);
     clearActive();
     paint(range);
     window.getSelection()?.removeAllRanges();
@@ -119,7 +123,7 @@ export function NewsReader({ news, explains, feed }: Props) {
     if (hit) return show({ kind: "explain", explain: hit });
     const near = scope
       ? Array.from(new Set(Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")).map((el) => el.dataset.term!)))
-          .map((id) => explains[id])
+          .map((id) => allExplains[id])
           .filter(Boolean)
       : [];
     // Filci thinks for a moment, then says honestly that this one is not covered yet.
@@ -185,7 +189,7 @@ export function NewsReader({ news, explains, feed }: Props) {
                 {renderSegs(markTerms(lead.title, explains))}
               </motion.h1>
               <p className="mt-4 font-head text-[14px] text-white/60">
-                {outletName(lead.reports[0].outlet)} címe, {when(lead.reports[0].published, feed!.fetchedAt)}. A többiek saját
+                {outletName(lead.reports[0].outlet)} címe, {when(lead.reports[0].published, feed!.generatedAt)}. A többiek saját
                 címét a nevükre mutatva látod.
               </p>
               <div className="mt-8 max-w-[1000px]">
@@ -199,6 +203,9 @@ export function NewsReader({ news, explains, feed }: Props) {
                     </li>
                   ))}
                 </ul>
+              </div>
+              <div className="mt-8 max-w-[1000px]">
+                <StoryExplainer story={lead} tone="night" expanded onOpenTerm={(id, el) => openTerm(id, el)} />
               </div>
             </>
           )}
@@ -220,7 +227,7 @@ export function NewsReader({ news, explains, feed }: Props) {
               <div>
                 <dt className="text-[13px] text-white/60">elmagyarázott fogalom</dt>
                 <dd className="text-[40px] font-extrabold leading-none tabular-nums">
-                  <CountUp to={Object.keys(explains).length} />
+                  <CountUp to={Object.keys(allExplains).length} />
                 </dd>
               </div>
             </dl>
@@ -247,15 +254,16 @@ export function NewsReader({ news, explains, feed }: Props) {
                 <h2 id="friss" className="font-head text-[34px] font-extrabold tracking-[-0.03em]">
                   Friss hírek, {feed!.outlets.length} lapból
                 </h2>
-                <p className="font-head text-[13px] text-ink-soft">Frissítve {when(feed!.fetchedAt, feed!.fetchedAt)}, félóránként</p>
+                <p className="font-head text-[13px] text-ink-soft">Frissítve {when(feed!.generatedAt, feed!.generatedAt)}, félóránként</p>
               </div>
               <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
                 A címeket a lapok írták, mi csak összegyűjtjük, és egybevonjuk, ami ugyanarról szól. A sárga cellák mutatják,
-                melyik lap írt róla.
+                melyik lap írt róla. A fontosabb hírekhez az AI rövid, semleges összefoglalót és fogalommagyarázatot ír a
+                lapok címei alapján; ezt mindig jelöljük.
               </p>
               <ol className="mt-6">
                 {stories.slice(1, 26).map((s) => (
-                  <li key={s.reports[0].url} className="group border-t border-ink/12 py-5">
+                  <li key={s.id} id={s.id} className="group scroll-mt-6 border-t border-ink/12 py-5">
                     <h3 className="font-head text-[21px] font-bold leading-[1.22] tracking-[-0.015em]">
                       {renderSegs(markTerms(s.title, explains))}
                     </h3>
@@ -273,8 +281,9 @@ export function NewsReader({ news, explains, feed }: Props) {
                         ))}
                       </span>
                       <span aria-hidden>/</span>
-                      <time dateTime={s.latest}>{when(s.latest, feed!.fetchedAt)}</time>
+                      <time dateTime={s.latest}>{when(s.latest, feed!.generatedAt)}</time>
                     </div>
+                    <StoryExplainer story={s} onOpenTerm={(id, el) => openTerm(id, el)} />
                   </li>
                 ))}
               </ol>

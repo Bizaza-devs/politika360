@@ -40,3 +40,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 src/content/
+
+# copied from ../data at build time
+/public/data/
+
+# playwright
+/test-results/
+/playwright-report/
