@@ -29,7 +29,7 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 - Három egyforma ív (három nézőpont) + a résben egy filcsárga pont tinta körvonallal (te, aki kijelölöd). `logo-mark.svg`.
 
 ## v3: a főoldal szerkezete
-- **Hero** éjkék (`#0d1222`, finom szemcse, óriás körvonalas „360” a sarokban): a történet, amiről most a legtöbb lap írt, óriási Schibsted címmel, alatta a **lefedettség-sáv** (13 cella, a megíró lapok filcsárgán gyúlnak ki, betöltéskor animálva), számlálók, Filci.
+- **Hero** éjkék (`#0d1222`, finom szemcse, óriás körvonalas „360” a sarokban): a történet, amiről most a legtöbb lap írt, óriási Schibsted címmel, alatta a **lefedettség-sáv** (13 cella, a megíró lapok filcsárgán gyúlnak ki, betöltéskor animálva), számlálók, Joey.
 - **Hírszalag** a legfrissebb címekkel (egérrel megállítható).
 - **Friss hírek 13 lapból**: összevont történetek, kis lefedettség-csík, lapnevek a saját cikkükre linkelve.
 - **A hét hírei, elmagyarázva**: saját rövid hírek, minden fogalom kijelölhető.
@@ -40,7 +40,7 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 - Saját kijelölés: teljes filc, enyhén szabálytalan széllel (mintha kézzel húztad volna).
 - Magyarázat: margójegyzet a szöveg mellett (asztali), alulról felcsúszó lap (telefon). Részei: **Röviden**, **Példa**, **Ábra** (ha van), **Hogyan függ össze**, forrás.
 
-## Kabala: Filci (v3, 2026-11-30)
-- Saját karakter az Avatar Labbal (`avatar/filci.avatar.json`): egy kis kiemelő filc. Filcsárga kapszulatest, tintakék kupak csiptetővel, két kis tintakék láb, tintakék körvonal. A Studio link: `avatar/link.txt`.
+## Kabala: Joey (v3, 2026-11-30; 2026-12-03-ig Filci volt a neve)
+- Saját karakter az Avatar Labbal (`avatar/joey.avatar.json`): egy kis kiemelő filc. Filcsárga kapszulatest, tintakék kupak csiptetővel, két kis tintakék láb, tintakék körvonal. A Studio link: `avatar/link.txt`.
 - Hol él: a **fiókgombban** (követi az egeret; mentéskor ünnepel), a fiók panelben, a hero sarkában, és a magyarázó jegyzetben (gondolkodik, amíg „keres”).
 - Renderelés: `@bible-strong/avatar-react` (MIT). A régi Pötty (`mascot/`) nyugdíjba ment: túl közel volt a Studio saját kék gömbjéhez.

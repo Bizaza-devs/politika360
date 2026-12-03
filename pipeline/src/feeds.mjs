@@ -20,10 +20,10 @@ export const decode = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 
-/** Parses one RSS 2.0 or Atom document into plain items. `lead` is kept in memory only (AI input), never stored. */
+/** Parses one RSS 2.0, RSS 1.0 (RDF) or Atom document into plain items. `lead` is kept in memory only (AI input), never stored. */
 export function parseFeed(xml, outletId) {
   const doc = parser.parse(xml);
-  const raw = doc?.rss?.channel?.item ?? doc?.feed?.entry ?? [];
+  const raw = doc?.rss?.channel?.item ?? doc?.feed?.entry ?? doc?.["rdf:RDF"]?.item ?? [];
   return (Array.isArray(raw) ? raw : [raw])
     .map((it) => {
       const link = Array.isArray(it.link) ? it.link.find((l) => !l["@_rel"] || l["@_rel"] === "alternate") ?? it.link[0] : it.link;
@@ -84,6 +84,29 @@ const POLITICS_RE = new RegExp(
 );
 
 // Sections that are never political news, even when a keyword matches (e.g. a club's "elnök").
-const OFF_TOPIC_PATH = /\/(sport|foci|sztarvilag|sztar|eletmod|kultura|tech|tudomany|auto|gasztro|utazas|horoszkop)\//i;
+const OFF_TOPIC_PATH =
+  /\/(sport|sports|foci|football|sztarvilag|sztar|eletmod|kultura|culture|lifeandstyle|lifestyle|tech|technology|tudomany|science|auto|gasztro|food|utazas|travel|horoszkop|film|music|books|fashion|games|tv-and-radio)\//i;
 
-export const isPolitical = (it) => !OFF_TOPIC_PATH.test(new URL(it.url).pathname) && POLITICS_RE.test(`${it.title} ${it.lead}`);
+const onTopicPath = (it) => !OFF_TOPIC_PATH.test(new URL(it.url).pathname);
+
+/** Hungarian outlets: keep political headlines only. */
+export const isPolitical = (it) => onTopicPath(it) && POLITICS_RE.test(`${it.title} ${it.lead}`);
+
+/**
+ * Whether an item belongs on the site. EU institutions' press releases are all in scope;
+ * international outlets' world sections are, minus sport/culture/lifestyle sections.
+ */
+export const isRelevant = (it, group) => (group === "hu" ? isPolitical(it) : onTopicPath(it));
+
+// Fallback category when there is no AI text yet (the AI picks its own).
+const EU_RE = /(?:^|[^\p{L}])(?:uniós|brüsszel|európai (?:bizottság|parlament|tanács|unió)|eu(?!\p{L})|von der leyen|tagállam)/iu;
+const WORLD_RE =
+  /(?:^|[^\p{L}])(?:ukrajn|orosz|putyin|zelenszkij|amerikai|trump|washington|izrael|gáza|irán|kína|kínai|ensz|nato|szíri|venezuel|lengyel|német|francia|brit|szlovák|román|szerb|osztrák|horvát)/iu;
+
+export function guessCategory(title, group) {
+  if (group === "eu") return "EU";
+  if (group === "world") return "Világ";
+  if (EU_RE.test(title)) return "EU";
+  if (WORLD_RE.test(title)) return "Világ";
+  return "Magyarország";
+}

@@ -1,27 +1,25 @@
-// Politika360 news pipeline: fetch -> filter -> group into stories -> Gemini explanations -> data/articles.json
+// Politika360 news pipeline: fetch -> filter -> group into stories -> Gemini write-ups -> data/articles.json
 //
 // Usage:  node src/run.mjs [--no-ai]
 // Env:    GEMINI_API_KEY   (optional; without it the stories keep their earlier AI text and new ones get none)
 //         GEMINI_MODEL     (default: see gemini.mjs)
-//         MAX_AI_PER_RUN   (default 12)   new Gemini explanations per run, keeps cost and rate limits low
-//         AI_TOP_STORIES   (default 26)   only the stories the site shows get explanations
+//         MAX_AI_PER_RUN   (default 15)   new Gemini write-ups per run, keeps cost and rate limits low
 //         ARTICLES_PATH    (default ../data/articles.json)
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { OUTLETS } from "./outlets.mjs";
-import { fetchOutlet, isPolitical } from "./feeds.mjs";
+import { GROUPS, OUTLETS } from "./outlets.mjs";
+import { fetchOutlet, guessCategory, isRelevant } from "./feeds.mjs";
 import { cluster, rank, storyId } from "./cluster.mjs";
-import { DEFAULT_MODEL, explainStory, FatalGeminiError } from "./gemini.mjs";
+import { AI_VERSION, DEFAULT_MODEL, explainStory, FatalGeminiError } from "./gemini.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(process.env.ARTICLES_PATH ?? join(here, "..", "..", "data", "articles.json"));
 const WINDOW_MS = 48 * 3600e3;
-const MAX_STORIES = 60;
 const num = (v, d) => (Number.isFinite(Number(v)) && v !== "" && v != null ? Number(v) : d);
 
 /** Joins fresh clusters with the previous file: stable ids, first-seen time and earlier AI text carry over. */
-export function mergeWithPrevious(clusters, prev, now = new Date().toISOString()) {
+export function mergeWithPrevious(clusters, prev, now = new Date().toISOString(), group = "hu") {
   const prevByUrl = new Map();
   for (const s of prev?.stories ?? []) for (const r of s.reports) prevByUrl.set(r.url, s);
   const used = new Set();
@@ -32,6 +30,7 @@ export function mergeWithPrevious(clusters, prev, now = new Date().toISOString()
     used.add(id);
     return {
       id,
+      group,
       title: reports[0].title, // the earliest report's headline; the others are listed as "also reported by"
       latest: c.latest,
       firstSeen: old?.firstSeen ?? now,
@@ -41,18 +40,34 @@ export function mergeWithPrevious(clusters, prev, now = new Date().toISOString()
   });
 }
 
-/** Stories that should get a (new) explanation, best first: never explained before, then by rank. */
-export function pickForAi(stories, { top, max }) {
-  return stories
-    .slice(0, top)
-    .filter((s) => !s.ai || s.reports.length >= (s.ai.basedOn ?? 0) + 2)
-    .sort((a, b) => Number(Boolean(a.ai)) - Number(Boolean(b.ai)))
-    .slice(0, max);
+/** True when a story has no current AI text, or at least two more sources have covered it since. */
+const needsAi = (s) => !s.ai || s.ai.v !== AI_VERSION || s.reports.length >= (s.ai.basedOn ?? 0) + 2;
+
+/**
+ * Stories that should get a (new) write-up, from the top of each group and covered by enough sources. Groups take turns by
+ * weight (Hungarian 2, EU 1, world 1), so every section gets written-out stories;
+ * within a group, never-explained stories come first.
+ */
+export function pickForAi(stories, { max, groups = GROUPS }) {
+  const queues = Object.entries(groups).map(([g, cfg]) => ({
+    weight: cfg.weight ?? 1,
+    list: stories
+      .filter((s) => (s.group ?? "hu") === g)
+      .slice(0, cfg.aiTop)
+      .filter((s) => s.reports.length >= (cfg.minReports ?? 1))
+      .filter(needsAi)
+      .sort((a, b) => Number(Boolean(a.ai)) - Number(Boolean(b.ai))),
+  }));
+  const out = [];
+  while (out.length < max && queues.some((q) => q.list.length)) {
+    for (const q of queues) for (let i = 0; i < q.weight && q.list.length && out.length < max; i++) out.push(q.list.shift());
+  }
+  return out;
 }
 
 const publicStory = ({ reports, ai, ...s }) => ({
   ...s,
-  ...(ai?.category ? { category: ai.category } : {}),
+  category: ai?.category ?? guessCategory(s.title, s.group),
   reports: reports.map(({ lead, ...r }) => r), // leads are AI input only, never published
   ...(ai ? { ai } : {}),
 });
@@ -61,8 +76,7 @@ async function main() {
   const noAi = process.argv.includes("--no-ai");
   const apiKey = noAi ? "" : (process.env.GEMINI_API_KEY ?? "").trim();
   const model = process.env.GEMINI_MODEL?.trim() || DEFAULT_MODEL;
-  const maxAi = num(process.env.MAX_AI_PER_RUN, 12);
-  const topAi = num(process.env.AI_TOP_STORIES, 26);
+  const maxAi = num(process.env.MAX_AI_PER_RUN, 15);
   const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
   const now = new Date();
 
@@ -74,22 +88,29 @@ async function main() {
   }
 
   const seen = new Set();
-  const items = results
-    .flatMap(({ r }) => r.items)
-    .filter((it) => {
-      const t = Date.parse(it.published);
-      return t > now - WINDOW_MS && t < +now + 3600e3 && !seen.has(it.url) && seen.add(it.url);
-    })
-    .filter(isPolitical);
-
-  const stories = mergeWithPrevious(cluster(items), prev, now.toISOString())
-    .sort((a, b) => rank(b, +now) - rank(a, +now))
-    .slice(0, MAX_STORIES);
+  const stories = [];
+  let headlines = 0;
+  for (const [group, cfg] of Object.entries(GROUPS)) {
+    const items = results
+      .filter(({ o }) => o.group === group)
+      .flatMap(({ r }) => r.items)
+      .filter((it) => {
+        const t = Date.parse(it.published);
+        return t > now - WINDOW_MS && t < +now + 3600e3 && !seen.has(it.url) && seen.add(it.url);
+      })
+      .filter((it) => isRelevant(it, group));
+    headlines += items.length;
+    stories.push(
+      ...mergeWithPrevious(cluster(items), prev, now.toISOString(), group)
+        .sort((a, b) => rank(b, +now) - rank(a, +now))
+        .slice(0, cfg.maxStories),
+    );
+  }
 
   let made = 0;
   if (apiKey) {
     const outletName = (id) => OUTLETS.find((o) => o.id === id)?.name.replace(/­/g, "") ?? id;
-    const todo = pickForAi(stories, { top: topAi, max: maxAi });
+    const todo = pickForAi(stories, { max: maxAi });
     console.log(`pipeline: asking ${model} about ${todo.length} stories`);
     for (const s of todo) {
       try {
@@ -106,14 +127,14 @@ async function main() {
       await new Promise((r) => setTimeout(r, num(process.env.AI_DELAY_MS, 3000)));
     }
   } else {
-    console.log(`pipeline: no AI this run (${noAi ? "--no-ai" : "GEMINI_API_KEY not set"}); earlier explanations are kept`);
+    console.log(`pipeline: no AI this run (${noAi ? "--no-ai" : "GEMINI_API_KEY not set"}); earlier write-ups are kept`);
   }
 
   const doc = {
-    version: 1,
+    version: 2,
     generatedAt: now.toISOString(),
     windowHours: WINDOW_MS / 3600e3,
-    outlets: OUTLETS.map(({ id, name, home }) => ({ id, name, url: home })),
+    outlets: OUTLETS.map(({ id, name, home, group }) => ({ id, name, url: home, group })),
     failed,
     stories: stories.map(publicStory),
   };
@@ -126,10 +147,13 @@ async function main() {
   }
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changed}\n`);
 
+  const byGroup = Object.keys(GROUPS)
+    .map((g) => `${g} ${doc.stories.filter((s) => s.group === g).length}`)
+    .join(", ");
   const withAi = doc.stories.filter((s) => s.ai).length;
   console.log(
-    `pipeline: ${items.length} political headlines -> ${doc.stories.length} stories (${withAi} with AI text, ${made} new); ` +
-      `failed outlets: ${failed.map((f) => `${f.id} (${f.error})`).join(", ") || "none"}; ` +
+    `pipeline: ${headlines} headlines -> ${doc.stories.length} stories (${byGroup}; ${withAi} written out, ${made} new); ` +
+      `failed sources: ${failed.map((f) => `${f.id} (${f.error})`).join(", ") || "none"}; ` +
       (changed ? `wrote ${OUT}` : "no changes, file left as is"),
   );
 }
