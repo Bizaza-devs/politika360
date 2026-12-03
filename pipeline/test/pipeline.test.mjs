@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { isPolitical, parseFeed } from "../src/feeds.mjs";
+import { guessCategory, isPolitical, isRelevant, parseFeed } from "../src/feeds.mjs";
 import { cluster, similarity, tokens } from "../src/cluster.mjs";
 import { explainStory, findCopiedRun, generate, validate } from "../src/gemini.mjs";
 import { mergeWithPrevious, pickForAi } from "../src/run.mjs";
@@ -35,6 +35,30 @@ test("parseFeed drops items with malformed or non-http links instead of failing"
   const items = parseFeed(xml, "a");
   assert.deepEqual(items.map((i) => i.url), ["https://ok.hu/1"]);
   assert.doesNotThrow(() => items.forEach(isPolitical));
+});
+
+test("parseFeed reads RSS 1.0 (RDF) feeds", () => {
+  const xml = `<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel><title>World</title></channel>
+    <item><title>Summit ends</title><link>https://dw.com/a</link><dc:date>2026-12-03T06:00:00Z</dc:date></item>
+    <item><title>Talks resume</title><link>https://dw.com/b</link><dc:date>2026-12-03T07:00:00Z</dc:date></item>
+  </rdf:RDF>`;
+  assert.deepEqual(parseFeed(xml, "dw").map((i) => i.url), ["https://dw.com/a", "https://dw.com/b"]);
+});
+
+test("isRelevant: EU and world feeds keep news but drop sport and culture sections", () => {
+  const it = (url) => ({ url, title: "Match report", lead: "" });
+  assert.ok(isRelevant(it("https://www.theguardian.com/world/2026/dec/03/x"), "world"));
+  assert.ok(!isRelevant(it("https://www.theguardian.com/football/2026/dec/03/x"), "world"));
+  assert.ok(isRelevant(it("https://www.europarl.europa.eu/news/en/press-room/x"), "eu"));
+  assert.ok(!isRelevant(it("https://telex.hu/belfold/x"), "hu")); // no political keyword
+});
+
+test("guessCategory sorts headline-only stories", () => {
+  assert.equal(guessCategory("Brüsszel újabb uniós pénzeket fagyaszt be", "hu"), "EU");
+  assert.equal(guessCategory("Ukrajnai béketárgyalás Genfben", "hu"), "Világ");
+  assert.equal(guessCategory("Emelkedik a gázár a lakosságnak", "hu"), "Magyarország");
+  assert.equal(guessCategory("Anything", "world"), "Világ");
 });
 
 test("parseFeed reads Atom entries with link href", () => {
@@ -78,26 +102,33 @@ test("findCopiedRun spots an 8-word run copied from a source, ignoring case and 
 
 const goodAi = {
   category: "Magyarország",
-  summary: [
-    "A kabinet szerdán a parlament elé vitte a következő évre szóló pénzügyi tervét, amelyről a képviselők a jövő héten kezdenek vitát.",
+  headline: "A kabinet benyújtotta a jövő évi pénzügyi tervet",
+  lede: "A kabinet szerdán a parlament elé vitte a következő évre szóló pénzügyi tervét, a vita jövő héten kezdődik.",
+  body: [
+    "A kabinet szerdán a parlament elé vitte a következő évre szóló költségvetését, amelyről a képviselők a jövő héten kezdenek vitát.",
     "A kormányoldal szerint a terv a családokat segíti, az ellenzéki pártok szerint viszont nem kezeli az árak emelkedését. A szavazás időpontját még nem jelentették be.",
   ],
+  notes: ["Ez az első lépés: a terv csak a parlament szavazása után lesz érvényes.", "Itt két nézőpont áll egymással szemben."],
+  why: "A terv meghatározza, mennyi pénz jut jövőre iskolákra, kórházakra és támogatásokra.",
   terms: [
-    { term: "költségvetés", explanation: "Az állam egy évre szóló pénzügyi terve: mennyi bevétel várható és mire költik.", example: "" },
-    { term: "általános vita", explanation: "A parlamenti tárgyalás első szakasza, amikor a javaslat egészéről beszélnek.", example: "Mint amikor egy osztály először a kirándulás ötletéről beszél, nem a részletekről." },
+    { term: "költségvetés", surface: "költségvetését", explanation: "Az állam egy évre szóló pénzügyi terve: mennyi bevétel várható és mire költik.", inContext: "Itt a 2027-es évre szóló terv.", example: "" },
+    { term: "általános vita", surface: "nincs a szövegben", explanation: "A parlamenti tárgyalás első szakasza, amikor a javaslat egészéről beszélnek.", inContext: "", example: "Mint amikor egy osztály először a kirándulás ötletéről beszél, nem a részletekről." },
   ],
 };
 
-test("validate accepts a good answer and drops empty examples", () => {
+test("validate accepts a good answer, locates term surfaces and drops empty fields", () => {
   const v = validate(goodAi, ["Benyújtották a költségvetést"]);
+  assert.equal(v.v, 2);
   assert.equal(v.terms.length, 2);
+  assert.equal(v.terms[0].surface, "költségvetését");
   assert.equal("example" in v.terms[0], false);
-  assert.equal(v.category, "Magyarország");
+  assert.equal("surface" in v.terms[1], false); // not found in body: shown in the list, not highlighted
+  assert.equal(v.notes.length, v.body.length);
 });
 
 test("validate rejects too-short summaries and verbatim copies", () => {
-  assert.throws(() => validate({ ...goodAi, summary: ["Rövid."] }, []), /too short/);
-  const src = [goodAi.summary[0]];
+  assert.throws(() => validate({ ...goodAi, body: ["Rövid."] }, []), /too short/);
+  const src = [goodAi.body[0]];
   assert.throws(() => validate(goodAi, src), /copies source wording/);
 });
 
@@ -145,7 +176,7 @@ test("generate falls back to a schema-in-prompt request when responseJsonSchema 
 });
 
 test("explainStory retries once with the rejection reason, then gives up with null", async () => {
-  const { impl, calls } = fakeFetch([ok({ ...goodAi, summary: ["x"] }), ok({ ...goodAi, summary: ["y"] })]);
+  const { impl, calls } = fakeFetch([ok({ ...goodAi, body: ["x"] }), ok({ ...goodAi, body: ["y"] })]);
   const res = await explainStory(story, { apiKey: "k", model: "m", outletName: (id) => id, fetchImpl: impl, log: () => {} });
   assert.equal(res, null);
   assert.equal(calls.length, 2);
@@ -170,8 +201,21 @@ test("mergeWithPrevious keeps id, firstSeen and AI text when a report URL carrie
   assert.deepEqual(s.ai, { basedOn: 1 });
 });
 
-test("pickForAi prefers unexplained stories and re-explains ones that grew by 2+ outlets", () => {
-  const mk = (id, n, ai) => ({ id, reports: Array(n).fill({}), ...(ai ? { ai } : {}) });
-  const picked = pickForAi([mk("a", 3, { basedOn: 3 }), mk("b", 5, { basedOn: 2 }), mk("c", 1)], { top: 10, max: 5 });
-  assert.deepEqual(picked.map((s) => s.id), ["c", "b"]);
+test("pickForAi takes turns across groups, prefers unexplained stories, re-explains grown ones", () => {
+  const mk = (id, n, ai, group = "hu") => ({ id, group, reports: Array(n).fill({}), ...(ai ? { ai: { v: 2, ...ai } } : {}) });
+  const groups = { hu: { aiTop: 10, weight: 2 }, world: { aiTop: 1, weight: 1 } };
+  const stories = [mk("a", 3, { basedOn: 3 }), mk("b", 5, { basedOn: 2 }), mk("w1", 1, null, "world"), mk("w2", 1, null, "world"), mk("c", 1)];
+  const picked = pickForAi(stories, { max: 5, groups });
+  assert.deepEqual(picked.map((s) => s.id), ["c", "b", "w1"]);
+});
+
+test("pickForAi skips stories with fewer sources than the group minimum", () => {
+  const mk = (id, n) => ({ id, group: "hu", reports: Array(n).fill({}) });
+  const picked = pickForAi([mk("two", 2), mk("three", 3)], { max: 5, groups: { hu: { aiTop: 5, minReports: 3 } } });
+  assert.deepEqual(picked.map((s) => s.id), ["three"]);
+});
+
+test("pickForAi re-explains stories written in an older format", () => {
+  const old = { id: "o", group: "hu", reports: [{}], ai: { basedOn: 1 } }; // v1 had no "v"
+  assert.deepEqual(pickForAi([old], { max: 5, groups: { hu: { aiTop: 5 } } }).map((s) => s.id), ["o"]);
 });

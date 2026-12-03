@@ -8,59 +8,83 @@ const API_BASE = process.env.GEMINI_API_BASE ?? "https://generativelanguage.goog
 
 export const CATEGORIES = ["Magyarország", "EU", "Világ"];
 
+/** Bumped when the output format changes; stories with an older version are re-explained. */
+export const AI_VERSION = 2;
+
 // The output contract. Kept flat and small so the API's constrained decoding accepts it.
 export const RESPONSE_SCHEMA = {
   type: "object",
   properties: {
     category: { type: "string", enum: CATEGORIES, description: "Where the story happens." },
-    summary: {
+    headline: { type: "string", description: "Neutral Hungarian headline in your own words, at most 110 characters." },
+    lede: { type: "string", description: "1-2 Hungarian sentences: the core of the story." },
+    body: {
       type: "array",
       items: { type: "string" },
       minItems: 2,
       maxItems: 4,
-      description: "2-4 short paragraphs in Hungarian, 90-180 words in total.",
+      description: "2-4 short Hungarian paragraphs that tell the story, 80-220 words in total.",
     },
+    notes: {
+      type: "array",
+      items: { type: "string" },
+      minItems: 2,
+      maxItems: 4,
+      description: "One note per body paragraph, same order: what that paragraph means and why it matters, in 1-2 plain sentences.",
+    },
+    why: { type: "string", description: "Miért fontos? 1-2 neutral sentences on whom or what this affects." },
     terms: {
       type: "array",
-      minItems: 1,
+      minItems: 2,
       maxItems: 5,
       items: {
         type: "object",
         properties: {
-          term: { type: "string", description: "The term exactly as a reader would meet it, in Hungarian." },
-          explanation: { type: "string", description: "1-2 plain-language Hungarian sentences." },
+          term: { type: "string", description: "The term in its dictionary form, in Hungarian." },
+          surface: { type: "string", description: "The exact form in which the term appears in body, copied character for character." },
+          explanation: { type: "string", description: "What the term means in general: 1-2 plain Hungarian sentences." },
+          inContext: { type: "string", description: "What the term means in this story: 1 Hungarian sentence." },
           example: { type: "string", description: "One everyday Hungarian example sentence, or an empty string." },
         },
-        required: ["term", "explanation", "example"],
+        required: ["term", "surface", "explanation", "inContext", "example"],
       },
     },
   },
-  required: ["category", "summary", "terms"],
+  required: ["category", "headline", "lede", "body", "notes", "why", "terms"],
 };
 
 export const SYSTEM_PROMPT = `You write for Politika360, a Hungarian political news explainer for 16-25 year olds.
-You get the headlines and short RSS leads that several Hungarian news outlets published about ONE story.
-Write in Hungarian. Return JSON that follows the schema.
+You get the headlines and short leads that several news sources published about ONE story.
+Some inputs may be in English: always write in Hungarian. Return JSON that follows the schema.
 
-summary: a detailed, neutral description of what happened, in 2-4 short paragraphs (90-180 words total).
-- Use only facts that appear in the inputs. Do not add background facts, numbers, names or dates that are not in the inputs.
-- If outlets report different claims or framings, attribute them ("a(z) X szerint ..., a(z) Y szerint ...") with equal weight and length.
-- Attribute claims made by politicians or parties to them; never state a contested claim as fact.
+Write the story out as a short, neutral news item in your own words:
+- headline: a factual headline, no clickbait, no loaded words.
+- lede: the core of the story in 1-2 sentences.
+- body: 2-4 short paragraphs (80-220 words in total) that tell what happened.
+- Facts about the event must come from the inputs only. Do not add numbers, names, dates or claims that are not in the inputs.
+- If sources report different claims or framings, attribute them ("a(z) X szerint ..., a(z) Y szerint ...") with equal weight and length.
+- Attribute statements by politicians, parties or governments to them; never state a contested claim as fact.
 - No evaluative or loaded words (e.g. botrányos, sikeres, hatalmas, kínos), no opinions, no predictions, no advice on whom to vote for.
 - Paraphrase. Never copy a sequence of more than five consecutive words from any input.
 
-terms: 2-5 political, legal, economic or institutional terms from this story that a 16-25 year old may not know
-(e.g. institutions, procedures, legal or budget concepts). Do not pick people or parties as terms.
-- explanation: what the term means in general, in 1-2 plain sentences, without claims about this specific story.
-- example: one short everyday example that makes it concrete, or "" if none fits.`;
+notes: for each body paragraph, in the same order, 1-2 plain sentences that help a young reader understand it:
+what it means and why it matters. You may use general, uncontroversial background knowledge
+(how an institution or procedure works), but no new facts about this event.
 
-/** Builds the user message: outlet name, headline and lead for every report. */
+why: 1-2 neutral sentences on whom or what the story affects.
+
+terms: 2-5 political, legal, economic or institutional terms used in body that a 16-25 year old may not know.
+Not people, not parties. "surface" must be copied exactly from body so it can be highlighted there.
+- explanation: what the term means in general. inContext: what it means in this story.
+- example: one short everyday example, or "".`;
+
+/** Builds the user message: source name, headline and lead for every report. */
 export function buildPrompt(story, outletName) {
   const lines = story.reports.map((r, i) => {
     const lead = r.lead && r.lead !== r.title ? `\n   Bevezető: ${r.lead}` : "";
     return `${i + 1}. ${outletName(r.outlet)}: ${r.title}${lead}`;
   });
-  return `Hírforrások ugyanarról a történetről:\n${lines.join("\n")}`;
+  return `Források ugyanarról a történetről:\n${lines.join("\n")}`;
 }
 
 // ---------- verbatim-copy guard ----------
@@ -93,29 +117,58 @@ export function findCopiedRun(output, sources, n = 8) {
 // ---------- validation ----------
 
 const clean = (s) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim() : "");
+const wordCount = (arr) => arr.join(" ").split(/\s+/).filter(Boolean).length;
+
+/** Finds `surface` in the paragraphs (exact, then case-insensitive) and returns the text as written there. */
+function locate(surface, body) {
+  if (!surface) return "";
+  for (const p of body) if (p.includes(surface)) return surface;
+  const needle = surface.toLocaleLowerCase("hu");
+  for (const p of body) {
+    const i = p.toLocaleLowerCase("hu").indexOf(needle);
+    if (i >= 0) return p.slice(i, i + surface.length);
+  }
+  return "";
+}
 
 /** Checks and normalises the model output; throws with a reason when it is unusable. */
 export function validate(raw, sources) {
   if (!raw || typeof raw !== "object") throw new Error("not an object");
   const category = CATEGORIES.includes(raw.category) ? raw.category : "Magyarország";
-  const summary = (Array.isArray(raw.summary) ? raw.summary : []).map(clean).filter((p) => p.length >= 20).slice(0, 4);
-  const wordCount = summary.join(" ").split(/\s+/).length;
-  if (summary.length === 0 || wordCount < 40) throw new Error(`summary too short (${wordCount} words)`);
-  if (wordCount > 320) throw new Error(`summary too long (${wordCount} words)`);
+  const headline = clean(raw.headline);
+  if (headline.length < 15 || headline.length > 160) throw new Error(`bad headline length (${headline.length})`);
+  const lede = clean(raw.lede);
+  if (lede.split(/\s+/).length < 8) throw new Error("lede too short");
+  const body = (Array.isArray(raw.body) ? raw.body : []).map(clean).filter((p) => p.length >= 20).slice(0, 4);
+  const words = wordCount(body);
+  if (body.length === 0 || words < 40) throw new Error(`body too short (${words} words)`);
+  if (words > 420) throw new Error(`body too long (${words} words)`);
+  const rawNotes = Array.isArray(raw.notes) ? raw.notes.map(clean) : [];
+  const notes = body.map((_, i) => rawNotes[i] ?? "");
+  const why = clean(raw.why);
+
   const seen = new Set();
   const terms = (Array.isArray(raw.terms) ? raw.terms : [])
-    .map((t) => ({ term: clean(t?.term), explanation: clean(t?.explanation), example: clean(t?.example) }))
+    .map((t) => ({
+      term: clean(t?.term),
+      surface: locate(clean(t?.surface) || clean(t?.term), body),
+      explanation: clean(t?.explanation),
+      inContext: clean(t?.inContext),
+      example: clean(t?.example),
+    }))
     .filter((t) => t.term.length >= 2 && t.term.length <= 60 && t.explanation.length >= 15)
     .filter((t) => {
       const k = t.term.toLocaleLowerCase("hu");
       return seen.has(k) ? false : seen.add(k);
     })
-    .slice(0, 5);
+    .slice(0, 5)
+    .map((t) => Object.fromEntries(Object.entries(t).filter(([, v]) => v !== "")));
   if (terms.length === 0) throw new Error("no usable terms");
-  const allText = [...summary, ...terms.flatMap((t) => [t.explanation, t.example])].join("\n");
+
+  const allText = [headline, lede, ...body, ...notes, why, ...terms.flatMap((t) => [t.explanation, t.inContext ?? "", t.example ?? ""])].join("\n");
   const copied = findCopiedRun(allText, sources);
   if (copied) throw new Error(`copies source wording: "${copied}"`);
-  return { category, summary, terms: terms.map((t) => (t.example ? t : { term: t.term, explanation: t.explanation })) };
+  return { v: AI_VERSION, category, headline, lede, body, notes, ...(why ? { why } : {}), terms };
 }
 
 // ---------- API call ----------
