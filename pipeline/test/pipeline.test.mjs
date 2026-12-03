@@ -1,0 +1,166 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { isPolitical, parseFeed } from "../src/feeds.mjs";
+import { cluster, similarity, tokens } from "../src/cluster.mjs";
+import { explainStory, findCopiedRun, generate, validate } from "../src/gemini.mjs";
+import { mergeWithPrevious, pickForAi } from "../src/run.mjs";
+
+const item = (outlet, title, published, url = `https://${outlet}.hu/${encodeURIComponent(title)}`, lead = "") => ({
+  outlet,
+  title,
+  url,
+  published,
+  lead,
+});
+
+test("parseFeed reads RSS items and drops ones without a link or date", () => {
+  const xml = `<rss><channel>
+    <item><title><![CDATA[Elfogadta az Országgyűlés a költségvetést]]></title><link>https://a.hu/1</link>
+      <pubDate>Wed, 03 Dec 2026 06:00:00 GMT</pubDate><description>&lt;p&gt;Bevezető &amp;amp; szöveg&lt;/p&gt;</description></item>
+    <item><title>Nincs dátum</title><link>https://a.hu/2</link></item>
+  </channel></rss>`;
+  const items = parseFeed(xml, "a");
+  assert.equal(items.length, 1);
+  assert.equal(items[0].title, "Elfogadta az Országgyűlés a költségvetést");
+  assert.equal(items[0].published, "2026-12-03T06:00:00.000Z");
+  assert.match(items[0].lead, /Bevezető/);
+});
+
+test("parseFeed reads Atom entries with link href", () => {
+  const xml = `<feed><entry><title>EU-csúcs Brüsszelben</title><link rel="alternate" href="https://b.hu/x"/>
+    <updated>2026-12-02T10:00:00Z</updated><summary>Rövid</summary></entry></feed>`;
+  const [it] = parseFeed(xml, "b");
+  assert.equal(it.url, "https://b.hu/x");
+});
+
+test("isPolitical keeps politics and drops sport sections and look-alike words", () => {
+  assert.ok(isPolitical(item("x", "A kormány új rendeletet adott ki", "2026-12-03T06:00:00Z")));
+  assert.ok(isPolitical(item("x", "Az EU-s támogatásokról vitáztak", "2026-12-03T06:00:00Z")));
+  assert.ok(!isPolitical(item("x", "Erős lett az euró a forinttal szemben", "2026-12-03T06:00:00Z")));
+  assert.ok(
+    !isPolitical(item("x", "A klub elnöke a párt támogatója", "2026-12-03T06:00:00Z", "https://x.hu/sport/foci/2026/1")),
+  );
+});
+
+test("tokens and similarity match differently worded headlines about one story", () => {
+  const a = tokens("Fejes Péter legfőbb ügyész nem fog szotyizni");
+  const b = tokens("Az új legfőbb ügyész, Fejes Péter ígérete");
+  assert.ok(similarity(a, b) >= 0.5);
+});
+
+test("cluster groups the same story across outlets, one report per outlet", () => {
+  const stories = cluster([
+    item("telex", "Fejes Péter legfőbb ügyész interjút adott", "2026-12-03T05:00:00Z"),
+    item("444", "Interjút adott Fejes Péter legfőbb ügyész", "2026-12-03T06:00:00Z"),
+    item("telex", "Fejes Péter legfőbb ügyész újabb interjút adott", "2026-12-03T07:00:00Z"),
+    item("hvg", "Elfogadták a vagyonadót a parlamentben", "2026-12-03T06:30:00Z"),
+  ]);
+  assert.equal(stories.length, 3);
+  assert.deepEqual(stories[0].items.map((i) => i.outlet), ["telex", "444"]);
+});
+
+test("findCopiedRun spots an 8-word run copied from a source, ignoring case and punctuation", () => {
+  const src = ["A kormány szerdán benyújtotta a jövő évi költségvetésről szóló törvényjavaslatot az Országgyűlésnek."];
+  assert.ok(findCopiedRun("Hír: a Kormány szerdán benyújtotta a jövő évi költségvetésről szóló törvényjavaslatot.", src));
+  assert.equal(findCopiedRun("A kabinet benyújtotta a 2027-es büdzsé tervezetét a parlamentnek szerdán.", src), null);
+});
+
+const goodAi = {
+  category: "Magyarország",
+  summary: [
+    "A kabinet szerdán a parlament elé vitte a következő évre szóló pénzügyi tervét, amelyről a képviselők a jövő héten kezdenek vitát.",
+    "A kormányoldal szerint a terv a családokat segíti, az ellenzéki pártok szerint viszont nem kezeli az árak emelkedését. A szavazás időpontját még nem jelentették be.",
+  ],
+  terms: [
+    { term: "költségvetés", explanation: "Az állam egy évre szóló pénzügyi terve: mennyi bevétel várható és mire költik.", example: "" },
+    { term: "általános vita", explanation: "A parlamenti tárgyalás első szakasza, amikor a javaslat egészéről beszélnek.", example: "Mint amikor egy osztály először a kirándulás ötletéről beszél, nem a részletekről." },
+  ],
+};
+
+test("validate accepts a good answer and drops empty examples", () => {
+  const v = validate(goodAi, ["Benyújtották a költségvetést"]);
+  assert.equal(v.terms.length, 2);
+  assert.equal("example" in v.terms[0], false);
+  assert.equal(v.category, "Magyarország");
+});
+
+test("validate rejects too-short summaries and verbatim copies", () => {
+  assert.throws(() => validate({ ...goodAi, summary: ["Rövid."] }, []), /too short/);
+  const src = [goodAi.summary[0]];
+  assert.throws(() => validate(goodAi, src), /copies source wording/);
+});
+
+const story = {
+  id: "s-1",
+  reports: [
+    { outlet: "telex", title: "Benyújtották a költségvetést", url: "https://t.hu/1", published: "2026-12-03T05:00:00Z", lead: "" },
+    { outlet: "444", title: "Itt a jövő évi büdzsé", url: "https://4.hu/1", published: "2026-12-03T06:00:00Z", lead: "" },
+  ],
+};
+
+/** Minimal fetch stand-in that replays canned responses and records the requests. */
+function fakeFetch(responses) {
+  const calls = [];
+  const impl = async (url, init) => {
+    calls.push({ url, init, body: JSON.parse(init.body) });
+    const r = responses.shift();
+    return new Response(typeof r.body === "string" ? r.body : JSON.stringify(r.body), {
+      status: r.status ?? 200,
+      headers: r.headers ?? {},
+    });
+  };
+  return { impl, calls };
+}
+const ok = (obj) => ({ body: { candidates: [{ content: { parts: [{ text: JSON.stringify(obj) }] } }] } });
+
+test("generate sends the key in a header (not the URL) and requests JSON output", async () => {
+  const { impl, calls } = fakeFetch([ok(goodAi)]);
+  const out = await generate({ apiKey: "test-key", model: "m", prompt: "p", fetchImpl: impl });
+  assert.equal(out.category, "Magyarország");
+  assert.equal(calls[0].init.headers["x-goog-api-key"], "test-key");
+  assert.ok(!calls[0].url.includes("test-key"));
+  assert.equal(calls[0].body.generationConfig.responseMimeType, "application/json");
+});
+
+test("generate falls back to a schema-in-prompt request when responseJsonSchema is rejected", async () => {
+  const { impl, calls } = fakeFetch([
+    { status: 400, body: 'Invalid JSON payload received. Unknown name "responseJsonSchema"' },
+    ok(goodAi),
+  ]);
+  await generate({ apiKey: "k", model: "m", prompt: "p", fetchImpl: impl });
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1].body.generationConfig.responseJsonSchema, undefined);
+  assert.match(calls[1].body.systemInstruction.parts[0].text, /JSON Schema/);
+});
+
+test("explainStory retries once with the rejection reason, then gives up with null", async () => {
+  const { impl, calls } = fakeFetch([ok({ ...goodAi, summary: ["x"] }), ok({ ...goodAi, summary: ["y"] })]);
+  const res = await explainStory(story, { apiKey: "k", model: "m", outletName: (id) => id, fetchImpl: impl, log: () => {} });
+  assert.equal(res, null);
+  assert.equal(calls.length, 2);
+  assert.match(calls[1].body.systemInstruction.parts[0].text, /previous answer was rejected/);
+});
+
+test("explainStory stops the run on an invalid key", async () => {
+  const { impl } = fakeFetch([{ status: 400, body: "API key not valid. Please pass a valid API key. API_KEY_INVALID" }]);
+  await assert.rejects(
+    explainStory(story, { apiKey: "bad", model: "m", outletName: (id) => id, fetchImpl: impl, log: () => {} }),
+    /API key not valid/,
+  );
+});
+
+test("mergeWithPrevious keeps id, firstSeen and AI text when a report URL carries over", () => {
+  const prev = {
+    stories: [{ id: "s-old", firstSeen: "2026-12-02T10:00:00Z", reports: [{ url: "https://4.hu/1" }], ai: { basedOn: 1 } }],
+  };
+  const [s] = mergeWithPrevious([{ items: story.reports, latest: "2026-12-03T06:00:00Z" }], prev, "2026-12-03T07:00:00Z");
+  assert.equal(s.id, "s-old");
+  assert.equal(s.firstSeen, "2026-12-02T10:00:00Z");
+  assert.deepEqual(s.ai, { basedOn: 1 });
+});
+
+test("pickForAi prefers unexplained stories and re-explains ones that grew by 2+ outlets", () => {
+  const mk = (id, n, ai) => ({ id, reports: Array(n).fill({}), ...(ai ? { ai } : {}) });
+  const picked = pickForAi([mk("a", 3, { basedOn: 3 }), mk("b", 5, { basedOn: 2 }), mk("c", 1)], { top: 10, max: 5 });
+  assert.deepEqual(picked.map((s) => s.id), ["c", "b"]);
+});

@@ -1,22 +1,24 @@
-name: Deploy landing to GitHub Pages
+name: Deploy site to GitHub Pages
 
+# Builds the static Next.js site from content/ and data/articles.json and publishes it.
+# Runs on pushes to main and is called by the news pipeline after each data update.
 on:
   push:
     branches: [main]
-    paths: ["web/**", "content/**", ".github/workflows/pages.yml"]
+    paths: ["web/**", "content/**", "data/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
-  # Rebuild every 30 minutes so the headline feed from the 13 outlets stays fresh.
-  schedule:
-    - cron: "7,37 * * * *"
+  workflow_call:
+    inputs:
+      ref:
+        description: "Branch or commit to build (the pipeline passes the branch it just pushed to)"
+        type: string
+        required: false
+        default: ""
 
 permissions:
   contents: read
   pages: write
   id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
   build:
@@ -26,13 +28,15 @@ jobs:
         working-directory: web
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
           cache-dependency-path: web/package-lock.json
       - run: npm ci
-      - run: npm run build  # prebuild: sync content + fetch the outlet feeds
+      - run: npm run build # prebuild copies content/ and data/articles.json; postbuild fixes prefetch paths
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -41,6 +45,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
