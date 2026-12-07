@@ -39,7 +39,7 @@ export function corsHeaders(origin, allowed) {
  */
 export async function cacheKey({ text, storyId, title = "", paragraph = "", outlets = "", date = "" }) {
   const norm = (s) => s.toLocaleLowerCase("hu");
-  const data = new TextEncoder().encode(JSON.stringify([norm(text), storyId, norm(title), norm(paragraph), norm(outlets), date]));
+  const data = new TextEncoder().encode(JSON.stringify([ANSWER_VERSION, norm(text), storyId, norm(title), norm(paragraph), norm(outlets), date]));
   const hash = await crypto.subtle.digest("SHA-256", data);
   return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
 }
@@ -79,16 +79,31 @@ export class WindowLimiter {
 
 export const dayKey = (now = new Date()) => `calls:${now.toISOString().slice(0, 10)}`;
 
+/** Bump when the answer's shape changes, so cached answers in the old shape are not served. */
+export const ANSWER_VERSION = 2;
+
+export const KINDS = ["person", "place", "organisation", "concept", "other"];
+
 export const SYSTEM_PROMPT = `You explain things to 16-25 year old readers of Politika360, a neutral Hungarian political news explainer.
-The reader selected a piece of text in an article and wants to understand it. Write in Hungarian. Return JSON that follows the schema.
+The reader selected a piece of text in an article and wants to understand it. Write in Hungarian, like a helpful friend
+who knows politics: plain, warm, short. Return JSON that follows the schema.
 
 - term: the selected thing in its base (dictionary) form with correct capitalisation, never the inflected form that was
   selected. A person: their full name as the article gives it (e.g. "Eisenkotot" -> "Gadi Eisenkot"). An adjective made
   from a place: the place ("izraeli" -> "Izrael", "brüsszeli" -> "Brüsszel"). An institution or party: its full official
   name ("az EP-ben" -> "Európai Parlament"). Other words: the dictionary form ("szankciókat" -> "szankció").
-- inGeneral: what it means in general, in 1-2 plain sentences.
-- inContext: what it means in the given article, in 1 sentence; "" if the article context does not help.
-- example: one short everyday example that makes it concrete, or "".
+- kind: person, place (country, city, region), organisation (party, institution, company), concept (legal or political
+  term, procedure, idea) or other.
+- text: 2-4 sentences of natural prose that fit what was selected. No headings, no lists, no "Általában:" style labels.
+  - person: who they are (office, party or institution), then their part in this story.
+  - place: one or two basic facts, then why it matters in this story.
+  - organisation: what it is and what it does, then its part in this story.
+  - concept: what it means in plain words, woven together with what it means in this story.
+- inStory: one sentence on the selection's part in this story only, or "" when the article does not say. It is shown
+  under an encyclopedia card, so it must not repeat general facts.
+- example: one short everyday comparison, only for an abstract concept where it really helps; otherwise "".
+- facts: up to 4 short label/value pairs that help at a glance and do not change often (e.g. for a country: "Főváros",
+  "EU-tag"; for a procedure: "Ki dönt?", "Meddig tart?"). Leave it empty for people and whenever you are not sure.
 - Neutral and factual: no opinions, no evaluative or loaded words, no predictions, no advice on whom to vote for.
 - Do not add facts about the specific event that are not in the article text you were given.
 - People and parties: say neutrally who they are and the role that matters for this article (e.g. office, party,
@@ -102,11 +117,17 @@ export const RESPONSE_SCHEMA = {
   type: "object",
   properties: {
     term: { type: "string" },
-    inGeneral: { type: "string" },
-    inContext: { type: "string" },
+    kind: { type: "string", enum: KINDS },
+    text: { type: "string", description: "2-4 sentences of natural Hungarian prose" },
+    inStory: { type: "string" },
     example: { type: "string" },
+    facts: {
+      type: "array",
+      maxItems: 4,
+      items: { type: "object", properties: { label: { type: "string" }, value: { type: "string" } }, required: ["label", "value"] },
+    },
   },
-  required: ["term", "inGeneral", "inContext", "example"],
+  required: ["term", "kind", "text", "inStory", "example", "facts"],
 };
 
 export function buildPrompt({ text, title, paragraph, outlets, date }) {
@@ -124,13 +145,19 @@ export function buildPrompt({ text, title, paragraph, outlets, date }) {
 /** Checks and trims the model's answer; throws when it is unusable. */
 export function validateOutput(raw) {
   const term = str(raw?.term).slice(0, 80);
-  const inGeneral = str(raw?.inGeneral);
-  if (!term || inGeneral.length < 15) throw new Error("unusable answer");
-  if (inGeneral.length > 600) throw new Error("answer too long");
-  const out = { term, inGeneral };
-  const inContext = str(raw?.inContext).slice(0, 400);
+  const text = str(raw?.text);
+  if (!term || text.length < 20) throw new Error("unusable answer");
+  if (text.length > 800) throw new Error("answer too long");
+  const kind = KINDS.includes(raw?.kind) ? raw.kind : "other";
+  const out = { term, kind, text };
+  const inStory = str(raw?.inStory).slice(0, 320);
   const example = str(raw?.example).slice(0, 300);
-  if (inContext) out.inContext = inContext;
+  if (inStory) out.inStory = inStory;
   if (example) out.example = example;
+  const facts = (Array.isArray(raw?.facts) ? raw.facts : [])
+    .map((f) => ({ label: str(f?.label).replace(/:$/, "").slice(0, 30), value: str(f?.value).slice(0, 90) }))
+    .filter((f) => f.label && f.value)
+    .slice(0, 4);
+  if (facts.length && kind !== "person") out.facts = facts;
   return out;
 }

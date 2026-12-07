@@ -4,7 +4,14 @@ import { buildPrompt, cacheKey, corsHeaders, MemoryCache, validateInput, validat
 import { handle } from "../src/index.mjs";
 
 const ORIGIN = "https://bizaza-devs.github.io";
-const answer = { term: "Európai Unió", inGeneral: "Huszonhét európai ország szövetsége, amely közös szabályokat hoz.", inContext: "Itt az uniós támogatásokról van szó.", example: "" };
+const answer = {
+  term: "Európai Unió",
+  kind: "organisation",
+  text: "Huszonhét európai ország szövetsége, amely közös szabályokat hoz. Itt az uniós támogatásokról van szó.",
+  inStory: "Itt az uniós támogatásokról van szó.",
+  example: "",
+  facts: [{ label: "Tagállamok", value: "27" }],
+};
 
 /** A fake Gemini endpoint that counts calls. */
 function gemini(responses = []) {
@@ -72,8 +79,18 @@ test("MemoryCache expires entries and evicts the oldest", () => {
 });
 
 test("validateOutput keeps the useful fields and rejects empty answers", () => {
-  assert.deepEqual(validateOutput({ ...answer, example: "" }), { term: answer.term, inGeneral: answer.inGeneral, inContext: answer.inContext });
-  assert.throws(() => validateOutput({ term: "EU", inGeneral: "rövid" }));
+  assert.deepEqual(validateOutput(answer), { term: answer.term, kind: "organisation", text: answer.text, inStory: answer.inStory, facts: answer.facts });
+  assert.throws(() => validateOutput({ term: "EU", text: "rövid" }));
+  // Unknown kinds fall back to "other"; empty facts are dropped; people never get AI facts.
+  assert.equal(validateOutput({ ...answer, kind: "weird" }).kind, "other");
+  assert.equal(validateOutput({ ...answer, facts: [{ label: "", value: "x" }] }).facts, undefined);
+  assert.equal(validateOutput({ ...answer, kind: "person" }).facts, undefined);
+});
+
+test("the prompt asks for natural prose, not fixed sections", async () => {
+  const { SYSTEM_PROMPT, RESPONSE_SCHEMA } = await import("../src/logic.mjs");
+  assert.match(SYSTEM_PROMPT, /No headings/);
+  assert.deepEqual(RESPONSE_SCHEMA.required, ["term", "kind", "text", "inStory", "example", "facts"]);
 });
 
 test("handle: 403 for other origins, 204 preflight, 405 for GET, 404 for other paths", async () => {

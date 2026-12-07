@@ -372,8 +372,9 @@ test.describe("written-out stories (pipeline output)", () => {
     await term.click();
     const panel = note(page);
     await expect(panel.getByText("AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Általában" })).toBeVisible();
+    // Flowing prose, not fixed "Ebben a hírben / Általában / Például" blocks.
+    await expect(panel.getByText("Ebben a hírben:", { exact: true })).toBeVisible();
+    await expect(panel.getByRole("heading", { name: "Általában" })).toHaveCount(0);
     await expect(panel.getByText("A hírről írt:")).toBeVisible();
     await panel.getByRole("button", { name: "Mentés" }).click();
     await expect(panel.getByRole("button", { name: "Elmentve" })).toBeVisible();
@@ -394,9 +395,9 @@ test.describe("written-out stories (pipeline output)", () => {
     const panel = note(page);
     await expect(panel.getByRole("heading", { name: "Mit jelent ez itt?" })).toBeVisible();
     await expect(panel.getByRole("heading", { name: "Miért fontos?" })).toBeVisible();
-    await expect(panel.getByText(/Ebben a hírben:/)).toBeVisible();
+    await expect(panel.getByText(/^A hír:/)).toBeVisible();
     await panel.locator("button.chip").first().click();
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(panel.getByText("Ebben a hírben:", { exact: true })).toBeVisible();
   });
 
   test("a paragraph's note button opens the same note", async ({ page }) => {
@@ -418,7 +419,7 @@ test.describe("written-out stories (pipeline output)", () => {
     await page.goto("./");
     await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"] button[data-term]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
-    await expect(note(page).getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(note(page).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
     await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
   });
 
@@ -494,7 +495,14 @@ test.describe("live explanations (explain Worker, mocked)", () => {
   test("when nothing pre-written fits, Joey thinks and shows the Worker's answer in context", async ({ page }) => {
     const bodies = await mockWorker(page, {
       delayMs: 600,
-      body: { term: "Időpont", inGeneral: "Egy hír megjelenésének ideje, óra és perc pontossággal.", inContext: "Itt azt mutatja, mikor írt a hírről utoljára egy lap.", example: "Például 09:21 azt jelenti, reggel kilenc óra huszonegy perc." },
+      body: {
+        term: "Időpont",
+        kind: "concept",
+        text: "Egy hír megjelenésének ideje, óra és perc pontossággal. Itt azt mutatja, mikor írt a hírről utoljára egy lap.",
+        inStory: "Itt azt mutatja, mikor írt a hírről utoljára egy lap.",
+        example: "09:21 azt jelenti, reggel kilenc óra huszonegy perc.",
+        facts: [{ label: "Formátum", value: "óra:perc" }],
+      },
     });
     await page.goto("./");
     await select(page);
@@ -503,15 +511,17 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await expect(panel.getByText("Gondolkodom…")).toBeVisible();
     await expect(panel.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
     await expect(panel.getByRole("heading", { level: 3 })).toHaveText("Időpont");
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Általában" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Például" })).toBeVisible();
+    // One short piece of prose, quick facts and an example: no fixed headings.
+    await expect(panel.getByText(/^Egy hír megjelenésének ideje, óra és perc pontossággal\. Itt azt mutatja/)).toBeVisible();
+    await expect(panel.locator("dt", { hasText: "Formátum" })).toBeVisible();
+    await expect(panel.getByText("Például:", { exact: true })).toBeVisible();
+    await expect(panel.getByRole("heading", { level: 4 })).toHaveCount(0);
     await expect(panel.getByText("A hírről írt:")).toBeVisible();
     expect(bodies).toHaveLength(1);
     expect(bodies[0]).toMatchObject({ text: expect.any(String), storyId: expect.stringMatching(/^s-/), title: expect.any(String) });
   });
 
-  test("a headline that is not written out sends its outlets and date as context", async ({ page }) => {
+  test("a headline that is not written out sends its outlets and date as context (and the Worker's earlier answer shape still works)", async ({ page }) => {
     const bodies = await mockWorker(page, {
       body: { term: "Magyar Péter", inGeneral: "Magyar politikus; a cikk idején a hír szereplője.", inContext: "A címben ő a hír főszereplője.", example: "" },
     });
@@ -519,12 +529,13 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await selectText(page, 'section[aria-labelledby="friss"] li h4', "start");
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
+    await expect(note(page).getByText(/^Magyar politikus; a cikk idején a hír szereplője\. A címben/)).toBeVisible();
     expect(bodies[0]).toMatchObject({ outlets: expect.stringMatching(/\w/), date: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/), title: expect.any(String) });
   });
 
   test("plain words in a written story get a live answer, without the paragraph note", async ({ page }) => {
     const bodies = await mockWorker(page, {
-      body: { term: "Tesztbekezdés", inGeneral: "Egy próbaszöveg, amely a felület működését mutatja be.", inContext: "Itt a kiírt hír első bekezdése.", example: "" },
+      body: { term: "Tesztbekezdés", kind: "other", text: "Egy próbaszöveg, amely a felület működését mutatja be.", inStory: "", example: "", facts: [] },
     });
     await page.goto("./");
     await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
@@ -591,7 +602,14 @@ test.describe("Wikipedia lookups", () => {
   test("a selected person gets an infobox (Wikipedia + Wikidata) with attribution, and the live note says what it means here", async ({ page }, info) => {
     const queries = await mockWiki(page, { hu: [rubio], en: [] }, wikidata);
     const bodies = await mockWorker(page, {
-      body: { term: "Marco Rubio", inGeneral: "Amerikai politikus.", inContext: "A hírben ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.", example: "" },
+      body: {
+        term: "Marco Rubio",
+        kind: "person",
+        text: "Amerikai politikus. A hírben ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.",
+        inStory: "Ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.",
+        example: "",
+        facts: [],
+      },
     });
     await page.goto("./");
     await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
@@ -608,8 +626,9 @@ test.describe("Wikipedia lookups", () => {
     await expect(box.getByRole("img", { name: "Marco Rubio" })).toBeVisible();
     await expect(panel.getByRole("link", { name: /Wikipédia: Marco Rubio/ })).toHaveAttribute("href", /hu\.wikipedia\.org\/wiki\/Marco_Rubio/);
     await expect(panel.getByRole("link", { name: "CC BY-SA 4.0" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
-    await expect(panel.getByText(/figyelmeztette a NATO-t/)).toBeVisible();
+    // Under the card only the person's part in this story, introduced to fit a person.
+    await expect(panel.getByText("Szerepe ebben a hírben:", { exact: true })).toBeVisible();
+    await expect(panel.getByText(/^Szerepe ebben a hírben: Ő figyelmeztette a NATO-t/)).toBeVisible();
     await expect(panel.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
     expect(queries).toEqual([]); // the exact title was found directly, no search needed
     expect(bodies[0]).toMatchObject({ text: "Marco Rubio", title: expect.stringContaining("Rubio") });
