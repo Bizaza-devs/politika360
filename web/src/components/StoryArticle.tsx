@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState, type ReactNode } from "react";
-import { ChevronDown, Sparkles } from "lucide-react";
+import { ChevronDown, MessageCircleQuestion, Sparkles } from "lucide-react";
 import { aiTermId, markAiTerms, type FeedStory, type Outlet, type Segment, type StoryAi } from "@/lib/types";
 import { Coverage } from "./Coverage";
 
@@ -14,6 +14,8 @@ type Props = {
   when: (iso: string) => string;
   renderSegs: (segs: Segment[]) => ReactNode;
   onOpenTerm: (id: string, el: Element) => void;
+  /** Opens the paragraph's pre-written note ("Mit jelent ez itt?"). */
+  onParagraph: (i: number) => void;
 };
 
 const genFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Budapest" });
@@ -22,7 +24,7 @@ const genFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric",
  * A story written out by the pipeline: neutral headline, lede, paragraphs with the key terms
  * highlighted, "Miért fontos?", and the sources it is based on. Always labelled as AI-written.
  */
-export function StoryArticle({ story, ai, outlets, failed, outletName, when, renderSegs, onOpenTerm }: Props) {
+export function StoryArticle({ story, ai, outlets, failed, outletName, when, renderSegs, onOpenTerm, onParagraph }: Props) {
   const [open, setOpen] = useState(false);
   const bodyId = useId();
   const used = new Set<number>();
@@ -64,6 +66,17 @@ export function StoryArticle({ story, ai, outlets, failed, outletName, when, ren
         {shown.map((segs, i) => (
           <p key={i} data-para={i}>
             {renderSegs(segs)}
+            {ai.notes[i] && (
+              <button
+                type="button"
+                onClick={() => onParagraph(i)}
+                aria-label={`Mit jelent ez itt? (${i + 1}. bekezdés)`}
+                title="Mit jelent ez itt?"
+                className="para-note ml-1.5 inline-flex translate-y-[3px] items-center rounded-full p-0.5 text-ink-soft hover:bg-mist hover:text-ink"
+              >
+                <MessageCircleQuestion className="h-[18px] w-[18px]" aria-hidden />
+              </button>
+            )}
           </p>
         ))}
       </div>

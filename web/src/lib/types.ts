@@ -106,7 +106,7 @@ export interface Feed {
 }
 
 /** The written-out version of a story, if the pipeline produced one in the current format. */
-export const writeUp = (s: FeedStory): StoryAi | null => (s.ai && s.ai.v === 2 && Array.isArray(s.ai.body) ? s.ai : null);
+export const writeUp = (s: FeedStory): StoryAi | null => (s.ai && s.ai.v >= 2 && Array.isArray(s.ai.body) ? s.ai : null);
 
 export const aiTermId = (storyId: string, n: number) => `ai:${storyId}:${n}`;
 
@@ -219,16 +219,29 @@ const norm = (s: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-/** Finds the best explanation for a free text selection: the longest term or alias it contains or is part of. */
-export function matchExplain(selection: string, explains: Record<string, Explain>): Explain | null {
+// Common Hungarian case endings and plurals, for matching "katát" or "Európai Bizottságot" to their terms.
+const ENDINGS = "t|ot|et|öt|at|k|ok|ek|ök|ak|nak|nek|ban|ben|ba|be|ból|ből|ról|ről|tól|től|ra|re|hoz|hez|höz|nál|nél|val|vel|ért|on|en|ön|n|ig|é|ék|i";
+const ENDING = new RegExp(`^(?:${ENDINGS})$`, "u");
+
+/**
+ * The explanation whose term (or an alias) IS the selection: the same words, ignoring case and
+ * punctuation, or the term with a short Hungarian ending ("kata" -> "katát", "Európai Bizottságot").
+ * A phrase that merely contains a term is not a match: the reader asked about the phrase.
+ */
+export function exactExplain(selection: string, explains: Record<string, Explain>): Explain | null {
   const sel = norm(selection);
-  if (sel.length < 3) return null;
+  if (sel.length < 2) return null;
   let best: { e: Explain; len: number } | null = null;
   for (const e of Object.values(explains)) {
     for (const cand of [e.term, ...(e.aliases ?? [])]) {
       const c = norm(cand);
-      if (c.length < 3) continue;
-      if (sel.includes(c) || (c.includes(sel) && sel.length >= 5)) {
+      if (c.length < 2) continue;
+      // A short ending after the term, or after its stem when a final a/e lengthens (Európa -> Európát).
+      const rest = (stem: string) => (stem.length >= 3 && sel.startsWith(stem) ? sel.slice(stem.length) : null);
+      const r = rest(c);
+      const rs = /[ae]$/.test(c) ? rest(c.slice(0, -1)) : null;
+      const inflected = (r !== null && ENDING.test(r)) || (rs !== null && new RegExp(`^${c.endsWith("a") ? "á" : "é"}(?:${ENDINGS})$`, "u").test(rs));
+      if (sel === c || inflected) {
         if (!best || c.length > best.len) best = { e, len: c.length };
       }
     }

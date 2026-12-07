@@ -160,3 +160,11 @@ test("buildPrompt gives a headline-only selection its outlets and date", () => {
   assert.match(p, /A hír dátuma: 2026-12-03/);
   assert.ok(!p.includes("A szöveg, amelyben szerepel")); // same as the title, not repeated
 });
+
+test("wrangler.toml: CORS only for the GitHub Pages site, and the KV counter is bound", async () => {
+  const { readFileSync } = await import("node:fs");
+  const toml = readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8");
+  assert.match(toml, /^ALLOWED_ORIGIN = "https:\/\/bizaza-devs\.github\.io"$/m);
+  assert.match(toml, /\[\[kv_namespaces\]\]\s*\nbinding = "USAGE"\s*\nid = "\w+"/);
+  assert.match(toml, /\[\[ratelimits\]\]\s*\nname = "PER_IP"/);
+});

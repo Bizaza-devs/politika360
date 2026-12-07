@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { Bookmark, BookmarkCheck, Sparkles, X } from "lucide-react";
+import { useEffect, useId, useState } from "react";
+import { ArrowUpRight, Bookmark, BookmarkCheck, Send, Sparkles, X } from "lucide-react";
 import type { Explain, NewsItem } from "@/lib/types";
 import type { LiveExplanation } from "@/lib/liveExplain";
+import type { WikiSummary } from "@/lib/wiki";
 import { Diagram } from "./Diagram";
 import { Joey } from "./Joey";
 import { isSaved, SAVED_EVENT, toggleSaved } from "@/lib/saved";
@@ -22,8 +23,11 @@ export type NoteState =
   | { kind: "thinking"; text: string }
   | { kind: "explain"; explain: Explain; context?: NoteContext }
   | { kind: "context"; text: string; context: NoteContext; suggestions: Explain[] }
-  | { kind: "live"; text: string; live: LiveExplanation; context?: NoteContext }
+  | { kind: "lookup"; text: string; wiki: WikiSummary | null; live: LiveState; context?: NoteContext; related: Explain[] }
   | { kind: "unknown"; text: string; suggestions: Explain[]; reason?: string };
+
+/** The live explainer's part of a lookup: still loading, not configured ("off"), failed, or its answer. */
+export type LiveState = "loading" | "off" | "failed" | LiveExplanation;
 
 type Props = {
   state: NoteState;
@@ -69,7 +73,8 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         <div className="mt-4 flex items-start gap-3">
           <Joey state="curious" size={72} className="-mt-1 shrink-0" />
           <p className="font-text text-[16px] leading-relaxed">
-            {state.reason ?? "Most nem érem el a magyarázó szolgáltatást. Ez átmeneti hiba: próbáld újra egy kicsit később."}
+            {state.reason ??
+              "Erre nem találtam szócikket a Wikipédián, és az AI-magyarázó most nem érhető el. Próbáld egy rövidebb kijelöléssel, például egy névvel vagy egy fogalommal."}
           </p>
         </div>
         {state.suggestions.length > 0 && (
@@ -90,41 +95,64 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
     );
   }
 
-  if (state.kind === "live") {
-    const { live, context: c } = state;
+  if (state.kind === "lookup") {
+    const { wiki, live, context: c, related } = state;
+    const answer = typeof live === "object" ? live : null;
     return (
       <article className="px-6 py-6" aria-live="polite">
-        <Head title={live.term} onClose={onClose} />
-        <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink/25 px-2.5 py-0.5 font-head text-[12px] font-semibold text-ink-soft">
-          <Sparkles className="h-3.5 w-3.5" aria-hidden /> Élő AI-magyarázat, nem ellenőriztük kézzel
-        </p>
-        {live.inContext && (
-          <section className="mt-4">
-            <h4 className="font-head text-[13px] font-semibold">Ebben a hírben</h4>
-            <p className="mt-1 font-text text-[17px] leading-[1.55]">{live.inContext}</p>
+        <Head title={wiki?.title ?? answer?.term ?? quote(state.text)} onClose={onClose} />
+        {wiki && <WikiBlock wiki={wiki} />}
+
+        {/* What it means in this story: the live explainer (Gemini), always labelled as AI text. */}
+        {live === "loading" && (
+          <section className="mt-5 flex items-center gap-3 rounded-lg bg-paper/60 p-3 ring-1 ring-ink/10">
+            <Joey state="thinking" size={44} />
+            <p className="font-text text-[16px] italic">Utánanézek, mit jelent ebben a hírben…</p>
           </section>
         )}
-        <section className={live.inContext ? "mt-5" : "mt-4"}>
-          <h4 className="font-head text-[13px] font-semibold">Általában</h4>
-          <p className="mt-1 font-text text-[16px] leading-[1.55]">{live.inGeneral}</p>
-        </section>
-        {live.example && (
+        {answer && (
           <section className="mt-5">
-            <h4 className="font-head text-[13px] font-semibold">Például</h4>
-            <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{live.example}</p>
-          </section>
-        )}
-        {c?.note && (
-          <section className="mt-5 rounded-lg bg-paper/60 p-3 ring-1 ring-ink/10">
-            <h4 className="font-head text-[13px] font-semibold">Ebben a bekezdésben</h4>
-            <p className="mt-1 font-text text-[16px] leading-[1.55]">{c.note}</p>
+            <h4 className="font-head text-[13px] font-semibold">Ebben a hírben</h4>
+            {(answer.inContext || !wiki) && (
+              <p className="mt-1 font-text text-[17px] leading-[1.55]">{answer.inContext || answer.inGeneral}</p>
+            )}
+            {!wiki && answer.inContext && (
+              <>
+                <h4 className="mt-4 font-head text-[13px] font-semibold">Általában</h4>
+                <p className="mt-1 font-text text-[16px] leading-[1.55]">{answer.inGeneral}</p>
+              </>
+            )}
+            {!wiki && answer.example && (
+              <>
+                <h4 className="mt-4 font-head text-[13px] font-semibold">Például</h4>
+                <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{answer.example}</p>
+              </>
+            )}
+            <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink/25 px-2.5 py-0.5 font-head text-[12px] font-semibold text-ink-soft">
+              <Sparkles className="h-3.5 w-3.5" aria-hidden /> Élő AI-magyarázat, nem ellenőriztük kézzel
+            </p>
           </section>
         )}
         {c?.title && (
           <p className="mt-5 font-head text-[13px] text-ink-soft">
-            Ebben a hírben: <span className="text-ink">{c.title}</span>
+            A hír: <span className="text-ink">{c.title}</span>
           </p>
         )}
+        {related.length > 0 && (
+          <>
+            <p className="mt-4 font-head text-[13px] font-semibold">Kapcsolódó fogalmak:</p>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {related.map((s) => (
+                <li key={s.id}>
+                  <button onClick={() => onOpenTerm(s.id)} className="chip">
+                    {s.term}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+        <AskBox about={wiki?.title ?? answer?.term ?? state.text} />
         {c && c.sources.length > 0 && <Sources label="A hírről írt:" sources={c.sources} />}
       </article>
     );
@@ -165,6 +193,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
             </ul>
           </>
         )}
+        <AskBox about="erről a bekezdésről" />
         <Sources label="A hírről írt:" sources={c.sources} />
       </article>
     );
@@ -190,13 +219,6 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
       ) : (
         <p className="mt-4 font-text text-[17px] leading-[1.55]">{e.short}</p>
       )}
-      {ctx?.note && (
-        <section className="mt-5 rounded-lg bg-paper/60 p-3 ring-1 ring-ink/10">
-          <h4 className="font-head text-[13px] font-semibold">Ebben a bekezdésben</h4>
-          <p className="mt-1 font-text text-[16px] leading-[1.55]">{ctx.note}</p>
-        </section>
-      )}
-
       {e.example && (
         <section className="mt-5">
           <h4 className="font-head text-[13px] font-semibold">Például</h4>
@@ -235,6 +257,8 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         )}
       </section>
       )}
+
+      <AskBox about={e.term} />
 
       <div className="mt-6 flex items-center justify-between gap-3 border-t border-ink/15 pt-3">
         <p className="text-[12px] text-ink-soft">
@@ -311,5 +335,85 @@ function Head({ title, onClose }: { title: string; onClose: () => void }) {
         <X className="h-5 w-5" />
       </button>
     </div>
+  );
+}
+
+/** A Wikipedia summary, like following a link: description, the first sentences, thumbnail, and attribution. */
+function WikiBlock({ wiki }: { wiki: WikiSummary }) {
+  return (
+    <section className="mt-3" aria-label="Wikipédia">
+      {wiki.description && <p className="font-head text-[14px] font-semibold text-ink-soft">{wiki.description}</p>}
+      <div className="mt-2 flow-root">
+        {wiki.thumbnail && (
+          // eslint-disable-next-line @next/next/no-img-element -- a remote Wikimedia thumbnail on a static site
+          <img
+            src={wiki.thumbnail.src}
+            alt=""
+            width={wiki.thumbnail.width}
+            height={wiki.thumbnail.height}
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            className="float-right mb-2 ml-3 h-auto max-h-28 w-20 rounded-md object-cover ring-1 ring-ink/15"
+          />
+        )}
+        <p className="font-text text-[17px] leading-[1.55]" lang={wiki.lang}>
+          {wiki.extract}
+        </p>
+      </div>
+      <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[13px]">
+        <a href={wiki.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-bold underline underline-offset-[3px] hover:text-ink-soft">
+          Wikipédia{wiki.lang === "en" ? " (angol)" : ""}: {wiki.title}
+          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+        </a>
+      </p>
+      <p className="mt-1 text-[12px] text-ink-soft">
+        Szöveg: a Wikipédia szerkesztői,{" "}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
+          CC BY-SA 4.0
+        </a>
+        , rövidítve.
+      </p>
+    </section>
+  );
+}
+
+/** "Kérdezz erről…": a preview of follow-up questions. Nothing typed here is sent anywhere yet. */
+function AskBox({ about }: { about: string }) {
+  const id = useId();
+  const [asked, setAsked] = useState(false);
+  return (
+    <form
+      className="mt-6 rounded-xl border-[1.5px] border-dashed border-ink/35 p-3"
+      onSubmit={(ev) => {
+        ev.preventDefault();
+        setAsked(true);
+      }}
+    >
+      <div className="flex items-center justify-between gap-2">
+        <label htmlFor={id} className="font-head text-[13px] font-semibold">
+          Kérdezz erről…
+        </label>
+        <span className="rounded-full bg-ink px-2 py-0.5 font-head text-[11px] font-bold uppercase tracking-wide text-paper">Hamarosan</span>
+      </div>
+      <div className="mt-2 flex gap-2">
+        <input
+          id={id}
+          type="text"
+          maxLength={200}
+          autoComplete="off"
+          placeholder={`Mit kérdeznél? (${about.length > 30 ? about.slice(0, 28) + "…" : about})`}
+          onChange={() => setAsked(false)}
+          className="min-w-0 flex-1 rounded-lg border-[1.5px] border-ink/30 bg-paper px-3 py-2 font-text text-[16px] placeholder:text-ink-soft/70 focus:border-ink"
+        />
+        <button type="submit" aria-label="Kérdés elküldése (bemutató)" className="shrink-0 rounded-lg border-[1.5px] border-ink bg-paper px-3 hover:bg-mist">
+          <Send className="h-4 w-4" aria-hidden />
+        </button>
+      </div>
+      <p className="mt-2 text-[12px] leading-snug text-ink-soft" role={asked ? "status" : undefined}>
+        {asked
+          ? "Ez még csak bemutató: a kérdezés hamarosan érkezik. A kérdésedet nem küldtük el sehova."
+          : "Bemutató: a kérdezés még készül, ezért a beírt szöveg nem megy el sehova."}
+      </p>
+    </form>
   );
 }

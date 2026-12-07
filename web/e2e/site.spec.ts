@@ -72,9 +72,77 @@ async function mockWorker(page: Page, reply: WorkerReply) {
   return bodies;
 }
 
-// By default the Worker is "not configured", like a fresh deployment without the secret.
+const WIKI = /https:\/\/(hu|en)\.wikipedia\.org\//;
+type WikiPage = { title: string; description?: string; extract: string; thumbnail?: boolean };
+const fold = (t: string) => t.toLocaleLowerCase("hu").replace(/"/g, "").trim();
+
+/**
+ * Fakes Wikipedia (hu and en): the search API finds a page whose title equals, or contains as a word, one of the
+ * OR-ed candidates; page/summary returns it. Returns the search queries it received.
+ */
+async function mockWiki(page: Page, pages: Record<"hu" | "en", WikiPage[]> = { hu: [], en: [] }) {
+  const queries: string[] = [];
+  await page.unroute(WIKI);
+  await page.route(WIKI, async (route) => {
+    const url = new URL(route.request().url());
+    const lang = url.hostname.slice(0, 2) as "hu" | "en";
+    const cors = { "access-control-allow-origin": "*", "content-type": "application/json" };
+    if (url.pathname === "/w/api.php") {
+      const q = url.searchParams.get("srsearch") ?? "";
+      queries.push(`${lang}:${q}`);
+      const parts = q.split(" OR ").map(fold);
+      const hits = pages[lang].filter((p) => parts.some((c) => fold(p.title) === c || fold(p.title).split(" ").includes(c)));
+      return route.fulfill({ headers: cors, body: JSON.stringify({ query: { search: hits.map((p) => ({ title: p.title })) } }) });
+    }
+    const title = decodeURIComponent(url.pathname.split("/").pop()!).replace(/_/g, " ");
+    const hit = pages[lang].find((p) => p.title === title);
+    if (!hit) return route.fulfill({ status: 404, headers: cors, body: "{}" });
+    return route.fulfill({
+      headers: cors,
+      body: JSON.stringify({
+        type: "standard",
+        title: hit.title,
+        description: hit.description,
+        extract: hit.extract,
+        content_urls: { desktop: { page: `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(hit.title.replace(/ /g, "_"))}` } },
+        ...(hit.thumbnail
+          ? { thumbnail: { source: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='100'%3E%3Crect width='80' height='100' fill='%23c9ccd4'/%3E%3C/svg%3E", width: 80, height: 100 } }
+          : {}),
+      }),
+    });
+  });
+  return queries;
+}
+
+/** Selects the first occurrence of `word` in a text node inside `scope`, then fires pointerup. */
+async function selectWord(page: Page, scope: string, word: string) {
+  const handle = page.locator(scope, { hasText: word }).first();
+  await handle.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(300);
+  await handle.evaluate((el, word) => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      const i = n.textContent!.indexOf(word);
+      if (i < 0) continue;
+      const range = document.createRange();
+      range.setStart(n, i);
+      range.setEnd(n, i + word.length);
+      window.getSelection()!.removeAllRanges();
+      window.getSelection()!.addRange(range);
+      document.dispatchEvent(new PointerEvent("pointerup", { bubbles: true }));
+      return;
+    }
+    throw new Error(`"${word}" not found`);
+  }, word);
+}
+
+const SHOTS = process.env.SHOTS_DIR;
+
+// By default the Worker is "not configured", like a fresh deployment without the secret, and Wikipedia
+// finds nothing. No test reaches the real network.
 test.beforeEach(async ({ page }) => {
   await mockWorker(page, { status: 503, body: { error: "not_configured", message: "A magyarázó szolgáltatás még nincs beállítva." } });
+  await mockWiki(page);
 });
 
 test.describe("pages load cleanly", () => {
@@ -217,7 +285,7 @@ test.describe("explanations", () => {
     await selectText(page, 'section[aria-labelledby="friss"] li time');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     const panel = note(page);
-    await expect(panel.getByText(/átmeneti hiba/)).toBeVisible();
+    await expect(panel.getByText(/nem találtam szócikket a Wikipédián/)).toBeVisible();
     const chip = panel.locator("button.chip").first();
     if (await chip.count()) {
       const label = (await chip.textContent())!;
@@ -226,12 +294,16 @@ test.describe("explanations", () => {
     }
   });
 
-  test("selecting a phrase that touches a term explains that term", async ({ page }) => {
+  test("a phrase that only touches a term is explained as the phrase, with the term offered", async ({ page }) => {
     await page.goto("./");
+    const term = page.locator("[data-news] .space-y-4 p button[data-term]").first();
+    const label = (await term.textContent())!.trim();
     await selectText(page, "[data-news] .space-y-4 p button[data-term]", "lead-in");
     await page.getByRole("button", { name: "Magyarázd el" }).click();
-    await expect(note(page).getByText("Forrás:")).toBeVisible();
-    await expect(note(page).getByText(/Ebben a hírben:/)).toBeVisible(); // the news item it was selected in
+    const panel = note(page);
+    await expect(panel.getByRole("heading", { level: 3 })).not.toHaveText(label);
+    await panel.locator("button.chip", { hasText: label }).first().click();
+    await expect(panel.getByRole("heading", { level: 3 })).toHaveText(label);
   });
 });
 
@@ -294,24 +366,39 @@ test.describe("written-out stories (pipeline output)", () => {
     await expect(note(page).getByRole("heading", { level: 3 })).toHaveText(label);
   });
 
-  test("selecting plain text in a story explains it in the article's context", async ({ page }) => {
+  test("selecting a whole paragraph explains what it means and why it matters", async ({ page }) => {
     await page.goto("./");
-    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
+    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     const panel = note(page);
     await expect(panel.getByRole("heading", { name: "Mit jelent ez itt?" })).toBeVisible();
     await expect(panel.getByRole("heading", { name: "Miért fontos?" })).toBeVisible();
     await expect(panel.getByText(/Ebben a hírben:/)).toBeVisible();
-    const chip = panel.locator("button.chip").first();
-    await chip.click();
+    await panel.locator("button.chip").first().click();
     await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
   });
 
-  test("selecting a highlighted term adds what its paragraph means", async ({ page }) => {
+  test("a paragraph's note button opens the same note", async ({ page }) => {
+    await page.goto("./");
+    const story = kiirva(page).locator("article").first();
+    await story.getByRole("button", { name: /^Mit jelent ez itt\? \(1\. bekezdés\)/ }).click();
+    await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toBeVisible();
+  });
+
+  test("selecting a few words never shows the paragraph note", async ({ page }) => {
+    await page.goto("./");
+    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByText(/nem találtam szócikket/)).toBeVisible();
+    await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
+  });
+
+  test("selecting a highlighted term explains that term, not its paragraph", async ({ page }) => {
     await page.goto("./");
     await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"] button[data-term]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
-    await expect(note(page).getByRole("heading", { name: "Ebben a bekezdésben" })).toBeVisible();
+    await expect(note(page).getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
   });
 
   test("the hero links to its written-out story", async ({ page }) => {
@@ -354,7 +441,7 @@ test.describe("sections and sources", () => {
     await expect(page.getByText(/Most nem érhető el: Telex/)).toBeVisible();
   });
 
-  test("few items at once: 4 written stories and 7 headlines, each with Továbbiak", async ({ page }) => {
+  test("few items at once: 4 written stories and 10 headlines, each with Továbbiak", async ({ page }) => {
     await page.goto("./");
     const stories = page.locator('section[aria-labelledby="kiirva"] article');
     await expect(stories).toHaveCount(4);
@@ -362,14 +449,14 @@ test.describe("sections and sources", () => {
     expect(await stories.count()).toBeGreaterThan(4);
 
     const rows = page.locator('section[aria-labelledby="friss"] li');
-    await expect(rows).toHaveCount(7);
+    await expect(rows).toHaveCount(10);
     await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
-    expect(await rows.count()).toBeGreaterThan(7);
+    expect(await rows.count()).toBeGreaterThan(10);
     const times = await page.$$eval('section[aria-labelledby="friss"] li time', (ts) => ts.map((t) => t.getAttribute("datetime")!));
     expect(times).toEqual([...times].sort().reverse());
     // Switching tabs starts again from the first few.
     await page.getByRole("navigation", { name: "Rovatok" }).getByRole("button", { name: /^Mind/ }).click();
-    expect(await rows.count()).toBeLessThanOrEqual(7);
+    expect(await rows.count()).toBeLessThanOrEqual(10);
   });
 
   test("both lists show when the data was last updated", async ({ page }) => {
@@ -414,7 +501,7 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     expect(bodies[0]).toMatchObject({ outlets: expect.stringMatching(/\w/), date: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/), title: expect.any(String) });
   });
 
-  test("plain text in a written story gets a live answer plus the paragraph note", async ({ page }) => {
+  test("plain words in a written story get a live answer, without the paragraph note", async ({ page }) => {
     const bodies = await mockWorker(page, {
       body: { term: "Tesztbekezdés", inGeneral: "Egy próbaszöveg, amely a felület működését mutatja be.", inContext: "Itt a kiírt hír első bekezdése.", example: "" },
     });
@@ -422,7 +509,7 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
-    await expect(note(page).getByRole("heading", { name: "Ebben a bekezdésben" })).toBeVisible();
+    await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
     expect(String(bodies[0].paragraph).length).toBeGreaterThan(20);
   });
 
@@ -445,7 +532,80 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await mockWorker(page, { abort: true });
     await select(page);
     await page.getByRole("button", { name: "Magyarázd el" }).click();
-    await expect(note(page).getByText(/átmeneti hiba/)).toBeVisible();
+    await expect(note(page).getByText(/nem találtam szócikket/)).toBeVisible();
+  });
+});
+
+test.describe("Wikipedia lookups", () => {
+  const rubio: WikiPage = {
+    title: "Marco Rubio",
+    description: "amerikai politikus",
+    extract: "Marco Rubio amerikai politikus, a Republikánus Párt tagja. Korábban Florida szenátora volt.",
+    thumbnail: true,
+  };
+  const amerika: WikiPage = { title: "Amerikai Egyesült Államok", description: "állam Észak-Amerikában", extract: "Az Amerikai Egyesült Államok szövetségi köztársaság Észak-Amerikában." };
+  const amerikaShort: WikiPage = { title: "Amerika", description: "kontinens", extract: "Amerika a nyugati félteke két kontinensének együttes neve." };
+
+  test("a selected person gets a Wikipedia summary with attribution, and the live note says what it means here", async ({ page }, info) => {
+    const queries = await mockWiki(page, { hu: [rubio], en: [] });
+    const bodies = await mockWorker(page, {
+      body: { term: "Marco Rubio", inGeneral: "Amerikai politikus.", inContext: "A hírben ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.", example: "" },
+    });
+    await page.goto("./");
+    await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
+    await selectWord(page, 'section[aria-labelledby="friss"] li h4', "Marco Rubio");
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    const panel = note(page);
+    await expect(panel.getByRole("heading", { level: 3 })).toHaveText("Marco Rubio");
+    await expect(panel.getByText("amerikai politikus", { exact: true })).toBeVisible();
+    await expect(panel.getByRole("link", { name: /Wikipédia: Marco Rubio/ })).toHaveAttribute("href", /hu\.wikipedia\.org\/wiki\/Marco_Rubio/);
+    await expect(panel.getByRole("link", { name: "CC BY-SA 4.0" })).toBeVisible();
+    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(panel.getByText(/figyelmeztette a NATO-t/)).toBeVisible();
+    await expect(panel.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
+    expect(queries[0]).toBe("hu:\"Marco Rubio\"");
+    expect(bodies[0]).toMatchObject({ text: "Marco Rubio", title: expect.stringContaining("Rubio") });
+    await page.waitForTimeout(400);
+    if (SHOTS) await page.screenshot({ path: `${SHOTS}/explain-person-${info.project.name}.png` });
+  });
+
+  test("an adjective finds its base word (amerikai -> Amerika); Wikipedia works without the Worker", async ({ page }, info) => {
+    const queries = await mockWiki(page, { hu: [amerikaShort, amerika], en: [] });
+    await page.goto("./");
+    await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
+    await selectWord(page, 'section[aria-labelledby="friss"] li h4', "amerikai");
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    const panel = note(page);
+    await expect(panel.getByRole("heading", { level: 3 })).toHaveText("Amerika");
+    await expect(panel.getByText(/nyugati félteke/)).toBeVisible();
+    // The Worker is not configured here: Wikipedia alone, and no AI label.
+    await expect(panel.getByText(/AI-magyarázat/)).toHaveCount(0);
+    expect(queries[0]).toBe("hu:amerikai OR Amerika");
+    await page.waitForTimeout(400);
+    if (SHOTS) await page.screenshot({ path: `${SHOTS}/explain-adjective-${info.project.name}.png` });
+  });
+
+  test("a surname finds the full name, falling back to English Wikipedia", async ({ page }) => {
+    const queries = await mockWiki(page, { hu: [], en: [{ title: "Marco Rubio", description: "American politician", extract: "Marco Rubio is an American politician and lawyer." }] });
+    await page.goto("./");
+    await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
+    await selectWord(page, 'section[aria-labelledby="friss"] li h4', "Rubio");
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByRole("link", { name: /Wikipédia \(angol\): Marco Rubio/ })).toBeVisible();
+    expect(queries).toEqual(["hu:Rubio", "en:Rubio"]);
+  });
+
+  test("the question box is a clearly marked demo that sends nothing", async ({ page }) => {
+    await page.goto("./");
+    await page.locator('[data-term="kata"]').first().click();
+    const panel = note(page);
+    await expect(panel.getByText("Hamarosan")).toBeVisible();
+    const requests: string[] = [];
+    page.on("request", (r) => requests.push(r.url()));
+    await panel.getByLabel("Kérdezz erről…").fill("Mennyi a kata?");
+    await panel.getByRole("button", { name: "Kérdés elküldése (bemutató)" }).click();
+    await expect(panel.getByText(/A kérdésedet nem küldtük el sehova/)).toBeVisible();
+    expect(requests).toEqual([]);
   });
 });
 

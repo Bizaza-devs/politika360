@@ -144,7 +144,7 @@ body {
   transform: translate(calc(-50% + 2px), calc(-100% - 8px));
 }
 
-/* HERO: deep ink night with a fine grain and a huge outlined "360" cropped at the edge. */
+/* HERO: deep ink night with a fine grain. */
 .hero-night {
   background-color: #0d1222;
   background-image:
@@ -160,21 +160,6 @@ body {
   background-color: var(--color-marker);
   background-image: none;
 }
-.hero-numeral {
-  position: absolute;
-  right: -0.08em;
-  bottom: -0.28em;
-  font-family: var(--font-head);
-  font-weight: 800;
-  font-size: clamp(220px, 34vw, 520px);
-  line-height: 1;
-  letter-spacing: -0.06em;
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.09);
-  pointer-events: none;
-  user-select: none;
-}
-
 /* Headline ribbon */
 @keyframes p360-ticker {
   to { transform: translateX(-50%); }
