@@ -3,6 +3,8 @@ import { defineConfig, devices } from "@playwright/test";
 // End-to-end tests run against the static export (npm run build) served under /politika360.
 export default defineConfig({
   testDir: "e2e",
+  // site.spec.ts needs the fixture build; real-data.spec.ts needs a build from real pipeline output.
+  testIgnore: process.env.REAL_DATA ? ["**/site.spec.ts"] : ["**/real-data.spec.ts"],
   // Generous timeout: the link-audit tests load many pages and shared CI runners can be slow.
   timeout: 60_000,
   fullyParallel: true,

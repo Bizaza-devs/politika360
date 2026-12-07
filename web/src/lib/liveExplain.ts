@@ -8,7 +8,9 @@ export type LiveExplanation = { term: string; inGeneral: string; inContext?: str
 export type LiveResult = { ok: true; data: LiveExplanation } | { ok: false; message: string };
 
 /** Asks the Worker; never throws. Times out after 15 seconds. */
-export async function requestLive(input: { text: string; storyId?: string; title?: string; paragraph?: string }): Promise<LiveResult> {
+export type LiveInput = { text: string; storyId?: string; title?: string; paragraph?: string; outlets?: string; date?: string };
+
+export async function requestLive(input: LiveInput): Promise<LiveResult> {
   if (!EXPLAIN_API) return { ok: false, message: "" };
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 15000);

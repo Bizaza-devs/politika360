@@ -72,6 +72,8 @@ what it means and why it matters. You may use general, uncontroversial backgroun
 (how an institution or procedure works), but no new facts about this event.
 
 why: 1-2 neutral sentences on whom or what the story affects.
+notes and why follow the same neutrality rules as the body: no value judgements (e.g. "jelentős veszteség",
+"fontos lépés"), no emotional phrasing, no speculation about consequences.
 
 terms: 2-5 political, legal, economic or institutional terms used in body that a 16-25 year old may not know.
 Not people, not parties. "surface" must be copied exactly from body so it can be highlighted there.

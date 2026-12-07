@@ -32,7 +32,8 @@ const timeFmt = new Intl.DateTimeFormat("hu-HU", { hour: "2-digit", minute: "2-d
 const dayFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", timeZone: tz });
 const HL = "p360";
 const CATEGORIES: Category[] = ["Magyarország", "EU", "Világ"];
-const ROWS_STEP = 10;
+const ROWS_STEP = 7; // raw headlines shown at a time
+const STORIES_STEP = 4; // written-out stories shown at a time
 
 type Tab = "Mind" | Category;
 
@@ -65,6 +66,7 @@ export function NewsReader({ news, explains, feed }: Props) {
   const [pending, setPending] = useState<{ x: number; y: number; text: string; range: Range } | null>(null);
   const [tab, setTab] = useState<Tab>("Mind");
   const [rowLimit, setRowLimit] = useState(ROWS_STEP);
+  const [storyLimit, setStoryLimit] = useState(STORIES_STEP);
   const liveSeq = useRef(0);
   const rootRef = useRef<HTMLDivElement>(null);
   const noteRef = useRef<HTMLDivElement>(null);
@@ -82,7 +84,8 @@ export function NewsReader({ news, explains, feed }: Props) {
   const written = useMemo(() => stories.filter((s) => writeUp(s)).sort(newestFirst), [stories]);
   const headlines = useMemo(() => stories.filter((s) => !writeUp(s)).sort(newestFirst), [stories]);
   const inTab = (c: Category) => tab === "Mind" || c === tab;
-  const writtenShown = written.filter((s) => inTab(writeUp(s)!.category));
+  const writtenInTab = written.filter((s) => inTab(writeUp(s)!.category));
+  const writtenShown = writtenInTab.slice(0, storyLimit);
   const rowsInTab = headlines.filter((s) => inTab(s.category));
   const rowsShown = rowsInTab.slice(0, rowLimit);
   const newsShown = news.filter((n) => inTab(n.category));
@@ -201,14 +204,17 @@ export function NewsReader({ news, explains, feed }: Props) {
     window.getSelection()?.removeAllRanges();
     setPending(null);
     if (hit) return show({ kind: "explain", explain: hit, context });
-    if ((context?.note || context?.why) && ai) return show({ kind: "context", text, context, suggestions: storyTerms });
+    const paragraphNote: NoteState | null =
+      ai && context && (context.note || context.why) ? { kind: "context", text, context, suggestions: storyTerms } : null;
+    // Without the live explainer, the pre-written paragraph note is the best answer for story text.
+    if (paragraphNote && !EXPLAIN_API) return show(paragraphNote);
 
     const near = scope
       ? Array.from(new Set(Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")).map((t) => t.dataset.term!)))
           .map((id) => allExplains[id])
           .filter(Boolean)
       : [];
-    const unknown: NoteState = { kind: "unknown", text, suggestions: near.slice(0, 6), written: Boolean(story) };
+    const unknown: NoteState = { kind: "unknown", text, suggestions: near.slice(0, 6) };
     show({ kind: "thinking", text });
     window.dispatchEvent(new CustomEvent("p360:thinking", { detail: true }));
     window.clearTimeout(thinkTimer.current);
@@ -217,18 +223,24 @@ export function NewsReader({ news, explains, feed }: Props) {
       setNote(state);
     };
 
-    // Nothing pre-written fits: ask the live explainer (if deployed) with the sentence around the selection.
+    // Nothing pre-written fits: ask the live explainer with the best context we have. Written stories send
+    // the paragraph; headline-only stories send their headline, outlets and date.
     if (EXPLAIN_API) {
       const seq = ++liveSeq.current;
       const around = el?.closest<HTMLElement>("[data-para], p, h1, h3, h4");
+      const paragraph = ai ? (around?.innerText ?? ai.lede) : newsItem ? (around?.innerText ?? newsItem.lede) : "";
       requestLive({
         text,
         storyId: story?.id ?? newsItem?.slug,
-        title: context?.title,
-        paragraph: around?.innerText ?? "",
+        title: context?.title ?? "",
+        paragraph,
+        outlets: story ? story.reports.map((r) => plainName(r.outlet)).join(", ") : (newsItem?.source.publisher ?? ""),
+        date: story ? story.latest.slice(0, 10) : (newsItem?.date ?? ""),
       }).then((r) => {
         if (seq !== liveSeq.current) return; // a newer selection replaced this one
-        done(r.ok ? { kind: "live", text, live: r.data, context } : { ...unknown, reason: r.message || undefined });
+        if (r.ok) return done({ kind: "live", text, live: r.data, context });
+        // The Worker could not answer: a story's pre-written paragraph note still helps.
+        done(paragraphNote ?? { ...unknown, reason: r.message || undefined });
       });
       return;
     }
@@ -281,7 +293,7 @@ export function NewsReader({ news, explains, feed }: Props) {
           </motion.p>
 
           {lead && (
-            <>
+            <div data-story={lead.id}>
               <motion.h1
                 initial={reduce ? false : { opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -322,7 +334,7 @@ export function NewsReader({ news, explains, feed }: Props) {
                   )}
                 </div>
               </div>
-            </>
+            </div>
           )}
 
           <div className="mt-12 flex flex-wrap items-end justify-between gap-8">
@@ -371,6 +383,7 @@ export function NewsReader({ news, explains, feed }: Props) {
               onClick={() => {
                 setTab(t);
                 setRowLimit(ROWS_STEP);
+                setStoryLimit(STORIES_STEP);
               }}
               className={`shrink-0 rounded-full px-4 py-1.5 font-head text-[14px] font-bold ${
                 tab === t ? "bg-ink text-paper" : "text-ink hover:bg-mist"
@@ -387,13 +400,18 @@ export function NewsReader({ news, explains, feed }: Props) {
           {/* 1. WRITTEN OUT: stories the pipeline wrote up from several sources, newest first. */}
           {written.length > 0 && (
             <section aria-labelledby="kiirva" className="pb-12">
-              <h2 id="kiirva" className="scroll-mt-20 font-head text-[34px] font-extrabold tracking-[-0.03em]">
-                Kiírva és elmagyarázva
-              </h2>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h2 id="kiirva" className="scroll-mt-20 font-head text-[34px] font-extrabold tracking-[-0.03em]">
+                  Friss hírek, elmagyarázva
+                </h2>
+                <p className="font-head text-[13px] text-ink-soft">
+                  Frissítve <time dateTime={ref}>{at(ref)}</time>, félóránként
+                </p>
+              </div>
               <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
-                A legfrissebb elöl. Ezeket a híreket az AI legalább három lap címei és bevezetői alapján írta meg, saját
-                szavaival és semlegesen (uniós hírnél a hivatalos közlemény alapján). A fogalmakat kiemeltük; jelölj ki
-                bármit, és a cikk összefüggésében elmagyarázom.
+                A legfrissebb elöl. Ezeket a híreket az AI több forrás címei és bevezetői alapján írta meg (magyar hírnél legalább három lapéból), saját
+                szavaival és semlegesen (uniós hírnél a hivatalos közlemény alapján), és ahogy több lap ír róluk, újraírja
+                őket. Jelölj ki bármit, és a cikk összefüggésében elmagyarázom.
               </p>
               {writtenShown.length === 0 ? (
                 <p className="mt-6 font-text text-[17px] italic text-ink-soft">Ebben a rovatban most nincs kiírt hír.</p>
@@ -414,6 +432,15 @@ export function NewsReader({ news, explains, feed }: Props) {
                   ))}
                 </div>
               )}
+              {writtenInTab.length > storyLimit && (
+                <button
+                  type="button"
+                  onClick={() => setStoryLimit((n) => n + STORIES_STEP)}
+                  className="mt-2 rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker"
+                >
+                  Továbbiak <span className="font-semibold text-ink-soft">({writtenInTab.length - storyLimit})</span>
+                </button>
+              )}
             </section>
           )}
 
@@ -421,13 +448,14 @@ export function NewsReader({ news, explains, feed }: Props) {
           <section aria-labelledby="friss" className={`pb-14 ${written.length > 0 ? "border-t-2 border-ink pt-8" : ""}`}>
             <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
               <h2 id="friss" className="scroll-mt-20 font-head text-[34px] font-extrabold tracking-[-0.03em]">
-                Friss hírek
+                {written.length > 0 ? "Legújabb címek" : "Friss hírek"}
               </h2>
-              <p className="font-head text-[13px] text-ink-soft">Frissítve {at(ref)}, félóránként</p>
+              <p className="font-head text-[13px] text-ink-soft">
+                Frissítve <time dateTime={ref}>{at(ref)}</time>, félóránként
+              </p>
             </div>
             <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
-              A legújabb elöl. A címeket a források írták; mi csak összegyűjtjük, és egybevonjuk, ami ugyanarról szól. A sárga
-              cellák mutatják, ki írt róla.
+              A legújabb elöl, ahogy a források megírták; ezeket még nem írtuk ki. Ha valamit nem értesz bennük, jelöld ki.
             </p>
             <dl className="mt-4 grid max-w-[70ch] grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1 font-head text-[13px] leading-snug">
               {[

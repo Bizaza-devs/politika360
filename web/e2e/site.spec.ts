@@ -217,7 +217,7 @@ test.describe("explanations", () => {
     await selectText(page, 'section[aria-labelledby="friss"] li time');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     const panel = note(page);
-    await expect(panel.getByText(/még nincs magyarázatom/)).toBeVisible();
+    await expect(panel.getByText(/átmeneti hiba/)).toBeVisible();
     const chip = panel.locator("button.chip").first();
     if (await chip.count()) {
       const label = (await chip.textContent())!;
@@ -354,18 +354,29 @@ test.describe("sections and sources", () => {
     await expect(page.getByText(/Most nem érhető el: Telex/)).toBeVisible();
   });
 
-  test("the headline list shows 10 at a time, newest first, with a Továbbiak button", async ({ page }) => {
+  test("few items at once: 4 written stories and 7 headlines, each with Továbbiak", async ({ page }) => {
     await page.goto("./");
+    const stories = page.locator('section[aria-labelledby="kiirva"] article');
+    await expect(stories).toHaveCount(4);
+    await page.locator('section[aria-labelledby="kiirva"]').getByRole("button", { name: /^Továbbiak/ }).click();
+    expect(await stories.count()).toBeGreaterThan(4);
+
     const rows = page.locator('section[aria-labelledby="friss"] li');
-    await expect(rows).toHaveCount(10);
-    const more = page.getByRole("button", { name: /^Továbbiak/ });
-    await more.click();
-    expect(await rows.count()).toBeGreaterThan(10);
+    await expect(rows).toHaveCount(7);
+    await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
+    expect(await rows.count()).toBeGreaterThan(7);
     const times = await page.$$eval('section[aria-labelledby="friss"] li time', (ts) => ts.map((t) => t.getAttribute("datetime")!));
     expect(times).toEqual([...times].sort().reverse());
-    // Switching tabs starts again from 10.
+    // Switching tabs starts again from the first few.
     await page.getByRole("navigation", { name: "Rovatok" }).getByRole("button", { name: /^Mind/ }).click();
-    expect(await rows.count()).toBeLessThanOrEqual(10);
+    expect(await rows.count()).toBeLessThanOrEqual(7);
+  });
+
+  test("both lists show when the data was last updated", async ({ page }) => {
+    await page.goto("./");
+    for (const id of ["kiirva", "friss"]) {
+      await expect(page.locator(`section[aria-labelledby="${id}"]`).getByText(/^Frissítve .+, félóránként$/)).toBeVisible();
+    }
   });
 });
 
@@ -392,6 +403,29 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     expect(bodies[0]).toMatchObject({ text: expect.any(String), storyId: expect.stringMatching(/^s-/), title: expect.any(String) });
   });
 
+  test("a headline that is not written out sends its outlets and date as context", async ({ page }) => {
+    const bodies = await mockWorker(page, {
+      body: { term: "Magyar Péter", inGeneral: "Magyar politikus; a cikk idején a hír szereplője.", inContext: "A címben ő a hír főszereplője.", example: "" },
+    });
+    await page.goto("./");
+    await selectText(page, 'section[aria-labelledby="friss"] li h4', "start");
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
+    expect(bodies[0]).toMatchObject({ outlets: expect.stringMatching(/\w/), date: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/), title: expect.any(String) });
+  });
+
+  test("plain text in a written story gets a live answer plus the paragraph note", async ({ page }) => {
+    const bodies = await mockWorker(page, {
+      body: { term: "Tesztbekezdés", inGeneral: "Egy próbaszöveg, amely a felület működését mutatja be.", inContext: "Itt a kiírt hír első bekezdése.", example: "" },
+    });
+    await page.goto("./");
+    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
+    await page.getByRole("button", { name: "Magyarázd el" }).click();
+    await expect(note(page).getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
+    await expect(note(page).getByRole("heading", { name: "Ebben a bekezdésben" })).toBeVisible();
+    expect(String(bodies[0].paragraph).length).toBeGreaterThan(20);
+  });
+
   test("pre-written explanations come first: no Worker call for a known term", async ({ page }) => {
     const bodies = await mockWorker(page, { body: {} });
     await page.goto("./");
@@ -411,7 +445,7 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await mockWorker(page, { abort: true });
     await select(page);
     await page.getByRole("button", { name: "Magyarázd el" }).click();
-    await expect(note(page).getByText(/még nincs magyarázatom/)).toBeVisible();
+    await expect(note(page).getByText(/átmeneti hiba/)).toBeVisible();
   });
 });
 
