@@ -23,7 +23,7 @@ export type NoteState =
   | { kind: "explain"; explain: Explain; context?: NoteContext }
   | { kind: "context"; text: string; context: NoteContext; suggestions: Explain[] }
   | { kind: "live"; text: string; live: LiveExplanation; context?: NoteContext }
-  | { kind: "unknown"; text: string; suggestions: Explain[]; written?: boolean; reason?: string };
+  | { kind: "unknown"; text: string; suggestions: Explain[]; reason?: string };
 
 type Props = {
   state: NoteState;
@@ -69,16 +69,12 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         <div className="mt-4 flex items-start gap-3">
           <Joey state="curious" size={72} className="-mt-1 shrink-0" />
           <p className="font-text text-[16px] leading-relaxed">
-            {state.reason
-              ? state.reason
-              : state.written
-              ? "Erre a részre még nincs magyarázatom. Ezt a hírt még nem írtuk ki; a kiírt hírekben bármit kijelölhetsz, és a cikk összefüggésében magyarázom el."
-              : "Erre még nincs magyarázatom. Az ellenőrzött fogalmakat és a kiírt hírek szövegét már el tudom magyarázni."}
+            {state.reason ?? "Most nem érem el a magyarázó szolgáltatást. Ez átmeneti hiba: próbáld újra egy kicsit később."}
           </p>
         </div>
         {state.suggestions.length > 0 && (
           <>
-            <p className="mt-5 font-head text-[13px] font-semibold">Itt ezeket már elmagyaráztam:</p>
+            <p className="mt-5 font-head text-[13px] font-semibold">Addig ezeket már elmagyaráztam itt:</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {state.suggestions.map((s) => (
                 <li key={s.id}>
@@ -116,6 +112,12 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
           <section className="mt-5">
             <h4 className="font-head text-[13px] font-semibold">Például</h4>
             <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{live.example}</p>
+          </section>
+        )}
+        {c?.note && (
+          <section className="mt-5 rounded-lg bg-paper/60 p-3 ring-1 ring-ink/10">
+            <h4 className="font-head text-[13px] font-semibold">Ebben a bekezdésben</h4>
+            <p className="mt-1 font-text text-[16px] leading-[1.55]">{c.note}</p>
           </section>
         )}
         {c?.title && (

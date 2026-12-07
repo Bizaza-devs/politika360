@@ -12,6 +12,7 @@
     "start": "node e2e/serve.mjs",
     "lint": "eslint",
     "test:e2e": "node e2e/run.mjs",
+    "test:e2e:real": "node e2e/run.mjs --real",
     "feeds": "npm --prefix ../pipeline run update"
   },
   "dependencies": {

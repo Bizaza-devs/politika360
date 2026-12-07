@@ -1,7 +1,7 @@
 // Pure helpers for the explain Worker: input validation, CORS, rate limiting, caching, prompt and
 // output checks. No Cloudflare APIs here, so everything can be unit-tested in Node.
 
-export const LIMITS = { text: 160, title: 220, paragraph: 1500, storyId: 40, sources: 8 };
+export const LIMITS = { text: 160, title: 220, paragraph: 1500, storyId: 40, outlets: 160, date: 40 };
 
 const str = (v) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim() : "");
 
@@ -15,7 +15,9 @@ export function validateInput(body) {
   if (storyId && (storyId.length > LIMITS.storyId || !/^[\w:.-]+$/.test(storyId))) return { ok: false, error: "Érvénytelen hírazonosító." };
   const title = str(body.title).slice(0, LIMITS.title);
   const paragraph = str(body.paragraph).slice(0, LIMITS.paragraph);
-  return { ok: true, value: { text, storyId, title, paragraph } };
+  const outlets = str(body.outlets).slice(0, LIMITS.outlets);
+  const date = str(body.date).slice(0, LIMITS.date);
+  return { ok: true, value: { text, storyId, title, paragraph, outlets, date } };
 }
 
 /** CORS headers for an allowed origin, or null when the origin is not allowed. */
@@ -30,9 +32,14 @@ export function corsHeaders(origin, allowed) {
   };
 }
 
-/** Cache key for a selection in a story: same words in the same story give the same answer. */
-export async function cacheKey({ text, storyId }) {
-  const data = new TextEncoder().encode(`${text.toLocaleLowerCase("hu")}|${storyId}`);
+/**
+ * Cache key over everything that reaches the prompt. The title and paragraph come from the client,
+ * so they must be part of the key: otherwise a request with made-up context could plant an answer
+ * that other readers then get for the same selection.
+ */
+export async function cacheKey({ text, storyId, title = "", paragraph = "", outlets = "", date = "" }) {
+  const norm = (s) => s.toLocaleLowerCase("hu");
+  const data = new TextEncoder().encode(JSON.stringify([norm(text), storyId, norm(title), norm(paragraph), norm(outlets), date]));
   const hash = await crypto.subtle.digest("SHA-256", data);
   return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
 }
@@ -54,7 +61,7 @@ export class MemoryCache {
   }
 }
 
-/** Fixed-window counter per key (per Worker instance). Used when no rate-limit binding exists. */
+/** Fixed-window counter per key (per Worker instance). Only for local tests; production needs the binding. */
 export class WindowLimiter {
   constructor(limit, windowMs) {
     Object.assign(this, { limit, windowMs, map: new Map() });
@@ -81,6 +88,11 @@ The reader selected a piece of text in an article and wants to understand it. Wr
 - example: one short everyday example that makes it concrete, or "".
 - Neutral and factual: no opinions, no evaluative or loaded words, no predictions, no advice on whom to vote for.
 - Do not add facts about the specific event that are not in the article text you were given.
+- People and parties: say neutrally who they are and the role that matters for this article (e.g. office, party,
+  institution). Roles change: prefer what the article itself says, and if you rely on your own knowledge for a
+  position that may have changed, phrase it as "a cikk idején" or "korábban", never as a certain current fact.
+  Never characterise a person or party (no praise, no criticism, no labels such as radical or populist).
+- Only a headline may be given, with its outlets and date: then explain the selection from the headline and general knowledge.
 - If the selection is not a meaningful term or phrase (e.g. a fragment), explain the closest meaningful idea briefly.`;
 
 export const RESPONSE_SCHEMA = {
@@ -94,11 +106,13 @@ export const RESPONSE_SCHEMA = {
   required: ["term", "inGeneral", "inContext", "example"],
 };
 
-export function buildPrompt({ text, title, paragraph }) {
+export function buildPrompt({ text, title, paragraph, outlets, date }) {
   return [
     `Kijelölt szöveg: „${text}”`,
     title && `A hír címe: ${title}`,
-    paragraph && `A bekezdés, amelyben szerepel: ${paragraph}`,
+    paragraph && paragraph !== title && `A szöveg, amelyben szerepel: ${paragraph}`,
+    outlets && `Források: ${outlets}`,
+    date && `A hír dátuma: ${date}`,
   ]
     .filter(Boolean)
     .join("\n");

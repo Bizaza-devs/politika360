@@ -1,33 +1,27 @@
 // Politika360 explain Worker: POST /explain { text, storyId?, title?, paragraph? } -> Hungarian explanation.
 // The Gemini key is only ever read from the GEMINI_API_KEY Worker secret.
-import { buildPrompt, cacheKey, corsHeaders, dayKey, MemoryCache, RESPONSE_SCHEMA, SYSTEM_PROMPT, validateInput, validateOutput, WindowLimiter } from "./logic.mjs";
+import { buildPrompt, cacheKey, corsHeaders, dayKey, MemoryCache, RESPONSE_SCHEMA, SYSTEM_PROMPT, validateInput, validateOutput } from "./logic.mjs";
 
 const API_BASE = "https://generativelanguage.googleapis.com/v1beta";
 const memory = new MemoryCache();
-const ipFallback = new WindowLimiter(6, 60e3); // used only when the PER_IP binding is missing
-let localDaily = { day: "", count: 0 }; // used only when the USAGE KV namespace is missing
 
 const json = (status, body, headers = {}) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", ...headers } });
 
-async function underIpLimit(env, ip) {
-  if (env.PER_IP?.limit) return (await env.PER_IP.limit({ key: ip })).success;
-  return ipFallback.hit(ip);
-}
+const underIpLimit = async (env, ip) => (await env.PER_IP.limit({ key: ip })).success;
 
-/** Counts one Gemini call against the daily cap. Returns false when the cap is reached. */
+/**
+ * Counts one Gemini call against the daily cap. Returns false when the cap is reached.
+ * KV is eventually consistent, so concurrent requests can overshoot the cap slightly; the per-IP
+ * limit bounds that. The Gemini key should also have its own quota or budget alert (see README).
+ */
 async function takeDailySlot(env, now = new Date()) {
   const cap = Number(env.DAILY_CAP ?? 400);
   const key = dayKey(now);
-  if (env.USAGE) {
-    // KV is eventually consistent, so the cap is approximate; good enough to protect the quota.
-    const used = Number((await env.USAGE.get(key)) ?? 0);
-    if (used >= cap) return false;
-    await env.USAGE.put(key, String(used + 1), { expirationTtl: 2 * 86400 });
-    return true;
-  }
-  if (localDaily.day !== key) localDaily = { day: key, count: 0 };
-  return ++localDaily.count <= cap;
+  const used = Number((await env.USAGE.get(key)) ?? 0);
+  if (used >= cap) return false;
+  await env.USAGE.put(key, String(used + 1), { expirationTtl: 2 * 86400 });
+  return true;
 }
 
 async function askGemini(env, input, fetchImpl) {
@@ -53,7 +47,10 @@ export async function handle(request, env, ctx, { fetchImpl = fetch, cache = glo
   if (!cors) return json(403, { error: "origin_not_allowed", message: "Ezt a szolgáltatást csak a Politika360 oldala hívhatja." });
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
   if (request.method !== "POST") return json(405, { error: "method_not_allowed", message: "Csak POST kérés." }, cors);
-  if (!env.GEMINI_API_KEY) return json(503, { error: "not_configured", message: "A magyarázó szolgáltatás még nincs beállítva." }, cors);
+  // Fail closed: without the key, the per-IP limiter and the daily counter, no Gemini call is made.
+  if (!env.GEMINI_API_KEY || !env.PER_IP?.limit || !env.USAGE) {
+    return json(503, { error: "not_configured", message: "A magyarázó szolgáltatás még nincs beállítva." }, cors);
+  }
 
   const raw = await request.text();
   if (raw.length > 4000) return json(413, { error: "too_large", message: "Túl nagy kérés." }, cors);

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { corsHeaders, MemoryCache, validateInput, validateOutput, WindowLimiter } from "../src/logic.mjs";
+import { buildPrompt, cacheKey, corsHeaders, MemoryCache, validateInput, validateOutput, WindowLimiter } from "../src/logic.mjs";
 import { handle } from "../src/index.mjs";
 
 const ORIGIN = "https://bizaza-devs.github.io";
@@ -25,7 +25,12 @@ const req = (body, { origin = ORIGIN, method = "POST", path = "/explain", ip = "
     body: method === "POST" ? JSON.stringify(body ?? { text: `EU ${++n}`, storyId: "s-1" }) : undefined,
   });
 
-const env = (extra = {}) => ({ ALLOWED_ORIGIN: ORIGIN, GEMINI_API_KEY: "test-key", DAILY_CAP: "100", ...extra });
+const memoryKv = () => {
+  const store = new Map();
+  return { get: async (k) => store.get(k) ?? null, put: async (k, v) => void store.set(k, v) };
+};
+const allow = { limit: async () => ({ success: true }) };
+const env = (extra = {}) => ({ ALLOWED_ORIGIN: ORIGIN, GEMINI_API_KEY: "test-key", DAILY_CAP: "100", PER_IP: allow, USAGE: memoryKv(), ...extra });
 
 test("validateInput accepts a normal selection and trims context", () => {
   const v = validateInput({ text: "  EU ", storyId: "s-abc", title: "Cím", paragraph: "x".repeat(5000) });
@@ -81,10 +86,24 @@ test("handle: 403 for other origins, 204 preflight, 405 for GET, 404 for other p
   assert.equal((await handle(req(undefined, { path: "/" }), env(), null, { cache: null })).status, 404);
 });
 
-test("handle: 503 not_configured without the secret, 400 on bad input", async () => {
-  const r = await handle(req(), env({ GEMINI_API_KEY: "" }), null, { cache: null });
-  assert.equal(r.status, 503);
-  assert.equal((await r.json()).error, "not_configured");
+test("handle: fails closed (503 not_configured) without the secret, the rate limiter or the KV counter", async () => {
+  const g = gemini();
+  for (const missing of [{ GEMINI_API_KEY: "" }, { PER_IP: undefined }, { USAGE: undefined }]) {
+    const r = await handle(req(), env(missing), null, { fetchImpl: g.impl, cache: null });
+    assert.equal(r.status, 503);
+    assert.equal((await r.json()).error, "not_configured");
+  }
+  assert.equal(g.calls.length, 0);
+});
+
+test("cacheKey covers the client-sent context, so made-up context cannot poison other readers' answers", async () => {
+  const base = { text: "EU", storyId: "s-1", title: "Cím", paragraph: "Valódi bekezdés." };
+  assert.equal(await cacheKey(base), await cacheKey({ ...base, text: "eu" }));
+  assert.notEqual(await cacheKey(base), await cacheKey({ ...base, paragraph: "Kitalált bekezdés." }));
+  assert.notEqual(await cacheKey(base), await cacheKey({ ...base, title: "Más cím" }));
+});
+
+test("handle: 400 on bad input", async () => {
   const bad = await handle(req({ text: "" }), env(), null, { cache: null });
   assert.equal(bad.status, 400);
   assert.equal((await bad.json()).error, "invalid_input");
@@ -114,10 +133,8 @@ test("handle: per-IP rate limit answers 429 with retry-after", async () => {
 });
 
 test("handle: the daily cap (KV) stops Gemini calls", async () => {
-  const store = new Map();
-  const kv = { get: async (k) => store.get(k) ?? null, put: async (k, v) => void store.set(k, v) };
   const g = gemini();
-  const e = env({ USAGE: kv, DAILY_CAP: "2", PER_IP: { limit: async () => ({ success: true }) } });
+  const e = env({ DAILY_CAP: "2" });
   assert.equal((await handle(req(), e, null, { fetchImpl: g.impl, cache: null })).status, 200);
   assert.equal((await handle(req(), e, null, { fetchImpl: g.impl, cache: null })).status, 200);
   const capped = await handle(req(), e, null, { fetchImpl: g.impl, cache: null });
@@ -133,4 +150,13 @@ test("handle: an upstream error becomes a clear 502 without leaking details", as
   const text = await r.text();
   assert.ok(!text.includes("test-key"));
   assert.match(text, /upstream_error/);
+});
+
+test("buildPrompt gives a headline-only selection its outlets and date", () => {
+  const v = validateInput({ text: "Magyar Péter", storyId: "s-9", title: "Magyar Péter fogadta a BYD vezérigazgatóját", paragraph: "Magyar Péter fogadta a BYD vezérigazgatóját", outlets: "Telex, 444", date: "2026-12-03" });
+  const p = buildPrompt(v.value);
+  assert.match(p, /Kijelölt szöveg: „Magyar Péter”/);
+  assert.match(p, /Források: Telex, 444/);
+  assert.match(p, /A hír dátuma: 2026-12-03/);
+  assert.ok(!p.includes("A szöveg, amelyben szerepel")); // same as the title, not repeated
 });

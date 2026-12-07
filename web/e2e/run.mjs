@@ -11,6 +11,14 @@ const run = (cmd, args, env = {}) => {
 };
 
 // The explain Worker URL points at a fake host; the tests intercept its requests.
-if (!process.argv.includes("--no-build"))
-  run("npm", ["run", "build"], { ARTICLES_FILE: fixture, NEXT_PUBLIC_EXPLAIN_API: "https://explain.test/explain" });
-run("npx", ["playwright", "test", ...process.argv.slice(2).filter((a) => a !== "--no-build")]);
+// --real [file]: build with real pipeline output (default ../data/articles.json) and run e2e/real-data.spec.ts.
+const realAt = process.argv.indexOf("--real");
+const real = realAt >= 0;
+const realFile = real && process.argv[realAt + 1] && !process.argv[realAt + 1].startsWith("-") ? process.argv[realAt + 1] : undefined;
+const passThrough = process.argv.slice(2).filter((a, i, all) => a !== "--no-build" && a !== "--real" && !(real && a === realFile && all[i - 1] === "--real"));
+
+if (!process.argv.includes("--no-build")) {
+  const articles = real ? (realFile ?? fileURLToPath(new URL("../../data/articles.json", import.meta.url))) : fixture;
+  run("npm", ["run", "build"], { ARTICLES_FILE: articles, NEXT_PUBLIC_EXPLAIN_API: "https://explain.test/explain" });
+}
+run("npx", ["playwright", "test", ...(real ? ["e2e/real-data.spec.ts"] : []), ...passThrough], real ? { REAL_DATA: "1" } : {});
