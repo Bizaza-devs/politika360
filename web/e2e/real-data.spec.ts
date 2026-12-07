@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 // End-to-end check against REAL pipeline output (npm run test:e2e:real). Generic on purpose:
-// the stories change every 30 minutes. The explain Worker is mocked; everything else is real.
+// the stories change every 30 minutes. The explain Worker and Wikipedia are mocked; everything else is real.
 const WORKER = "https://explain.test/explain";
 const SHOTS = process.env.SHOTS_DIR;
 
@@ -18,6 +18,13 @@ async function mockWorker(page: Page) {
     });
   });
   return bodies;
+}
+
+/** Wikipedia finds nothing, so selections go to the (mocked) Worker. */
+async function mockWiki(page: Page) {
+  await page.route(/https:\/\/(hu|en)\.wikipedia\.org\//, (route) =>
+    route.fulfill({ headers: { "access-control-allow-origin": "*", "content-type": "application/json" }, body: JSON.stringify({ query: { search: [] } }) }),
+  );
 }
 
 async function select(page: Page, selector: string) {
@@ -41,6 +48,7 @@ test("real data: written stories first, newest first, few at a time, explanation
   page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
   page.on("pageerror", (e) => errors.push(e.message));
   const bodies = await mockWorker(page);
+  await mockWiki(page);
   await page.goto("./");
   await page.waitForLoadState("networkidle");
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-hero-${info.project.name}.png` });
@@ -51,16 +59,17 @@ test("real data: written stories first, newest first, few at a time, explanation
   const writtenTimes = await page.$$eval('section[aria-labelledby="kiirva"] article > p time', (ts) => ts.map((t) => t.getAttribute("datetime")!));
   expect(writtenTimes).toEqual([...writtenTimes].sort().reverse());
   const rows = page.locator('section[aria-labelledby="friss"] li');
-  expect(await rows.count()).toBeLessThanOrEqual(7);
+  expect(await rows.count()).toBeLessThanOrEqual(10);
 
-  await page.locator("#kiirva").scrollIntoViewIfNeeded();
+  await page.locator("#kiirva").evaluate((el) => el.scrollIntoView({ block: "start" }));
+  await page.waitForTimeout(300);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-written-${info.project.name}.png` });
 
   // A highlighted term from the real AI text opens its explanation.
   const term = written.first().locator("button.term-mark").first();
   if (await term.count()) {
     await term.click();
-    await expect(page.getByRole("complementary", { name: "Magyarázat" }).getByRole("heading", { name: "Általában" })).toBeVisible();
+    await expect(page.getByRole("complementary", { name: "Magyarázat" }).getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
   }
 
   // Any headline can be explained (mocked Worker), with outlets and date as context.
@@ -68,7 +77,8 @@ test("real data: written stories first, newest first, few at a time, explanation
   await page.getByRole("button", { name: "Magyarázd el" }).click();
   await expect(page.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
   expect(bodies.at(-1)).toMatchObject({ outlets: expect.any(String), date: expect.stringMatching(/^\d{4}-/) });
-  await page.locator("#friss").scrollIntoViewIfNeeded();
+  await page.locator("#friss").evaluate((el) => el.scrollIntoView({ block: "start" }));
+  await page.waitForTimeout(300);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-headline-explained-${info.project.name}.png` });
 
   expect(errors).toEqual([]);

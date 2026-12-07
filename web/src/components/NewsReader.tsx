@@ -2,12 +2,12 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { Highlighter } from "lucide-react";
+import { ArrowDown, ArrowRight, Highlighter } from "lucide-react";
 import {
   aiExplains,
   aiTermId,
+  exactExplain,
   markTerms,
-  matchExplain,
   parseMarked,
   writeUp,
   type Category,
@@ -17,14 +17,14 @@ import {
   type NewsItem,
   type Segment,
 } from "@/lib/types";
-import { ExplainNote, type NoteContext, type NoteState } from "./ExplainNote";
+import { ExplainNote, type LiveState, type NoteContext, type NoteState } from "./ExplainNote";
 import { Coverage } from "./Coverage";
-import { CountUp } from "./CountUp";
 import { Ticker } from "./Ticker";
 import { Joey } from "./Joey";
 import { StoryArticle } from "./StoryArticle";
 import { StoryRow } from "./StoryRow";
 import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
+import { lookupWikipedia, type WikiSummary } from "@/lib/wiki";
 
 const tz = "Europe/Budapest";
 const dateFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", timeZone: tz });
@@ -32,8 +32,9 @@ const timeFmt = new Intl.DateTimeFormat("hu-HU", { hour: "2-digit", minute: "2-d
 const dayFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", timeZone: tz });
 const HL = "p360";
 const CATEGORIES: Category[] = ["Magyarország", "EU", "Világ"];
-const ROWS_STEP = 7; // raw headlines shown at a time
+const ROWS_STEP = 10; // raw headlines shown at a time
 const STORIES_STEP = 4; // written-out stories shown at a time
+const MAX_LOOKUP = 160; // longest selection looked up as a word or phrase (the Worker's own limit)
 
 type Tab = "Mind" | Category;
 
@@ -49,18 +50,35 @@ function when(iso: string, ref: string) {
 
 const newestFirst = (a: FeedStory, b: FeedStory) => b.latest.localeCompare(a.latest);
 
-/** The hero: the Hungarian story most sources covered in the last 12 hours (newest wins a tie). */
+/**
+ * The hero: the written-out story most sources covered in the last 12 hours (Hungarian first, newest
+ * wins a tie), so the first thing a reader sees can be read and explained. Without written stories,
+ * the most-covered Hungarian headline.
+ */
 function pickLead(stories: FeedStory[], ref: string): FeedStory | undefined {
   const since = Date.parse(ref) - 12 * 3600e3;
+  const best = (pool: FeedStory[]) =>
+    [...pool].sort((a, b) => Number(b.group === "hu") - Number(a.group === "hu") || b.reports.length - a.reports.length || newestFirst(a, b))[0];
+  const written = stories.filter((s) => writeUp(s));
+  const recentWritten = written.filter((s) => Date.parse(s.latest) >= since);
+  if (recentWritten.length) return best(recentWritten);
+  if (written.length) return best(written);
   const recent = stories.filter((s) => s.group === "hu" && Date.parse(s.latest) >= since);
-  const pool = recent.length ? recent : stories.filter((s) => s.group === "hu");
-  return [...pool].sort((a, b) => b.reports.length - a.reports.length || newestFirst(a, b))[0] ?? stories[0];
+  return best(recent.length ? recent : stories.filter((s) => s.group === "hu")) ?? stories[0];
 }
 
 type Props = { news: NewsItem[]; explains: Record<string, Explain>; feed: Feed | null };
 
 export function NewsReader({ news, explains, feed }: Props) {
   const reduce = useReducedMotion();
+  const [isNarrow, setIsNarrow] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 639px)");
+    const sync = () => setIsNarrow(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
   const [note, setNote] = useState<NoteState>({ kind: "empty" });
   const [sheetOpen, setSheetOpen] = useState(false);
   const [pending, setPending] = useState<{ x: number; y: number; text: string; range: Range } | null>(null);
@@ -70,7 +88,6 @@ export function NewsReader({ news, explains, feed }: Props) {
   const liveSeq = useRef(0);
   const rootRef = useRef<HTMLDivElement>(null);
   const noteRef = useRef<HTMLDivElement>(null);
-  const thinkTimer = useRef<number | undefined>(undefined);
 
   const ref = feed?.generatedAt ?? new Date().toISOString();
   const at = (iso: string) => when(iso, ref);
@@ -91,6 +108,7 @@ export function NewsReader({ news, explains, feed }: Props) {
   const newsShown = news.filter((n) => inTab(n.category));
   const count = (c: Tab) =>
     c === "Mind" ? stories.length + news.length : stories.filter((s) => (writeUp(s)?.category ?? s.category) === c).length + news.filter((n) => n.category === c).length;
+  const more = written.filter((s) => s.id !== lead?.id).slice(0, 3);
   const groupNames = (g: string) => outlets.filter((o) => o.group === g).map((o) => o.name.replace(/­/g, ""));
 
   // Checked explanations win over the pipeline's AI ones when both exist.
@@ -141,7 +159,7 @@ export function NewsReader({ news, explains, feed }: Props) {
       requestAnimationFrame(() => {
         const sel = window.getSelection();
         const text = sel?.toString().trim() ?? "";
-        if (!sel || sel.rangeCount === 0 || text.length < 2 || text.length > 160) return setPending(null);
+        if (!sel || sel.rangeCount === 0 || text.length < 2 || text.length > 2000) return setPending(null);
         const range = sel.getRangeAt(0);
         if (!rootRef.current?.contains(range.commonAncestorContainer)) return setPending(null);
         if (noteRef.current?.contains(range.commonAncestorContainer)) return setPending(null);
@@ -159,9 +177,45 @@ export function NewsReader({ news, explains, feed }: Props) {
     };
   }, []);
 
+  const storyContext = useCallback(
+    (story: FeedStory | undefined, newsItem: NewsItem | undefined, para?: number): NoteContext | undefined => {
+      const ai = story ? writeUp(story) : null;
+      if (story && ai) {
+        return {
+          title: ai.headline,
+          note: para != null ? ai.notes[para] || undefined : undefined,
+          why: ai.why,
+          sources: story.reports.map((r) => ({ publisher: plainName(r.outlet), url: r.url })),
+        };
+      }
+      if (newsItem) return { title: newsItem.headline, sources: [{ publisher: newsItem.source.publisher, url: newsItem.source.url }] };
+      if (story) return { title: story.title, sources: story.reports.map((r) => ({ publisher: plainName(r.outlet), url: r.url })) };
+      return undefined;
+    },
+    [plainName],
+  );
+
+  /** "Mit jelent ez itt?": what a written-out paragraph means and why it matters (pre-written by the pipeline). */
+  const showParagraph = useCallback(
+    (storyId: string, para: number, text?: string) => {
+      const story = stories.find((s) => s.id === storyId);
+      const ai = story ? writeUp(story) : null;
+      if (!story || !ai) return;
+      liveSeq.current++;
+      clearActive();
+      const context = storyContext(story, undefined, para)!;
+      const suggestions = ai.terms.map((_, n) => aiMap[aiTermId(story.id, n)]).filter(Boolean);
+      show({ kind: "context", text: text ?? ai.body[para] ?? ai.lede, context, suggestions });
+    },
+    [stories, storyContext, aiMap, show],
+  );
+
   /**
-   * Explains a selection in the context of the article around it: a term it touches (with what
-   * that term means in this story), otherwise what the selected paragraph means and why it matters.
+   * Explains a selection, like following a link on Wikipedia:
+   * 1. a whole written-out paragraph -> its pre-written note ("Mit jelent ez itt?");
+   * 2. a checked or pipeline explanation whose term matches the selection exactly -> that explanation;
+   * 3. otherwise the selected text itself: its Wikipedia article (hu, then en) plus, when the live
+   *    explainer is configured, what it means in this story ("Ebben a hírben", AI-labelled).
    */
   const explainSelection = () => {
     if (!pending) return;
@@ -172,80 +226,84 @@ export function NewsReader({ news, explains, feed }: Props) {
     const story = storyEl ? stories.find((s) => s.id === storyEl.dataset.story) : undefined;
     const ai = story ? writeUp(story) : null;
     const newsItem = news.find((n) => n.slug === el?.closest<HTMLElement>("[data-news]")?.dataset.news);
-    const para = el?.closest<HTMLElement>("[data-para]")?.dataset.para;
-
-    let context: NoteContext | undefined;
-    if (story && ai) {
-      context = {
-        title: ai.headline,
-        note: ai.notes[para != null ? Number(para) : 0] || undefined,
-        why: ai.why,
-        sources: story.reports.map((r) => ({ publisher: plainName(r.outlet), url: r.url })),
-      };
-    } else if (newsItem) {
-      context = { title: newsItem.headline, sources: [{ publisher: newsItem.source.publisher, url: newsItem.source.url }] };
-    } else if (story) {
-      context = { title: story.title, sources: story.reports.map((r) => ({ publisher: plainName(r.outlet), url: r.url })) };
-    }
-
-    const scope = storyEl ?? el?.closest("article, li, section");
-    const touched = scope
-      ? Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")).find((t) => range.intersectsNode(t))
-      : null;
-    const storyTerms = story && ai ? ai.terms.map((_, n) => aiMap[aiTermId(story.id, n)]).filter(Boolean) : [];
-    const hit =
-      (touched && allExplains[touched.dataset.term!]) ||
-      matchExplain(text, explains) ||
-      (storyTerms.length ? matchExplain(text, Object.fromEntries(storyTerms.map((t) => [t.id, t]))) : null) ||
-      (!story ? matchExplain(text, aiMap) : null);
+    const paraEl = el?.closest<HTMLElement>("[data-para]");
+    const context = storyContext(story, newsItem);
 
     clearActive();
     paint(range);
     window.getSelection()?.removeAllRanges();
     setPending(null);
-    if (hit) return show({ kind: "explain", explain: hit, context });
-    const paragraphNote: NoteState | null =
-      ai && context && (context.note || context.why) ? { kind: "context", text, context, suggestions: storyTerms } : null;
-    // Without the live explainer, the pre-written paragraph note is the best answer for story text.
-    if (paragraphNote && !EXPLAIN_API) return show(paragraphNote);
 
-    const near = scope
-      ? Array.from(new Set(Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")).map((t) => t.dataset.term!)))
-          .map((id) => allExplains[id])
-          .filter(Boolean)
-      : [];
-    const unknown: NoteState = { kind: "unknown", text, suggestions: near.slice(0, 6) };
+    // 1. The whole paragraph (or nearly): the paragraph's note.
+    const paraText = paraEl?.innerText.trim() ?? "";
+    if (story && ai && paraEl && paraText && text.length >= paraText.length * 0.8) {
+      return showParagraph(story.id, Number(paraEl.dataset.para), text);
+    }
+
+    // Longer than a phrase: a sentence or more of a written paragraph gets the paragraph's note; elsewhere, ask for less.
+    if (text.length > MAX_LOOKUP) {
+      if (story && ai && paraEl) return showParagraph(story.id, Number(paraEl.dataset.para), text);
+      return show({ kind: "unknown", text, suggestions: [], reason: "Ez hosszú kijelölés. Jelölj ki rövidebb részt: egy szót, egy nevet vagy egy kifejezést, és elmagyarázom." });
+    }
+
+    // 2. An exact match with a pre-written explanation (checked ones first).
+    const scope = storyEl ?? el?.closest("article, li, section");
+    const marks = scope ? Array.from(scope.querySelectorAll<HTMLElement>("[data-term]")) : [];
+    const touched = marks.filter((t) => range.intersectsNode(t));
+    const storyTerms = story && ai ? ai.terms.map((_, n) => aiMap[aiTermId(story.id, n)]).filter(Boolean) : [];
+    const byId = (list: Explain[]) => Object.fromEntries(list.map((t) => [t.id, t]));
+    const touchedExplains = touched.map((t) => allExplains[t.dataset.term!]).filter(Boolean);
+    const hit =
+      exactExplain(text, byId(touchedExplains)) ||
+      exactExplain(text, explains) ||
+      exactExplain(text, byId(storyTerms)) ||
+      (!story ? exactExplain(text, aiMap) : null);
+    if (hit) return show({ kind: "explain", explain: hit, context });
+
+    // 3. Look the selected text up. Terms it touches are offered alongside, never instead.
+    const near = Array.from(new Set([...touched, ...marks].map((t) => t.dataset.term!)))
+      .map((id) => allExplains[id])
+      .filter(Boolean)
+      .slice(0, 6);
+    const around = el?.closest<HTMLElement>("[data-para], p, h1, h3, h4");
+    const paragraph = ai ? (around?.innerText ?? ai.lede) : newsItem ? (around?.innerText ?? newsItem.lede) : "";
+    lookup(text, context, near, {
+      text,
+      storyId: story?.id ?? newsItem?.slug,
+      title: context?.title ?? "",
+      paragraph,
+      outlets: story ? story.reports.map((r) => plainName(r.outlet)).join(", ") : (newsItem?.source.publisher ?? ""),
+      date: story ? story.latest.slice(0, 10) : (newsItem?.date ?? ""),
+    });
+  };
+
+  /** Wikipedia and the live explainer in parallel; the note fills in as each answers. */
+  const lookup = (text: string, context: NoteContext | undefined, related: Explain[], liveInput: Parameters<typeof requestLive>[0]) => {
+    const seq = ++liveSeq.current;
+    let wiki: WikiSummary | null | "loading" = "loading";
+    let live: LiveState = EXPLAIN_API ? "loading" : "off";
+    let liveMessage = "";
     show({ kind: "thinking", text });
     window.dispatchEvent(new CustomEvent("p360:thinking", { detail: true }));
-    window.clearTimeout(thinkTimer.current);
-    const done = (state: NoteState) => {
-      window.dispatchEvent(new CustomEvent("p360:thinking", { detail: false }));
-      setNote(state);
+    const update = () => {
+      if (seq !== liveSeq.current) return; // a newer selection (or closing) replaced this one
+      const done = wiki !== "loading" && live !== "loading";
+      if (done) window.dispatchEvent(new CustomEvent("p360:thinking", { detail: false }));
+      if (wiki === "loading") return; // Wikipedia usually answers first; keep thinking until it does
+      if (wiki || typeof live === "object") return setNote({ kind: "lookup", text, wiki, live, context, related });
+      if (done) setNote({ kind: "unknown", text, suggestions: related, reason: liveMessage || undefined });
     };
-
-    // Nothing pre-written fits: ask the live explainer with the best context we have. Written stories send
-    // the paragraph; headline-only stories send their headline, outlets and date.
+    lookupWikipedia(text).then((w) => {
+      wiki = w;
+      update();
+    });
     if (EXPLAIN_API) {
-      const seq = ++liveSeq.current;
-      const around = el?.closest<HTMLElement>("[data-para], p, h1, h3, h4");
-      const paragraph = ai ? (around?.innerText ?? ai.lede) : newsItem ? (around?.innerText ?? newsItem.lede) : "";
-      requestLive({
-        text,
-        storyId: story?.id ?? newsItem?.slug,
-        title: context?.title ?? "",
-        paragraph,
-        outlets: story ? story.reports.map((r) => plainName(r.outlet)).join(", ") : (newsItem?.source.publisher ?? ""),
-        date: story ? story.latest.slice(0, 10) : (newsItem?.date ?? ""),
-      }).then((r) => {
-        if (seq !== liveSeq.current) return; // a newer selection replaced this one
-        if (r.ok) return done({ kind: "live", text, live: r.data, context });
-        // The Worker could not answer: a story's pre-written paragraph note still helps.
-        done(paragraphNote ?? { ...unknown, reason: r.message || undefined });
+      requestLive(liveInput).then((r) => {
+        live = r.ok ? r.data : "failed";
+        if (!r.ok) liveMessage = r.message;
+        update();
       });
-      return;
     }
-    // Joey thinks for a moment, then says honestly that this one is not covered yet.
-    thinkTimer.current = window.setTimeout(() => done(unknown), 1100);
   };
 
   const close = () => {
@@ -254,6 +312,18 @@ export function NewsReader({ news, explains, feed }: Props) {
     setNote({ kind: "empty" });
     paint(null);
     clearActive();
+  };
+
+  /** Scrolls to a written-out story, first making sure the list shows it. */
+  const goToStory = (id: string) => {
+    const i = written.findIndex((s) => s.id === id);
+    setTab("Mind");
+    if (i >= 0) setStoryLimit((n) => Math.max(n, i + 1));
+    window.setTimeout(() => {
+      const el = document.getElementById(id);
+      el?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      history.replaceState(null, "", `#${id}`);
+    }, 30);
   };
 
   const openNews = (slug: string) => {
@@ -275,96 +345,141 @@ export function NewsReader({ news, explains, feed }: Props) {
 
   return (
     <div ref={rootRef}>
-      {/* HERO: the story most sources are writing about right now. */}
+      {/* HERO: today's lead story (written out when possible), a clear way in, and Joey. */}
       <section className="hero-night relative overflow-hidden text-white">
-        <span aria-hidden className="hero-numeral">360</span>
-        <div className="relative mx-auto max-w-[1240px] px-5 pb-14 pt-10 sm:pb-16 sm:pt-14">
-          <motion.p
-            initial={reduce ? false : { opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="flex items-center gap-2 font-head text-[15px] font-semibold text-white/80"
-          >
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-marker opacity-60 motion-reduce:animate-none" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-marker" />
-            </span>
-            {lead ? `Erről írnak most a legtöbben: ${lead.reports.length} forrás, ${at(lead.latest)}` : "A nap hírei"}
-          </motion.p>
-
-          {lead && (
-            <div data-story={lead.id}>
-              <motion.h1
-                initial={reduce ? false : { opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, type: "spring", stiffness: 120, damping: 20 }}
-                className="mt-5 max-w-[20ch] font-head text-[34px] font-extrabold leading-[1.04] tracking-[-0.035em] [overflow-wrap:break-word] sm:text-[56px] lg:text-[72px]"
-              >
-                {leadAi ? leadAi.headline : renderSegs(markTerms(lead.title, explains))}
-              </motion.h1>
-              {leadAi ? (
-                <p className="mt-5 max-w-[60ch] font-text text-[21px] leading-[1.45] text-white/90">{leadAi.lede}</p>
+        <div className="relative mx-auto grid max-w-[1240px] gap-10 px-5 pb-8 pt-9 sm:pt-12 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-14">
+          <div className="min-w-0">
+            <motion.p
+              initial={reduce ? false : { opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.4 }}
+              className="font-head text-[12px] font-semibold uppercase tracking-[0.08em] text-white/70 sm:text-[14px]"
+            >
+              {lead ? (
+                <>
+                  Most erről írnak a legtöbben
+                  <span className="mx-2 text-white/35" aria-hidden>
+                    /
+                  </span>
+                  <span className="normal-case tracking-normal">
+                    {leadAi?.category ?? lead.category}, {at(lead.latest)}
+                  </span>
+                </>
               ) : (
-                <p className="mt-4 font-head text-[14px] text-white/60">
-                  {plainName(lead.reports[0].outlet)} címe. A többiek saját címét a nevükre mutatva látod.
-                </p>
+                "A nap hírei"
               )}
-              <div className="mt-8 max-w-[1000px]">
-                <Coverage
-                  outlets={outlets.filter((o) => o.group === lead.group)}
-                  reported={lead.reports.map((r) => r.outlet)}
-                  failed={failed}
-                  size="lg"
-                  tone="night"
-                />
-                <div className="mt-3 flex flex-wrap items-center justify-between gap-4">
-                  <ul className="flex flex-wrap gap-x-4 gap-y-1 font-head text-[14px]">
-                    {lead.reports.map((r) => (
-                      <li key={r.url}>
-                        <a href={r.url} target="_blank" rel="noopener" title={r.title} className="text-white underline decoration-white/40 underline-offset-[3px] hover:decoration-marker">
+            </motion.p>
+
+            {lead && (
+              <div data-story={lead.id}>
+                <motion.h1
+                  initial={reduce ? false : { opacity: 0, y: 14 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.08, type: "spring", stiffness: 140, damping: 22 }}
+                  className="mt-3 max-w-[24ch] font-head text-[27px] font-extrabold leading-[1.1] tracking-[-0.03em] [overflow-wrap:break-word] sm:text-[40px] lg:text-[46px]"
+                >
+                  {leadAi ? leadAi.headline : renderSegs(markTerms(lead.title, explains))}
+                </motion.h1>
+                {leadAi ? (
+                  <p className="mt-4 max-w-[58ch] font-text text-[17px] leading-[1.5] text-white/85 sm:text-[20px]">{leadAi.lede}</p>
+                ) : (
+                  <p className="mt-3 font-head text-[14px] text-white/60">{plainName(lead.reports[0].outlet)} címe.</p>
+                )}
+                <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-head text-[14px] text-white/75">
+                  <Coverage outlets={outlets.filter((o) => o.group === lead.group)} reported={lead.reports.map((r) => r.outlet)} failed={failed} tone="night" />
+                  <span>
+                    {lead.reports.slice(0, 5).map((r, k) => (
+                      <span key={r.url}>
+                        {k > 0 && ", "}
+                        <a href={r.url} target="_blank" rel="noopener" title={r.title} className="text-white underline decoration-white/35 underline-offset-[3px] hover:decoration-white">
                           {plainName(r.outlet)}
                         </a>
-                      </li>
+                      </span>
                     ))}
-                  </ul>
+                    {lead.reports.length > 5 && <span> és még {lead.reports.length - 5}</span>}
+                  </span>
+                </div>
+                <div className="mt-7 flex flex-wrap gap-3">
                   {leadAi && (
-                    <a href={`#${lead.id}`} className="rounded-full bg-marker px-4 py-2 font-head text-[14px] font-bold text-ink hover:bg-white">
-                      Olvasd el, elmagyarázva
+                    <a
+                      href={`#${lead.id}`}
+                      onClick={(ev) => {
+                        ev.preventDefault();
+                        goToStory(lead.id);
+                      }}
+                      className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-head text-[15px] font-bold text-ink hover:bg-mist"
+                    >
+                      Olvasd el, elmagyarázva <ArrowRight className="h-4 w-4" aria-hidden />
                     </a>
                   )}
+                  <a
+                    href={written.length ? "#kiirva" : "#friss"}
+                    className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 px-5 py-2 font-head text-[15px] font-bold text-white hover:border-white"
+                  >
+                    Az összes friss hír <ArrowDown className="h-4 w-4" aria-hidden />
+                  </a>
                 </div>
               </div>
-            </div>
-          )}
-
-          <div className="mt-12 flex flex-wrap items-end justify-between gap-8">
-            <dl className="flex gap-10 font-head">
-              <div>
-                <dt className="text-[13px] text-white/60">forrás</dt>
-                <dd className="text-[40px] font-extrabold leading-none tabular-nums text-marker">
-                  <CountUp to={outlets.length} />
-                </dd>
-              </div>
-              <div>
-                <dt className="text-[13px] text-white/60">történet, {feed?.windowHours ?? 48} óra</dt>
-                <dd className="text-[40px] font-extrabold leading-none tabular-nums">
-                  <CountUp to={stories.length} />
-                </dd>
-              </div>
-              <div>
-                <dt className="text-[13px] text-white/60">elmagyarázott fogalom</dt>
-                <dd className="text-[40px] font-extrabold leading-none tabular-nums">
-                  <CountUp to={Object.keys(allExplains).length} />
-                </dd>
-              </div>
-            </dl>
-            <div className="flex items-center gap-4">
-              <p className="max-w-[26ch] text-right font-text text-[19px] italic leading-snug text-white/85">
-                Jelölj ki bármit, amit nem értesz. A cikk összefüggésében elmagyarázom.
-              </p>
-              <Joey state="idle" size={120} followPointer label="Joey integet" />
-            </div>
+            )}
           </div>
+
+          {/* Joey: how the site works, in one sentence, plus the next written stories. */}
+          <aside aria-label="Joey" className="flex flex-col gap-5">
+            <div className="flex items-end gap-3">
+              <Joey state="idle" size={isNarrow ? 64 : 92} followPointer label="Joey integet" className="shrink-0" />
+              <p className="relative mb-2 rounded-2xl rounded-bl-sm bg-white px-4 py-3 font-text text-[16px] leading-snug text-ink sm:mb-3 sm:text-[17px]">
+                Szia, Joey vagyok! Ha valamit nem értesz egy hírben, <strong className="font-semibold">jelöld ki</strong>, és elmagyarázom.
+              </p>
+            </div>
+            {more.length > 0 && (
+              <div>
+                <p className="font-head text-[13px] font-semibold text-white/60">Szintén kiírva és elmagyarázva</p>
+                <ul className="mt-2 divide-y divide-white/12 border-y border-white/12">
+                  {more.map((s) => (
+                    <li key={s.id}>
+                      <a
+                        href={`#${s.id}`}
+                        onClick={(ev) => {
+                          ev.preventDefault();
+                          goToStory(s.id);
+                        }}
+                        className="group block py-2.5 font-head text-[15px] font-semibold leading-snug text-white"
+                      >
+                        <span className="block text-[12px] font-normal text-white/55">
+                          {writeUp(s)!.category}, {at(s.latest)}
+                        </span>
+                        <span className="underline decoration-transparent underline-offset-[3px] group-hover:decoration-white/60">{writeUp(s)!.headline}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </aside>
+        </div>
+
+        {/* What the page is built from, in plain words. */}
+        <div className="relative border-t border-white/12">
+          <dl className="mx-auto grid max-w-[1240px] gap-x-8 gap-y-2 px-5 py-4 font-head text-[13px] sm:grid-cols-3">
+            <div className="flex gap-2">
+              <dt className="text-white/55">Források:</dt>
+              <dd className="text-white/90">
+                {groupNames("hu").length} magyar lap, {groupNames("eu").length} uniós intézmény, {groupNames("world").length} nemzetközi lap
+              </dd>
+            </div>
+            <div className="flex gap-2">
+              <dt className="text-white/55">Frissítve:</dt>
+              <dd className="text-white/90">
+                <time dateTime={ref}>{at(ref)}</time>, félóránként
+              </dd>
+            </div>
+            <div className="flex gap-2">
+              <dt className="text-white/55">Ma kiírva:</dt>
+              <dd className="text-white/90">
+                {written.length} hír, {Object.keys(aiMap).length} fogalom elmagyarázva
+              </dd>
+            </div>
+          </dl>
         </div>
       </section>
 
@@ -428,6 +543,7 @@ export function NewsReader({ news, explains, feed }: Props) {
                       when={at}
                       renderSegs={renderSegs}
                       onOpenTerm={(id, el) => openTerm(id, el)}
+                      onParagraph={(i) => showParagraph(s.id, i)}
                     />
                   ))}
                 </div>

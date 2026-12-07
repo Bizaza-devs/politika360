@@ -18,7 +18,8 @@ The site's text is Hungarian; code, comments and docs are English.
   3 EU institutions,       2. keep the last 48 hours (Hungarian: political headlines only)
   4 international)         3. group headlines about the same story, per source group
                            4. Gemini writes out stories with enough sources: headline, lede,
-                              paragraphs, a context note per paragraph, why it matters, terms
+                              4-6 paragraphs (300-500 words), a context note per paragraph,
+                              why it matters, terms
                               (new or grown stories only; output is checked)
                            5. write data/articles.json, commit it if it changed
                                    │
@@ -58,28 +59,35 @@ Optional: a repository **variable** `GEMINI_MODEL` overrides the default model (
 
 ### 3. Schedule
 
-`news-pipeline.yml` runs every 30 minutes (minutes 7 and 37). This matches the site's promise of fresh headlines. It stays cheap because Gemini only writes out new stories, or stories that at least two more sources have picked up since, capped at 15 calls per run (`MAX_AI_PER_RUN`) and shared between the Hungarian, EU and world sections (2 : 1 : 1). A commit is only made when the data actually changed.
+`news-pipeline.yml` runs every 30 minutes (minutes 7 and 37). This matches the site's promise of fresh headlines. It stays cheap because Gemini only writes out new stories, or stories that at least two more sources have picked up since, capped at 15 calls per run (`MAX_AI_PER_RUN`) and shared between the Hungarian, EU and world sections (2 : 1 : 1). Each call is capped at 4 096 output tokens; a 300-500 word story with its notes and terms is about 2 000. A commit is only made when the data actually changed.
+
+When the write-up format changes, `AI_VERSION` in `pipeline/src/gemini.mjs` is bumped (now 3: longer stories). Older write-ups stay on the site and are rewritten gradually, after the never-written stories, within the same per-run cap.
 
 If you prefer fewer commits, change the cron to hourly (`"7 * * * *"`) or daily (`"7 5 * * *"`). Daily is enough for a weekly-review use, but the "Friss hírek" list will then be up to a day old.
 
 ## What the site shows
 
-1. **Hero:** the Hungarian story most sources covered in the last 12 hours.
+1. **Hero:** the written-out story most sources covered in the last 12 hours (Hungarian first), with "Olvasd el, elmagyarázva" and a link to all stories; Joey explains in one sentence how to use the site and lists the next three written stories. A slim line below says what the page is built from: the sources, when it was updated, and how many stories and terms were explained.
 2. **Category tabs** (Mind / Magyarország / EU / Világ) that filter every list.
-3. **Friss hírek, elmagyarázva:** the main content. Written-out stories, newest first, 4 at a time with a "Továbbiak" button. Each has a neutral headline, the sources right under it, a lede, paragraphs with highlighted terms, "Miért fontos?" and the term list. The pipeline adds new stories and rewrites a story once two more sources cover it, every 30 minutes, with no manual step; both lists show when the data was last updated.
-4. **Legújabb címek:** a short list of the newest headlines that are not written out yet, as the sources wrote them, 7 at a time with "Továbbiak".
+3. **Friss hírek, elmagyarázva:** the main content. Written-out stories, newest first, 4 at a time with a "Továbbiak" button. Each has a neutral headline, the sources right under it, a lede, paragraphs with highlighted terms (each paragraph has a "Mit jelent ez itt?" button), "Miért fontos?" and the term list. The pipeline adds new stories and rewrites a story once two more sources cover it, every 30 minutes, with no manual step; both lists show when the data was last updated.
+4. **Legújabb címek:** a short list of the newest headlines that are not written out yet, as the sources wrote them, 10 at a time with "Továbbiak".
+
+Who covered a story is shown as a quiet row of dots, one per outlet in its group (filled: wrote about it; dashed: the feed was unreachable), with the count (e.g. 4/13) and the outlets' names as links. The dots are ink only: highlighter yellow is kept for explainable text, and outlets are never labelled politically.
 5. **A hét hírei, ellenőrzött forrásból:** hand-written news items with checked explanations (`content/news/`).
 
 Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 2 outlets cover them.
 
 ### Explanations in context
 
-- Clicking a highlighted term shows what it means **in this story**, what it means in general, and an example.
-- Selecting any text in a written-out story shows what that paragraph means and why it matters ("Mit jelent ez itt?", "Miért fontos?"), the story's terms, and its sources. If the selection touches a term, the term's explanation is shown together with the paragraph note.
-- All of this is generated by the pipeline ahead of time.
-- Checked, hand-written explanations from `content/explain/` always win when a selection matches one.
-- **Everything else gets a live explanation** from the explain Worker (below): any selection in a written story, a raw headline, an EU or world item or the hero. The Worker gets the best context available: the paragraph and story headline for written stories; otherwise the headline, its outlets and its date. People and parties are explained neutrally (who they are and their role in this story, with care for roles that may have changed). Joey "thinks" while waiting.
-- If the Worker cannot answer, written stories fall back to their pre-written paragraph note; elsewhere the reader sees a short "temporary problem, try again later" note. A rate limit shows the Worker's own message.
+Selecting text works like following a link on Wikipedia: the note is about the text you selected.
+
+1. **A whole paragraph** of a written-out story (or a selection longer than 160 characters inside one), or its "Mit jelent ez itt?" button: what that paragraph means and why it matters, pre-written by the pipeline.
+2. **An exact match** with a checked explanation from `content/explain/` (these always win) or a term the pipeline highlighted: that explanation. Exact means the same words, or the term with a Hungarian case ending ("katát"). A longer phrase that merely contains a term is not a match; the term is offered as a chip instead.
+3. **Anything else** is looked up:
+   - **Wikipedia** (`web/src/lib/wiki.ts`), in the browser, no key: one search on hu.wikipedia.org (then en.wikipedia.org) for the selection and a few normalised forms joined with OR, e.g. "Eisenkotot" → "Eisenkot", "Magyar Pétert" → "Magyar Péter", "izraeli" → "Izrael". Only a title that is the same as a candidate, or contains it as whole words (a surname finds the full name), is accepted; disambiguation pages are skipped. The REST `page/summary` endpoint gives the description, the first sentences and a thumbnail. The note links the article and credits it ("a Wikipédia szerkesztői, CC BY-SA 4.0").
+   - **"Ebben a hírben"** from the explain Worker (below), when it is configured: one or two sentences on what the selection means in this story, labelled "Élő AI-magyarázat". It gets the paragraph and headline for written stories, otherwise the headline, its outlets and its date. People and parties are explained neutrally: who they are and their role in this story. Without Wikipedia, the Worker's answer also covers what it means in general and an example.
+   - Wikipedia works on its own: without the Worker, the note shows only the Wikipedia part and no AI label. If neither finds anything, the reader is told so and offered the explained terms nearby.
+4. Every note has a **"Kérdezz erről…"** box. It is a demo: marked "Hamarosan", and nothing typed in it is sent anywhere.
 
 ## Live explanations (Cloudflare Worker)
 
@@ -102,7 +110,7 @@ You need a Cloudflare account (free plan is enough) and Node 22+. Run these in P
    cd worker   # from the repository root
    npx wrangler login
    ```
-2. The daily counter needs a KV namespace. Skip this if `worker/wrangler.toml` already has an active `[[kv_namespaces]]` block with an id. Otherwise run `npx wrangler kv namespace create USAGE`, then uncomment that block and paste the printed id (not a secret). Without it the Worker answers 503. Then deploy; if it asks to register a `workers.dev` subdomain, pick any name:
+2. The daily counter needs a KV namespace. Skip this if `worker/wrangler.toml` already has a `[[kv_namespaces]]` block with an id (it does for this repository). Otherwise run `npx wrangler kv namespace create USAGE` and put the printed id (not a secret) there. Without it the Worker answers 503. Then deploy; if it asks to register a `workers.dev` subdomain, pick any name:
    ```powershell
    npx wrangler deploy
    ```
