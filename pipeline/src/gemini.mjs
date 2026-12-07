@@ -9,7 +9,7 @@ const API_BASE = process.env.GEMINI_API_BASE ?? "https://generativelanguage.goog
 export const CATEGORIES = ["Magyarország", "EU", "Világ"];
 
 /** Bumped when the output format changes; stories with an older version are re-explained. */
-export const AI_VERSION = 3;
+export const AI_VERSION = 4;
 
 // The output contract. Kept flat and small so the API's constrained decoding accepts it.
 export const RESPONSE_SCHEMA = {
@@ -21,15 +21,22 @@ export const RESPONSE_SCHEMA = {
     body: {
       type: "array",
       items: { type: "string" },
-      minItems: 4,
-      maxItems: 6,
-      description: "4-6 Hungarian paragraphs that tell the story, 300-500 words in total.",
+      minItems: 6,
+      maxItems: 10,
+      description: "6-10 Hungarian paragraphs that tell the story, 800-1100 words in total.",
+    },
+    subheads: {
+      type: "array",
+      items: { type: "string" },
+      minItems: 6,
+      maxItems: 10,
+      description: "One entry per body paragraph, same order: a short Hungarian subheading shown before that paragraph, or \"\". 2-4 non-empty, never on the first paragraph.",
     },
     notes: {
       type: "array",
       items: { type: "string" },
-      minItems: 4,
-      maxItems: 6,
+      minItems: 6,
+      maxItems: 10,
       description: "One note per body paragraph, same order: what that paragraph means and why it matters, in 1-2 plain sentences.",
     },
     why: { type: "string", description: "Miért fontos? 1-2 neutral sentences on whom or what this affects." },
@@ -50,7 +57,7 @@ export const RESPONSE_SCHEMA = {
       },
     },
   },
-  required: ["category", "headline", "lede", "body", "notes", "why", "terms"],
+  required: ["category", "headline", "lede", "body", "subheads", "notes", "why", "terms"],
 };
 
 export const SYSTEM_PROMPT = `You write for Politika360, a Hungarian political news explainer for 16-25 year olds.
@@ -60,12 +67,15 @@ Some inputs may be in English: always write in Hungarian. Return JSON that follo
 Write the story out as a neutral news article in your own words:
 - headline: a factual headline, no clickbait, no loaded words.
 - lede: the core of the story in 1-2 sentences.
-- body: 4-6 paragraphs, 300-500 words in total. Suggested order: what happened; who said or decided what
-  (attributed); what each source adds; the background a young reader needs (how the institution, law or
-  procedure works, what came before in general terms); what is known about the next steps from the inputs.
+- body: 6-10 paragraphs, 800-1100 words in total, an explainer-style article. Suggested order: what happened;
+  who said or decided what (attributed); what each source reports and how their framing differs; the background a
+  young reader needs (how the institution, law or procedure works, who the actors are in general terms, what led up
+  to this in general terms); what is known about the next steps from the inputs; what is still unclear or disputed.
+- subheads: 2-4 short, plain subheadings (at most 6 words, no questions or wordplay) that split the article into
+  scannable parts, e.g. "Mi történt?", "Mit mondanak a felek?", "A háttér", "Mi jön most?". "" for the other paragraphs.
 - Facts about the event must come from the inputs only. Do not add numbers, names, dates or claims that are not in the inputs.
-  Reach the length with attribution and general background, never with invented detail or repetition. If the inputs are
-  thin, write closer to 300 words.
+  Reach the length with attribution, the sources' differing framings and general background, never with invented
+  detail, speculation or repetition. If the inputs are thin, write closer to 650 words and say what is not yet known.
 - If sources report different claims or framings, attribute them ("a(z) X szerint ..., a(z) Y szerint ...") with equal weight and length.
 - Attribute statements by politicians, parties or governments to them; never state a contested claim as fact.
 - No evaluative or loaded words (e.g. botrányos, sikeres, hatalmas, kínos), no opinions, no predictions, no advice on whom to vote for.
@@ -122,11 +132,11 @@ export function findCopiedRun(output, sources, n = 8) {
 
 // ---------- validation ----------
 
-// Length bounds for the body. The prompt asks for 300-500 words; the checks leave some slack so a
-// slightly short or long answer is kept instead of paying for a retry.
-export const MIN_WORDS = 200;
-export const MAX_WORDS = 650;
-export const MAX_PARAGRAPHS = 6;
+// Length bounds for the body. The prompt asks for 800-1100 words (650 when the inputs are thin); the
+// checks leave some slack so a slightly short or long answer is kept instead of paying for a retry.
+export const MIN_WORDS = 550;
+export const MAX_WORDS = 1400;
+export const MAX_PARAGRAPHS = 10;
 
 const clean = (s) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim() : "");
 const wordCount = (arr) => arr.join(" ").split(/\s+/).filter(Boolean).length;
@@ -153,10 +163,13 @@ export function validate(raw, sources) {
   if (lede.split(/\s+/).length < 8) throw new Error("lede too short");
   const body = (Array.isArray(raw.body) ? raw.body : []).map(clean).filter((p) => p.length >= 20).slice(0, MAX_PARAGRAPHS);
   const words = wordCount(body);
-  if (body.length < 3 || words < MIN_WORDS) throw new Error(`body too short (${body.length} paragraphs, ${words} words; write 4-6 paragraphs, 300-500 words)`);
-  if (words > MAX_WORDS) throw new Error(`body too long (${words} words; at most 500)`);
+  if (body.length < 5 || words < MIN_WORDS) throw new Error(`body too short (${body.length} paragraphs, ${words} words; write 6-10 paragraphs, 800-1100 words)`);
+  if (words > MAX_WORDS) throw new Error(`body too long (${words} words; at most 1100)`);
   const rawNotes = Array.isArray(raw.notes) ? raw.notes.map(clean) : [];
   const notes = body.map((_, i) => rawNotes[i] ?? "");
+  // Subheadings: short, aligned with body; never before the first paragraph.
+  const rawSubs = Array.isArray(raw.subheads) ? raw.subheads.map(clean) : [];
+  const subheads = body.map((_, i) => (i > 0 && rawSubs[i] && rawSubs[i].length <= 60 ? rawSubs[i].replace(/[.:]$/, "") : ""));
   const why = clean(raw.why);
 
   const seen = new Set();
@@ -177,10 +190,10 @@ export function validate(raw, sources) {
     .map((t) => Object.fromEntries(Object.entries(t).filter(([, v]) => v !== "")));
   if (terms.length === 0) throw new Error("no usable terms");
 
-  const allText = [headline, lede, ...body, ...notes, why, ...terms.flatMap((t) => [t.explanation, t.inContext ?? "", t.example ?? ""])].join("\n");
+  const allText = [headline, lede, ...body, ...subheads, ...notes, why, ...terms.flatMap((t) => [t.explanation, t.inContext ?? "", t.example ?? ""])].join("\n");
   const copied = findCopiedRun(allText, sources);
   if (copied) throw new Error(`copies source wording: "${copied}"`);
-  return { v: AI_VERSION, category, headline, lede, body, notes, ...(why ? { why } : {}), terms };
+  return { v: AI_VERSION, category, headline, lede, body, ...(subheads.some(Boolean) ? { subheads } : {}), notes, ...(why ? { why } : {}), terms };
 }
 
 // ---------- API call ----------
@@ -209,8 +222,8 @@ export async function generate({ apiKey, model, prompt, extraInstruction = "", f
     contents: [{ role: "user", parts: [{ text: prompt }] }],
     generationConfig: {
       temperature: 0.2,
-      // A cost cap: a 300-500 word story with notes and terms is about 2 000 tokens of JSON.
-      maxOutputTokens: 4096,
+      // A cost cap: an 800-1100 word story with notes and terms is about 4 000-5 000 tokens of JSON.
+      maxOutputTokens: 8192,
       responseMimeType: "application/json",
       ...(schemaInPrompt ? {} : { responseJsonSchema: RESPONSE_SCHEMA }),
     },

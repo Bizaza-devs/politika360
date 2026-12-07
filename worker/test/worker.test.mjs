@@ -168,3 +168,9 @@ test("wrangler.toml: CORS only for the GitHub Pages site, and the KV counter is 
   assert.match(toml, /\[\[kv_namespaces\]\]\s*\nbinding = "USAGE"\s*\nid = "\w+"/);
   assert.match(toml, /\[\[ratelimits\]\]\s*\nname = "PER_IP"/);
 });
+
+test("the prompt asks for the base form of names, places and institutions", async () => {
+  const { SYSTEM_PROMPT } = await import("../src/logic.mjs");
+  assert.match(SYSTEM_PROMPT, /"Eisenkotot" -> "Gadi Eisenkot"/);
+  assert.match(SYSTEM_PROMPT, /"izraeli" -> "Izrael"/);
+});

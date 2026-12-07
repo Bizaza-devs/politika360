@@ -3,7 +3,7 @@
 // Usage:  node src/run.mjs [--no-ai]
 // Env:    GEMINI_API_KEY   (optional; without it the stories keep their earlier AI text and new ones get none)
 //         GEMINI_MODEL     (default: see gemini.mjs)
-//         MAX_AI_PER_RUN   (default 15)   new Gemini write-ups per run, keeps cost and rate limits low
+//         MAX_AI_PER_RUN   (default 10)   new Gemini write-ups per run, keeps cost, run time and rate limits low
 //         ARTICLES_PATH    (default ../data/articles.json)
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -76,7 +76,7 @@ async function main() {
   const noAi = process.argv.includes("--no-ai");
   const apiKey = noAi ? "" : (process.env.GEMINI_API_KEY ?? "").trim();
   const model = process.env.GEMINI_MODEL?.trim() || DEFAULT_MODEL;
-  const maxAi = num(process.env.MAX_AI_PER_RUN, 15);
+  const maxAi = num(process.env.MAX_AI_PER_RUN, 10);
   const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
   const now = new Date();
 

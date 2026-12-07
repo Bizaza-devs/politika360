@@ -100,24 +100,21 @@ test("findCopiedRun spots an 8-word run copied from a source, ignoring case and 
   assert.equal(findCopiedRun("A kabinet benyújtotta a 2027-es büdzsé tervezetét a parlamentnek szerdán.", src), null);
 });
 
-const goodAi = {
-  category: "Magyarország",
-  headline: "A kabinet benyújtotta a jövő évi pénzügyi tervet",
-  lede: "A kabinet szerdán a parlament elé vitte a következő évre szóló pénzügyi tervét, a vita jövő héten kezdődik.",
-  body: [
+// Five distinct paragraphs, combined into eight longer ones so the body is about 800 words.
+const BASE = [
     "A kabinet szerdán a parlament elé vitte a következő évre szóló költségvetését, amelyről a képviselők a jövő héten kezdenek vitát. A javaslat az állam bevételeit és kiadásait egy teljes évre előre rögzíti, ezért minden évben az egyik legfontosabb törvény, amelyet az Országgyűlés tárgyal.",
     "A kormányoldal szerint a terv a családokat segíti, és több pénzt szán a lakhatási támogatásokra. Az ellenzéki pártok szerint viszont nem kezeli az árak emelkedését, és kevés jut belőle az egészségügyre. A források mindkét álláspontot idézik, a szavazás időpontját még nem jelentették be.",
     "Az egyik forrás azt is kiemeli, hogy a tervezet a tavalyinál nagyobb hiánnyal számol, egy másik a nyugdíjakra szánt összegekről ír részletesebben. A számokat a tárgyalás során még módosíthatják, ezért a végleges változat eltérhet attól, amit most benyújtottak.",
     "A költségvetés elfogadása több lépésből áll. Először általános vita következik, amelyben a javaslat egészéről beszélnek, majd a bizottságok a részleteket tárgyalják, és a képviselők módosító javaslatokat nyújthatnak be. A végén a parlament egészében szavaz a törvényről, amely csak ezután lép hatályba. Ha a parlament elfogadja, a köztársasági elnök aláírja, és a törvényt kihirdetik a hivatalos lapban.",
     "A következő lépés tehát a parlamenti vita, amelynek kezdetét a források a jövő hétre teszik. Addig a frakciók kialakítják az álláspontjukat, és a szakmai szervezetek is véleményezhetik a tervezetet, mielőtt a képviselők döntenek róla. A végszavazás pontos napját a házelnök jelöli ki, amikor a bizottsági szakasz lezárul, és ezt a források szerint még nem tették közzé.",
-  ],
-  notes: [
-    "Ez az első lépés: a terv csak a parlament szavazása után lesz érvényes.",
-    "Itt két nézőpont áll egymással szemben.",
-    "A források más-más részletre figyelnek.",
-    "Így születik meg egy törvény a parlamentben.",
-    "Még nincs döntés, csak a vita kezdődik el.",
-  ],
+]
+const goodAi = {
+  category: "Magyarország",
+  headline: "A kabinet benyújtotta a jövő évi pénzügyi tervet",
+  lede: "A kabinet szerdán a parlament elé vitte a következő évre szóló pénzügyi tervét, a vita jövő héten kezdődik.",
+  body: Array.from({ length: 8 }, (_, i) => `${BASE[i % 5]} ${BASE[(i + 2) % 5]}`),
+  subheads: ["Ez nem jelenik meg", "", "Mit mondanak a felek?", "", "A háttér", "", "Mi jön most?", ""],
+  notes: Array.from({ length: 8 }, (_, i) => `Ez a ${i + 1}. bekezdés magyarázata egyszerű szavakkal.`),
   why: "A terv meghatározza, mennyi pénz jut jövőre iskolákra, kórházakra és támogatásokra.",
   terms: [
     { term: "költségvetés", surface: "költségvetését", explanation: "Az állam egy évre szóló pénzügyi terve: mennyi bevétel várható és mire költik.", inContext: "Itt a 2027-es évre szóló terv.", example: "" },
@@ -128,7 +125,9 @@ const goodAi = {
 test("validate accepts a good answer, locates term surfaces and drops empty fields", () => {
   const v = validate(goodAi, ["Benyújtották a költségvetést"]);
   assert.equal(v.v, AI_VERSION);
-  assert.equal(v.body.length, 5);
+  assert.equal(v.body.length, 8);
+  assert.equal(v.subheads[0], ""); // never before the first paragraph
+  assert.equal(v.subheads[2], "Mit mondanak a felek?");
   assert.equal(v.terms.length, 2);
   assert.equal(v.terms[0].surface, "költségvetését");
   assert.equal("example" in v.terms[0], false);
@@ -138,8 +137,8 @@ test("validate accepts a good answer, locates term surfaces and drops empty fiel
 
 test("validate rejects too-short summaries and verbatim copies", () => {
   assert.throws(() => validate({ ...goodAi, body: ["Rövid."] }, []), /too short/);
-  assert.throws(() => validate({ ...goodAi, body: goodAi.body.slice(0, 2) }, []), /too short/);
-  assert.throws(() => validate({ ...goodAi, body: goodAi.body.map((p) => `${p} ${p} ${p}`) }, []), /too long/);
+  assert.throws(() => validate({ ...goodAi, body: goodAi.body.slice(0, 3) }, []), /too short/);
+  assert.throws(() => validate({ ...goodAi, body: goodAi.body.map((p) => `${p} ${p}`) }, []), /too long/);
   const src = [goodAi.body[0]];
   assert.throws(() => validate(goodAi, src), /copies source wording/);
 });

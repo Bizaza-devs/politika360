@@ -111,20 +111,20 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
           </section>
         )}
         {answer && (
-          <section className="mt-5">
-            <h4 className="font-head text-[13px] font-semibold">Ebben a hírben</h4>
+          <section className="mt-5 border-l-[3px] border-ink pl-3">
+            <h4 className={LABEL}>Ebben a hírben</h4>
             {(answer.inContext || !wiki) && (
               <p className="mt-1 font-text text-[17px] leading-[1.55]">{answer.inContext || answer.inGeneral}</p>
             )}
             {!wiki && answer.inContext && (
               <>
-                <h4 className="mt-4 font-head text-[13px] font-semibold">Általában</h4>
+                <h4 className={`mt-4 ${LABEL}`}>Általában</h4>
                 <p className="mt-1 font-text text-[16px] leading-[1.55]">{answer.inGeneral}</p>
               </>
             )}
             {!wiki && answer.example && (
               <>
-                <h4 className="mt-4 font-head text-[13px] font-semibold">Például</h4>
+                <h4 className={`mt-4 ${LABEL}`}>Például</h4>
                 <p className="mt-1 font-text text-[16px] italic leading-[1.55]">{answer.example}</p>
               </>
             )}
@@ -338,41 +338,72 @@ function Head({ title, onClose }: { title: string; onClose: () => void }) {
   );
 }
 
-/** A Wikipedia summary, like following a link: description, the first sentences, thumbnail, and attribution. */
+const LABEL = "font-head text-[12px] font-bold uppercase tracking-[0.06em] text-ink-soft";
+
+/**
+ * Wikipedia, like following a link. People and organisations get an infobox card (photo, role, party,
+ * born...; rows from Wikidata), everything else a short summary card. Always credited (CC BY-SA 4.0).
+ */
 function WikiBlock({ wiki }: { wiki: WikiSummary }) {
+  const box = wiki.kind !== "other" && wiki.facts.length > 0;
+  const photo = wiki.thumbnail && (
+    // eslint-disable-next-line @next/next/no-img-element -- a remote Wikimedia thumbnail on a static site
+    <img
+      src={wiki.thumbnail.src}
+      alt={box ? wiki.title : ""}
+      width={wiki.thumbnail.width}
+      height={wiki.thumbnail.height}
+      loading="lazy"
+      referrerPolicy="no-referrer"
+      className={box ? "h-28 w-[88px] shrink-0 rounded-lg object-cover ring-1 ring-ink/15" : "float-right mb-2 ml-3 h-auto max-h-28 w-20 rounded-md object-cover ring-1 ring-ink/15"}
+    />
+  );
   return (
-    <section className="mt-3" aria-label="Wikipédia">
-      {wiki.description && <p className="font-head text-[14px] font-semibold text-ink-soft">{wiki.description}</p>}
-      <div className="mt-2 flow-root">
-        {wiki.thumbnail && (
-          // eslint-disable-next-line @next/next/no-img-element -- a remote Wikimedia thumbnail on a static site
-          <img
-            src={wiki.thumbnail.src}
-            alt=""
-            width={wiki.thumbnail.width}
-            height={wiki.thumbnail.height}
-            loading="lazy"
-            referrerPolicy="no-referrer"
-            className="float-right mb-2 ml-3 h-auto max-h-28 w-20 rounded-md object-cover ring-1 ring-ink/15"
-          />
-        )}
-        <p className="font-text text-[17px] leading-[1.55]" lang={wiki.lang}>
-          {wiki.extract}
-        </p>
-      </div>
-      <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[13px]">
-        <a href={wiki.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-bold underline underline-offset-[3px] hover:text-ink-soft">
+    <section className="mt-4 overflow-hidden rounded-xl border-[1.5px] border-ink/20 bg-paper" aria-label={box ? "Adatlap" : "Wikipédia"}>
+      {box ? (
+        <div className="p-4">
+          <div className="flex gap-4">
+            {photo}
+            <div className="min-w-0">
+              <p className="font-head text-[17px] font-bold leading-tight">{wiki.title}</p>
+              {wiki.description && <p className="mt-1 font-head text-[13px] leading-snug text-ink-soft">{wiki.description}</p>}
+            </div>
+          </div>
+          <dl className="mt-3 divide-y divide-ink/10 border-y border-ink/10 font-head text-[13px]">
+            {wiki.facts.map((f) => (
+              <div key={f.label} className="grid grid-cols-[92px_minmax(0,1fr)] gap-3 py-1.5">
+                <dt className="text-ink-soft">{f.label}</dt>
+                <dd className="font-semibold">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <h4 className={`mt-3 ${LABEL}`}>Röviden</h4>
+          <p className="mt-1 font-text text-[16px] leading-[1.5]" lang={wiki.lang}>
+            {wiki.extract}
+          </p>
+        </div>
+      ) : (
+        <div className="flow-root p-4">
+          {photo}
+          {wiki.description && <p className="font-head text-[13px] font-semibold text-ink-soft">{wiki.description}</p>}
+          <p className="mt-1 font-text text-[16px] leading-[1.5]" lang={wiki.lang}>
+            {wiki.extract}
+          </p>
+        </div>
+      )}
+      <div className="border-t border-ink/10 bg-mist/40 px-4 py-2">
+        <a href={wiki.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-head text-[13px] font-bold underline underline-offset-[3px] hover:text-ink-soft">
           Wikipédia{wiki.lang === "en" ? " (angol)" : ""}: {wiki.title}
           <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
         </a>
-      </p>
-      <p className="mt-1 text-[12px] text-ink-soft">
-        Szöveg: a Wikipédia szerkesztői,{" "}
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
-          CC BY-SA 4.0
-        </a>
-        , rövidítve.
-      </p>
+        <p className="mt-0.5 text-[11.5px] text-ink-soft">
+          Szöveg: a Wikipédia szerkesztői,{" "}
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
+            CC BY-SA 4.0
+          </a>
+          , rövidítve{box ? "; adatok: Wikidata (CC0)" : ""}.
+        </p>
+      </div>
     </section>
   );
 }
