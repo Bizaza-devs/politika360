@@ -18,10 +18,10 @@ namespace_id = "36001"
 limit = 6
 period = 60
 
-# Daily global counter. Create it with `npx wrangler kv namespace create USAGE`
-# and paste the printed id here. Without it the Worker still runs, with a per-instance count only.
-# [[kv_namespaces]]
-# binding = "USAGE"
-# id = "PASTE_THE_ID_HERE"
+# Daily global counter (required: the Worker fails closed without it).
+# Created with `npx wrangler kv namespace create USAGE`. The id is not a secret.
+[[kv_namespaces]]
+binding = "USAGE"
+id = "43cbcfac1c9a4a318b71d45d3920c9fc"
 
 # GEMINI_API_KEY is a secret: set it with `npx wrangler secret put GEMINI_API_KEY`. Never put it in this file.
