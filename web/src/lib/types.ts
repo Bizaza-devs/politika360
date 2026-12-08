@@ -89,8 +89,8 @@ export interface StoryAi {
   body: string[];
   /** v4+: optional subheading before each body paragraph ("" = none; never on the first). */
   subheads?: string[];
-  /** One plain-language context note per body paragraph: what it means and why it matters. */
-  notes: string[];
+  /** v2-v4: one plain-language context note per body paragraph ("" = none). v5 write-ups have none. */
+  notes?: string[];
   why?: string;
   terms: AiTerm[];
   /** v5+: "Ki mit ír": what single outlets report beyond the shared facts in `body`, attributed to them. */

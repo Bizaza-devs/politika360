@@ -141,7 +141,33 @@ export const LOADED = [
   /diadal/i,
   /kudarc/i,
   /\bsikeres\b/i,
+  // Significance claims: someone may say these ("Merz szerint mély fordulópont"), we do not.
+  /történelmi/i,
+  /fordulópont/i,
+  /mérföldk[őö]/i,
+  /sorsdöntő/i,
+  /sorsfordító/i,
+  /korszakos/i,
+  /korszakalkotó/i,
+  /drámai/i,
 ];
+
+/**
+ * Political labels for parties and movements. In our voice a party is named, not labelled; a label is fine only
+ * when someone is quoted or named as its source ("amelyet a német alkotmányvédelem szélsőjobboldaliként tart nyilván").
+ */
+export const PARTY_LABEL = /(?:szélső|radikális\s+)?(?:jobb|bal)oldali|szélsőséges|neonáci|fasiszt|populista|far-right|extreme right/i;
+
+// A sentence that names who says or judges something: "X szerint", "közölte", "nevezte", a quote, "Merz: ...".
+const ATTRIBUTION = /\bszerint\b|közölte|mondta|nevezte|nevezi|írta|írja|fogalmazott|állította|állítja|nyilván|minősít|sorolja|jelentette ki|figyelmeztetett|értékelte|úgy látja/i;
+const unquoted = (t) => t.replace(/„[^”]*”|"[^"]*"/g, " ");
+
+/** Evaluation or a party label in our own voice (not attributed, not quoted), or null. */
+export function ownVoiceHit(text, { headline = false } = {}) {
+  if (ATTRIBUTION.test(text) || (headline && /^[^:]{2,50}:\s/.test(text))) return null;
+  const t = unquoted(text);
+  return loadedHit(t) ?? t.match(PARTY_LABEL)?.[0] ?? null;
+}
 
 export const STYLE_RULES = `Write like a good Hungarian news agency (MTI, Telex hírek): short, concrete sentences with who, what, when, where
 and the numbers. One fact per sentence. Plain verbs ("mondta", "döntött", "benyújtotta"), not nominal phrases.
@@ -185,6 +211,10 @@ STYLE: ${STYLE_RULES}
 
 NEUTRALITY: no evaluative or loaded words, no opinions, no predictions, no advice on whom to vote for. Attribute
 statements by politicians, parties or governments to them; never state a contested claim as fact.
+The headline and the first sentence in particular are plain facts: no "történelmi", "fordulópont", "példátlan",
+"mérföldkő" unless a named person says it ("Merz szerint mély fordulópont"). Name parties, do not label them: no
+"szélsőjobboldali", "baloldali", "populista" in our voice; if the label matters, attribute it ("amelyet a német
+alkotmányvédelem szélsőjobboldaliként tart nyilván").
 
 terms: 1-4 political, legal or institutional terms from the paragraphs that a 16-25 year old may not know (not people,
 not parties). surface: copied exactly from the paragraphs. explanation: what it means in general, 1-2 plain sentences.
@@ -260,7 +290,11 @@ export function findCopiedRun(output, sources, n = 8) {
 // ---------- deterministic checks ----------
 
 export const MAX_WORDS = 650;
-const MIN_WORDS = 50;
+// Three short leads support a short story; anything under this is not worth a page.
+const MIN_WORDS = 25;
+// A run this long, word for word from one outlet, is copying; shorter overlaps are names and plain facts
+// ("Romsics Gergely lett a Magyar Külügyi Intézet új igazgatója").
+export const COPY_RUN = 12;
 
 const clean = (s) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim() : "");
 const wordCount = (arr) => arr.join(" ").split(/\s+/).filter(Boolean).length;
@@ -326,6 +360,7 @@ export function validate(raw, { feed, bg }, { lastAttempt = false, trimStyle = l
   if (!raw || typeof raw !== "object") throw new Error("not an object");
   const inputs = inputTexts({ feed, bg });
   const byId = new Map(feed.map((f) => [f.id, f]));
+  const feedTexts = feed.map((f) => f.text);
   const stats = { sentences: 0, dropped: 0, moved: 0, reasons: {} };
   const drop = (why) => {
     stats.dropped++;
@@ -340,11 +375,14 @@ export function validate(raw, { feed, bg }, { lastAttempt = false, trimStyle = l
     stats.sentences++;
     const p = sentenceProblem({ text, refs: s.refs }, inputs, allowed);
     if (p) return drop(p.replace(/ \(.*$/, ""));
-    const hit = bannedHit(text) ?? (ownVoice ? loadedHit(text) : null);
+    const evaluative = ownVoice ? ownVoiceHit(text) : null;
+    const hit = bannedHit(text) ?? evaluative;
     if (hit) {
       if (!trimStyle) style.push(hit);
-      return drop(ownVoice && loadedHit(text) ? "loaded wording" : "stock phrasing");
+      return drop(evaluative ? "evaluation in our voice" : "stock phrasing");
     }
+    // Copying an outlet word for word drops the sentence, not the whole answer.
+    if (findCopiedRun(text, feedTexts, COPY_RUN)) return drop("copies source wording");
     return { text, refs: [...new Set(s.refs.filter((r) => inputs.has(r)))] };
   };
   // A shared fact: stated by two outlets, or by an official source.
@@ -355,13 +393,17 @@ export function validate(raw, { feed, bg }, { lastAttempt = false, trimStyle = l
   const category = CATEGORIES.includes(raw.category) ? raw.category : "Magyarország";
   const headline = clean(raw.headline);
   if (headline.length < 15 || headline.length > 160) throw new Error(`bad headline length (${headline.length})`);
-  const headHit = bannedHit(headline) ?? loadedHit(headline);
-  if (headHit) style.push(headHit);
-  const lede = keep(raw.lede, /^F/);
-  if (!lede || lede.text.split(/\s+/).length < 6) throw new Error("lede missing or unsupported");
-  if (!isFact(lede.refs)) throw new Error("the first sentence must be a fact at least two outlets (or an official source) state");
+  const headHit = bannedHit(headline) ?? ownVoiceHit(headline, { headline: true });
+  if (headHit) {
+    // The headline cannot be dropped: on the last attempt an evaluative headline costs the whole story.
+    if (trimStyle) throw new Error(`evaluation in the headline: "${headHit}"`);
+    style.push(headHit);
+  }
+  let lede = keep(raw.lede, /^F/);
+  if (lede && lede.text.split(/\s+/).length < 6) lede = null;
+  if (lede && !isFact(lede.refs)) lede = null;
 
-  const paras = (Array.isArray(raw.paragraphs) ? raw.paragraphs : [])
+  let paras = (Array.isArray(raw.paragraphs) ? raw.paragraphs : [])
     .map((p) => ({
       subhead: clean(p?.subhead).replace(/[.:]$/, ""),
       sentences: (p?.sentences ?? [])
@@ -376,6 +418,14 @@ export function validate(raw, { feed, bg }, { lastAttempt = false, trimStyle = l
         }),
     }))
     .filter((p) => p.sentences.length);
+
+  // No usable first sentence: the first shared fact of the body takes its place.
+  if (!lede) {
+    const first = paras[0]?.sentences.find((s) => s.text.split(/\s+/).length >= 6);
+    if (!first) throw new Error("lede missing or unsupported: the first sentence must be a fact at least two outlets (or an official source) state");
+    lede = first;
+    paras = paras.map((p) => ({ ...p, sentences: p.sentences.filter((s) => s !== first) })).filter((p) => p.sentences.length);
+  }
 
   for (const v of Array.isArray(raw.views) ? raw.views : []) {
     const ref = clean(v?.ref);
@@ -401,7 +451,7 @@ export function validate(raw, { feed, bg }, { lastAttempt = false, trimStyle = l
   if (framing === "differ") {
     const lens = viewList.map((v) => wordCount(v.sentences.map((s) => s.text)));
     if (Math.max(...lens) > 2.5 * Math.min(...lens)) {
-      if (!lastAttempt) throw new Error("the outlets' versions differ a lot in length; give each a similar length");
+      // Trim to the shortest part rather than spend another call on it.
       const fewest = Math.min(...viewList.map((v) => v.sentences.length));
       viewList = viewList.map((v) => ({ ...v, sentences: v.sentences.slice(0, fewest) }));
     }
@@ -433,7 +483,7 @@ export function validate(raw, { feed, bg }, { lastAttempt = false, trimStyle = l
     .map((t) => Object.fromEntries(Object.entries(t).filter(([, v]) => v !== "")));
 
   const allText = [headline, lede.text, ...body, ...viewText, whyOk?.text ?? "", ...terms.flatMap((t) => [t.explanation, t.inContext ?? "", t.example ?? ""])].join("\n");
-  const copied = findCopiedRun(allText, feed.map((f) => f.text));
+  const copied = findCopiedRun(allText, feedTexts, COPY_RUN);
   if (copied) throw new Error(`copies source wording: "${copied}"`);
 
   const parts = { paras, views: viewList };
@@ -471,7 +521,7 @@ function backgroundNote(s, bg) {
 function assemble(base, { paras, views }, byId) {
   const body = paras.map((p) => p.sentences.map((s) => s.text).join(" "));
   const subheads = paras.length >= 4 ? paras.map((p, i) => (i > 0 && p.subhead.length <= 60 ? p.subhead : "")) : [];
-  const ai = { ...base, body, ...(subheads.some(Boolean) ? { subheads } : {}), notes: body.map(() => "") };
+  const ai = { ...base, body, ...(subheads.some(Boolean) ? { subheads } : {}) };
   // Keep the key order stable for readers of the JSON: views right after the body.
   if (views.length) {
     ai.views = views.map((v) => {
@@ -485,9 +535,14 @@ function assemble(base, { paras, views }, byId) {
 // ---------- API call ----------
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** Retry timing for 429/5xx answers ("high demand"); tests shorten it. */
+export const backoff = { baseMs: 2000 };
 
 /** Errors that make every further call pointless (bad key, unknown model): the run stops using AI. */
 export class FatalGeminiError extends Error {}
+
+/** The model kept answering 429/5xx ("high demand") after the retries: skip this story, try it again next run. */
+export class BusyGeminiError extends Error {}
 
 // Set when the endpoint rejects `responseJsonSchema`; later calls then put the schema in the prompt.
 let schemaInPrompt = false;
@@ -502,7 +557,7 @@ export async function generate({
   extraInstruction = "",
   maxOutputTokens = 4096,
   fetchImpl = fetch,
-  maxAttempts = 4,
+  maxAttempts = 3,
 }) {
   const body = () => ({
     systemInstruction: {
@@ -538,9 +593,10 @@ export async function generate({
     if (res.status === 401 || res.status === 403 || res.status === 404 || /API[_ ]KEY/i.test(detail)) {
       throw new FatalGeminiError(`Gemini HTTP ${res.status}: ${detail}`);
     }
-    if (!retryable || attempt >= maxAttempts) throw new Error(`Gemini HTTP ${res.status}: ${detail}`);
+    if (retryable && attempt >= maxAttempts) throw new BusyGeminiError(`Gemini HTTP ${res.status}: ${detail}`);
+    if (!retryable) throw new Error(`Gemini HTTP ${res.status}: ${detail}`);
     const retryAfter = Number(res.headers.get("retry-after"));
-    await sleep(Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : 2000 * 2 ** attempt);
+    await sleep(Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : backoff.baseMs * 2 ** attempt);
   }
 }
 
@@ -658,6 +714,11 @@ export async function explainStory(story, { apiKey, model, outletName, backgroun
       return { ...result, check: { sentences: stats.sentences, dropped: stats.dropped + (sentences.length - kept), verified: verified !== "skipped" } };
     } catch (e) {
       if (e instanceof FatalGeminiError) throw e;
+      if (e instanceof BusyGeminiError) {
+        // Already retried with backoff inside generate(); another write would only wait again.
+        log(`  gemini: ${story.id} skipped, the model is busy: ${e.message.slice(0, 120)}`);
+        return null;
+      }
       log(`  gemini: ${story.id} attempt ${attempt} rejected: ${e.message}`);
       if (/HTTP 400/.test(e.message)) return null; // a malformed request will not improve on retry
       extra =

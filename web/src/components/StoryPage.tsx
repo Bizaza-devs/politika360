@@ -119,7 +119,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
             )}
             <p data-para={i}>
               {renderSegs(segs)}
-              {ai.notes[i] && (
+              {ai.notes?.[i]?.trim() && (
                 <button
                   type="button"
                   onClick={() => onParagraph(i)}

@@ -2,9 +2,9 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { guessCategory, isPolitical, isRelevant, parseFeed } from "../src/feeds.mjs";
 import { cluster, similarity, tokens } from "../src/cluster.mjs";
-import { AI_VERSION, bannedHit, buildPrompt, explainStory, findCopiedRun, generate, labelInputs, lengthBudget, StyleError, validate } from "../src/gemini.mjs";
+import { AI_VERSION, backoff, bannedHit, buildPrompt, COPY_RUN, explainStory, findCopiedRun, generate, labelInputs, lengthBudget, ownVoiceHit, StyleError, validate } from "../src/gemini.mjs";
 import { baseForms, gatherBackground, nameCandidates } from "../src/background.mjs";
-import { mergeWithPrevious, pickForAi } from "../src/run.mjs";
+import { aiBudget, mergeWithPrevious, pickForAi } from "../src/run.mjs";
 
 const item = (outlet, title, published, url = `https://${outlet}.hu/${encodeURIComponent(title)}`, lead = "") => ({
   outlet,
@@ -213,7 +213,12 @@ test("validate keeps shared facts in our voice and moves a one-outlet claim to t
 });
 
 test("validate: the first sentence must be a shared fact; an official source counts on its own; why needs two outlets", () => {
-  assert.throws(() => validate({ ...goodAi, lede: S(goodAi.lede.text, "F1") }, labelled), /first sentence must be a fact/);
+  // A one-outlet first sentence is not used; the first shared fact of the body takes its place.
+  const { ai: promoted } = validate({ ...goodAi, lede: S(goodAi.lede.text, "F1") }, labelled);
+  assert.equal(promoted.lede, "A képviselők a jövő héten kezdik tárgyalni a javaslatot.");
+  assert.ok(!promoted.body.join(" ").includes(promoted.lede));
+  const noFacts = { ...goodAi, lede: S(goodAi.lede.text, "F1"), paragraphs: [{ subhead: "", sentences: [S("A 444 szerint a terv 4,1 százalékos hiánnyal számol.", "F2")] }] };
+  assert.throws(() => validate(noFacts, labelled), /first sentence must be a fact/);
   const eu = labelInputs({ ...story, group: "eu" }, outletName, background);
   const { ai } = validate({ ...goodAi, lede: S(goodAi.lede.text, "F1"), why: S(goodAi.why.text, "F1") }, eu);
   assert.equal(ai.why, goodAi.why.text);
@@ -267,8 +272,7 @@ test("validate keeps diverging versions at a similar length", () => {
     "A 444 cikke szerint a terv 4,1 százalékos hiánnyal számol a következő évben.",
   );
   const raw = { ...goodAi, framing: "differ", views: [V("F1", "A Telex szerint jövő héten kezdődik a vita."), long] };
-  assert.throws(() => validate(raw, labelled), /similar length/);
-  const { ai } = validate(raw, labelled, { lastAttempt: true });
+  const { ai } = validate(raw, labelled);
   assert.equal(ai.framing, "differ");
   assert.deepEqual(ai.views.map((v) => v.sentences.length), [1, 1]);
 });
@@ -288,11 +292,48 @@ test("bannedHit catches the stock phrases readers flagged", () => {
 });
 
 test("validate rejects too little supported text, too much text and verbatim copies", () => {
-  assert.throws(() => validate({ ...goodAi, paragraphs: [goodAi.paragraphs[0]], views: [] }, labelled), /too little supported text/);
+  const tiny = { ...goodAi, paragraphs: [{ subhead: "", sentences: [goodAi.paragraphs[0].sentences[0]] }], views: [] };
+  assert.throws(() => validate(tiny, labelled), /too little supported text/);
   const huge = { subhead: "", sentences: Array.from({ length: 6 }, () => S("A kormány szerint a terv a családokat, a nyugdíjasokat, a diákokat, a vállalkozókat és a falvakban élőket egyaránt támogatja majd jövőre, a tervezet indoklása alapján.", "F1", "F2")) };
   assert.throws(() => validate({ ...goodAi, paragraphs: [huge, huge, huge, huge, huge] }, labelled), /too long/);
-  const copy = withSentence(0, 0, S("A kormány szerdán benyújtotta a 2027-es költségvetés tervezetét az Országgyűlésnek.", "F1", "F2"));
-  assert.throws(() => validate(copy, labelled), /copies source wording/);
+  // A sentence copied word for word (12+ words) is dropped; a copied headline rejects the answer.
+  const copied = "A kormány szerdán benyújtotta a 2027-es költségvetés tervezetét az Országgyűlésnek. A parlament jövő héten kezdi a vitát.";
+  const { ai, stats } = validate(withSentence(0, 0, S(copied, "F1", "F2")), labelled);
+  assert.equal(stats.reasons["copies source wording"], 1);
+  assert.ok(!ai.body.join(" ").includes("benyújtotta a 2027-es"));
+  assert.throws(() => validate({ ...goodAi, headline: copied }, labelled), /copies source wording|bad headline/);
+  // A short factual overlap (a name and a title) is not copying.
+  assert.equal(findCopiedRun("Romsics Gergely lett a Magyar Külügyi Intézet új igazgatója.", ["Romsics Gergely lett a Magyar Külügyi Intézet új igazgatója, közölte a minisztérium."], COPY_RUN), null);
+});
+
+test("evaluation and party labels in our voice: headline and lede are rejected, attributed ones are kept", () => {
+  for (const [headline, word] of [
+    ["Szélsőjobboldali párt került hatalomra egy német tartományban", "Szélsőjobboldali"],
+    ["Történelmi fordulat a parlamentben a költségvetés vitájában", "Történelmi"],
+  ]) {
+    assert.throws(() => validate({ ...goodAi, headline }, labelled), (e) => e instanceof StyleError && e.message.includes(word));
+    assert.throws(() => validate({ ...goodAi, headline }, labelled, { lastAttempt: true }), /evaluation in the headline/);
+  }
+  assert.equal(ownVoiceHit("Merz: mély fordulópont a mai nap", { headline: true }), null);
+  assert.equal(ownVoiceHit("Merz szerint ez mély fordulópont Németország történetében."), null);
+  assert.equal(ownVoiceHit("Az AfD-t a német alkotmányvédelem szélsőjobboldaliként tartja nyilván."), null);
+  assert.equal(ownVoiceHit("A kancellár „történelmi napnak” nevezte a keddet."), null);
+  assert.equal(ownVoiceHit("Történelmi eseményként kedden az AfD alakíthat kormányt."), "Történelmi");
+  assert.equal(ownVoiceHit("A populista párt nyerte a választást."), "populista");
+  // A lede in our voice with evaluation: the answer goes back once; on the last attempt the lede is replaced by the first shared fact.
+  const lede = S("Történelmi lépésként a kormány szerdán az Országgyűlés elé vitte a 2027-es költségvetés tervezetét.", "F1", "F2");
+  assert.throws(() => validate({ ...goodAi, lede }, labelled), StyleError);
+  const { ai, stats } = validate({ ...goodAi, lede }, labelled, { lastAttempt: true });
+  assert.equal(ai.lede, "A képviselők a jövő héten kezdik tárgyalni a javaslatot.");
+  assert.equal(stats.reasons["evaluation in our voice"], 1);
+  // The same word in an outlet's attributed part is fine.
+  const { ai: attributed } = validate({ ...goodAi, views: [V("F2", "A 444 szerint a költségvetés történelmi fordulópont.")] }, labelled);
+  assert.match(attributed.views[0].sentences.join(" "), /történelmi fordulópont/);
+});
+
+test("v5 write-ups have no notes field (no empty notes)", () => {
+  const { ai } = validate(goodAi, labelled);
+  assert.equal("notes" in ai, false);
 });
 
 /** Minimal fetch stand-in that replays canned responses and records the requests. */
@@ -380,6 +421,37 @@ test("explainStory gives up with null after two rejected answers (no padding loo
   assert.equal(res, null);
   assert.equal(calls.length, 2);
   assert.match(calls[1].body.systemInstruction.parts[0].text, /Do not add text to reach a length/);
+});
+
+test("explainStory retries a busy model with backoff, then skips the story cleanly (no second write)", async () => {
+  const busy = { status: 503, body: '{"error":{"code":503,"message":"This model is currently experiencing high demand.","status":"UNAVAILABLE"}}' };
+  const { impl, calls } = fakeFetch([busy, busy, busy, busy, busy, busy]);
+  const logs = [];
+  const saved = backoff.baseMs;
+  backoff.baseMs = 1;
+  try {
+    assert.equal(await explainStory(story, opts(impl, logs)), null);
+  } finally {
+    backoff.baseMs = saved;
+  }
+  assert.equal(calls.length, 3); // the first try and two retries
+  assert.match(logs.join(" "), /skipped, the model is busy: Gemini HTTP 503/);
+  // A busy answer that clears up on the retry is used.
+  const { impl: later } = fakeFetch([busy, ok(goodAi), allSupported(20)]);
+  backoff.baseMs = 1;
+  try {
+    assert.ok(await explainStory(story, opts(later)));
+  } finally {
+    backoff.baseMs = saved;
+  }
+});
+
+test("aiBudget raises the per-run limit while written stories still have an older AI version", () => {
+  const cur = { ai: { v: AI_VERSION } };
+  assert.equal(aiBudget([cur, {}], {}), 10);
+  assert.equal(aiBudget([cur, { ai: { v: AI_VERSION - 1 } }], {}), 12);
+  assert.equal(aiBudget([{ ai: { v: 1 } }], { MAX_AI_CATCHUP: "20" }), 20);
+  assert.equal(aiBudget([cur], { MAX_AI_PER_RUN: "4" }), 4);
 });
 
 test("explainStory stops the run on an invalid key", async () => {
@@ -473,6 +545,55 @@ test("parseFeed keeps the byline from dc:creator, RSS author or Atom author, nev
     <item><title>E</title><link>https://x.hu/e</link><pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate><dc:creator>- BBD -</dc:creator></item>
   </channel></rss>`;
   assert.deepEqual(parseFeed(rss, "x").map((i) => i.author), ["Kiss Anna", "Nagy Béla", undefined, undefined]);
+  // The Guardian's live blogs and desk bylines, and an outlet that signs with its own name.
+  const items = [
+    "Tom Ambrose (now) and Yohannes Lowe (earlier)",
+    "Shrai Popat (now); Léonie Chao-Fong and Tom Ambrose (earlier)",
+    "now",
+    "Patrick Butler Social policy editor",
+    "Lisa O’Carroll Senior correspondent",
+    "Kate Connolly in Berlin",
+    "Leyland Cecco in Toronto and agencies",
+    "Jennifer Rankin in Brussels and Chris Stein in Washington",
+    "Agence France-Presse",
+    "Reuters",
+    "Magyar Hírlap",
+    "- nms -",
+    "staff",
+    "2026-12-08 09:30",
+    "Kalo Jávor, Brehovszki Anita",
+    "A reporter in southern Yemen, William Christou",
+    "Ben Smee with agencies",
+    "Emma Graham-Harrison Chief Middle",
+    "Ursula von der Leyen",
+  ];
+  const live = `<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>${items
+    .map((c, i) => `<item><title>L${i}</title><link>https://www.theguardian.com/world/live/${i}</link><pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate><dc:creator>${c}</dc:creator></item>`)
+    .join("")}</channel></rss>`;
+  assert.deepEqual(
+    parseFeed(live, "guardian").map((i) => i.author),
+    [
+      "Tom Ambrose, Yohannes Lowe",
+      "Shrai Popat, Léonie Chao-Fong, Tom Ambrose",
+      undefined,
+      "Patrick Butler",
+      "Lisa O’Carroll",
+      "Kate Connolly",
+      "Leyland Cecco",
+      "Jennifer Rankin, Chris Stein",
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      "Kalo Jávor, Brehovszki Anita",
+      "William Christou",
+      "Ben Smee",
+      "Emma Graham-Harrison",
+      "Ursula von der Leyen",
+    ],
+  );
   const atom = `<feed><entry><title>D</title><link href="https://x.hu/d"/><updated>2026-12-03T08:00:00Z</updated><author><name>Tóth Cili</name></author></entry></feed>`;
   assert.equal(parseFeed(atom, "x")[0].author, "Tóth Cili");
 });
