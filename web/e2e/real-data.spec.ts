@@ -51,7 +51,12 @@ test("real data: written stories first, newest first, few at a time, explanation
   await mockWiki(page);
   await page.goto("./");
   await page.waitForLoadState("networkidle");
-  if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-hero-${info.project.name}.png` });
+  if (SHOTS) {
+    // Let 3D Joey fade in and the highlighter strokes finish drawing.
+    await page.locator('[data-joey3d="3d"]').waitFor({ timeout: 8000 }).catch(() => {});
+    await page.waitForTimeout(1500);
+    await page.screenshot({ path: `${SHOTS}/real-hero-${info.project.name}.png` });
+  }
 
   const written = page.locator('section[aria-labelledby="kiirva"] article');
   await expect(written.first()).toBeVisible();
