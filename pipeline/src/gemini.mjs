@@ -20,10 +20,10 @@ export const RESPONSE_SCHEMA = {
     lede: { type: "string", description: "1-2 Hungarian sentences: the core of the story." },
     body: {
       type: "array",
-      items: { type: "string" },
-      minItems: 6,
-      maxItems: 10,
-      description: "6-10 Hungarian paragraphs that tell the story, 800-1100 words in total.",
+      items: { type: "string", description: "One full paragraph: 5-7 sentences, 110-150 words." },
+      minItems: 7,
+      maxItems: 9,
+      description: "7-9 Hungarian paragraphs of 110-150 words each (800-1100 words in total), following the section plan.",
     },
     subheads: {
       type: "array",
@@ -67,15 +67,24 @@ Some inputs may be in English: always write in Hungarian. Return JSON that follo
 Write the story out as a neutral news article in your own words:
 - headline: a factual headline, no clickbait, no loaded words.
 - lede: the core of the story in 1-2 sentences.
-- body: 6-10 paragraphs, 800-1100 words in total, an explainer-style article. Suggested order: what happened;
-  who said or decided what (attributed); what each source reports and how their framing differs; the background a
-  young reader needs (how the institution, law or procedure works, who the actors are in general terms, what led up
-  to this in general terms); what is known about the next steps from the inputs; what is still unclear or disputed.
+- body: an explainer-style article of 800-1100 words in 7-9 paragraphs. EVERY paragraph is 5-7 full sentences,
+  110-150 words; a 2-3 sentence paragraph is too short. Follow this section plan, one paragraph each:
+  1. Mi történt: the event, with who, what, when and where as far as the inputs say.
+  2. Részletek: what the sources add, attributed to each source.
+  3. Kik a szereplők: the actors and their roles in general terms (office, institution, party), neutrally.
+  4. Mit mondanak a felek: each side's stated position, attributed, with equal weight and length.
+  5. Hogyan működik: the institution, law or procedure behind it, explained for a 16-25 year old.
+  6. Előzmények: what led up to this, in general terms that are not disputed.
+  7. Mi jön most: the next steps the inputs mention, or how such a procedure usually continues.
+  8. (optional) Mi nem tudható még: open questions, said plainly, without speculation.
+  9. (optional) Kit érint: whom it affects, in neutral terms.
+  Count your words before answering: lede and body together must reach at least 800 words.
 - subheads: 2-4 short, plain subheadings (at most 6 words, no questions or wordplay) that split the article into
   scannable parts, e.g. "Mi történt?", "Mit mondanak a felek?", "A háttér", "Mi jön most?". "" for the other paragraphs.
 - Facts about the event must come from the inputs only. Do not add numbers, names, dates or claims that are not in the inputs.
   Reach the length with attribution, the sources' differing framings and general background, never with invented
-  detail, speculation or repetition. If the inputs are thin, write closer to 650 words and say what is not yet known.
+  detail, speculation or repetition. If the inputs are thin, spend more words on how the institution or procedure
+  works and on the general background, and say plainly what is not yet known.
 - If sources report different claims or framings, attribute them ("a(z) X szerint ..., a(z) Y szerint ...") with equal weight and length.
 - Attribute statements by politicians, parties or governments to them; never state a contested claim as fact.
 - No evaluative or loaded words (e.g. botrányos, sikeres, hatalmas, kínos), no opinions, no predictions, no advice on whom to vote for.
@@ -132,9 +141,11 @@ export function findCopiedRun(output, sources, n = 8) {
 
 // ---------- validation ----------
 
-// Length bounds for the body. The prompt asks for 800-1100 words (650 when the inputs are thin); the
-// checks leave some slack so a slightly short or long answer is kept instead of paying for a retry.
-export const MIN_WORDS = 550;
+// Length bounds for what the reader reads (lede + body). The prompt asks for 800-1100 words; the checks leave
+// some slack so a slightly short or long answer is kept instead of paying for a retry. On the last attempt a
+// shorter, otherwise valid story is kept (LAST_MIN_WORDS) rather than leaving the story unwritten.
+export const MIN_WORDS = 700;
+export const LAST_MIN_WORDS = 450;
 export const MAX_WORDS = 1400;
 export const MAX_PARAGRAPHS = 10;
 
@@ -153,8 +164,11 @@ function locate(surface, body) {
   return "";
 }
 
+/** The answer was valid apart from its length: worth one "expand (or shorten) this" retry. */
+export class LengthError extends Error {}
+
 /** Checks and normalises the model output; throws with a reason when it is unusable. */
-export function validate(raw, sources) {
+export function validate(raw, sources, { minWords = MIN_WORDS } = {}) {
   if (!raw || typeof raw !== "object") throw new Error("not an object");
   const category = CATEGORIES.includes(raw.category) ? raw.category : "Magyarország";
   const headline = clean(raw.headline);
@@ -162,9 +176,10 @@ export function validate(raw, sources) {
   const lede = clean(raw.lede);
   if (lede.split(/\s+/).length < 8) throw new Error("lede too short");
   const body = (Array.isArray(raw.body) ? raw.body : []).map(clean).filter((p) => p.length >= 20).slice(0, MAX_PARAGRAPHS);
-  const words = wordCount(body);
-  if (body.length < 5 || words < MIN_WORDS) throw new Error(`body too short (${body.length} paragraphs, ${words} words; write 6-10 paragraphs, 800-1100 words)`);
-  if (words > MAX_WORDS) throw new Error(`body too long (${words} words; at most 1100)`);
+  const words = wordCount([lede, ...body]);
+  if (body.length < 5 || words < minWords)
+    throw new LengthError(`too short (${body.length} paragraphs, ${words} words in lede and body; write 7-9 paragraphs of 110-150 words, 800-1100 in total)`);
+  if (words > MAX_WORDS) throw new LengthError(`too long (${words} words in lede and body; at most 1100)`);
   const rawNotes = Array.isArray(raw.notes) ? raw.notes.map(clean) : [];
   const notes = body.map((_, i) => rawNotes[i] ?? "");
   // Subheadings: short, aligned with body; never before the first paragraph.
@@ -257,22 +272,39 @@ export async function generate({ apiKey, model, prompt, extraInstruction = "", f
 }
 
 /**
- * Explains one story. Tries twice: if the first answer is invalid (e.g. copies source wording),
- * the second call gets the reason as an extra instruction. Returns null when both fail.
+ * Explains one story, in up to three calls. An invalid answer (e.g. copied source wording) is retried with the
+ * reason as an extra instruction. An answer that is only too short or too long is sent back to be expanded or
+ * tightened, which works much better than asking again from scratch. The last attempt keeps a shorter story
+ * (LAST_MIN_WORDS) instead of none. Returns null when every attempt fails.
  */
 export async function explainStory(story, { apiKey, model, outletName, fetchImpl, log = console.log }) {
-  const prompt = buildPrompt(story, outletName);
+  const base = buildPrompt(story, outletName);
   const sources = story.reports.flatMap((r) => [r.title, r.lead ?? ""]);
   let extra = "";
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  let prompt = base;
+  const tries = 3;
+  for (let attempt = 1; attempt <= tries; attempt++) {
+    let raw;
     try {
-      const raw = await generate({ apiKey, model, prompt, extraInstruction: extra, fetchImpl });
-      return validate(raw, sources);
+      raw = await generate({ apiKey, model, prompt, extraInstruction: extra, fetchImpl });
+      return validate(raw, sources, { minWords: attempt === tries ? LAST_MIN_WORDS : MIN_WORDS });
     } catch (e) {
       if (e instanceof FatalGeminiError) throw e;
       log(`  gemini: ${story.id} attempt ${attempt} rejected: ${e.message}`);
       if (/HTTP 400/.test(e.message)) return null; // a malformed request will not improve on retry
-      extra = `\n\nYour previous answer was rejected (${e.message.slice(0, 160)}). Fix that.`;
+      if (e instanceof LengthError && raw) {
+        // Revise the previous answer instead of starting over.
+        prompt = `${base}\n\nAz előző válaszod (JSON), amelyet át kell dolgoznod:\n${JSON.stringify(raw)}`;
+        extra = /short/.test(e.message)
+          ? `\n\nYour previous answer (in the user message) was ${e.message.slice(0, 120)}. Rewrite it: keep every fact,\n` +
+            "attribution, the headline and the terms, but expand each body paragraph to 110-150 words (5-7 sentences) with\n" +
+            "general background, how the institution or procedure works, each side's attributed position and what is still\n" +
+            "unknown. Add paragraphs from the section plan that are missing. Keep notes and subheads aligned with body. No new facts about the event."
+          : `\n\nYour previous answer (in the user message) was ${e.message.slice(0, 120)}. Tighten it to 800-1100 words without losing facts.`;
+      } else {
+        prompt = base;
+        extra = `\n\nYour previous answer was rejected (${e.message.slice(0, 160)}). Fix that.`;
+      }
     }
   }
   return null;

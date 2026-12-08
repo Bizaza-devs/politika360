@@ -186,12 +186,31 @@ test("generate falls back to a schema-in-prompt request when responseJsonSchema 
   assert.match(calls[1].body.systemInstruction.parts[0].text, /JSON Schema/);
 });
 
-test("explainStory retries once with the rejection reason, then gives up with null", async () => {
-  const { impl, calls } = fakeFetch([ok({ ...goodAi, body: ["x"] }), ok({ ...goodAi, body: ["y"] })]);
+test("explainStory retries with the rejection reason, then gives up with null", async () => {
+  const bad = { ...goodAi, headline: "Rövid" };
+  const { impl, calls } = fakeFetch([ok(bad), ok(bad), ok(bad)]);
   const res = await explainStory(story, { apiKey: "k", model: "m", outletName: (id) => id, fetchImpl: impl, log: () => {} });
   assert.equal(res, null);
-  assert.equal(calls.length, 2);
+  assert.equal(calls.length, 3);
   assert.match(calls[1].body.systemInstruction.parts[0].text, /previous answer was rejected/);
+});
+
+test("explainStory sends a too-short answer back to be expanded, instead of starting over", async () => {
+  const short = { ...goodAi, body: goodAi.body.slice(0, 5) };
+  const { impl, calls } = fakeFetch([ok(short), ok(goodAi)]);
+  const res = await explainStory(story, { apiKey: "k", model: "m", outletName: (id) => id, fetchImpl: impl, log: () => {} });
+  assert.ok(res);
+  assert.equal(calls.length, 2);
+  assert.match(calls[1].body.contents[0].parts[0].text, /Az előző válaszod/);
+  assert.match(calls[1].body.systemInstruction.parts[0].text, /expand each body paragraph to 110-150 words/);
+});
+
+test("explainStory keeps a shorter but valid story on the last attempt rather than none", async () => {
+  const short = { ...goodAi, body: goodAi.body.slice(0, 5) };
+  const { impl, calls } = fakeFetch([ok(short), ok(short), ok(short)]);
+  const res = await explainStory(story, { apiKey: "k", model: "m", outletName: (id) => id, fetchImpl: impl, log: () => {} });
+  assert.equal(calls.length, 3);
+  assert.equal(res.body.length, 5);
 });
 
 test("explainStory stops the run on an invalid key", async () => {
