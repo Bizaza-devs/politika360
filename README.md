@@ -18,10 +18,12 @@ The site's text is Hungarian; code, comments and docs are English.
   3 EU institutions,       2. keep the last 48 hours (Hungarian: political headlines only)
   4 international)         3. group headlines about the same story, per source group
                            4. Gemini writes out stories with enough sources: headline, lede,
-                              6-10 paragraphs (800-1,100 words) with 2-4 subheadings,
-                              a context note per paragraph,
-                              why it matters, terms
-                              (new or grown stories only; output is checked)
+                              paragraphs whose length follows the sources, a separate
+                              background section (Wikipedia + our explanations), why it
+                              matters (only if the sources say), terms. Every sentence
+                              cites its sources; checks and a second Gemini call drop
+                              what the sources do not support
+                              (new or grown stories only)
                            5. write data/articles.json, commit it if it changed
                                    │
                                    ▼
@@ -60,22 +62,34 @@ Optional: a repository **variable** `GEMINI_MODEL` overrides the default model (
 
 ### 3. Schedule
 
-`news-pipeline.yml` runs every 30 minutes (minutes 7 and 37). This matches the site's promise of fresh headlines. It stays cheap because Gemini only writes out new stories, or stories that at least two more sources have picked up since, capped at 10 calls per run (`MAX_AI_PER_RUN`, so a run stays well inside the job's 15-minute timeout) and shared between the Hungarian, EU and world sections (2 : 1 : 1). Each call is capped at 8 192 output tokens; an 800-1,100 word story with its notes and terms is about 4 000-5 000. The prompt gives a section plan (what happened, details, the actors, each side's position, how the institution or procedure works, background, next steps) with 110-150 words per paragraph, because a lite model ignores a bare total. The check counts the lede and body together and asks for at least 700 words (at most 1,400). A story that is only too short is sent back once or twice to be expanded rather than regenerated; the last attempt keeps a story of at least 450 words rather than none. At most 3 calls per story; a run of 10 stories takes about 6-10 minutes. The sources are only headlines and leads, so the prompt tells Gemini to fill the length with background and attributed positions, never with invented facts. A commit is only made when the data actually changed.
+`news-pipeline.yml` runs every 30 minutes (minutes 7 and 37). This matches the site's promise of fresh headlines. It stays cheap because Gemini only writes out new stories, or stories that at least two more sources have picked up since, capped at 10 stories per run (`MAX_AI_PER_RUN`, so a run stays well inside the job's 15-minute timeout) and shared between the Hungarian, EU and world sections (2 : 1 : 1). A commit is only made when the data actually changed.
 
-When the write-up format changes, `AI_VERSION` in `pipeline/src/gemini.mjs` is bumped (now 4: 800-1,100 word stories with subheadings). Older write-ups stay on the site and are rewritten gradually, after the never-written stories, within the same per-run cap.
+**How a story is written (`pipeline/src/gemini.mjs`, `AI_VERSION` 5).** The only inputs are the outlets' headlines and leads, numbered F1, F2, …, plus verified background from `pipeline/src/background.mjs`: up to three hu.wikipedia summaries of the names the sources mention (W1, …) and up to two of our own explanations from `content/explain/` whose term appears in the sources (E1, …). Gemini returns every sentence with the ids it rests on. Then:
+
+1. **Deterministic checks** drop a sentence that cites nothing or an unknown id, a story sentence that cites background (or a background sentence that cites the story), and a sentence with a number that is not in its cited inputs. Stock phrases ("A hétfői napon", "jelentős figyelmet kapott", "kulcsfontosságú", … the `BANNED` list) send the answer back once to be rewritten; on the second attempt those sentences are dropped. Copying 8+ consecutive words from an outlet rejects the answer.
+2. **A verification call** (a second, short Gemini request) gets the inputs and the numbered sentences and says for each whether the cited inputs support it. Unsupported sentences are removed; if the first sentence is unsupported the story is written again once. The log line per story gives the counts, e.g. `ok: 182 words, 11 sentences, 1 dropped by checks (number not in its sources: 1), verify: 9/10 supported`, and the site shows how many sentences were removed.
+3. **Length follows the sources:** about 120-250 words for up to three outlets or short leads, 200-400 for up to six, at most about 600 for more, and never more than 650. There is no minimum beyond about 50 supported words, and no "too short, expand" retry: padding is what made earlier versions invent details.
+
+**Shared facts vs. attributed claims.** The write-up has two parts. "Amit tudunk" (the lede and the paragraphs) may only hold facts that at least two outlets state, or that come from an official source (the EU group's institutional feeds); a sentence that rests on one outlet is moved to that outlet's part. "Ki mit ír" (`views`) holds what single outlets report or how they frame it, always attributed ("A Telex szerint…"), with the author's name when the feed gives one (`dc:creator` / `author`, kept as `author` on each report). Gemini also says whether the outlets describe the story the same way or differently (`framing`); when they differ, each version is shown side by side at a similar length (a ratio above 2.5 is sent back, then trimmed). When only part of the outlets covered a story, the page says which ones did; it never invents another side and never labels an outlet politically (outlet labels such as "kormánypárti lap" are on the `BANNED` list, loaded adjectives such as "botrányos" are dropped from our own voice). The verification call checks attributed sentences against that outlet's text only.
+
+At most 3 Gemini calls per story (2 writes + 1 check). "Miért fontos?" is written only when the sources say who is affected or what changes. The background sentences are shown in a separate "Háttér" section with their Wikipedia or Politika360 source.
+
+When the write-up format changes, `AI_VERSION` is bumped. Older write-ups stay on the site and are rewritten gradually, after the never-written stories, within the same per-run cap.
 
 If you prefer fewer commits, change the cron to hourly (`"7 * * * *"`) or daily (`"7 5 * * *"`). Daily is enough for a weekly-review use, but the "Friss hírek" list will then be up to a day old.
 
 ## What the site shows
 
 1. **Napi kiemelés (today's highlights):** a dateline with when the page was updated and what it is built from, then "Ma ennyit érdemes tudni." with a highlighter stroke drawn over it once. Below it today's top three written stories, numbered: the lead (most sources in the last 12 hours, Hungarian first) with its lede and "Olvasd el, elmagyarázva", each with its category, time, reading time, coverage dots and its key terms as highlighted words you can tap to open their explanation.
-   **Joey in 3D** sits beside the stories (above them on phones) with his one-line how-to. He is built with three.js from the same Avatar Lab character file as the 2D Joey (`web/src/joey.avatar.json`): each body part is a rounded primitive (capsule body, cylinder cap, clip, feet) with toon shading and an ink outline, so he matches the 2D figure from every side. He breathes, looks toward the pointer, wiggles while an answer loads and hops when an explanation opens. three.js is only downloaded for the 3D version; with reduced motion or without WebGL the 2D Joey stays.
+   **Joey in 3D** sits beside the stories (above them on phones) with his one-line how-to. He is built with three.js from the same Avatar Lab character file as the 2D Joey (`web/src/joey.avatar.json`): each body part is a rounded primitive (capsule body, cylinder cap, clip, feet) with toon shading and an ink outline, so he matches the 2D figure from every side. He breathes, looks toward the pointer, wiggles while an answer loads and hops when an explanation opens. three.js (about 540 KB) is only downloaded for the 3D version: on wide screens after the page loads, on phones only when Joey scrolls into view or is tapped, with data saver on only when tapped. With reduced motion or without WebGL the 2D Joey stays.
 2. **Category tabs** (Mind / Magyarország / EU / Világ) that filter every list.
-3. **Friss hírek, elmagyarázva:** the main content. Written-out stories, newest first, 4 at a time with a "Továbbiak" button. Each has a neutral headline, a reading-time hint, the sources right under it, a lede, paragraphs with subheadings and highlighted terms (each paragraph has a "Mit jelent ez itt?" button), "Miért fontos?" and the term list. The pipeline adds new stories and rewrites a story once two more sources cover it, every 30 minutes, with no manual step; both lists show when the data was last updated.
+3. **Friss hírek, elmagyarázva:** the main content. Written-out stories, newest first, 6 at a time with a "Továbbiak" button, as compact cards: category, time, headline, a one- or two-sentence summary, coverage dots and "Olvasd el". The pipeline adds new stories and rewrites a story once two more sources cover it, every 30 minutes, with no manual step; both lists show when the data was last updated.
+   **Each written story has its own page** (`/hir/<story id>/`, built at deploy time, so it can be shared): headline, reading time, lede, Joey, a table of contents when there are subheadings, "Amit tudunk" (the shared facts, with highlighted terms), "Ki mit ír" (each outlet's own version in a column with its author and a link to the original, stacked on phones), "Miért fontos?", the "Háttér" section with each sentence's source, the terms, every source with its headline and link, the AI note with how many sentences the source check removed, and "Hibát találtam". The top three on the front page link there too.
 4. **Legújabb címek:** a short list of the newest headlines that are not written out yet, as the sources wrote them, 10 at a time with "Továbbiak".
 
-Who covered a story is shown as a quiet row of dots, one per outlet in its group (filled: wrote about it; dashed: the feed was unreachable), with the count (e.g. 4/13) and the outlets' names as links. The dots are ink only: highlighter yellow is kept for explainable text, and outlets are never labelled politically.
+Who covered a story is shown as a quiet row of dots, one per outlet in its group (filled: wrote about it; faded and dashed: the feed was unreachable in the latest run, tooltip "nem elérhető most"), with the count (e.g. 4/13) and the outlets' names as links. The dots are ink only: highlighter yellow is kept for explainable text, and outlets are never labelled politically.
 5. **A hét hírei, ellenőrzött forrásból:** hand-written news items with checked explanations (`content/news/`).
+6. **Hogyan dolgozunk** (`/hogyan-dolgozunk/`): the sources, how the AI is used and checked, the neutrality rules, what we never do, and how to report an error. Every story and explanation has a "Hibát találtam" link that opens a prefilled GitHub issue (no backend).
 
 Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 2 outlets cover them.
 
@@ -94,7 +108,7 @@ Selecting text works like following a link on Wikipedia: the note is about the t
 
 ## Live explanations (Cloudflare Worker)
 
-`worker/` is a small Cloudflare Worker that explains a selection in the context of its article: in general, in this story, and an example. It is the only place that calls Gemini on demand.
+`worker/` is a small Cloudflare Worker that explains a selection in the context of its article: in general, in this story, and an example. It is the only place that calls Gemini on demand. Its prompt has the same style rules as the pipeline (plain agency style, a list of banned stock phrases), and any sentence that still contains one is removed before the answer is sent. The answer version is part of the cache key (`ANSWER_VERSION`, now 3), so answers cached before a prompt change are not reused.
 
 - **Key:** read only from the Worker secret `GEMINI_API_KEY`. It is never in the repo, the site or a log.
 - **CORS:** only `https://bizaza-devs.github.io` may call it (`ALLOWED_ORIGIN` in `wrangler.toml`).

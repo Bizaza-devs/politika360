@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { useReducedMotion } from "motion/react";
 import { ArrowDown, ArrowRight, Highlighter } from "lucide-react";
 import {
   aiExplains,
@@ -23,7 +22,9 @@ import { Coverage } from "./Coverage";
 import { Ticker } from "./Ticker";
 import type { JoeyState } from "./Joey";
 import { Joey3D } from "./Joey3D";
-import { StoryArticle } from "./StoryArticle";
+import { StoryCard } from "./StoryCard";
+import { StoryPage } from "./StoryPage";
+import Link from "next/link";
 import { StoryRow } from "./StoryRow";
 import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
 import { lookupWikipedia, type WikiSummary } from "@/lib/wiki";
@@ -35,7 +36,7 @@ const dayFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", timeZone: tz 
 const HL = "p360";
 const CATEGORIES: Category[] = ["Magyarország", "EU", "Világ"];
 const ROWS_STEP = 10; // raw headlines shown at a time
-const STORIES_STEP = 4; // written-out stories shown at a time
+const STORIES_STEP = 6; // written-out stories shown at a time
 const MAX_LOOKUP = 160; // longest selection looked up as a word or phrase (the Worker's own limit)
 
 type Tab = "Mind" | Category;
@@ -69,13 +70,18 @@ function pickLead(stories: FeedStory[], ref: string): FeedStory | undefined {
   return best(recent.length ? recent : stories.filter((s) => s.group === "hu")) ?? stories[0];
 }
 
-type Props = { news: NewsItem[]; explains: Record<string, Explain>; feed: Feed | null };
+type Props = {
+  news: NewsItem[];
+  explains: Record<string, Explain>;
+  feed: Feed | null;
+  /** Set on a story's own page (/hir/<id>/): shows that story in full instead of the front page. */
+  storyId?: string;
+};
 
 /** About 200 words a minute, rounded, at least one. */
 const readMinutes = (ai: StoryAi) => Math.max(1, Math.round([ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length / 200));
 
-export function NewsReader({ news, explains, feed }: Props) {
-  const reduce = useReducedMotion();
+export function NewsReader({ news, explains, feed, storyId }: Props) {
   const [isNarrow, setIsNarrow] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 639px)");
@@ -115,6 +121,8 @@ export function NewsReader({ news, explains, feed }: Props) {
   const outletName = useCallback((id: string) => outlets.find((o) => o.id === id)?.name ?? id, [outlets]);
   const plainName = useCallback((id: string) => outletName(id).replace(/­/g, ""), [outletName]);
   const stories = useMemo(() => feed?.stories ?? [], [feed]);
+  const page = storyId ? stories.find((s) => s.id === storyId) : undefined;
+  const pageAi = page ? writeUp(page) : null;
   const lead = useMemo(() => pickLead(stories, ref), [stories, ref]);
   const leadAi = lead ? writeUp(lead) : null;
   const written = useMemo(() => stories.filter((s) => writeUp(s)).sort(newestFirst), [stories]);
@@ -335,18 +343,6 @@ export function NewsReader({ news, explains, feed }: Props) {
     clearActive();
   };
 
-  /** Scrolls to a written-out story, first making sure the list shows it. */
-  const goToStory = (id: string) => {
-    const i = written.findIndex((s) => s.id === id);
-    setTab("Mind");
-    if (i >= 0) setStoryLimit((n) => Math.max(n, i + 1));
-    window.setTimeout(() => {
-      const el = document.getElementById(id);
-      el?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-      history.replaceState(null, "", `#${id}`);
-    }, 30);
-  };
-
   const openNews = (slug: string) => {
     setSheetOpen(false);
     setTab("Mind");
@@ -366,6 +362,8 @@ export function NewsReader({ news, explains, feed }: Props) {
 
   return (
     <div ref={rootRef}>
+      {!pageAi && (
+      <>
       {/* TODAY'S HIGHLIGHTS: a front page built like a marked-up notebook. Today's top written stories,
           numbered, each with the terms you can tap; Joey (3D) beside them reacts to what you do. */}
       <section aria-label="Mai kiemelések" className="relative border-b-2 border-ink">
@@ -420,16 +418,9 @@ export function NewsReader({ news, explains, feed }: Props) {
                     <div className="min-w-0" data-story={s.id}>
                       <h2 className={`font-head font-extrabold leading-[1.08] tracking-[-0.025em] ${first ? "text-[24px] sm:text-[34px]" : "text-[20px] sm:text-[24px]"}`}>
                         {ai ? (
-                          <a
-                            href={`#${s.id}`}
-                            onClick={(ev) => {
-                              ev.preventDefault();
-                              goToStory(s.id);
-                            }}
-                            className="underline decoration-transparent decoration-2 underline-offset-[5px] hover:decoration-ink"
-                          >
+                          <Link href={`/hir/${s.id}/`} className="underline decoration-transparent decoration-2 underline-offset-[5px] hover:decoration-ink">
                             {ai.headline}
-                          </a>
+                          </Link>
                         ) : (
                           renderSegs(markTerms(s.title, explains))
                         )}
@@ -457,16 +448,12 @@ export function NewsReader({ news, explains, feed }: Props) {
                         </p>
                       )}
                       {first && ai && (
-                        <a
-                          href={`#${s.id}`}
-                          onClick={(ev) => {
-                            ev.preventDefault();
-                            goToStory(s.id);
-                          }}
+                        <Link
+                          href={`/hir/${s.id}/`}
                           className="mt-4 inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-head text-[15px] font-bold text-paper hover:bg-ink/85"
                         >
                           Olvasd el, elmagyarázva <ArrowRight className="h-4 w-4" aria-hidden />
-                        </a>
+                        </Link>
                       )}
                     </div>
                   </li>
@@ -506,9 +493,27 @@ export function NewsReader({ news, explains, feed }: Props) {
           ))}
         </div>
       </nav>
+      </>
+      )}
 
       <div className="mx-auto grid max-w-[1240px] gap-x-14 px-5 pt-10 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="min-w-0">
+          {page && pageAi ? (
+            <StoryPage
+              story={page}
+              ai={pageAi}
+              outlets={outlets}
+              failed={failed}
+              outletName={plainName}
+              when={at}
+              renderSegs={renderSegs}
+              onOpenTerm={(id, el) => openTerm(id, el)}
+              onParagraph={(i) => showParagraph(page.id, i)}
+              mood={heroMood}
+              narrow={isNarrow}
+            />
+          ) : (
+          <>
           {/* 1. WRITTEN OUT: stories the pipeline wrote up from several sources, newest first. */}
           {written.length > 0 && (
             <section aria-labelledby="kiirva" className="pb-12">
@@ -521,27 +526,19 @@ export function NewsReader({ news, explains, feed }: Props) {
                 </p>
               </div>
               <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
-                A legfrissebb elöl. Ezeket a híreket az AI több forrás címei és bevezetői alapján írta meg (magyar hírnél legalább három lapéból), saját
-                szavaival és semlegesen (uniós hírnél a hivatalos közlemény alapján), és ahogy több lap ír róluk, újraírja
-                őket. Jelölj ki bármit, és a cikk összefüggésében elmagyarázom.
+                A legfrissebb elöl. Ezeket a híreket az AI több lap címei és bevezetői alapján írta meg, saját szavaival, és
+                minden mondatát összevetettük a forrásokkal. Hogy hogyan,{" "}
+                <Link href="/hogyan-dolgozunk/" className="underline underline-offset-[3px] hover:bg-marker">
+                  itt olvashatod
+                </Link>
+                .
               </p>
               {writtenShown.length === 0 ? (
                 <p className="mt-6 font-text text-[17px] italic text-ink-soft">Ebben a rovatban most nincs kiírt hír.</p>
               ) : (
                 <div className="mt-4">
                   {writtenShown.map((s) => (
-                    <StoryArticle
-                      key={s.id}
-                      story={s}
-                      ai={writeUp(s)!}
-                      outlets={outlets}
-                      failed={failed}
-                      outletName={plainName}
-                      when={at}
-                      renderSegs={renderSegs}
-                      onOpenTerm={(id, el) => openTerm(id, el)}
-                      onParagraph={(i) => showParagraph(s.id, i)}
-                    />
+                    <StoryCard key={s.id} story={s} ai={writeUp(s)!} outlets={outlets} failed={failed} when={at} />
                   ))}
                 </div>
               )}
@@ -667,6 +664,8 @@ export function NewsReader({ news, explains, feed }: Props) {
                 </article>
               ))}
             </section>
+          )}
+          </>
           )}
         </div>
 

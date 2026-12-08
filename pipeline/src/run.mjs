@@ -12,6 +12,7 @@ import { GROUPS, OUTLETS } from "./outlets.mjs";
 import { fetchOutlet, guessCategory, isRelevant } from "./feeds.mjs";
 import { cluster, rank, storyId } from "./cluster.mjs";
 import { AI_VERSION, DEFAULT_MODEL, explainStory, FatalGeminiError } from "./gemini.mjs";
+import { gatherBackground } from "./background.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(process.env.ARTICLES_PATH ?? join(here, "..", "..", "data", "articles.json"));
@@ -24,7 +25,7 @@ export function mergeWithPrevious(clusters, prev, now = new Date().toISOString()
   for (const s of prev?.stories ?? []) for (const r of s.reports) prevByUrl.set(r.url, s);
   const used = new Set();
   return clusters.map((c) => {
-    const reports = c.items.map(({ outlet, title, url, published, lead }) => ({ outlet, title, url, published, lead }));
+    const reports = c.items.map(({ outlet, title, url, published, lead, author }) => ({ outlet, title, url, published, lead, ...(author ? { author } : {}) }));
     const old = reports.map((r) => prevByUrl.get(r.url)).find((s) => s && !used.has(s.id));
     const id = old?.id ?? storyId(reports[0].url);
     used.add(id);
@@ -112,9 +113,12 @@ async function main() {
     const outletName = (id) => OUTLETS.find((o) => o.id === id)?.name.replace(/­/g, "") ?? id;
     const todo = pickForAi(stories, { max: maxAi });
     console.log(`pipeline: asking ${model} about ${todo.length} stories`);
+    const wikiCache = new Map();
     for (const s of todo) {
       try {
-        const ai = await explainStory(s, { apiKey, model, outletName });
+        const texts = s.reports.flatMap((r) => [r.title, r.lead ?? ""]);
+        const background = await gatherBackground(texts, { cache: wikiCache });
+        const ai = await explainStory(s, { apiKey, model, outletName, background });
         if (ai) {
           s.ai = { ...ai, model, generatedAt: new Date().toISOString(), basedOn: s.reports.length };
           made++;

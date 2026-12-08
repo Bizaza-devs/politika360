@@ -13,7 +13,7 @@ export function Footer() {
         </div>
         <ul className="space-y-2 font-head text-[14px]">
           <li>
-            <Link href="/#mi-ez" className="hover:underline">
+            <Link href="/hogyan-dolgozunk/" className="hover:underline">
               Hogyan dolgozunk
             </Link>
           </li>

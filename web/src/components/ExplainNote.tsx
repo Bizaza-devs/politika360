@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useState } from "react";
+import { ReportError } from "./ReportError";
 import { ArrowUpRight, Bookmark, BookmarkCheck, Send, Sparkles, X } from "lucide-react";
 import type { Explain, NewsItem } from "@/lib/types";
 import type { LiveExplanation, LiveKind } from "@/lib/liveExplain";
@@ -38,6 +39,9 @@ type Props = {
 };
 
 const quote = (t: string) => `„${t.length > 60 ? t.slice(0, 57) + "…" : t}”`;
+
+/** The current page's path without the GitHub Pages base path, for the error report link. */
+const here = () => (typeof window === "undefined" ? "/" : window.location.pathname.replace(/^\/politika360/, "") || "/");
 
 export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Props) {
   if (state.kind === "empty") {
@@ -132,6 +136,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         )}
         <AskBox about={wiki?.title ?? answer?.term ?? state.text} />
         {c && c.sources.length > 0 && <Sources label="A hírről írt:" sources={c.sources} />}
+        <ReportError what={`magyarázat: ${wiki?.title ?? answer?.term ?? state.text}`} path={here()} className="mt-4" />
       </article>
     );
   }
@@ -173,6 +178,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         )}
         <AskBox about="erről a bekezdésről" />
         <Sources label="A hírről írt:" sources={c.sources} />
+        <ReportError what={`magyarázat: ${c.title}`} path={here()} quote={state.text} className="mt-4" />
       </article>
     );
   }
@@ -244,6 +250,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
         </p>
         <SaveButton id={e.id} term={e.term} />
       </div>
+      <ReportError what={`magyarázat: ${e.term}`} path={here()} className="mt-3" />
     </article>
   );
 }

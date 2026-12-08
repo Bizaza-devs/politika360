@@ -22,6 +22,9 @@ export function Header({ date }: { date?: string }) {
             <Link href="/#mi-ez" className="hover:underline">
               Mi ez?
             </Link>
+            <Link href="/hogyan-dolgozunk/" className="hover:underline">
+              Hogyan dolgozunk
+            </Link>
             <Link href="/iskolaknak/" className="hover:underline">
               Iskoláknak
             </Link>
