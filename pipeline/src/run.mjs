@@ -4,6 +4,7 @@
 // Env:    GEMINI_API_KEY   (optional; without it the stories keep their earlier AI text and new ones get none)
 //         GEMINI_MODEL     (default: see gemini.mjs)
 //         MAX_AI_PER_RUN   (default 10)   new Gemini write-ups per run, keeps cost, run time and rate limits low
+//         MAX_AI_CATCHUP   (default 12)   the same while any written story still has an older AI_VERSION
 //         ARTICLES_PATH    (default ../data/articles.json)
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -66,6 +67,15 @@ export function pickForAi(stories, { max, groups = GROUPS }) {
   return out;
 }
 
+/**
+ * New write-ups this run: MAX_AI_PER_RUN (10), or MAX_AI_CATCHUP (12) while a written story still has an older AI
+ * version, so the old text is replaced within a run or two.
+ */
+export function aiBudget(stories, env = process.env) {
+  const behind = stories.some((s) => s.ai && s.ai.v !== AI_VERSION);
+  return behind ? num(env.MAX_AI_CATCHUP, 12) : num(env.MAX_AI_PER_RUN, 10);
+}
+
 const publicStory = ({ reports, ai, ...s }) => ({
   ...s,
   category: ai?.category ?? guessCategory(s.title, s.group),
@@ -77,8 +87,8 @@ async function main() {
   const noAi = process.argv.includes("--no-ai");
   const apiKey = noAi ? "" : (process.env.GEMINI_API_KEY ?? "").trim();
   const model = process.env.GEMINI_MODEL?.trim() || DEFAULT_MODEL;
-  const maxAi = num(process.env.MAX_AI_PER_RUN, 10);
   const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
+  const maxAi = aiBudget(prev?.stories ?? []);
   const now = new Date();
 
   const results = await Promise.all(OUTLETS.map(async (o) => ({ o, r: await fetchOutlet(o) })));

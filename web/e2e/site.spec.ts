@@ -353,6 +353,8 @@ test.describe("written-out stories (pipeline output)", () => {
     const a = story(page);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(/^Tesztcím 1/);
     await expect(a.locator("[data-para]")).toHaveCount(4);
+    // Empty paragraph notes ("") never show a note button.
+    await expect(a.getByRole("button", { name: /^Mit jelent ez itt\?/ })).toHaveCount(0);
     await expect(a.locator("[data-reading-time]")).toHaveText(/^\d+ perc olvasás$/);
     const toc = page.getByRole("navigation", { name: "Tartalom" });
     await toc.getByRole("link", { name: "A menetrend" }).click();
@@ -385,6 +387,8 @@ test.describe("written-out stories (pipeline output)", () => {
     await expect(views.getByText(/eltérően írják le/)).toBeVisible();
     await expect(views.getByText("A figyelt 13 lap közül 3 írt róla: Magyar Hang, HVG, Telex.")).toBeVisible();
     await expect(views.locator("[data-view]")).toHaveCount(3);
+    // v5 write-ups have no notes at all.
+    await expect(a.getByRole("button", { name: /^Mit jelent ez itt\?/ })).toHaveCount(0);
     const telex = views.locator('[data-view="telex"]');
     await expect(telex.getByText("Szerző: Aradi Hanga Zsófia")).toBeVisible();
     await expect(telex.getByText(/^A Telex szerint/)).toBeVisible();

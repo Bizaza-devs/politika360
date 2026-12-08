@@ -1,5 +1,6 @@
 // Fetching and parsing the outlets' public RSS/Atom feeds, plus the "is this political?" filter.
 import { XMLParser } from "fast-xml-parser";
+import { OUTLETS } from "./outlets.mjs";
 
 export const USER_AGENT = "Politika360-pipeline/2.0 (+https://github.com/Bizaza-devs/politika360)";
 
@@ -20,17 +21,51 @@ export const decode = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 
+// Not a person: news agencies, desk names and the outlets themselves.
+const NOT_A_NAME = new Set(
+  ["now", "earlier", "staff", "agencies", "and agencies", "reuters", "ap", "afp", "associated press", "agence france-presse",
+   "mti", "pa media", "guardian staff", "bbc news", "szerkesztőség", "online", ...OUTLETS.map((o) => o.name)]
+    .map((n) => n.toLocaleLowerCase("hu")),
+);
+// A job title after the name, as the Guardian writes it: "Patrick Butler Social policy editor".
+const ROLE = /\s+\p{Lu}\p{Ll}*(?:\s+\p{Ll}+)*\s+(?:editor|correspondent|reporter|writer|columnist|commentator|analyst)$/u;
+// A title cut off by the feed: "Emma Graham-Harrison Chief Middle".
+const ROLE_START = /\s+(?:Chief|Senior|Deputy|Political|Diplomatic|Economics|Social|Global|Foreign|Europe|Africa|Asia|Middle|US|UK)\b.*$/u;
+// Lower-case words a person's name may contain ("Ludwig van Beethoven", "Ursula von der Leyen").
+const PARTICLES = new Set(["van", "von", "der", "den", "de", "da", "del", "di", "la", "le", "bin", "al", "ibn", "y"]);
+
+/** One person's name, or "" when the piece is not one (a code, a timestamp, an agency, a single lower-case word). */
+function personName(piece) {
+  const n = piece
+    .replace(/\((?:now|earlier|later|updated?)\)/giu, "") // live blogs: "Tom Ambrose (now)"
+    .replace(/\s+in\s+.*$/u, "") // "Kate Connolly in Berlin", "A reporter in southern Yemen"
+    .replace(ROLE, "")
+    .replace(ROLE_START, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!n || n.length > 60 || NOT_A_NAME.has(n.toLocaleLowerCase("hu"))) return "";
+  if (/\d/.test(n)) return ""; // timestamps, dates
+  // A name starts with a capital letter and has lower-case letters ("- BBD -", "- nms -", "HVG" do not).
+  if (!/^\p{Lu}/u.test(n) || !/\p{Ll}/u.test(n)) return "";
+  // Every word is capitalised ("A reporter" is a description, not a name).
+  if (n.split(" ").some((w) => !/^\p{Lu}/u.test(w) && !PARTICLES.has(w))) return "";
+  // A single word is only a name if it is capitalised, and agencies are already excluded.
+  return n;
+}
+
 /**
- * The byline, when the feed gives one (dc:creator, RSS author, Atom author/name). An RSS author is often an
- * address like "szerk@lap.hu (Kiss Anna)": only the name is kept; a bare address is not a byline.
+ * The byline, when the feed gives one (dc:creator, RSS author, Atom author/name), as "Name, Name". An RSS author
+ * is often an address like "szerk@lap.hu (Kiss Anna)": only the name is kept; a bare address is not a byline.
+ * Live blogs list several people ("Tom Ambrose (now) and Yohannes Lowe (earlier)"): each is checked on its own.
  */
 export function byline(it) {
   const raw = [it["dc:creator"], it.author].flat().filter(Boolean);
   const names = raw
     .map((a) => decode(text(typeof a === "object" && a.name != null ? a.name : a)))
-    .map((a) => a.match(/\(([^)]+)\)/)?.[1]?.trim() ?? a)
-    // Some feeds put the outlet's code there ("HVG", "MH", "- BBD -"): a name has lower-case letters.
-    .filter((a) => a && !a.includes("@") && a.length <= 80 && /\p{Ll}/u.test(a));
+    .map((a) => (a.includes("@") ? (a.match(/\(([^)]+)\)/)?.[1]?.trim() ?? "") : a))
+    .flatMap((a) => a.split(/\s*[,;]\s*|\s+(?:and|és|&|with)\s+/u))
+    .map(personName)
+    .filter(Boolean);
   return [...new Set(names)].join(", ");
 }
 

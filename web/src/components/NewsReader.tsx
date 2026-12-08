@@ -212,7 +212,7 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
       if (story && ai) {
         return {
           title: ai.headline,
-          note: para != null ? ai.notes[para] || undefined : undefined,
+          note: para != null ? ai.notes?.[para]?.trim() || undefined : undefined,
           why: ai.why,
           sources: story.reports.map((r) => ({ publisher: plainName(r.outlet), url: r.url })),
         };
