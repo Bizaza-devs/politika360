@@ -433,6 +433,34 @@ test.describe("written-out stories (pipeline output)", () => {
   });
 });
 
+test.describe("landing: today's highlights and Joey", () => {
+  const hero = (page: Page) => page.getByRole("region", { name: "Mai kiemelések" });
+
+  test("shows today's top written stories, numbered, with tappable terms", async ({ page }) => {
+    await page.goto("./");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ma ennyit érdemes tudni.");
+    const items = hero(page).locator("ol > li");
+    await expect(items).toHaveCount(3);
+    await items.first().locator("button.term-mark").first().click();
+    await expect(note(page).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
+  });
+
+  test("Joey is drawn in 3D when WebGL is available, or as the 2D Joey otherwise", async ({ page }) => {
+    await page.goto("./");
+    const joey = hero(page).getByRole("img", { name: "Joey, a Politika360 kabalája" });
+    await expect(joey).toBeVisible();
+    await expect(joey).toHaveAttribute("data-joey3d", /^(2d|3d)$/);
+  });
+
+  test("with reduced motion, Joey stays the 2D Avatar Lab figure", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("./");
+    await page.waitForTimeout(1200);
+    await expect(hero(page).locator("[data-joey3d]")).toHaveAttribute("data-joey3d", "2d");
+    await expect(hero(page).locator("[data-joey3d] canvas")).toHaveCSS("opacity", "0");
+  });
+});
+
 test.describe("sections and sources", () => {
   test("category tabs filter every list", async ({ page }) => {
     await page.goto("./");

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { useReducedMotion } from "motion/react";
 import { ArrowDown, ArrowRight, Highlighter } from "lucide-react";
 import {
   aiExplains,
@@ -21,7 +21,8 @@ import {
 import { ExplainNote, type LiveState, type NoteContext, type NoteState } from "./ExplainNote";
 import { Coverage } from "./Coverage";
 import { Ticker } from "./Ticker";
-import { Joey } from "./Joey";
+import type { JoeyState } from "./Joey";
+import { Joey3D } from "./Joey3D";
 import { StoryArticle } from "./StoryArticle";
 import { StoryRow } from "./StoryRow";
 import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
@@ -84,6 +85,20 @@ export function NewsReader({ news, explains, feed }: Props) {
     return () => mq.removeEventListener("change", sync);
   }, []);
   const [note, setNote] = useState<NoteState>({ kind: "empty" });
+  const [hoverStory, setHoverStory] = useState(false);
+  const [cheer, setCheer] = useState(false);
+  // Joey reacts: thinks while an answer loads, hops once when an explanation opens.
+  const waiting = note.kind === "thinking" || (note.kind === "lookup" && note.live === "loading");
+  useEffect(() => {
+    if (note.kind === "empty" || note.kind === "thinking" || note.kind === "unknown") return;
+    const on = window.setTimeout(() => setCheer(true), 0);
+    const off = window.setTimeout(() => setCheer(false), 1400);
+    return () => {
+      window.clearTimeout(on);
+      window.clearTimeout(off);
+    };
+  }, [note]);
+  const heroMood: JoeyState = waiting ? "thinking" : cheer ? "happy" : note.kind === "unknown" ? "curious" : hoverStory ? "curious" : "idle";
   const [sheetOpen, setSheetOpen] = useState(false);
   const [pending, setPending] = useState<{ x: number; y: number; text: string; range: Range } | null>(null);
   const [tab, setTab] = useState<Tab>("Mind");
@@ -113,6 +128,8 @@ export function NewsReader({ news, explains, feed }: Props) {
   const count = (c: Tab) =>
     c === "Mind" ? stories.length + news.length : stories.filter((s) => (writeUp(s)?.category ?? s.category) === c).length + news.filter((n) => n.category === c).length;
   const more = written.filter((s) => s.id !== lead?.id).slice(0, 3);
+  // Today's top three: the lead story first when it is written out, then the next written ones.
+  const top = leadAi && lead ? [lead, ...more].slice(0, 3) : written.slice(0, 3).length ? written.slice(0, 3) : lead ? [lead] : [];
   const groupNames = (g: string) => outlets.filter((o) => o.group === g).map((o) => o.name.replace(/­/g, ""));
 
   // Checked explanations win over the pipeline's AI ones when both exist.
@@ -349,161 +366,119 @@ export function NewsReader({ news, explains, feed }: Props) {
 
   return (
     <div ref={rootRef}>
-      {/* INTRO: what the site does in one line, Joey, and what today's page is built from. */}
-      <section aria-label="Bemutatkozás" className="hero-night relative overflow-hidden text-white">
-        <div className="relative mx-auto grid max-w-[1240px] items-center gap-x-8 gap-y-5 px-5 py-7 sm:py-9 lg:grid-cols-[minmax(0,1fr)_auto]">
-          <div className="flex min-w-0 items-center gap-4 sm:gap-6">
-            <Joey state="idle" size={isNarrow ? 64 : 96} followPointer label="Joey integet" className="shrink-0" />
-            <div className="min-w-0">
-              <motion.p
-                initial={reduce ? false : { opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4 }}
-                className="max-w-[30ch] font-head text-[21px] font-extrabold leading-[1.15] tracking-[-0.02em] sm:text-[30px]"
-              >
-                Szia, Joey vagyok! Ha valamit nem értesz egy hírben, jelöld ki, és elmagyarázom.
-              </motion.p>
-              <ol className="mt-3 flex flex-wrap gap-x-5 gap-y-1 font-head text-[13px] text-white/75 sm:text-[14px]">
-                {["Olvasd a hírt", "Jelöld ki, amit nem értesz", "Megkapod röviden, forrással"].map((t, i) => (
-                  <li key={t} className="flex items-center gap-1.5">
-                    <span className="grid h-5 w-5 place-items-center rounded-full border border-white/40 text-[11px] font-bold" aria-hidden>
+      {/* TODAY'S HIGHLIGHTS: a front page built like a marked-up notebook. Today's top written stories,
+          numbered, each with the terms you can tap; Joey (3D) beside them reacts to what you do. */}
+      <section aria-label="Mai kiemelések" className="relative border-b-2 border-ink">
+        <div className="mx-auto grid max-w-[1240px] gap-x-12 px-5 pb-10 pt-6 sm:pt-8 lg:grid-cols-[minmax(0,1fr)_420px] lg:pb-14">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-ink pb-2.5 font-head text-[12.5px] lg:col-span-2">
+            <p className="font-bold uppercase tracking-[0.14em]">Napi kiemelés</p>
+            <p className="text-ink-soft">
+              Frissítve <time dateTime={ref}>{at(ref)}</time> · {groupNames("hu").length} magyar lap, {groupNames("eu").length} uniós intézmény,{" "}
+              {groupNames("world").length} nemzetközi lap · ma {written.length} hír kiírva, {Object.keys(aiMap).length} fogalom elmagyarázva
+            </p>
+          </div>
+
+          {/* Joey's corner: first on phones (next to his line), on the right on wide screens. */}
+          <div className="mt-6 flex items-center gap-4 lg:sticky lg:top-6 lg:order-2 lg:mt-8 lg:block lg:self-start">
+            <div className="relative w-[156px] shrink-0 sm:w-[200px] lg:mx-auto lg:w-full lg:max-w-[400px]">
+              <div className="absolute inset-x-[8%] bottom-[6%] top-[14%] rounded-full bg-mist" aria-hidden />
+              <Joey3D
+                state={heroMood}
+                fallbackSize={isNarrow ? 96 : 220}
+                label="Joey, a Politika360 kabalája"
+                className="aspect-square w-full"
+              />
+            </div>
+            <p className="relative rounded-2xl border-2 border-ink bg-paper px-4 py-3 font-text text-[16px] leading-snug sm:text-[18px] lg:mx-auto lg:-mt-2 lg:max-w-[340px] lg:text-center">
+              Szia, Joey vagyok! Ha valamit nem értesz, <span className="hero-mark">jelöld ki</span>, és elmagyarázom.
+              <span className="mt-1.5 block font-head text-[12.5px] text-ink-soft">Vagy koppints egy kiemelt szóra a hírekben.</span>
+            </p>
+          </div>
+
+          <div className="min-w-0 lg:order-1">
+            <h1 className="mt-7 font-head text-[42px] font-extrabold leading-[0.95] tracking-[-0.045em] sm:text-[64px] lg:mt-10 lg:text-[76px]">
+              Ma ennyit <span className="hero-mark">érdemes tudni</span>.
+            </h1>
+            <p className="mt-4 max-w-[48ch] font-text text-[18px] leading-snug text-ink-soft sm:text-[21px]">
+              A nap legtöbbet tárgyalt politikai hírei, semlegesen kiírva, több lap alapján. Nem mondjuk meg, mit gondolj: megmutatjuk, miről szól.
+            </p>
+
+            <ol className="mt-7 border-t-2 border-ink">
+              {top.map((s, i) => {
+                const ai = writeUp(s);
+                const first = i === 0;
+                return (
+                  <li
+                    key={s.id}
+                    onMouseEnter={() => setHoverStory(true)}
+                    onMouseLeave={() => setHoverStory(false)}
+                    className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 border-b-2 border-ink py-5 sm:gap-x-6"
+                  >
+                    <span aria-hidden className={`font-head font-extrabold leading-[0.85] tracking-[-0.04em] tabular-nums ${first ? "text-[56px] sm:text-[84px]" : "text-[40px] sm:text-[56px]"}`}>
                       {i + 1}
                     </span>
-                    {t}
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </div>
-          {/* What the page is built from, in plain words. */}
-          <dl className="grid gap-y-1 border-white/15 font-head text-[13px] max-lg:border-t max-lg:pt-4 lg:border-l lg:pl-8">
-            <div className="flex gap-2">
-              <dt className="text-white/55">Források:</dt>
-              <dd className="text-white/90">
-                {groupNames("hu").length} magyar lap, {groupNames("eu").length} uniós intézmény, {groupNames("world").length} nemzetközi lap
-              </dd>
-            </div>
-            <div className="flex gap-2">
-              <dt className="text-white/55">Frissítve:</dt>
-              <dd className="text-white/90">
-                <time dateTime={ref}>{at(ref)}</time>, félóránként
-              </dd>
-            </div>
-            <div className="flex gap-2">
-              <dt className="text-white/55">Ma kiírva:</dt>
-              <dd className="text-white/90">
-                {written.length} hír, {Object.keys(aiMap).length} fogalom elmagyarázva
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      {/* FRONT PAGE: the lead story big, the next written-out stories beside it. */}
-      {lead && (
-        <section aria-label="Kiemelt hírek" className="border-b-2 border-ink">
-          <div className="mx-auto grid max-w-[1240px] gap-8 px-5 py-8 sm:py-10 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] lg:gap-12">
-            <div className="min-w-0">
-              <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[13px] text-ink-soft">
-                <span className="font-semibold uppercase tracking-[0.08em] text-ink">Most erről írnak a legtöbben</span>
-                <span aria-hidden>/</span>
-                <span>
-                  {leadAi?.category ?? lead.category}, {at(lead.latest)}
-                </span>
-                {leadAi && (
-                  <>
-                    <span aria-hidden>/</span>
-                    <span>{readMinutes(leadAi)} perc olvasás</span>
-                  </>
-                )}
-              </p>
-              {/* data-story covers the headline and lede, so selections there get the story as context. */}
-              <div data-story={lead.id}>
-              <motion.h1
-                initial={reduce ? false : { opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.08, type: "spring", stiffness: 140, damping: 22 }}
-                className="mt-3 max-w-[22ch] font-head text-[30px] font-extrabold leading-[1.06] tracking-[-0.035em] [overflow-wrap:break-word] sm:text-[44px] lg:text-[54px]"
-              >
-                {leadAi ? leadAi.headline : renderSegs(markTerms(lead.title, explains))}
-              </motion.h1>
-              {leadAi ? (
-                <p className="mt-4 max-w-[56ch] font-text text-[18px] leading-[1.5] sm:text-[21px]">{leadAi.lede}</p>
-              ) : (
-                <p className="mt-3 font-head text-[14px] text-ink-soft">{plainName(lead.reports[0].outlet)} címe.</p>
-              )}
-              </div>
-              <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-head text-[14px] text-ink-soft">
-                <Coverage outlets={outlets.filter((o) => o.group === lead.group)} reported={lead.reports.map((r) => r.outlet)} failed={failed} />
-                <span>
-                  {lead.reports.slice(0, 5).map((r, k) => (
-                    <span key={r.url}>
-                      {k > 0 && ", "}
-                      <a href={r.url} target="_blank" rel="noopener" title={r.title} className="font-semibold text-ink underline underline-offset-[3px] hover:bg-marker">
-                        {plainName(r.outlet)}
-                      </a>
-                    </span>
-                  ))}
-                  {lead.reports.length > 5 && <span> és még {lead.reports.length - 5}</span>}
-                </span>
-              </div>
-              <div className="mt-7 flex flex-wrap gap-3">
-                {leadAi && (
-                  <a
-                    href={`#${lead.id}`}
-                    onClick={(ev) => {
-                      ev.preventDefault();
-                      goToStory(lead.id);
-                    }}
-                    className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-head text-[15px] font-bold text-paper hover:bg-ink/85"
-                  >
-                    Olvasd el, elmagyarázva <ArrowRight className="h-4 w-4" aria-hidden />
-                  </a>
-                )}
-                <a
-                  href={written.length ? "#kiirva" : "#friss"}
-                  className="inline-flex items-center gap-2 rounded-full border-2 border-ink px-5 py-2 font-head text-[15px] font-bold text-ink hover:bg-mist"
-                >
-                  Az összes friss hír <ArrowDown className="h-4 w-4" aria-hidden />
-                </a>
-              </div>
-            </div>
-
-            {more.length > 0 && (
-              <aside aria-labelledby="szinten" className="min-w-0 lg:border-l-2 lg:border-ink lg:pl-10">
-                <h2 id="szinten" className="font-head text-[13px] font-semibold uppercase tracking-[0.08em]">
-                  Szintén kiírva és elmagyarázva
-                </h2>
-                <ul className="mt-2 divide-y divide-ink/15">
-                  {more.map((s) => {
-                    const ai = writeUp(s)!;
-                    return (
-                      <li key={s.id}>
+                    <div className="min-w-0" data-story={s.id}>
+                      <h2 className={`font-head font-extrabold leading-[1.08] tracking-[-0.025em] ${first ? "text-[24px] sm:text-[34px]" : "text-[20px] sm:text-[24px]"}`}>
+                        {ai ? (
+                          <a
+                            href={`#${s.id}`}
+                            onClick={(ev) => {
+                              ev.preventDefault();
+                              goToStory(s.id);
+                            }}
+                            className="underline decoration-transparent decoration-2 underline-offset-[5px] hover:decoration-ink"
+                          >
+                            {ai.headline}
+                          </a>
+                        ) : (
+                          renderSegs(markTerms(s.title, explains))
+                        )}
+                      </h2>
+                      {first && ai && <p className="mt-2.5 max-w-[60ch] font-text text-[17px] leading-[1.5] sm:text-[19px]">{ai.lede}</p>}
+                      <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-head text-[13px] text-ink-soft">
+                        <span className="font-semibold text-ink">{ai?.category ?? s.category}</span>
+                        <span>{at(s.latest)}</span>
+                        {ai && <span>{readMinutes(ai)} perc olvasás</span>}
+                        <Coverage outlets={outlets.filter((o) => o.group === s.group)} reported={s.reports.map((r) => r.outlet)} failed={failed} />
+                      </div>
+                      {ai && ai.terms.length > 0 && (
+                        <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1.5 font-head text-[14px]">
+                          <span className="text-ink-soft">Benne:</span>
+                          {ai.terms.slice(0, 3).map((t, n) => (
+                            <button
+                              key={t.term}
+                              type="button"
+                              className="term-mark font-semibold"
+                              onClick={(ev) => openTerm(aiTermId(s.id, n), ev.currentTarget)}
+                            >
+                              {t.term}
+                            </button>
+                          ))}
+                        </p>
+                      )}
+                      {first && ai && (
                         <a
                           href={`#${s.id}`}
                           onClick={(ev) => {
                             ev.preventDefault();
                             goToStory(s.id);
                           }}
-                          className="group block py-4"
+                          className="mt-4 inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-head text-[15px] font-bold text-paper hover:bg-ink/85"
                         >
-                          <span className="block font-head text-[12px] text-ink-soft">
-                            {ai.category}, {at(s.latest)} / {readMinutes(ai)} perc
-                          </span>
-                          <span className="mt-1 block font-head text-[19px] font-bold leading-[1.2] tracking-[-0.015em] underline decoration-transparent underline-offset-[3px] group-hover:decoration-ink">
-                            {ai.headline}
-                          </span>
-                          <span className="mt-1.5 line-clamp-2 block font-text text-[15px] leading-snug text-ink-soft">{ai.lede}</span>
+                          Olvasd el, elmagyarázva <ArrowRight className="h-4 w-4" aria-hidden />
                         </a>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </aside>
-            )}
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+            <a href={written.length ? "#kiirva" : "#friss"} className="mt-5 inline-flex items-center gap-2 font-head text-[15px] font-bold underline underline-offset-[4px] hover:bg-marker">
+              Az összes friss hír <ArrowDown className="h-4 w-4" aria-hidden />
+            </a>
           </div>
-        </section>
-      )}
+        </div>
+      </section>
 
       {headlines.length > 0 && (
         <Ticker items={headlines.slice(0, 14).map((s) => ({ title: s.title, url: s.reports[0].url, outlet: plainName(s.reports[0].outlet) }))} />
