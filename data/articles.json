@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T21:11:09.091Z",
+ "generatedAt": "2026-12-08T21:33:43.923Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -191,7 +191,84 @@
      "url": "https://magyarhirlap.hu/belfold/20261208-romsics-gergely-lett-a-magyar-kulugyi-intezet-uj-vezetoje",
      "published": "2026-12-08T18:23:00.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Romsics Gergely lett a Magyar Külügyi Intézet új vezetője",
+    "lede": "Romsics Gergelyt nevezték ki a Magyar Külügyi Intézet új vezetőjévé Feledy Botond utódjaként.",
+    "framing": "same",
+    "terms": [],
+    "background": [
+     {
+      "text": "A Magyar Külügyi Intézet a Magyar Állam tulajdonában álló nonprofit gazdasági társaság.",
+      "kind": "wikipedia",
+      "title": "Magyar Külügyi Intézet",
+      "url": "https://hu.wikipedia.org/wiki/Magyar_K%C3%BCl%C3%BCgyi_Int%C3%A9zet"
+     },
+     {
+      "text": "Feledy Botond augusztus 1-jétől november 2-ig töltötte be a vezérigazgatói tisztséget.",
+      "kind": "wikipedia",
+      "title": "Feledy Botond",
+      "url": "https://hu.wikipedia.org/wiki/Feledy_Botond"
+     }
+    ],
+    "body": [
+     "A kinevezést Orbán Anita jelentette be. Az előző vezetőnek november elején kellett távoznia a posztjáról."
+    ],
+    "views": [
+     {
+      "outlet": "index",
+      "author": "Szántó Dávid István",
+      "title": "Romsics Gergely a Magyar Külügyi Intézet új vezetője",
+      "url": "https://index.hu/belfold/2026/12/08/romsics-gergely-magyar-kulugyi-intezet-orban-anita-vezeto/",
+      "sentences": [
+       "Az Index arról ír, hogy Orbán Anita az új vezető feladatait is ismertette."
+      ]
+     },
+     {
+      "outlet": "klubradio",
+      "title": "Romsics Gergely lett a külügyi intézet új vezetője",
+      "url": "http://www.klubradio.hu/hirek/romsics-gergely-lett-a-kulugyi-intezet-uj-vezetoje-166237",
+      "sentences": [
+       "A Klubrádió beszámolója szerint a Külügyminisztérium nevezte ki az új igazgatót, miután az elődnek kinevezése után alig pár hónappal kellett távoznia."
+      ]
+     },
+     {
+      "outlet": "444",
+      "author": "Kolozsi Ádám",
+      "title": "Megvan a Külügyi Intézet új vezetője, Romsics Gergelyt nevezték ki Feledy Botond utódjának",
+      "url": "https://444.hu/2026/12/08/megvan-a-kulugyi-intezet-uj-vezetoje-romsics-gergelyt-neveztek-ki-feledy-botond-utodjanak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "sentences": [
+       "A 444 megjegyzi, hogy egy külpolitikai gondolkodást kutató történész veszi át a háttérintézet irányítását."
+      ]
+     },
+     {
+      "outlet": "hang",
+      "title": "Romsics Gergely lett a Külügyi Intézet új vezetője",
+      "url": "https://hang.hu/belfold/romsics-gergely-lett-a-kulugyi-intezet-uj-vezetoje-194501",
+      "sentences": [
+       "A Magyar Hang úgy tudja, hogy a novemberben távozó elődnek azért kellett mennie, mert titkos szerződésben állt Lázár János minisztériumával."
+      ]
+     },
+     {
+      "outlet": "magyarhirlap",
+      "title": "Romsics Gergely lett a Magyar Külügyi Intézet új vezetője",
+      "url": "https://magyarhirlap.hu/belfold/20261208-romsics-gergely-lett-a-magyar-kulugyi-intezet-uj-vezetoje",
+      "sentences": [
+       "A Magyar Hírlap jelentése szerint a külügyminiszter meghatározása alapján az új igazgató feladata egy költséghatékonyabb és eredményesebb intézet kialakítása."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:33:59.162Z",
+    "basedOn": 9
+   }
   },
   {
    "id": "s-b2c4067e58",
@@ -321,56 +398,65 @@
     }
    ],
    "ai": {
-    "v": 4,
+    "v": 5,
     "category": "Magyarország",
-    "headline": "Nyilatkozatok jelentek meg a gyermekvédelemről és a politikai vitákról",
-    "lede": "Nyilvános megszólalások hangzottak el a gyermekvédelmi szabályok módosításáról, valamint egy közéleti vita részleteiről egy parlamenti testület ülése kapcsán. Az érintett szereplők a közintézmények működéséről és a közéleti viták stílusáról is kifejtették álláspontjukat.",
-    "body": [
-     "A közzétett hírek szerint egy parlamenti vizsgálóbizottság ülésén hallgatták meg a volt államfőt, aki az örökbefogadási szabályok korábbi módosításáról beszélt a jelenlévőknek. Ezen az ülésen a gyermekvédelem rendszerszintű kérdései kerültek előtérbe, és a résztvevők az intézményrendszer működését vitatták meg a rendelkezésre álló adatok alapján. A nyilvánosságra hozott információk szerint a volt miniszterelnök-helyettes vagy állami vezető korábbi döntései is említésre kerültek a megbeszélés folyamán. A hírforrások beszámolói alapján a testület ülése nagy figyelmet kapott a sajtóban a résztvevő személyek kiléte miatt. A jelen lévő politikai szereplők különböző álláspontokat fogalmaztak meg a testület előtt elhangzott állításokkal kapcsolatban. A nyilvános eseményen a gyermekvédelmi intézmények helyzetét elemző kérdések mellett más aktuális politikai ügyek is terítékre kerültek.",
-     "A Magyar Hang tájékoztatása alapján a vizsgálóbizottsági meghallgatás során az örökbefogadási folyamatokat szabályozó törvényi előírásokról is szó esett. A HVG beszámolója szerint a volt államfő úgy nyilatkozott, hogy sem ő maga, sem a szakmai szervezetek képviselői nem támogatták az említett jogszabályi módosításokat. Ezzel szemben a források szerint a kormányfő támogatását élvezte az adott jogszabályi változtatások bevezetése a döntéshozatali folyamatban. A Telex és a 444 írásai arról adtak hírt, hogy a közéletben egy filmbemutatóhoz vagy szerepléshez kapcsolódó vita is kibontakozott a szereplők között. A sajtóorgánumok által közölt adatok alapján a politikai szereplők kölcsönösen elvárásokat fogalmaztak meg egymással szemben a nyilvános kommunikáció stílusát illetően. A különböző szerkesztőségek beszámolói rávilágítanak arra, hogy az események értékelése során eltérő hangsúlyok jelennek meg a médiumok híreiben.",
-     "A történetben szereplő politikai szereplők és intézmények különböző pozíciókat töltenek be a hazai közéletben és a törvényhozás szervezetében. A parlamenti vizsgálóbizottság tagjai olyan képviselők, akik a törvények ellenőrzésére és a kormányzati munka vizsgálatára kaptak felhatalmazást a választóktól. A megszólaló volt állami vezetők korábbi tisztségeik révén rendelkeznek információkkal az állami döntéshozatali mechanizmusok működéséről. A kormányfő és a kormánypárti politikusok a végrehajtó hatalom gyakorlóiként a kabinet álláspontját képviselik a nyilvános vitákban. Az ellenzéki szereplők ezzel szemben a kormányzati döntések ellenőrzését és kritikus elemzését tartják feladatuknak a parlamenti és a nyilvános fórumokon. A szereplők intézményi helyzete meghatározza azt, hogy milyen eszközökkel tudnak reagálni a felmerülő közéleti kérdésekre és vádakra.",
-     "A felek által képviselt álláspontok jelentős eltéréseket mutatnak a meghallgatáson elhangzott ügyek megítélésében a nyilvános nyilatkozatok alapján. A HVG és a Magyar Hang által idézett vélemények szerint a korábbi jogszabályi módosítások nem kaptak szakmai támogatást a döntéshozatal előtt. Ezzel szemben a kormányzati álláspontot képviselő szereplők szerint a kormányzati programok és támogatott kulturális alkotások nem zárják ki a kritikus vélemények megfogalmazását. A Telex beszámolója szerint az ellenzéki politikusok elvárják, hogy a kabinet vezetője szüntesse meg a vitatott kommunikációs kampányokat, és tegyen jóvátételt az érintettek felé. A kormánypárti nyilatkozatok alapján viszont a politikai szereplők visszautasítják a vádakat, és a szólásszabadság kereteire hivatkoznak a vélemények kifejtése kapcsán. A felek üzenetei azt mutatják, hogy a közéleti kommunikációban éles ellentétek feszülnek a különböző politikai csoportok között.",
-     "A modern demokratikus államokban a parlamenti vizsgálóbizottságok olyan ideiglenes testületek, amelyek különleges ügyek feltárására alakulnak meg a képviselők részvételével. Ezek a bizottságok tanúkat idézhetnek meg, iratokat kérhetnek be, és jelentéseket készíthetnek a feltárt visszásságokról vagy problémákról. Az örökbefogadási és gyermekvédelmi szabályok módosítása olyan jogalkotási folyamat, amely a kormány és az Országgyűlés együttműködésével valósul meg. A törvényjavaslatokat a minisztériumok készítik elő, majd a parlamenti bizottsági tárgyalások után a plenáris ülés szavaz róla. A kormányfő és a miniszterek irányítják a végrehajtó hatalmat, míg a köztársasági elnök vagy a volt államfők protokolláris és szimbolikus szerepet töltenek be az állam életében. A jogszabályok elfogadása után a hatóságok feladata a rendelkezések betartatása és a szakmai intézmények működtetése a mindennapokban.",
-     "A jelenlegi eseményeket megelőzően számos közéleti vita zajlott a gyermekvédelmi intézményrendszer helyzetéről és a vonatkozó törvények szigorításáról az országban. A sajtóban megjelenő korábbi hírek szerint a gyermekvédelmi intézmények fenntartása és finanszírozása folyamatos viták tárgyát képezte a szakemberek körében. A politikában az elmúlt években több olyan jogszabályi változtatás is történt, amelyek a kiskorúak védelmét és a családok támogatását célozták meg. A mostani vizsgálóbizottsági meghallgatás illeszkedik abba a folyamatba, amelyben az ellenzéki pártok a korábbi kormányzati döntések felelősségét vizsgálják. A kulturális élet szereplői és a művészek nyilvános megszólalásai szintén többször okoztak politikai vitákat az elmúlt időszakban a közéletben. Ezek az előzmények mind hozzájárultak ahhoz, hogy a mostani nyilatkozatok ekkora figyelmet kapjanak a hírportálokon.",
-     "A következő időszakban a parlamenti vizsgálóbizottság feladatai közé tartozik a meghallgatásokon elhangzottak értékelése és a lehetséges jelentések elkészítése a nyilvánosság számára. A politikai pártok részéről további sajtótájékoztatók és közlemények várhatók a gyermekvédelmi szabályok és a vitatott ügyek kapcsán a médiumokban. A törvényhozásban a képviselők folytatják munkájukat a bizottsági üléseken, ahol további szakértőket vagy érintetteket hallgathatnak meg a hatályos jogszabályokról. A közéleti szereplők közötti viták a kommunikációs térben valószínűleg fennmaradnak, és a választások előtti időszakban kulcsszerepet játszanak a kampányokban. Az igazságszolgáltatás vagy a hivatalos szervek részéről hivatalos vizsgálatok indulhatnak, amennyiben erre jogszabályi felhatalmazás merül fel a felmerült adatok alapján. A folyamatok alakulását a független hírportálok továbbra is folyamatosan követik és beszámolnak róluk az olvasóknak."
-    ],
-    "subheads": [
-     "",
-     "A források részletei",
-     "A szereplők köre",
-     "A felek álláspontja",
-     "Az intézményi háttér",
-     "A korábbi események",
-     "A következő lépések"
-    ],
-    "notes": [
-     "Ez a bekezdés azt mutatja be, hogy egy hivatalos parlamenti testület előtt milyen témákról beszéltek a tanúk. Ez azért fontos, mert így a nyilvánosság is értesül a döntéshozók korábbi lépéseiről.",
-     "Ez a rész a különböző hírportálok beszámolóit hasonlítja össze a meghallgatásról. Azért lényeges, mert lassan kiderül, hogy a szereplők eltérően emlékeznek a döntések előzményeire.",
-     "Ez a bekezdés tisztázza, hogy a hírben szereplő személyek milyen tisztségeket töltenek be. Segít megérteni, hogy a politikában kinek mi a feladata és felelőssége.",
-     "Ez a rész mutatja be, hogy a különböző politikai oldalak hogyan látják ugyanazt a vitát. Azért fontos, hogy az olvasó mindkét fél érveit megismerje.",
-     "Ez a bekezdés elmagyarázza, hogyan működik egy parlamenti bizottság és a törvényhozás. Segít megérteni a hivatalos állami eljárások menetét a mindennapokban.",
-     "Ez a rész a korábbi hírekre és vitákra emlékeztet, amelyek a jelenlegi ügy alapját képezik. Azért fontos, mert semmit sem érthetünk meg a múltbeli összefüggések nélkül.",
-     "Ez a bekezdés azt gyűjti össze, hogy mi várható a közeljövőben az ügyben. Segít követni az események további alakulását a politikában."
-    ],
-    "why": "A hír a hazai közintézmények működését, a gyermekvédelem szabályait és a politikai szereplők nyilvános vitáit érinti, amelyek az egész társadalomra hatással lehetnek.",
+    "headline": "Magyar Péter szerint Novák Katalin Orbán Viktorra vallott",
+    "lede": "Magyar Péter nyilatkozott Novák Katalin parlamenti bizottság előtt tett vallomásáról.",
+    "framing": "same",
     "terms": [
      {
       "term": "parlamenti vizsgálóbizottság",
       "surface": "parlamenti vizsgálóbizottság",
-      "explanation": "A törvényhozás által létrehozott ideiglenes testület, amely fontos közügyeket vagy visszásságokat vizsgál ki.",
-      "inContext": "A hírben szereplő testület előtt hallgatták meg a volt államfőt a gyermekvédelmi kérdésekről.",
-      "example": "A képviselők vizsgálóbizottságot alakítottak ki az állami beruházások ellenőrzésére."
-     },
-     {
-      "term": "jogszabályi módosítás",
-      "surface": "jogszabályi módosítás",
-      "explanation": "Már létező törvények vagy rendeletek megváltoztatása a parlament vagy a kormány által.",
-      "inContext": "Az örökbefogadási szabályok korábbi megváltoztatása okozott vitát a politikusok között.",
-      "example": "A parlament kedden szavazott az adószabályok módosításáról."
+      "explanation": "A parlament által létrehozott testület, amely egy adott ügy feltárására vagy vizsgálatára alakul.",
+      "inContext": "Novák Katalint a gyermekvédelem rendszerszintű válságát feltáró parlamenti vizsgálóbizottság ülésén hallgatták meg.",
+      "example": "A képviselők közösen vizsgálják egy közpénzfelhasználási ügy részleteit."
      }
     ],
+    "background": [
+     {
+      "text": "Orbán Viktor magyar jogász és politikus, aki 1998 és 2002, valamint 2010 óta Magyarország miniszterelnöke.",
+      "kind": "wikipedia",
+      "title": "Orbán Viktor",
+      "url": "https://hu.wikipedia.org/wiki/Orb%C3%A1n_Viktor"
+     }
+    ],
+    "body": [
+     "Novák Katalint a gyermekvédelem rendszerszintű válságát feltáró parlamenti vizsgálóbizottság ülésén hallgatták meg. A volt államfő az örökbefogadási szabályok módosításáról beszélt a testület előtt."
+    ],
+    "views": [
+     {
+      "outlet": "hang",
+      "title": "Magyar Péter: Novák Katalin Orbánra vallott",
+      "url": "https://hang.hu/belfold/magyar-peter-novak-katalin-orbanra-vallott-194488",
+      "sentences": [
+       "A Magyar Hang beszámolója szerint a volt minisztert az örökbefogadásról kérdezték a bizottsági ülésen."
+      ]
+     },
+     {
+      "outlet": "hvg",
+      "title": "Magyar Péter: Novák Katalin Orbán Viktorra vallott",
+      "url": "https://hvg.hu/itthon/20261208_magyar-peter-novak-katalin-orokbefogadas-orban-viktor",
+      "sentences": [
+       "A HVG úgy írja, hogy a volt államfő keddi meghallgatásán arról beszélt, sem ő, sem a szakma nem támogatta a módosítást, de Orbán Viktor igen."
+      ]
+     },
+     {
+      "outlet": "telex",
+      "author": "Bakró-Nagy Ferenc",
+      "title": "Magyar Péter: Elvárom, hogy Orbán Viktor állítsa le a gyűlöletgépezetét, és kérjenek bocsánatot Kádár L. Gellérttől",
+      "url": "https://telex.hu/belfold/2026/12/08/magyar-peter-elvarom-hogy-orban-viktor-allitsa-le-a-gyuloletgepezetet-es-kerjenek-bocsanatot-kadar-l-gellerttol",
+      "sentences": [
+       "A Telex beszámolója alapján a miniszterelnök szerint a Fidesz téved abban, hogy a kormány által támogatott film szereplői nem kritizálhatják a rendszert."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 3,
+     "verified": true
+    },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-08T13:05:47.302Z",
+    "generatedAt": "2026-12-08T21:36:12.343Z",
     "basedOn": 4
    }
   },
@@ -430,7 +516,65 @@
      "url": "http://www.klubradio.hu/hirek/azonnali-hatallyal-visszahivta-a-semmelweis-merkelyt-166231",
      "published": "2026-12-08T14:50:00.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Visszahívták Merkely Bélát a Semmelweis Egyetem rektori pozíciójából",
+    "lede": "A Semmelweis Egyetem kuratóriuma azonnali hatállyal visszahívta rektori pozíciójából Merkely Bélát.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "kuratórium",
+      "surface": "kuratóriuma",
+      "explanation": "Egy alapítványt vagy intézményt irányító testület, amely a fontos stratégiai és vezetői döntéseket hozza.",
+      "inContext": "A Semmelweis Egyetem kuratóriuma hozott döntést Merkely Béla rektori pozíciójáról.",
+      "example": "Az alapítványi egyetemen a kuratórium dönt a vezetők személyéről."
+     },
+     {
+      "term": "rektor",
+      "surface": "rektori",
+      "explanation": "Egy felsőoktatási intézmény, azaz egy egyetem vezetője.",
+      "inContext": "A Semmelweis Egyetem kuratóriuma visszahívta Merkely Bélát a rektori pozíciójából.",
+      "example": "A rektor képviseli az egyetemet a nyilvánosság előtt."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Semmelweis Egyetem budapesti orvos-egészségügyi felsőoktatási intézmény.",
+      "kind": "wikipedia",
+      "title": "Semmelweis Egyetem",
+      "url": "https://hu.wikipedia.org/wiki/Semmelweis_Egyetem"
+     },
+     {
+      "text": "Merkely Béla orvos, egyetemi tanár és a Semmelweis Egyetem rektora volt.",
+      "kind": "wikipedia",
+      "title": "Merkely Béla",
+      "url": "https://hu.wikipedia.org/wiki/Merkely_B%C3%A9la"
+     }
+    ],
+    "body": [
+     "A döntésről Magyar Péter számolt be. Magyar Péter tájékoztatása szerint a Városmajori Szív- és Érgyógyászati Klinika igazgatói posztján is megszüntetnék a megbízatását."
+    ],
+    "views": [
+     {
+      "outlet": "hvg",
+      "title": "Azonnali hatállyal visszahívta Merkely Bélát a rektori székéből a Semmelweis Egyetem kuratóriuma",
+      "url": "https://hvg.hu/itthon/20261208_merkely-magyar-peter-visszahivas-semmelweis-rektor-kuratorium",
+      "sentences": [
+       "A HVG úgy írja, hogy a feltárt szabálytalanságok miatt kezdeményezték az igazgatói pozíció megszüntetését."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:34:58.753Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-f3fa0616bf",
@@ -458,7 +602,69 @@
      "url": "https://hang.hu/belfold/ez-mar-nem-az-a-vilag-magyar-peter-vedelmebe-vette-a-hunyadi-foszereplojet-194497",
      "published": "2026-12-08T14:11:00.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Orbán Viktor Pécsen járt, Magyar Péter kiállt a Hunyadi-sorozat főszereplője mellett",
+    "lede": "Orbán Viktor zártkörű fórumon vett részt Pécsen, Magyar Péter pedig bejegyzést tett közzé.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "zártkörű fórum",
+      "surface": "zártkörű fórum",
+      "explanation": "Olyan rendezvény, amely nem nyilvános, arra csak a meghívottak léphetnek be.",
+      "inContext": "Orbán Viktor egy nagyjából két és fél órás ilyen eseményen vett részt Pécsen.",
+      "example": "Egy cég belső megbeszélése, ahová a külsősök nem nyernek belépést."
+     }
+    ],
+    "background": [
+     {
+      "text": "Orbán Viktor magyar jogász és politikus, aki 2010-től Magyarország miniszterelnöke.",
+      "kind": "wikipedia",
+      "title": "Orbán Viktor",
+      "url": "https://hu.wikipedia.org/wiki/Orb%C3%A1n_Viktor"
+     },
+     {
+      "text": "Pécs megyei jogú város Magyarország délnyugati részén, az ország ötödik legnagyobb települése.",
+      "kind": "wikipedia",
+      "title": "Pécs",
+      "url": "https://hu.wikipedia.org/wiki/P%C3%A9cs"
+     }
+    ],
+    "body": [
+     "Magyar Péter bejegyzésében védelmébe vette a Hunyadi-sorozat főszereplőjét."
+    ],
+    "views": [
+     {
+      "outlet": "hvg",
+      "title": "Orbán Viktor kifogyott a mondatokból",
+      "url": "https://hvg.hu/itthon/20261208_orban-viktor-pecs-zartkoru-forum-kozvelemeny-kutatas-part-fidesz-allapot",
+      "sentences": [
+       "Orbán Viktor Pécsen szerepelt egy nagyjából két és fél órás zártkörű rendezvényen.",
+       "A fórumot követően nem válaszolt a párt állapotát firtató kérdésekre.",
+       "A HVG úgy fogalmaz, hogy a politikus kifogyott a mondatokból, és már annyit beszélt, hogy nem akart nyilatkozni."
+      ]
+     },
+     {
+      "outlet": "index",
+      "title": "Magyar Péter kiállt a Hunyadi-sorozat főszereplője mellett, és felszólította Orbán Viktort",
+      "url": "https://index.hu/belfold/2026/12/08/kadar-l.-gellert-magyar-peter-tisza-part-hunyadi/",
+      "sentences": [
+       "Az Index arról is ír, hogy Magyar Péter felszólította Orbán Viktort.",
+       "A cikk idézi a kormányfőt, aki úgy fogalmazott a bejegyzésben, hogy ez már nem az a világ."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:35:06.443Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-228108e151",
@@ -510,69 +716,76 @@
      "outlet": "magyarhirlap",
      "title": "Először választottak AfD-s miniszterelnököt Németországban",
      "url": "https://magyarhirlap.hu/kulfold/20261208-eloszor-valasztottak-afd-s-miniszterelnokot-nemetorszagban",
-     "published": "2026-12-08T12:38:00.000Z",
-     "author": "Magyar Hírlap"
+     "published": "2026-12-08T12:38:00.000Z"
     }
    ],
    "ai": {
-    "v": 4,
+    "v": 5,
     "category": "Világ",
-    "headline": "AfD-s miniszterelnököt választottak Németországban",
-    "lede": "Ulrich Siegmundot, az Alternatíva Németországnak párt jelöltjét választották meg Szász-Anhalt tartomány miniszterelnökévé. A második világháború vége óta ez az első alkalom, hogy egy szélsőjobboldaliként emlegetett politikus kerül ilyen tisztségbe Németországban.",
-    "body": [
-     "A történet középpontjában az áll, hogy a németországi Szász-Anhalt tartományban megválasztották az új kormányfőt. A hírforrások arról számolnak be, hogy a testület tagjai döntöttek a tisztség betöltéséről. A folyamat eredményeként egy olyan politikus szerezte meg a vezetéshez szükséges többséget, aki korábban nem tartozott a hagyományos kormányzó erők sorába. Az események a tartományi parlament falai között zajlottak le a hivatalos eljárási rend szerint. A résztvevő képviselők leadták szavazataikat a jelöltekre a megszabott határidők betartásával. Ezzel hivatalosan is lezárult a helyi kabinet megalakításának kérdése a választási időszak után. A fejlemények gyorsan eljutottak a nyilvánosság elé a különböző hírportálok beszámolói révén. Ez a helyzet új fejezetet nyit a helyi közigazgatás működésében a következő évekre vonatkozóan.",
-     "A különböző hírportálok beszámolói szerint a folyamat nem zárult le azonnal az első próbálkozás alkalmával. A 24.hu hírportál emlékeztet arra, hogy hasonló eseményre a második világháború óta nem került sor az országban. A Portfolio írása kiemeli, hogy a megválasztott jelölt az Alternatíva Németországnak tagjaként érte el ezt az eredményt. A Telex tájékoztatása alapján a szeptemberi tartományi választást követően más pártok képviselői is támogatták a jelöltet. A 444 beszámolója hozzáteszi, hogy a politikus nehezen szerezte meg a kormányalakításhoz szükséges támogatást. A Magyar Hírlap úgy fogalmaz, hogy a második fordulóban átszavazó képviselők segítettek a többség megszerzésében. Ezek az apró részletek világítják meg, hogy milyen bonyolult parlamenti egyeztetések előzték meg a döntést. A médiumok beszámolói együttesen rajzolják ki a helyi politika aktuális erőviszonyait.",
-     "A folyamatban részt vevő szereplők között találjuk a helyi pártok képviselőit és a jelölteket. Az Alternatíva Németországnak politikusa, Ulrich Siegmund volt a középpontban, akit a tisztségre jelöltek. A többi politikai tömörülés képviselői is kulcsszerepet játszottak a szavazási folyamat alakulásában. A tartományi parlament tagjai gyakorolták a választási jogukat a jogszabályok keretei között. Az intézmények vezetői biztosították a szavazás rendjét és a szabályok betartását. A különböző politikai frakciók egyeztetéseket folytattak a lehetséges forgatókönyvekről a döntéshozatal előtt. A szereplők mindegyike a saját politikai céljait és elveit képviselte a tárgyalások során. A választók által delegált képviselők döntése határozta meg a tartomány jövőbeli vezetését. Ezen szereplők együttműködése vagy vitája alakítja a helyi politikai élet mindennapjait.",
-     "A felek részéről eltérő megközelítések láthatók a kialakult helyzettel kapcsolatban. A támogatók szerint a választás a demokratikus szabályok betartásával zajlott le a törvényes keretek között. A jelöltet támogató erők úgy vélik, hogy a helyiek akaratát hajtották végre a döntéssel. Ezzel szemben a bírálók aggodalmukat fejezik ki a szélsőjobboldali párt előretörése miatt a német politikában. A kritikusok arra hívják fel a figyelmet, hogy ez a fejlemény megváltoztathatja az eddigi politikai normákat. A felek egyaránt fontosnak tartják a stabilitás fenntartását a tartomány működésében a jövőre nézve. A nyilatkozatokból kitűnik, hogy mindkét oldal a saját szavazóinak akar megfelelni az üzeneteivel. A viták középpontjában az áll, hogy hogyan kell viszonyulni egy ilyen politikai fordulathoz. A különböző vélemények jól mutatják a társadalmi és politikai megosztottságot ebben a kérdésben.",
-     "A német tartományi rendszerek működése meghatározott jogi és eljárási szabályok szerint történik. A tartományi parlament tagjait a választópolgárok juttatják mandátumhoz a szavazás során. A választások után a pártok megkezdik az egyeztetéseket a kormányalakításról és a koalíciós lehetőségekről. Amennyiben egyetlen párt sem szerzi meg a többséget, akkor más erők támogatására is szükség van. A kormányfőt, vagyis a miniszterelnököt a képviselők választják meg titkos vagy nyílt szavazással. A folyamat több fordulóból is állhat, ha az első alkalommal nem születik meg a többség. Ez a rendszer biztosítja, hogy a hatalomgyakorlás a törvényes keretek között maradjon. A tartományok önállósággal bírnak bizonyos ügyekben, de beilleszkednek az országos jogrendbe. A helyi döntések hatással vannak a lakosság mindennapi életére és a közigazgatásra is.",
-     "A mostani eseményeket megelőzően a német politikai életben szigorú elhatárolódás létezett a szélsőjobboldali erőtől. A hagyományos pártok hosszú időn keresztül elutasították az együttműködést ezzel a politikai tömörüléssel. A szeptemberi tartományi választás azonban átrendezte az erőviszonyokat a helyi törvényhozásban. Ekkor a párt jelentős szavazatarányt ért el, ami megnehezítette a kormányszervezést nélküle. A korábbi években a politikai konszenzus kizárta az ilyen pártok bevonását a döntéshozatalba. Az elmúlt időszakban zajló folyamatok vezettek el oda, hogy a helyzet megváltozott a szavazás során. A múltbeli előzmények ismeretében érthető meg igazán a mostani döntés súlya és jelentősége. A közvélemény és a szakértők is figyelemmel kísrték a közigazgatási folyamatok alakulását ebben a tartományban. A korábbi tapasztalatok azt mutatták, hogy az ilyen helyzetek kezelése komoly kihívást jelent.",
-     "A következő időszakban a megválasztott miniszterelnöknek meg kell alakítania a tartományi kormányt. Ehhez további egyeztetésekre és a tisztségek elosztására lesz szükség a törvényhozásban. A hivatalba lépő kabinet nekiláthat a helyi programok és intézkedések végrehajtásának a tervek szerint. A politikai szereplők figyelemmel kísérik majd az új vezetés első intézkedéseit a hivatal átvétele után. A tartományi parlament ülésein napirendre kerülnek a sürgős gazdasági és társadalmi kérdések is. Az eljárás szabályai szerint a kormányzatnak számot kell adnia a tevékenységéről a képviselőknek. A választók pedig a következő években értékelhetik majd az új vezetőség munkájának eredményeit. A folyamatok alakulása hatással lehet az országos politika jövőbeni tendenciáira is a következő időszakban. A felek felkészülnek a parlamenti vitákra és az új politikai helyzet kezelésére."
-    ],
-    "subheads": [
-     "",
-     "A források részletei",
-     "A folyamat szereplői",
-     "A felek álláspontja",
-     "A választási eljárás",
-     "A múltbeli előzmények",
-     "A következő lépések"
-    ],
-    "notes": [
-     "Ez a bekezdés bemutatja a fő eseményt, ami azért fontos, mert új helyzetet teremt a német politikában.",
-     "Ez a rész összefoglalja a sajtó híreit, ami segít megérteni a különböző médiumok tájékoztatási módszereit.",
-     "Ez a bekezdés a szereplőket mutatja be, akiknek a döntései formálják a tartomány mindennapjait.",
-     "Ez a rész a különböző véleményeket mutatja be, ami rávilágít a közéleti viták lényegére.",
-     "Ez a bekezdés a jogi hátteret magyarázza el, hogy tisztább legyen a választás menete.",
-     "Ez a rész a korábbi helyzetet mutatja be, ami segít megérteni a mostani döntés hátterét.",
-     "Ez a bekezdés a jövőbeli teendőket vázolja fel, amelyek meghatározzák a következő időszakot."
-    ],
-    "why": "Ez a történet azért fontos a fiatalok számára is, mert bemutatja, hogyan alakulhat át egy ország politikai térképe a választások után, és milyen hatással lehet ez a helyi döntésekre.",
+    "headline": "Először alakíthat kormányt az AfD Szász-Anhaltban",
+    "lede": "Ulrich Siegmund személyében először választottak miniszterelnököt egy németországi tartományban a második világháború óta a Alternatíva Németországért párttól.",
+    "framing": "same",
     "terms": [
      {
       "term": "miniszterelnök",
-      "surface": "miniszterelnök",
-      "explanation": "A kormány feje, aki irányítja a miniszterek munkáját és a végrehajtó hatalmat.",
-      "inContext": "Ulrich Siegmundot választották meg a tartomány kormányfőjévé.",
-      "example": "A miniszterelnök bejelentette az új gazdasági intézkedéseket."
+      "surface": "miniszterelnököt",
+      "explanation": "A kormány vezetője egy parlamentáris rendszerben.",
+      "inContext": "Ulrich Siegmund lett Szász-Anhalt tartomány miniszterelnöke.",
+      "example": "Az ország kormányát a miniszterelnök irányítja a miniszterek segítségével."
      },
      {
       "term": "tartomány",
-      "surface": "tartomány",
-      "explanation": "Egy szövetségi állam önálló igazgatási egysége, amely saját parlamenttel és kormánnyal rendelkezik.",
-      "inContext": "Szász-Anhalt tartományban zajlottak le a választások.",
-      "example": "Németországban több különböző tartomány is található."
-     },
-     {
-      "term": "többség",
-      "surface": "többség",
-      "explanation": "A szavazók vagy képviselők nagyobb része, amely elegendő egy döntés elfogadásához.",
-      "inContext": "A jelölt a képviselők szavazataival szerezte meg a kormányalakításhoz szükséges többséget.",
-      "example": "A törvényjavaslat megkapta a szükséges többséget a parlamentben."
+      "surface": "tartományban",
+      "explanation": "Egy szövetségi állam önálló jogkörökkel rendelkező területi egysége.",
+      "inContext": "Szász-Anhalt egy németországi tartomány, ahol a kormányalakítás történt.",
+      "example": "Németország szövetségi köztársaság, amely több önálló tartományból áll."
      }
     ],
+    "background": [
+     {
+      "text": "Ulrich Siegmund német politikus és az Alternatíva Németországért párt tagja.",
+      "kind": "wikipedia",
+      "title": "Ulrich Siegmund",
+      "url": "https://hu.wikipedia.org/wiki/Ulrich_Siegmund"
+     },
+     {
+      "text": "Szász-Anhalt Németország egyik szövetségi tartománya az ország keleti részén.",
+      "kind": "wikipedia",
+      "title": "Szász-Anhalt",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1sz-Anhalt"
+     }
+    ],
+    "body": [
+     "A politikus a második fordulóban szerezte meg a kormányalakításhoz szükséges többséget Szász-Anhalt tartományban. A döntéshez több más párt képviselőinek átszavazására is szükség volt."
+    ],
+    "views": [
+     {
+      "outlet": "telex",
+      "author": "Aradi Hanga Zsófia",
+      "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
+      "url": "https://telex.hu/kulfold/2026/12/08/nemetorszag-tartomanyi-valasztas-afd-gyozelem-miniszterelnok-valasztas",
+      "sentences": [
+       "A Telex cikkéből kiderül, hogy az AfD szeptemberben nyerte meg a szász-anhalti tartományi választást."
+      ]
+     },
+     {
+      "outlet": "444",
+      "author": "Gazda Albert",
+      "title": "Másodjára megszavazták, először lesz szélsőjobbos miniszterelnöke egy német tartománynak a II. világháború óta",
+      "url": "https://444.hu/2026/12/08/masodjara-megszavaztak-eloszor-lesz-szelsojobbos-miniszterelnoke-egy-nemet-tartomanynak-a-ii-vilaghaboru-ota?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "sentences": [
+       "A 444 úgy írja, hogy Ulrich Siegmund nehezen kapta meg a többséget."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-08T13:05:11.763Z",
-    "basedOn": 5
+    "generatedAt": "2026-12-08T21:36:24.725Z",
+    "basedOn": 3
    }
   },
   {
@@ -616,8 +829,7 @@
      "outlet": "magyarhirlap",
      "title": "Ukrajna légterében lőnék le a NATO felé tartó orosz rakétákat",
      "url": "https://magyarhirlap.hu/oroszorszag-ukrajna/20261208-ukrajna-legtereben-lonek-le-a-nato-fele-tarto-orosz-raketakat",
-     "published": "2026-12-08T19:08:00.000Z",
-     "author": "Magyar Hírlap"
+     "published": "2026-12-08T19:08:00.000Z"
     }
    ]
   },
@@ -639,8 +851,7 @@
      "outlet": "magyarhirlap",
      "title": "Magyarország és az EU viszonya",
      "url": "https://magyarhirlap.hu/oktatas/20261208-magyarorszag-es-az-eu-viszonya",
-     "published": "2026-12-08T18:53:00.000Z",
-     "author": "Magyar Hírlap"
+     "published": "2026-12-08T18:53:00.000Z"
     }
    ]
   },
@@ -898,8 +1109,7 @@
      "outlet": "index",
      "title": "Átalakítja a határon túli magyarok támogatását a Tisza-kormány",
      "url": "https://index.hu/belfold/2026/12/08/magyar-allando-ertekezlet-kapocs-tarr-zoltan-magyarsagpolitika-hataron-tuli-magyarok/",
-     "published": "2026-12-08T16:19:00.000Z",
-     "author": "- nms -"
+     "published": "2026-12-08T16:19:00.000Z"
     }
    ]
   },
@@ -1287,22 +1497,6 @@
    ]
   },
   {
-   "id": "s-c311c624d0",
-   "group": "hu",
-   "title": "Tisza-kormány: átírják a költségvetést, gőzerővel dolgoznak a 2027-es terveken",
-   "latest": "2026-12-08T19:37:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Tisza-kormány: átírják a költségvetést, gőzerővel dolgoznak a 2027-es terveken",
-     "url": "https://www.portfolio.hu/gazdasag/20261208/tisza-kormany-atirjak-a-koltsegvetest-gozerovel-dolgoznak-a-2027-es-terveken-882058",
-     "published": "2026-12-08T19:37:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-13db7404b3",
    "group": "hu",
    "title": "Ursula von der Leyen megkapta Magyarország kérését: betilthatják az egyik legnépszerűbb dohányterméket – több tagállam együtt szigorítana",
@@ -1359,22 +1553,6 @@
    ]
   },
   {
-   "id": "s-4b016942ab",
-   "group": "hu",
-   "title": "Kiszáll az elnökjelölti versenyből a demokraták csillaga – Vezető nélkül marad a baloldal a nagy összecsapás előtt?",
-   "latest": "2026-12-08T19:25:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Kiszáll az elnökjelölti versenyből a demokraták csillaga – Vezető nélkül marad a baloldal a nagy összecsapás előtt?",
-     "url": "https://www.portfolio.hu/global/20261208/kiszall-az-elnokjelolti-versenybol-a-demokratak-csillaga-vezeto-nelkul-marad-a-baloldal-a-nagy-osszecsapas-elott-882338",
-     "published": "2026-12-08T19:25:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-9b1e29b4b7",
    "group": "hu",
    "title": "Zelenszkij: Ukrajna EU-csatlakozása a biztonság egyik garanciája",
@@ -1386,24 +1564,7 @@
      "outlet": "magyarhirlap",
      "title": "Zelenszkij: Ukrajna EU-csatlakozása a biztonság egyik garanciája",
      "url": "https://magyarhirlap.hu/oroszorszag-ukrajna/20261208-zelenszkij-ukrajna-eu-csatlakozasa-a-biztonsag-egyik-garanciaja",
-     "published": "2026-12-08T19:23:00.000Z",
-     "author": "Magyar Hírlap"
-    }
-   ]
-  },
-  {
-   "id": "s-a256f25664",
-   "group": "hu",
-   "title": "Közeleg a megállapodás: orosz és ukrán foglyok cseréjéről tárgyalt Amerika és Oroszország",
-   "latest": "2026-12-08T19:13:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Közeleg a megállapodás: orosz és ukrán foglyok cseréjéről tárgyalt Amerika és Oroszország",
-     "url": "https://www.portfolio.hu/global/20261208/kozeleg-a-megallapodas-orosz-es-ukran-foglyok-cserejerol-targyalt-amerika-es-oroszorszag-882346",
-     "published": "2026-12-08T19:13:00.000Z"
+     "published": "2026-12-08T19:23:00.000Z"
     }
    ]
   },
@@ -1435,22 +1596,6 @@
      "outlet": "magyarnemzet",
      "title": "Kádár L. Gellért gyalázása ellen szólalt fel az egykori nemzetpolitikáért felelős államtitkár",
      "url": "https://magyarnemzet.hu/belfold/2026/12/kadar-l-gellert-gyalazasa-ellen-szolalt-fel-az-egykori-nemzetpolitikaert-felelos-allamtitkar?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-08T19:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d9e5c57a54",
-   "group": "hu",
-   "title": "Megvan a döntés: őket jelöli a magyar kormány strasbourgi bírónak",
-   "latest": "2026-12-08T19:04:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Megvan a döntés: őket jelöli a magyar kormány strasbourgi bírónak",
-     "url": "https://www.portfolio.hu/global/20261208/megvan-a-dontes-oket-jeloli-a-magyar-kormany-strasbourgi-bironak-882342",
      "published": "2026-12-08T19:04:00.000Z"
     }
    ]
@@ -1622,8 +1767,7 @@
      "outlet": "magyarhirlap",
      "title": "„Európai katasztrófától” tart Jean-Luc Mélenchon",
      "url": "https://magyarhirlap.hu/kulfold/20261208-europai-katasztrofatol-tart-jean-luc-melenchon",
-     "published": "2026-12-08T18:12:00.000Z",
-     "author": "Magyar Hírlap"
+     "published": "2026-12-08T18:12:00.000Z"
     }
    ]
   },
@@ -1644,6 +1788,71 @@
    ]
   },
   {
+   "id": "s-80492c276d",
+   "group": "hu",
+   "title": "Felfüggesztette a Szerb Haladó Párt tagságát az Európai Néppárt",
+   "latest": "2026-12-08T18:08:00.000Z",
+   "firstSeen": "2026-12-08T21:33:43.923Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Felfüggesztette a Szerb Haladó Párt tagságát az Európai Néppárt",
+     "url": "https://magyarhirlap.hu/kulfold/20261208-felfuggesztette-a-szerb-halado-part-tagsagat-az-europai-neppart",
+     "published": "2026-12-08T18:08:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-87e5b473a4",
+   "group": "hu",
+   "title": "Ki volt 2026-ban az Év Embere? Szavazzon!",
+   "latest": "2026-12-08T18:06:39.000Z",
+   "firstSeen": "2026-12-08T21:33:43.923Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Ki volt 2026-ban az Év Embere? Szavazzon!",
+     "url": "https://hvg.hu/itthon/20261208_ev-embere-szavazas",
+     "published": "2026-12-08T18:06:39.000Z",
+     "author": "Galicza Dorina"
+    }
+   ]
+  },
+  {
+   "id": "s-648f08d2dd",
+   "group": "hu",
+   "title": "Horváth Lóránt: Az ügyészség már augusztusban tudott Hajdu János és Orbán Viktor folyamatos telefonkapcsolatáról",
+   "latest": "2026-12-08T17:58:00.000Z",
+   "firstSeen": "2026-12-08T21:33:43.923Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Horváth Lóránt: Az ügyészség már augusztusban tudott Hajdu János és Orbán Viktor folyamatos telefonkapcsolatáról",
+     "url": "http://www.klubradio.hu/adasok/horvath-lorant-az-ugyeszseg-mar-augusztusban-tudott-hajdu-janos-es-orban-viktor-folyamatos-telefonkapcsolatarol-166238",
+     "published": "2026-12-08T17:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9e68a5ec58",
+   "group": "hu",
+   "title": "Az EU nem törölheti a tagállami választásokat, hiába terjednek a posztok",
+   "latest": "2026-12-08T17:40:05.000Z",
+   "firstSeen": "2026-12-08T21:33:43.923Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Az EU nem törölheti a tagállami választásokat, hiába terjednek a posztok",
+     "url": "https://hu.euronews.com/2026/12/08/az-eu-nem-torolheti-a-tagallami-valasztasokat-hiaba-terjednek-a-posztok",
+     "published": "2026-12-08T17:40:05.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-a376eee76c",
    "group": "eu",
    "title": "Press release - High-level political dialogue to mark International Human Rights Day",
@@ -1657,7 +1866,48 @@
      "url": "https://www.europarl.europa.eu/news/en/press-room/20261208IPR49301/",
      "published": "2026-12-08T16:33:48.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "EU",
+    "headline": "Emberi jogi konferenciát tart az Európai Parlament",
+    "lede": "Az Európai Parlament emberi jogi albizottsága magas szintű politikai párbeszédet rendez az emberi jogok nemzetközi napján.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "Európai Parlament",
+      "surface": "Európai Parlament",
+      "explanation": "Az Európai Unió közvetlenül választott törvényhozó szerve.",
+      "inContext": "Az Európai Parlament albizottsága rendezvényt tart az emberi jogok napján.",
+      "example": "Az uniós polgárok képviselői ott szavaznak a jogszabályokról."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Európai Unió huszonhét európai ország gazdasági és politikai egyesülése.",
+      "kind": "wikipedia",
+      "title": "Európai Unió",
+      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
+     },
+     {
+      "text": "A szervezet az ezerkilencszázkilencvenharmadik évben jött létre a maastrichti szerződéssel.",
+      "kind": "wikipedia",
+      "title": "Európai Unió",
+      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
+     }
+    ],
+    "body": [
+     "Az esemény célja a globális partnerségek népszerűsítése. A rendezvény az emberi jogi védőket is támogatja."
+    ],
+    "check": {
+     "sentences": 5,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:34:38.002Z",
+    "basedOn": 1
+   }
   },
   {
    "id": "s-fed4e31fc6",
@@ -1673,7 +1923,42 @@
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748",
      "published": "2026-12-08T14:40:27.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "EU",
+    "headline": "Roswall biztos beszédet mondott az Abu-Dzabi konferencián",
+    "lede": "Az Európai Bizottság biztosként Roswall beszédet tartott az Abu-Dzabiban rendezett Water for Prosperity eseményen.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "Európai Bizottság",
+      "surface": "Európai Bizottság",
+      "explanation": "Az Európai Unió végrehajtó szerve, amely törvényjavaslatokat készít elő és felügyeli az uniós jog betartását.",
+      "inContext": "Az Európai Bizottság tette közzé a biztos beszédét.",
+      "example": "Bizottsági határozat"
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Európai Unió huszonhét európai ország gazdasági és politikai egyesülése.",
+      "kind": "wikipedia",
+      "title": "Európai Unió",
+      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
+     }
+    ],
+    "body": [
+     "Az Európai Unió képviselője megszólalt az eseményen. A konferencia címe Water for Prosperity volt."
+    ],
+    "check": {
+     "sentences": 4,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:35:30.521Z",
+    "basedOn": 1
+   }
   },
   {
    "id": "s-d5150c52e1",
@@ -2074,7 +2359,7 @@
    "id": "s-b48c70cb2c",
    "group": "world",
    "title": "Alexandria Ocasio-Cortez announces run for US Senate",
-   "latest": "2026-12-08T20:51:10.000Z",
+   "latest": "2026-12-08T21:13:18.000Z",
    "firstSeen": "2026-12-08T13:04:59.642Z",
    "category": "Világ",
    "reports": [
@@ -2094,8 +2379,8 @@
      "outlet": "guardian",
      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-     "published": "2026-12-08T20:51:10.000Z",
-     "author": "now"
+     "published": "2026-12-08T21:13:18.000Z",
+     "author": "Robert Mackey, Shrai Popat, Léonie Chao-Fong, Tom Ambrose"
     }
    ],
    "ai": {
@@ -2175,7 +2460,7 @@
      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
      "published": "2026-12-08T16:27:37.000Z",
-     "author": "now"
+     "author": "Jakub Krupa, Tom Ambrose"
     },
     {
      "outlet": "france24",
@@ -2267,9 +2552,55 @@
      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
      "published": "2026-12-08T20:24:44.000Z",
-     "author": "Jennifer Rankin in Brussels and Chris Stein in Washington"
+     "author": "Jennifer Rankin, Chris Stein"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Volodimir Zelenszkij Moszkva nyomásgyakorlására szólított fel",
+    "lede": "Volodimir Zelenszkij ukrán elnök kedden Helsinkiben reagált Donald Trump amerikai elnök támogatásmegvonási fenyegetésére.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "elnök",
+      "surface": "elnök",
+      "explanation": "Egy állam vagy szervezet vezetője, akit gyakran demokratikus úton választanak meg.",
+      "inContext": "Volodimir Zelenszkij és Donald Trump államfői minőségükben tettek nyilatkozatokat.",
+      "example": "Az ország elnöke aláírta az új törvényt."
+     }
+    ],
+    "body": [
+     "Volodimir Zelenszkij arra kérte Washingtont, hogy Oroszországra helyezzen nyomást a támogatások csökkentése helyett. Donald Trump korábban az amerikai fegyveres erők európai jelenlétének csökkentésével és az ukrajnai segélyek leállításával fenyegetőzött."
+    ],
+    "views": [
+     {
+      "outlet": "france24",
+      "title": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+      "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+      "sentences": [
+       "A France 24 beszámolója szerint az ukrán elnök finn és más európai tisztségviselőkkel találkozott egy helsinki csúcstalálkozón, ahol a bombastrektől védő óvóhelyekről és a téli felkészülésről tárgyaltak az országot érő orosz energetikai csapások miatt."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Jennifer Rankin, Chris Stein",
+      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+      "sentences": [
+       "A lap úgy tudja, hogy az amerikai elnök hétfőn intézett ultimátumot a törvényhozókhoz."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:34:48.442Z",
+    "basedOn": 2
+   }
   },
   {
    "id": "s-55a0e033f4",
@@ -2284,7 +2615,7 @@
      "title": "Far-right politician elected as German state premier for first time since 1945",
      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
      "published": "2026-12-08T15:45:55.000Z",
-     "author": "Kate Connolly in Berlin"
+     "author": "Kate Connolly"
     },
     {
      "outlet": "france24",
@@ -2382,71 +2713,98 @@
     }
    ],
    "ai": {
-    "v": 4,
+    "v": 5,
     "category": "Világ",
     "headline": "Két év telt el a szíriai rezsim bukása óta",
-    "lede": "Két évvel Bashar al-Assad bukása után Szíria új vezetése nemzetközi elismerést és újjáépítési támogatást kapott, de az országon belül komoly kihívások maradtak fenn. A lakosok véleménye megoszlik, miközben a mindennapi élet nehézségei és a gazdasági problémák továbbra is jelen vannak.",
-    "body": [
-     "Két évvel ezelőtt lezárult a korábbi szíriai diktatúra korszaka, amikor Bashar al-Assad rendszere megbukott. Az eseményt követően az ország új vezetése hivatalosan is átvette az irányítást a fővárosban és a környező területeken. A változások nyomán a nemzetközi közösség részéről diplomáciai elismerés és pénzügyi támogatás érkezett a közigazgatás számára. A folyamatok hátterében a hosszan tartó fegyveres konfliktus lezárása és a stabilitás megteremtése állt. A lakosok a főváros peremén saját erejükből próbálják helyreállítani a lakóhelyüket a rendelkezésre álló szűkös eszközökkel. Az újjáépítés megkezdődött, de a pusztítás hatalmas mérete miatt a tempó lassú maradt.",
-     "A hírforrások részletezése szerint a nemzetközi szereplők támogatást nyújtanak a gazdaság újraindításához és a diplomáciai kapcsolatok rendezéséhez. A Deutsche Welle jelentése alapján az új vezetés nemzetközi elismerést szerzett, de a biztonság terén még mindig maradtak akadályok. A BBC beszámolója említi, hogy a kezdeti bizakodás után a valóság felismerése vált uralkodóvá a lakosság körében. A France 24 tudósítása arról ír, hogy a főváros külső kerületeiben a lakosok saját maguk próbálják újjáépíteni az otthonaikat. A források mindegyike egyetért abban, hogy a pénzhiány és a károk nagysága komoly nehézséget jelent a mindennapokban. Az adatokból kiderül, hogy a külföldi aid érkezése ellenére a helyi szintű fejlődés nagyon lassan halad.",
-     "A történet szereplői közé tartozik az ország új vezetése, amely a kormányzati feladatokat látja el a fővárosban és a régiókban. Fontos szereplők a nemzetközi segélyszervezetek és a külföldi államok, amelyek a pénzügyi támogatást és a diplomáciai kapcsolatokat biztosítják. A főváros peremén élő lakosok szintén kulcsszerepet játszanak, mivel ők végzik a fizikai helyreállítási munkálatokat a mindennapokban. A korábbi rezsim hívei és a bíróságok szintén megjelennek a folyamatokban az igazságszolgáltatás és a biztonság fenntartása révén. A különböző médiumok tudósítói a helyszínről számolnak be az aktuális helyzetről a nemzetközi nyilvánosság számára. Ezek a szereplők határozzák meg a jelenlegi politikai és társadalmi folyamatokat az ország területén.",
-     "A felek álláspontja szerint a helyzet megítélése kettős képet mutat az ország különböző részein és társadalmi csoportjai között. A hivatalos vezetés és a külföldi partnerek a nemzetközi elismerést és a megindult támogatásokat hangsúlyozzák mint pozitív eredményt. Ezzel szemben a lakosság egy része a BBC szerint úgy látja, hogy az élet most nehezebb, mint a korábbi időszakban volt. A megkérdezett lakosok a mindennapi megélhetési gondokat és a lassú fejlődést emelik ki a legfontosabb problémaként. A Deutsche Welle által idézett vélemények szerint az emberi jogok és a jogállamiság terén is komoly hiányosságok tapasztalhatók. A France 24 által bemutatott helyiek a forráshiányt és a pusztítást tartják a legfőbb akadálynak a lakóhelyek helyreállításában.",
-     "Az újjáépítés és a nemzetközi aid elosztása olyan összetett intézményi és pénzügyi mechanizmusokon keresztül történik, amelyek szabályozzák a források felhasználását. Az ilyen folyamatokban a külföldi kormányok és a nemzetközi szervezetek pályázatokon vagy közvetlen megállapodásokon keresztül juttatják el a pénzt a rászorulóknak. A helyi közigazgatás feladata a projektek koordinálása és a biztonság fenntartása a lakosság számára az átmeneti időszakban. A jogi rendszerek átalakítása szintén az intézményi működés részét képezi a korábbi diktatúra utáni joghézagok kitöltésére. A nemzetközi jog és a diplomáciai normák betartása elengedhetetlen ahhoz, hogy a támogatások folyamatosak maradjanak a jövőben is. Az adminisztratív szervek működése határozza meg, hogy a segélyek milyen gyorsan jutnak el a károsultakhoz.",
-     "A jelenlegi helyzethez az vezetett, hogy a korábbi évtizedekben fegyveres konfliktus zajlott az ország területén a rendszer ellen. A harcok következtében az infrastruktúra nagy része megsemmisült, és milliók kényszerültek elhagyni az otthonaikat a biztonság érdekében. A korábbi diktatúra évei alatt a gazdaság súlyos válságba süllyedt, és a nemzetközi kapcsolatok is megszakadtak a legtöbb állammal. A két évvel ezelőtti rendszerváltás teremtett alapot arra, hogy az új vezetés átvegye a hatalmat és kapcsolatba lépjen a külföldi partnerekkel. Az elégedetlenség és a nehézségek tehát a hosszú háború és a gazdasági összeomlás közvetlen következményei a mindennapokban. A múltbeli események hatásait a lakosság a mai napig viseli a romok eltakarítása során.",
-     "A következő időszakban a források felhasználása és az infrastruktúra további helyreállítása marad a legfontosabb feladat a hatóságok számára. A nemzetközi partnerek folyamatosan figyelik a reformok ütemét, és ez alapján döntenek a további támogatások folyósításáról. A helyi lakosok részéről a lakhatási körülmények javítása és a gazdasági lehetőségek bővítése várható a jövőben. A biztonsági és igazságügyi intézmények építése szintén folytatódik a jogállami normák megerősítése érdekében az országban. A külföldi tudósítók és a nemzetközi szervezetek továbbra is jelentéseket készítenek a helyzet alakulásáról a nyilvánosság számára. A következő hónapokban dől el, hogy a reformok képesek lesznek-e kézzelfogható változást hozni a mindennapi életbe.",
-     "A nyilvánosság számára jelenleg még nem ismert, hogy a nemzetközi pénzek pontosan milyen hatékonysággal jutnak el a leginkább rászoruló rétegekhez. Azt sem lehet pontosan tudni, hogy a biztonsági helyzet mikor stabilizálódik annyira, hogy a külföldi befektetők is megjelenjenek a piacon. A politikai reformok végleges kimenetele szintén nyitott kérdés a különböző belső erők versengése miatt az országban. A lakosság számának alakulása és a visszatérő menekültek helyzete is olyan tényező, amelynek részletei még homályosak. A források nem tartalmaznak pontos adatokat a segélyek elosztásának belső mechanizmusairól és az esetleges akadályokról. A válaszok hiánya miatt a folyamatok teljes képe csak hosszabb idő után rajzolódhat ki.",
-     "Ez a helyzet közvetlenül érinti az ország lakosságát, különösen a főváros és a vidéki régiók mindennapokban élő polgárait. Az újjáépítésben részt vevő családok és a lakhatásukat önerőből próbáló emberek szembesülnek a legnagyobb gazdasági kihívásokkal. A külföldi segélyeket nyújtó államok és szervezetek számára is fontos ez a folyamat a regionális stabilitás szempontjából. A gazdasági szereplők és a befektetők szintén figyelemmel kísérik a biztonsági és politikai fejleményeket a jövőbeli terveik miatt. A nemzetközi közösség számára a migrációs folyamatok és a biztonsági kockázatok kezelése teszi jelentőssé a szíriai helyzetet. A társadalom egésze az átmenet nehézségeivel küzd a mindennapi élet minden területén."
-    ],
-    "subheads": [
-     "",
-     "A hírforrások részletei",
-     "A folyamat szereplői",
-     "A felek álláspontja",
-     "Hogyan működik a rendszer",
-     "Az előzmények háttere",
-     "Mi jön a jövőben",
-     "Nyitott kérdések",
-     "Kit érint a helyzet"
-    ],
-    "notes": [
-     "Ez a bekezdés azt mutatja be, hogy mi történt két évvel ezelőtt a rezsim bukása után.",
-     "Ez a rész a különböző médiumok információit összegzi a helyszíni tapasztalatokról.",
-     "Ez a bekezdés felsorolja a folyamatban részt vevő főbb csoportokat és intézményeket.",
-     "Ez a rész a hivatalos szervek és a lakosság eltérő véleményeit mutatja be.",
-     "Ez a bekezdés azt magyarázza el, hogy a nemzetközi támogatások és az intézmények hogyan működnek.",
-     "Ez a rész a háborús előzményeket és a gazdasági válság okait ismerteti röviden.",
-     "Ez a bekezdés a jövőbeni feladatokat és a következő lépéseket gyűjti össze.",
-     "Ez a rész azokat a pontokat nevesíti, amelyekről a források még nem adnak pontos képet.",
-     "Ez a bekezdés azt mutatja meg, hogy kik azok az emberek és csoportok, akiket ez a történet érint."
-    ],
-    "why": "A szíriai helyzet alakulása befolyásolja a regionális stabilitást, a migrációs folyamatokat és a nemzetközi segélyezési politikát, ami közvetve vagy közvetlenül a nemzetközi közösséget és a fiatalabb korosztályokat is érintheti.",
+    "lede": "Két év telt el azóta, hogy a felkelők elérték Damaszkuszt és Bashar al-Assad elmenekült Szíriából.",
+    "framing": "same",
     "terms": [
      {
-      "term": "diktatúra",
-      "surface": "diktatúra",
-      "explanation": "Olyan politikai rendszer, amelyben a hatalom egyetlen személy vagy szűk csoport kezében összpontosul, demokratikus kontroll nélkül.",
-      "inContext": "A korábbi rezsim bukásával lezárult az országban a diktatúra korszaka.",
-      "example": "A történelemórákon gyakran tanulunk a huszadik századi európai diktatúrákról."
-     },
-     {
-      "term": "segély",
-      "surface": "aid",
-      "explanation": "Pénzügyi vagy anyagi támogatás, amelyet államok vagy szervezetek nyújtanak vészhelyzetben lévő országoknak.",
-      "inContext": "A nemzetközi aid érkezése ellenére a helyi szintű fejlődés nagyon lassan halad.",
-      "example": "A földrengés után a Vöröskereszt azonnal segélyt küldött a károsultaknak."
-     },
-     {
-      "term": "infrastruktúra",
-      "surface": "infrastruktúra",
-      "explanation": "Egy ország vagy település működéséhez szükséges alapszolgáltatások és létesítmények összessége, mint utak, hidak és hálózatok.",
-      "inContext": "A harcok következtében az infrastruktúra nagy része megsemmisült.",
-      "example": "A rossz útburkolat javítása az infrastruktúra fejlesztésének fontos része."
+      "term": "ideiglenes elnök",
+      "surface": "ideiglenes elnöke",
+      "explanation": "Olyan vezető, aki átmeneti jelleggel látja el az államfői feladatokat egy válság vagy hatalomváltás utáni időszakban.",
+      "inContext": "A hatalomátvétel után Ahmad al-Sharaa tölti be ezt a tisztséget Szíriában.",
+      "example": "Például egy politikai átmenet idején vezeti az országot, amíg nem tartanak választásokat."
      }
     ],
+    "background": [
+     {
+      "text": "Szíria egy Magyarországnál csaknem kétszer nagyobb területű ország Délnyugat-Ázsiában, a Közel-Keleten.",
+      "kind": "wikipedia",
+      "title": "Szíria",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%ADria"
+     },
+     {
+      "text": "Az országban muszlim és arab többség él, emellett keresztény, valamint kurd, örmény és asszír kisebbségek is jelen vannak.",
+      "kind": "wikipedia",
+      "title": "Szíria",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%ADria"
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC beszámolója szerint a kezdeti bizakodást felváltotta a a realizmus, és sok lakos úgy látja, hogy a mindennapok nehezebbek lettek a korábbi időszakhoz képest."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Two years after Assad's fall: Inside Syria's political transition",
+      "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
+      "sentences": [
+       "A harcok és az öt évtizedes családi uralom véget ért.",
+       "A hatalomátvétel óta Ahmad al-Sharaa lett az ország ideiglenes elnöke.",
+       "A France 24 cikke felidézi, hogy 2024. december 8-án indult az offenzíva, és az elnök Oroszországban talált menedéket."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-08T13:06:18.703Z",
-    "basedOn": 3
+    "generatedAt": "2026-12-08T21:36:43.264Z",
+    "basedOn": 2
    }
+  },
+  {
+   "id": "s-eb4d435fca",
+   "group": "world",
+   "title": "Steven Cheung stepping down as Trump’s White House communications director",
+   "latest": "2026-12-08T21:08:57.000Z",
+   "firstSeen": "2026-12-08T21:33:43.923Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Steven Cheung stepping down as Trump’s White House communications director",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+     "published": "2026-12-08T21:08:57.000Z",
+     "author": "Shrai Popat"
+    }
+   ]
+  },
+  {
+   "id": "s-38dabc6c16",
+   "group": "world",
+   "title": "AfD embraces 'good old times' of GDR: 'Quite ironic' far-right seeks to 'capture' Soviet nostalgia",
+   "latest": "2026-12-08T20:46:07.000Z",
+   "firstSeen": "2026-12-08T21:33:43.923Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "AfD embraces 'good old times' of GDR: 'Quite ironic' far-right seeks to 'capture' Soviet nostalgia",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia",
+     "published": "2026-12-08T20:46:07.000Z",
+     "author": "François PICARD"
+    }
+   ]
   },
   {
    "id": "s-96de8c8e83",
@@ -2600,24 +2958,7 @@
      "title": "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
      "url": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
      "published": "2026-12-08T20:03:56.000Z",
-     "author": "Alexandra Topping Political correspondent"
-    }
-   ]
-  },
-  {
-   "id": "s-0e55e0fc7d",
-   "group": "world",
-   "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
-   "latest": "2026-12-08T20:00:47.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
-     "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
-     "published": "2026-12-08T20:00:47.000Z",
-     "author": "Kiran Stacey and Patrick Butler"
+     "author": "Alexandra Topping"
     }
    ]
   },
@@ -2634,7 +2975,24 @@
      "title": "Scathing Casey report into adult social care in England will put families first",
      "url": "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
      "published": "2026-12-08T20:00:47.000Z",
-     "author": "Patrick Butler Social policy editor"
+     "author": "Patrick Butler"
+    }
+   ]
+  },
+  {
+   "id": "s-0e55e0fc7d",
+   "group": "world",
+   "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+   "latest": "2026-12-08T20:00:47.000Z",
+   "firstSeen": "2026-12-08T21:11:09.091Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+     "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+     "published": "2026-12-08T20:00:47.000Z",
+     "author": "Kiran Stacey, Patrick Butler"
     }
    ]
   },
@@ -2651,7 +3009,7 @@
      "title": "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
      "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
      "published": "2026-12-08T20:00:47.000Z",
-     "author": "Haroon Siddique and David Conn"
+     "author": "Haroon Siddique, David Conn"
     }
    ]
   },
@@ -2805,7 +3163,7 @@
      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
      "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
      "published": "2026-12-08T17:51:35.000Z",
-     "author": "Emma Graham-Harrison Chief Middle East correspondent"
+     "author": "Emma Graham-Harrison"
     }
    ]
   },
@@ -2838,40 +3196,6 @@
      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T17:18:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-02c157e4ab",
-   "group": "world",
-   "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-   "latest": "2026-12-08T16:56:29.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-     "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-     "published": "2026-12-08T16:56:29.000Z",
-     "author": "Angela Giuffrida in Rome"
-    }
-   ]
-  },
-  {
-   "id": "s-12a72cf794",
-   "group": "world",
-   "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-   "latest": "2026-12-08T16:52:36.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-     "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-     "published": "2026-12-08T16:52:36.000Z",
-     "author": "Leyland Cecco in Toronto and agencies"
     }
    ]
   }
