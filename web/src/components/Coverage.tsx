@@ -1,7 +1,7 @@
 type Props = {
   outlets: { id: string; name: string }[];
   reported: string[];
-  /** Sources the pipeline could not reach this time: drawn dashed, never counted as "did not report". */
+  /** Sources the pipeline could not reach this time: drawn faded and dashed, never counted as "did not report". */
   failed?: string[];
   tone?: "night" | "paper";
 };
@@ -25,14 +25,15 @@ export function Coverage({ outlets, reported, failed = [], tone = "paper" }: Pro
         {outlets.map((o) => (
           <span
             key={o.id}
-            title={down.has(o.id) ? `${plain(o.name)}: most nem elérhető` : plain(o.name)}
-            className={`h-[7px] w-[7px] rounded-full ${
+            title={down.has(o.id) ? `${plain(o.name)}: nem elérhető most` : plain(o.name)}
+            data-down={down.has(o.id) ? "" : undefined}
+            className={`h-[7px] w-[7px] rounded-full ${down.has(o.id) ? "opacity-40" : ""} ${
               set.has(o.id)
                 ? night
                   ? "bg-white"
                   : "bg-ink"
                 : down.has(o.id)
-                  ? `border border-dashed ${night ? "border-white/45" : "border-ink/45"}`
+                  ? `border border-dashed ${night ? "border-white" : "border-ink"}`
                   : night
                     ? "bg-white/20"
                     : "bg-ink/15"

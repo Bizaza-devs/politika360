@@ -20,6 +20,20 @@ export const decode = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 
+/**
+ * The byline, when the feed gives one (dc:creator, RSS author, Atom author/name). An RSS author is often an
+ * address like "szerk@lap.hu (Kiss Anna)": only the name is kept; a bare address is not a byline.
+ */
+export function byline(it) {
+  const raw = [it["dc:creator"], it.author].flat().filter(Boolean);
+  const names = raw
+    .map((a) => decode(text(typeof a === "object" && a.name != null ? a.name : a)))
+    .map((a) => a.match(/\(([^)]+)\)/)?.[1]?.trim() ?? a)
+    // Some feeds put the outlet's code there ("HVG", "MH", "- BBD -"): a name has lower-case letters.
+    .filter((a) => a && !a.includes("@") && a.length <= 80 && /\p{Ll}/u.test(a));
+  return [...new Set(names)].join(", ");
+}
+
 /** Parses one RSS 2.0, RSS 1.0 (RDF) or Atom document into plain items. `lead` is kept in memory only (AI input), never stored. */
 export function parseFeed(xml, outletId) {
   const doc = parser.parse(xml);
@@ -34,6 +48,7 @@ export function parseFeed(xml, outletId) {
         url: (text(link?.["@_href"] ?? link) || text(it.guid)).trim(),
         published: Number.isNaN(date.getTime()) ? null : date.toISOString(),
         lead: decode(text(it.description ?? it.summary)).slice(0, 500),
+        ...(byline(it) ? { author: byline(it) } : {}),
       };
     })
     .filter((it) => it.title && isHttpUrl(it.url) && it.published);

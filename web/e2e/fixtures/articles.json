@@ -171,18 +171,27 @@
     }
    ],
    "ai": {
-    "v": 2,
+    "v": 5,
     "category": "EU",
     "headline": "Tesztcím 1: így néz ki egy kiírt, semleges hír",
     "lede": "Ez a 1. tesztszöveg a helyi tesztkiszolgálótól jön, nem a Geminitől, ezért nem a valódi hírről szól.",
     "body": [
      "A tesztbekezdés azt mutatja meg, hogyan jelenik meg egy kiírt hír: a kormány egy törvényjavaslatot nyújtott be az Országgyűlésnek, és a képviselők a jövő héten kezdik az általános vitát.",
-     "A második bekezdés a nézőpontokat mutatja: a kormányoldal szerint a javaslat a költségvetés egyensúlyát szolgálja, az ellenzék szerint viszont további egyeztetés kellene a szavazás előtt."
+     "A második bekezdés a nézőpontokat mutatja: a kormányoldal szerint a javaslat a költségvetés egyensúlyát szolgálja, az ellenzék szerint viszont további egyeztetés kellene a szavazás előtt.",
+     "A harmadik tesztbekezdés a menetrendet írja le: a bizottságok a vita után tárgyalják a részleteket.",
+     "A negyedik tesztbekezdés azt rögzíti, hogy a végszavazás napját a források nem közölték."
     ],
-    "subheads": ["", "Mit mondanak a felek?"],
+    "subheads": [
+     "",
+     "Mit mondanak a felek?",
+     "A menetrend",
+     "Mi nem ismert még?"
+    ],
     "notes": [
-     "Ez azt jelenti, hogy a javaslat még nem törvény: előbb a parlamentnek meg kell vitatnia és meg kell szavaznia.",
-     "Itt két nézőpont áll egymással szemben; a végső döntést a parlamenti szavazás hozza meg."
+     "",
+     "",
+     "",
+     ""
     ],
     "why": "A döntés azt érinti, mennyi pénz jut jövőre iskolákra, kórházakra és támogatásokra.",
     "terms": [
@@ -208,7 +217,26 @@
     ],
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-03T08:30:51.578Z",
-    "basedOn": 5
+    "basedOn": 5,
+    "background": [
+     {
+      "text": "Az Országgyűlés Magyarország törvényhozó testülete.",
+      "kind": "wikipedia",
+      "title": "Országgyűlés",
+      "url": "https://hu.wikipedia.org/wiki/Orsz%C3%A1ggy%C5%B1l%C3%A9s"
+     },
+     {
+      "text": "A költségvetés az állam egy évre szóló pénzügyi terve.",
+      "kind": "explain",
+      "title": "költségvetés",
+      "explainId": "koltsegvetes"
+     }
+    ],
+    "check": {
+     "sentences": 12,
+     "dropped": 2,
+     "verified": true
+    }
    }
   },
   {
@@ -370,76 +398,109 @@
    }
   },
   {
-   "id": "s-ef982ca407",
+   "id": "s-8736d9df1f",
    "group": "hu",
-   "title": "Magyar Péter fogadta a BYD vezérigazgatóját, bővülhet a komáromi buszgyár és a magyar beszállítói kör",
+   "title": "Juhász Hajnalka reagált arra, hogy Magyar Péter szerint Rétvári Bence nem engedte be az ülésterembe",
    "latest": "2026-12-03T04:39:00.000Z",
-   "firstSeen": "2026-12-03T07:30:04.488Z",
+   "firstSeen": "2026-12-03T03:58:46.454Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "index",
-     "title": "Magyar Péter fogadta a BYD vezérigazgatóját, bővülhet a komáromi buszgyár és a magyar beszállítói kör",
-     "url": "https://index.hu/belfold/2026/12/02/magyar-peter-byd-vezerigazgato-wang-chuanfu-talalkozo/",
-     "published": "2026-12-02T19:33:00.000Z"
+     "outlet": "hang",
+     "title": "Rétvári Bence szereptévesztése",
+     "url": "https://hang.hu/vendegoldal/retvari-bence-szereptevesztese-194382",
+     "published": "2026-12-02T12:00:00.000Z"
     },
     {
-     "outlet": "origo",
-     "title": "A BYD vezérigazgatójával találkozott Magyar Péter",
-     "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-byd-vezerigazgatojaval-talalkozott",
-     "published": "2026-12-02T19:41:10.000Z"
+     "outlet": "hvg",
+     "title": "Rétvári Bence nem bezárja előttem az ajtókat, hanem kinyitja azokat – Juhász Hajnalka Abu-Dzabiból üzent Magyar Péternek",
+     "url": "https://hvg.hu/itthon/20261208_juhasz-hajnalka-magyar-peter-orszaggyules-parlament-rendkivuli-ules-napirend-elott",
+     "published": "2026-12-03T03:35:48.000Z"
     },
     {
      "outlet": "telex",
-     "title": "A BYD vezérével találkozott Magyar Péter, a komáromi buszgyár bővítéséről is volt szó",
-     "url": "https://telex.hu/gazdasag/2026/12/02/byd-magyar-peter-egyuttmukodes-talalkozo-egyeztetes",
-     "published": "2026-12-02T20:18:29.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Magyar Péter a BYD vezérével találkozott",
-     "url": "http://www.klubradio.hu/hirek/magyar-peter-a-byd-vezerevel-talalkozott-166063",
+     "author": "Aradi Hanga Zsófia",
+     "title": "Juhász Hajnalka reagált arra, hogy Magyar Péter szerint Rétvári Bence nem engedte be az ülésterembe",
+     "url": "https://telex.hu/belfold/2026/12/08/juhasz-hajnalka-retvari-bence-magyar-peter-ulesterem-abu-dzabi",
      "published": "2026-12-03T04:39:00.000Z"
     }
    ],
    "ai": {
-    "v": 2,
+    "v": 5,
     "category": "Magyarország",
-    "headline": "Tesztcím 6: így néz ki egy kiírt, semleges hír",
-    "lede": "Ez a 6. tesztszöveg a helyi tesztkiszolgálótól jön, nem a Geminitől, ezért nem a valódi hírről szól.",
+    "headline": "Juhász Hajnalka Abu-Dzabiból válaszolt Magyar Péternek",
+    "lede": "Juhász Hajnalka KDNP-s képviselő Abu-Dzabiból reagált arra, hogy Magyar Péter miniszterelnök a hétfői rendkívüli ülésen Rétvári Bence frakcióvezetőn kérte számon a hiányát.",
+    "framing": "differ",
     "body": [
-     "A tesztbekezdés azt mutatja meg, hogyan jelenik meg egy kiírt hír: a kormány egy törvényjavaslatot nyújtott be az Országgyűlésnek, és a képviselők a jövő héten kezdik az általános vitát.",
-     "A második bekezdés a nézőpontokat mutatja: a kormányoldal szerint a javaslat a költségvetés egyensúlyát szolgálja, az ellenzék szerint viszont további egyeztetés kellene a szavazás előtt."
+     "Juhász Hajnalka azért nem vett részt a hétfői ülésen, mert Abu-Dzabiban volt. A válaszát is onnan írta meg."
+    ],
+    "subheads": [
+     ""
     ],
     "notes": [
-     "Ez azt jelenti, hogy a javaslat még nem törvény: előbb a parlamentnek meg kell vitatnia és meg kell szavaznia.",
-     "Itt két nézőpont áll egymással szemben; a végső döntést a parlamenti szavazás hozza meg."
+     ""
     ],
-    "why": "A döntés azt érinti, mennyi pénz jut jövőre iskolákra, kórházakra és támogatásokra.",
-    "terms": [
+    "views": [
      {
-      "term": "törvényjavaslat",
-      "surface": "törvényjavaslatot",
-      "explanation": "Egy új törvény tervezete, amelyről a parlament még nem szavazott.",
-      "inContext": "Itt a kormány benyújtott tervezete, amely még vita előtt áll."
+      "outlet": "telex",
+      "author": "Aradi Hanga Zsófia",
+      "title": "Juhász Hajnalka reagált arra, hogy Magyar Péter szerint Rétvári Bence nem engedte be az ülésterembe",
+      "url": "https://telex.hu/belfold/2026/12/08/juhasz-hajnalka-retvari-bence-magyar-peter-ulesterem-abu-dzabi",
+      "sentences": [
+       "A Telex szerint Magyar Péter azt mondta, hogy Rétvári Bence nem engedte be Juhász Hajnalkát az ülésterembe.",
+       "A lap azt írja, Juhász Hajnalka szerint azért hiányzott, mert éppen Abu-Dzabiban van."
+      ]
      },
      {
-      "term": "általános vita",
-      "surface": "általános vitát",
-      "explanation": "A parlamenti tárgyalás első szakasza, amikor a javaslat egészéről beszélnek.",
-      "inContext": "Itt a jövő héten kezdődő első parlamenti tárgyalás.",
-      "example": "Mint amikor egy osztály először a kirándulás ötletéről beszél, nem a részletekről."
+      "outlet": "hvg",
+      "title": "Rétvári Bence nem bezárja előttem az ajtókat, hanem kinyitja azokat – Juhász Hajnalka Abu-Dzabiból üzent Magyar Péternek",
+      "url": "https://hvg.hu/itthon/20261208_juhasz-hajnalka-magyar-peter-orszaggyules-parlament-rendkivuli-ules-napirend-elott",
+      "sentences": [
+       "A HVG szerint a kormányfő Rétvári Bencén kérte számon párttársa hiányát.",
+       "A lap címe Juhász Hajnalka üzenetét idézi: Rétvári Bence „nem bezárja előttem az ajtókat, hanem kinyitja azokat”."
+      ]
      },
      {
-      "term": "költségvetés",
-      "surface": "költségvetés",
-      "explanation": "Az állam egy évre szóló pénzügyi terve: mennyi bevétel várható és mire költik.",
-      "inContext": "Itt a kormány azt mondja, a javaslat ennek egyensúlyát szolgálja."
+      "outlet": "hang",
+      "title": "Rétvári Bence szereptévesztése",
+      "url": "https://hang.hu/vendegoldal/retvari-bence-szereptevesztese-194382",
+      "sentences": [
+       "A Magyar Hang vendégoldalán „Rétvári Bence szereptévesztése” címmel jelent meg írás.",
+       "A lap hírfolyama csak a címet közölte, ezért a tartalmáról mást nem írunk."
+      ]
      }
     ],
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-03T08:30:51.656Z",
-    "basedOn": 4
+    "terms": [
+     {
+      "term": "frakcióvezető",
+      "surface": "frakcióvezetőn",
+      "explanation": "Egy párt parlamenti képviselőcsoportjának a vezetője.",
+      "inContext": "Itt Rétvári Bence, a KDNP képviselőcsoportjának vezetője."
+     },
+     {
+      "term": "rendkívüli ülés",
+      "surface": "rendkívüli ülésen",
+      "explanation": "A parlament rendes ülésszakán kívül, külön kérésre összehívott ülése.",
+      "inContext": "Itt a hétfői ülés, amelyen Juhász Hajnalka nem volt jelen."
+     }
+    ],
+    "background": [
+     {
+      "kind": "wikipedia",
+      "title": "Juhász Hajnalka",
+      "text": "Juhász Hajnalka magyar jogász, szakpolitikus, a KDNP frakcióvezető-helyettese, alelnöke, az Interparlamentáris Unió magyar nemzeti csoportjának alelnöke.",
+      "url": "https://hu.wikipedia.org/wiki/Juh%C3%A1sz_Hajnalka"
+     },
+     {
+      "kind": "wikipedia",
+      "title": "Rétvári Bence",
+      "text": "Rétvári Bence Máté magyar jogász, politikus, országgyűlési képviselő.",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%A9tv%C3%A1ri_Bence"
+     }
+    ],
+    "model": "kézzel összeállított példa, nem Gemini",
+    "generatedAt": "2026-12-03T05:00:00.000Z",
+    "basedOn": 3
    }
   },
   {

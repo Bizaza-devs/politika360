@@ -44,6 +44,8 @@ export interface FeedReport {
   title: string;
   url: string;
   published: string;
+  /** The byline, when the outlet's feed gives one. */
+  author?: string;
 }
 
 export type Category = NewsItem["category"];
@@ -60,6 +62,24 @@ export interface AiTerm {
   example?: string;
 }
 
+/** One outlet's part in "Ki mit ír". */
+export interface StoryView {
+  outlet: string;
+  author?: string;
+  title: string;
+  url: string;
+  sentences: string[];
+}
+
+/** A background sentence and where it came from (a Wikipedia summary or one of our explanations). */
+export interface BackgroundNote {
+  text: string;
+  kind: "wikipedia" | "explain";
+  title: string;
+  url?: string;
+  explainId?: string;
+}
+
 /** A story written out by the pipeline from the sources' headlines and leads (see /pipeline). */
 export interface StoryAi {
   v: number;
@@ -73,6 +93,14 @@ export interface StoryAi {
   notes: string[];
   why?: string;
   terms: AiTerm[];
+  /** v5+: "Ki mit ír": what single outlets report beyond the shared facts in `body`, attributed to them. */
+  views?: StoryView[];
+  /** v5+: "differ" when the outlets describe or judge the story differently. */
+  framing?: "same" | "differ";
+  /** v5+: "Háttér" sentences from Wikipedia summaries or our own explanations, each with its source. */
+  background?: BackgroundNote[];
+  /** v5+: how many sentences were written and how many the source checks removed. */
+  check?: { sentences: number; dropped: number; verified: boolean };
   model: string;
   generatedAt: string;
   basedOn: number;

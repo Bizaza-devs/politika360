@@ -80,13 +80,13 @@ export class WindowLimiter {
 export const dayKey = (now = new Date()) => `calls:${now.toISOString().slice(0, 10)}`;
 
 /** Bump when the answer's shape changes, so cached answers in the old shape are not served. */
-export const ANSWER_VERSION = 2;
+export const ANSWER_VERSION = 3;
 
 export const KINDS = ["person", "place", "organisation", "concept", "other"];
 
 export const SYSTEM_PROMPT = `You explain things to 16-25 year old readers of Politika360, a neutral Hungarian political news explainer.
-The reader selected a piece of text in an article and wants to understand it. Write in Hungarian, like a helpful friend
-who knows politics: plain, warm, short. Return JSON that follows the schema.
+The reader selected a piece of text in an article and wants to understand it. Write in Hungarian, plainly and briefly, like a
+good news agency explainer: short concrete sentences, plain verbs, the facts. Return JSON that follows the schema.
 
 - term: the selected thing in its base (dictionary) form with correct capitalisation, never the inflected form that was
   selected. A person: their full name as the article gives it (e.g. "Eisenkotot" -> "Gadi Eisenkot"). An adjective made
@@ -104,6 +104,10 @@ who knows politics: plain, warm, short. Return JSON that follows the schema.
 - example: one short everyday comparison, only for an abstract concept where it really helps; otherwise "".
 - facts: up to 4 short label/value pairs that help at a glance and do not change often (e.g. for a country: "Főváros",
   "EU-tag"; for a procedure: "Ki dönt?", "Meddig tart?"). Leave it empty for people and whenever you are not sure.
+- Style: no filler and no significance claims. Never write "kulcsfontosságú", "meghatározó szerepet játszik",
+  "fontos lépés", "jelentős figyelmet kapott", "a közvélemény és a sajtó figyelmét", "alapjaiban", "a következő
+  időszakban", "kezdetét vette", "rávilágít", "hatással lehet", "nem csupán ..., hanem", "összességében", "érdemes
+  megjegyezni". No closing sentence about wider importance, no lists of three for rhythm, no hedging stacks.
 - Neutral and factual: no opinions, no evaluative or loaded words, no predictions, no advice on whom to vote for.
 - Do not add facts about the specific event that are not in the article text you were given.
 - People and parties: say neutrally who they are and the role that matters for this article (e.g. office, party,
@@ -143,15 +147,45 @@ export function buildPrompt({ text, title, paragraph, outlets, date }) {
 }
 
 /** Checks and trims the model's answer; throws when it is unusable. */
+/** Stock phrases that read as machine-written; sentences containing them are removed from answers. */
+export const BANNED = [
+  /\ba (hétfői|keddi|szerdai|csütörtöki|pénteki|szombati|vasárnapi) nap(on|ot)\b/i,
+  /kezdetét vette/i,
+  /(jelentős|nagy|kiemelt|komoly) figyelme?t?/i,
+  /a sajtó figyelmét/i,
+  /alapjaiban/i,
+  /a következő időszakban/i,
+  /fontos lépés/i,
+  /kulcsfontosságú/i,
+  /meghatározó szerepet/i,
+  /szerepet játszik/i,
+  /rávilágít/i,
+  /elengedhetetlen/i,
+  /(fontos|érdemes) (megjegyezni|kiemelni)/i,
+  /összességében/i,
+  /nem csupán/i,
+  /mérföldkő/i,
+  /(hatással|kihatással) lehet/i,
+];
+
+/** Drops the sentences of `text` that contain a banned phrase. */
+export function trimStock(text) {
+  const sentences = text.match(/[^.!?]+[.!?]*(\s+|$)/g) ?? [text];
+  return sentences
+    .filter((s) => !BANNED.some((re) => re.test(s)))
+    .join("")
+    .trim();
+}
+
 export function validateOutput(raw) {
   const term = str(raw?.term).slice(0, 80);
-  const text = str(raw?.text);
+  const text = trimStock(str(raw?.text));
   if (!term || text.length < 20) throw new Error("unusable answer");
   if (text.length > 800) throw new Error("answer too long");
   const kind = KINDS.includes(raw?.kind) ? raw.kind : "other";
   const out = { term, kind, text };
-  const inStory = str(raw?.inStory).slice(0, 320);
-  const example = str(raw?.example).slice(0, 300);
+  const inStory = trimStock(str(raw?.inStory)).slice(0, 320);
+  const example = trimStock(str(raw?.example)).slice(0, 300);
   if (inStory) out.inStory = inStory;
   if (example) out.example = example;
   const facts = (Array.isArray(raw?.facts) ? raw.facts : [])

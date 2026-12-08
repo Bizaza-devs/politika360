@@ -155,7 +155,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.describe("pages load cleanly", () => {
-  for (const path of ["./", "./iskolaknak/"]) {
+  for (const path of ["./", "./iskolaknak/", "./hir/s-b0e4a08d93/", "./hir/s-8736d9df1f/", "./hogyan-dolgozunk/"]) {
     test(`no console errors or broken requests on ${path}`, async ({ page }) => {
       const errors = watchErrors(page);
       await page.goto(path);
@@ -171,7 +171,7 @@ test.describe("pages load cleanly", () => {
 
   test("every internal link and in-page anchor resolves", async ({ page, request }) => {
     test.slow(); // visits every page once per link
-    for (const path of ["./", "./iskolaknak/"]) {
+    for (const path of ["./", "./iskolaknak/", "./hir/s-b0e4a08d93/", "./hir/s-8736d9df1f/", "./hogyan-dolgozunk/"]) {
       await page.goto(path);
       const hrefs = await page.$$eval("a[href]", (as) => as.map((a) => a.getAttribute("href")!));
       for (const href of new Set(hrefs.filter((h) => h.startsWith("/")))) {
@@ -239,7 +239,7 @@ test.describe("navigation", () => {
   test("footer links work", async ({ page }) => {
     await page.goto("./iskolaknak/");
     await page.getByRole("contentinfo").getByRole("link", { name: "Hogyan dolgozunk" }).click();
-    await expect(page).toHaveURL(/#mi-ez$/);
+    await expect(page).toHaveURL(/\/hogyan-dolgozunk\/$/);
     await page.getByRole("contentinfo").getByRole("link", { name: "Iskoláknak" }).click();
     await expect(page).toHaveURL(/\/iskolaknak\/$/);
   });
@@ -318,6 +318,10 @@ test.describe("explanations", () => {
 
 test.describe("written-out stories (pipeline output)", () => {
   const kiirva = (page: Page) => page.locator('section[aria-labelledby="kiirva"]');
+  const V5 = "./hir/s-b0e4a08d93/"; // v5 write-up: subheads, background, source check
+  const V2 = "./hir/s-5325884def/"; // older write-up with paragraph notes
+  const DIFFER = "./hir/s-8736d9df1f/"; // hand-assembled v5 example where the outlets diverge
+  const story = (page: Page) => page.locator("main article[data-story]");
 
   test("written-out stories come first, then the latest headlines, each list newest first", async ({ page }) => {
     await page.goto("./");
@@ -330,67 +334,101 @@ test.describe("written-out stories (pipeline output)", () => {
     }
   });
 
-  test("a written-out story has a lede, highlighted terms, why it matters and its sources", async ({ page }) => {
+  test("the list shows compact cards: title, a short summary, category, time, coverage and Olvasd el", async ({ page }) => {
     await page.goto("./");
-    const story = kiirva(page).locator("article").first();
-    await expect(story.getByRole("heading", { level: 3 })).toBeVisible();
-    await expect(story.locator('[data-para="0"] button.term-mark').first()).toBeVisible();
-    await expect(story.getByText("Miért fontos?")).toBeVisible();
-    await expect(story.getByText("Fogalmak ebben a hírben")).toBeVisible();
-    await expect(story.getByText(/AI írta a források címei/)).toBeVisible();
-    await expect(story.getByText(/\d+ forrás alapján:/)).toBeVisible();
-    expect(await story.locator("a[href^=http]").count()).toBeGreaterThanOrEqual(1);
+    const card = kiirva(page).locator("article").first();
+    await expect(card.getByRole("heading", { level: 3 })).toBeVisible();
+    await expect(card.locator("p time")).toBeVisible();
+    await expect(card.getByRole("img", { name: /forrás írt róla/ })).toBeVisible();
+    await expect(card.locator("[data-para]")).toHaveCount(0);
+    await expect(card.getByText("Miért fontos?")).toHaveCount(0);
+    const read = card.getByRole("link", { name: "Olvasd el" });
+    await read.click();
+    await expect(page).toHaveURL(/\/hir\/s-[0-9a-f]+\/$/);
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   });
 
-  test("Olvasd végig expands and collapses the story", async ({ page }) => {
-    await page.goto("./");
-    const story = kiirva(page).locator("article").first();
-    const paras = story.locator("[data-para]");
-    await expect(paras).toHaveCount(1);
-    await expect(story.locator("[data-reading-time]")).toHaveText(/^\d+ perc olvasás$/);
-    await story.getByRole("button", { name: "Olvasd végig" }).click();
-    expect(await paras.count()).toBeGreaterThan(1);
-    await story.getByRole("button", { name: "Kevesebb" }).click();
-    await expect(paras).toHaveCount(1);
+  test("a story page has the full text, a table of contents, Háttér with sources, the terms, every source and an error link", async ({ page }) => {
+    await page.goto(V5);
+    const a = story(page);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(/^Tesztcím 1/);
+    await expect(a.locator("[data-para]")).toHaveCount(4);
+    await expect(a.locator("[data-reading-time]")).toHaveText(/^\d+ perc olvasás$/);
+    const toc = page.getByRole("navigation", { name: "Tartalom" });
+    await toc.getByRole("link", { name: "A menetrend" }).click();
+    await expect(page.getByRole("heading", { level: 3, name: "A menetrend" })).toBeInViewport();
+    await expect(page.getByRole("heading", { level: 2, name: /^Amit tudunk/ })).toBeVisible();
+    expect(await page.getByRole("heading", { level: 3, name: "Mit mondanak a felek?" }).evaluate((h) => h.nextElementSibling?.getAttribute("data-para"))).toBe("1");
+
+    const bg = a.locator("[data-background]");
+    await expect(bg.getByRole("heading", { name: "Háttér" })).toBeVisible();
+    await expect(bg.getByRole("link", { name: "Wikipédia: Országgyűlés" })).toHaveAttribute("href", /wikipedia\.org/);
+    await bg.getByRole("button", { name: "Politika360-magyarázat: költségvetés" }).click();
+    await expect(note(page).getByRole("heading", { level: 3 })).toHaveText(/költségvetés/i);
+
+    await expect(a.getByText("Miért fontos?")).toBeVisible();
+    await expect(a.getByText("Fogalmak ebben a hírben")).toBeVisible();
+    await expect(a.locator("[data-sources] li")).toHaveCount(5);
+    await expect(a.getByText(/2 mondatot kivettünk, mert a források nem támasztották alá/)).toBeVisible();
+    const report = a.locator("[data-report-error]");
+    await expect(report).toHaveAttribute("href", /^https:\/\/github\.com\/Bizaza-devs\/politika360\/issues\/new\?title=Hiba/);
+    expect(decodeURIComponent((await report.getAttribute("href"))!.replace(/\+/g, " "))).toContain("/hir/s-b0e4a08d93/");
+    await expect(a.getByRole("img", { name: "Joey, a Politika360 kabalája" })).toBeVisible();
   });
 
-  test("v4 subheadings appear before their paragraph once the story is opened", async ({ page }) => {
-    await page.goto("./");
-    const story = kiirva(page).locator("article#s-b0e4a08d93");
-    const sub = story.getByRole("heading", { level: 4, name: "Mit mondanak a felek?" });
-    await expect(sub).toHaveCount(0);
-    await story.getByRole("button", { name: "Olvasd végig" }).click();
-    await expect(sub).toBeVisible();
-    // The subheading sits right before the second paragraph, never before the first.
-    expect(await sub.evaluate((h) => h.nextElementSibling?.getAttribute("data-para"))).toBe("1");
+  test("Ki mit ír: each outlet's version side by side, attributed, with author and a link to the original", async ({ page }, info) => {
+    await page.goto(DIFFER);
+    const a = story(page);
+    await expect(page.getByRole("heading", { level: 2, name: /^Amit tudunk/ })).toBeVisible();
+    const views = a.locator("[data-views]");
+    await expect(views.getByRole("heading", { level: 2, name: "Ki mit ír" })).toBeVisible();
+    await expect(views.getByText(/eltérően írják le/)).toBeVisible();
+    await expect(views.getByText("A figyelt 13 lap közül 3 írt róla: Magyar Hang, HVG, Telex.")).toBeVisible();
+    await expect(views.locator("[data-view]")).toHaveCount(3);
+    const telex = views.locator('[data-view="telex"]');
+    await expect(telex.getByText("Szerző: Aradi Hanga Zsófia")).toBeVisible();
+    await expect(telex.getByText(/^A Telex szerint/)).toBeVisible();
+    await expect(telex.getByRole("link", { name: /^Az eredeti cikk:/ })).toHaveAttribute("href", /^https:\/\/telex\.hu\//);
+    // Every outlet sentence names its outlet, or refers back to "the outlet".
+    for (const t of await views.locator("[data-view] li").allTextContents()) expect(t).toMatch(/Telex|HVG|Magyar Hang|A lap/);
+    // Side by side on wide screens, stacked on phones.
+    const [b0, b1] = await Promise.all([0, 1].map((i) => views.locator("[data-view]").nth(i).boundingBox()));
+    if (info.project.name === "mobile") expect(b1!.y).toBeGreaterThan(b0!.y + b0!.height - 1);
+    else expect(Math.abs(b1!.y - b0!.y)).toBeLessThan(2);
+    await page.getByRole("navigation", { name: "Tartalom" }).getByRole("link", { name: "Ki mit ír" }).click();
+    await expect(views.getByRole("heading", { name: "Ki mit ír" })).toBeInViewport();
+    await expect(a.locator("[data-sources]").getByText("Aradi Hanga Zsófia")).toBeVisible();
+    // No political labels for outlets anywhere on the page.
+    expect(await a.textContent()).not.toMatch(/kormánypárti|kormányközeli|ellenzéki (lap|portál|sajtó|média)/);
+    if (SHOTS) await page.screenshot({ path: `${SHOTS}/ki-mit-ir-${info.project.name}.png`, fullPage: true });
   });
 
   test("a highlighted term explains what it means in this story and in general", async ({ page }) => {
-    await page.goto("./");
-    const term = kiirva(page).locator('[data-term^="ai:"]').first();
+    await page.goto(V5);
+    const term = story(page).locator('[data-term^="ai:"]').first();
     await term.scrollIntoViewIfNeeded();
     await term.click();
     const panel = note(page);
     await expect(panel.getByText("AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
-    // Flowing prose, not fixed "Ebben a hírben / Általában / Például" blocks.
     await expect(panel.getByText("Ebben a hírben:", { exact: true })).toBeVisible();
     await expect(panel.getByRole("heading", { name: "Általában" })).toHaveCount(0);
     await expect(panel.getByText("A hírről írt:")).toBeVisible();
+    await expect(panel.locator("[data-report-error]")).toHaveAttribute("href", /issues\/new\?title=Hiba/);
     await panel.getByRole("button", { name: "Mentés" }).click();
     await expect(panel.getByRole("button", { name: "Elmentve" })).toBeVisible();
   });
 
   test("a term chip opens the same explanation", async ({ page }) => {
-    await page.goto("./");
-    const chip = kiirva(page).locator("article").first().locator("[data-term-chip]").first();
+    await page.goto(V5);
+    const chip = story(page).locator("[data-term-chip]").first();
     const label = (await chip.textContent())!.trim();
     await chip.click();
     await expect(note(page).getByRole("heading", { level: 3 })).toHaveText(label);
   });
 
   test("selecting a whole paragraph explains what it means and why it matters", async ({ page }) => {
-    await page.goto("./");
-    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]');
+    await page.goto(V2);
+    await selectText(page, 'main article [data-para="0"]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     const panel = note(page);
     await expect(panel.getByRole("heading", { name: "Mit jelent ez itt?" })).toBeVisible();
@@ -401,35 +439,49 @@ test.describe("written-out stories (pipeline output)", () => {
   });
 
   test("a paragraph's note button opens the same note", async ({ page }) => {
-    await page.goto("./");
-    const story = kiirva(page).locator("article").first();
-    await story.getByRole("button", { name: /^Mit jelent ez itt\? \(1\. bekezdés\)/ }).click();
+    await page.goto(V2);
+    await story(page).getByRole("button", { name: /^Mit jelent ez itt\? \(1\. bekezdés\)/ }).click();
     await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toBeVisible();
   });
 
   test("selecting a few words never shows the paragraph note", async ({ page }) => {
-    await page.goto("./");
-    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
+    await page.goto(V2);
+    await selectText(page, 'main article [data-para="0"]', "start");
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText(/nem találtam szócikket/)).toBeVisible();
     await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
   });
 
   test("selecting a highlighted term explains that term, not its paragraph", async ({ page }) => {
-    await page.goto("./");
-    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"] button[data-term]');
+    await page.goto(V2);
+    await selectText(page, 'main article [data-para="0"] button[data-term]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
     await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
   });
 
-  test("the hero links to its written-out story", async ({ page }) => {
+  test("the hero and the top three link to the story pages", async ({ page }) => {
     await page.goto("./");
     const link = page.getByRole("link", { name: "Olvasd el, elmagyarázva" });
     if ((await link.count()) === 0) test.skip(true, "the lead story is not written out in this data");
-    const target = (await link.getAttribute("href"))!;
+    const hrefs = await page.getByRole("region", { name: "Mai kiemelések" }).locator('ol a[href*="/hir/"]').evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+    expect(hrefs.length).toBeGreaterThanOrEqual(3);
     await link.click();
-    await expect(page.locator(target)).toBeInViewport();
+    await expect(page).toHaveURL(/\/hir\/s-[0-9a-f]+\/$/);
+    await page.getByRole("link", { name: "Vissza a hírekhez" }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ma ennyit érdemes tudni.");
+  });
+});
+
+test.describe("how we work", () => {
+  test("the page explains sources, the AI checks, neutrality and how to report errors", async ({ page }) => {
+    await page.goto("./hogyan-dolgozunk/");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hogyan dolgozunk");
+    for (const h of ["Honnan jönnek a hírek?", "Mire használjuk az AI-t?", "Hogyan ellenőrizzük?", "Semlegesség", "Amit soha", "Kapcsolat és hibajelentés"]) {
+      await expect(page.getByRole("heading", { level: 2, name: h })).toBeVisible();
+    }
+    await expect(page.getByText(/Telex/).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: "írj nekünk itt" })).toHaveAttribute("href", /github\.com\/Bizaza-devs\/politika360\/issues\/new/);
   });
 });
 
@@ -486,17 +538,20 @@ test.describe("sections and sources", () => {
     await expect(friss.getByText("(angolul)").first()).toBeVisible();
   });
 
-  test("an unreachable source is reported, not hidden", async ({ page }) => {
+  test("an unreachable source is reported, not hidden: its dot is faded with a tooltip", async ({ page }) => {
     await page.goto("./");
     await expect(page.getByText(/Most nem érhető el: Telex/)).toBeVisible();
+    const dot = page.locator('[data-down][title="Telex: nem elérhető most"]').first();
+    await expect(dot).toBeVisible();
+    expect(Number(await dot.evaluate((d) => getComputedStyle(d).opacity))).toBeLessThan(1);
   });
 
-  test("few items at once: 4 written stories and 10 headlines, each with Továbbiak", async ({ page }) => {
+  test("few items at once: 6 written stories and 10 headlines, each with Továbbiak", async ({ page }) => {
     await page.goto("./");
     const stories = page.locator('section[aria-labelledby="kiirva"] article');
-    await expect(stories).toHaveCount(4);
+    await expect(stories).toHaveCount(6);
     await page.locator('section[aria-labelledby="kiirva"]').getByRole("button", { name: /^Továbbiak/ }).click();
-    expect(await stories.count()).toBeGreaterThan(4);
+    expect(await stories.count()).toBeGreaterThan(6);
 
     const rows = page.locator('section[aria-labelledby="friss"] li');
     await expect(rows).toHaveCount(10);
@@ -565,8 +620,8 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     const bodies = await mockWorker(page, {
       body: { term: "Tesztbekezdés", kind: "other", text: "Egy próbaszöveg, amely a felület működését mutatja be.", inStory: "", example: "", facts: [] },
     });
-    await page.goto("./");
-    await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
+    await page.goto("./hir/s-b0e4a08d93/");
+    await selectText(page, 'main article [data-para="0"]', "start");
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
     await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);

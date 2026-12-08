@@ -191,3 +191,15 @@ test("the prompt asks for the base form of names, places and institutions", asyn
   assert.match(SYSTEM_PROMPT, /"Eisenkotot" -> "Gadi Eisenkot"/);
   assert.match(SYSTEM_PROMPT, /"izraeli" -> "Izrael"/);
 });
+
+test("validateOutput removes sentences with stock phrasing", () => {
+  const out = validateOutput({
+    term: "Európai Bizottság",
+    kind: "organisation",
+    text: "Az Európai Unió végrehajtó testülete. Kulcsfontosságú szerepet játszik az uniós politikában. Ő javasolja az új uniós jogszabályokat.",
+    inStory: "Ez fontos lépés az ügyben.",
+  });
+  assert.equal(out.text, "Az Európai Unió végrehajtó testülete. Ő javasolja az új uniós jogszabályokat.");
+  assert.equal(out.inStory, undefined);
+  assert.throws(() => validateOutput({ term: "x", text: "Összességében ez meghatározó szerepet játszik." }), /unusable/);
+});

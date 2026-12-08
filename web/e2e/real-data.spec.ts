@@ -60,7 +60,7 @@ test("real data: written stories first, newest first, few at a time, explanation
 
   const written = page.locator('section[aria-labelledby="kiirva"] article');
   await expect(written.first()).toBeVisible();
-  expect(await written.count()).toBeLessThanOrEqual(4);
+  expect(await written.count()).toBeLessThanOrEqual(6);
   const writtenTimes = await page.$$eval('section[aria-labelledby="kiirva"] article > p time', (ts) => ts.map((t) => t.getAttribute("datetime")!));
   expect(writtenTimes).toEqual([...writtenTimes].sort().reverse());
   const rows = page.locator('section[aria-labelledby="friss"] li');
@@ -70,13 +70,6 @@ test("real data: written stories first, newest first, few at a time, explanation
   await page.waitForTimeout(300);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-written-${info.project.name}.png` });
 
-  // A highlighted term from the real AI text opens its explanation.
-  const term = written.first().locator("button.term-mark").first();
-  if (await term.count()) {
-    await term.click();
-    await expect(page.getByRole("complementary", { name: "Magyarázat" }).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
-  }
-
   // Any headline can be explained (mocked Worker), with outlets and date as context.
   await select(page, 'section[aria-labelledby="friss"] li h4');
   await page.getByRole("button", { name: "Magyarázd el" }).click();
@@ -85,6 +78,20 @@ test("real data: written stories first, newest first, few at a time, explanation
   await page.locator("#friss").evaluate((el) => el.scrollIntoView({ block: "start" }));
   await page.waitForTimeout(300);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-headline-explained-${info.project.name}.png` });
+
+  // A written story opens on its own page; a highlighted term from the real AI text opens its explanation.
+  await written.first().getByRole("link", { name: "Olvasd el" }).click();
+  await expect(page).toHaveURL(/\/hir\/s-[0-9a-f]+\/$/);
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  if (SHOTS) {
+    await page.waitForTimeout(800);
+    await page.screenshot({ path: `${SHOTS}/real-story-page-${info.project.name}.png`, fullPage: true });
+  }
+  const term = page.locator("main article button.term-mark").first();
+  if (await term.count()) {
+    await term.click();
+    await expect(page.getByRole("complementary", { name: "Magyarázat" }).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
+  }
 
   expect(errors).toEqual([]);
 });
