@@ -14,7 +14,7 @@ async function mockWorker(page: Page) {
     bodies.push(body);
     return route.fulfill({
       headers: { ...cors, "content-type": "application/json" },
-      body: JSON.stringify({ term: body.text, inGeneral: "Tesztválasz a helyi tesztből: így jelenik meg az élő magyarázat.", inContext: "Ez a cikkbeli jelentés helye.", example: "" }),
+      body: JSON.stringify({ term: body.text, kind: "other", text: "Tesztválasz a helyi tesztből: így jelenik meg az élő magyarázat.", inStory: "", example: "", facts: [] }),
     });
   });
   return bodies;
@@ -69,7 +69,7 @@ test("real data: written stories first, newest first, few at a time, explanation
   const term = written.first().locator("button.term-mark").first();
   if (await term.count()) {
     await term.click();
-    await expect(page.getByRole("complementary", { name: "Magyarázat" }).getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(page.getByRole("complementary", { name: "Magyarázat" }).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
   }
 
   // Any headline can be explained (mocked Worker), with outlets and date as context.

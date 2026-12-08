@@ -67,6 +67,8 @@ export interface StoryAi {
   headline: string;
   lede: string;
   body: string[];
+  /** v4+: optional subheading before each body paragraph ("" = none; never on the first). */
+  subheads?: string[];
   /** One plain-language context note per body paragraph: what it means and why it matters. */
   notes: string[];
   why?: string;

@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState, type ReactNode } from "react";
+import { Fragment, useId, useState, type ReactNode } from "react";
 import { ChevronDown, MessageCircleQuestion, Sparkles } from "lucide-react";
 import { aiTermId, markAiTerms, type FeedStory, type Outlet, type Segment, type StoryAi } from "@/lib/types";
 import { Coverage } from "./Coverage";
@@ -32,6 +32,8 @@ export function StoryArticle({ story, ai, outlets, failed, outletName, when, ren
   const paras = ai.body.map((p) => markAiTerms(p, story.id, ai.terms, used));
   const shown = open ? paras : paras.slice(0, 1);
   const group = outlets.filter((o) => o.group === story.group);
+  const words = [ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length;
+  const minutes = Math.max(1, Math.round(words / 200));
   const foreign = story.group !== "hu";
 
   return (
@@ -40,6 +42,8 @@ export function StoryArticle({ story, ai, outlets, failed, outletName, when, ren
         <span className="font-semibold text-ink">{ai.category}</span>
         <span aria-hidden>/</span>
         <time dateTime={story.latest}>{when(story.latest)}</time>
+        <span aria-hidden>/</span>
+        <span data-reading-time>{minutes} perc olvasás</span>
       </p>
       <h3 className="mt-2 max-w-[30ch] font-head text-[28px] font-extrabold leading-[1.1] tracking-[-0.025em] sm:text-[32px]">
         {ai.headline}
@@ -64,7 +68,11 @@ export function StoryArticle({ story, ai, outlets, failed, outletName, when, ren
 
       <div id={bodyId} className="mt-4 max-w-[64ch] space-y-4 font-text text-[18px] leading-[1.62]">
         {shown.map((segs, i) => (
-          <p key={i} data-para={i}>
+          <Fragment key={i}>
+          {i > 0 && ai.subheads?.[i] && (
+            <h4 className="!mt-8 font-head text-[20px] font-bold leading-tight tracking-[-0.01em]">{ai.subheads[i]}</h4>
+          )}
+          <p data-para={i}>
             {renderSegs(segs)}
             {ai.notes[i] && (
               <button
@@ -78,6 +86,7 @@ export function StoryArticle({ story, ai, outlets, failed, outletName, when, ren
               </button>
             )}
           </p>
+          </Fragment>
         ))}
       </div>
       {paras.length > 1 && (
@@ -88,7 +97,7 @@ export function StoryArticle({ story, ai, outlets, failed, outletName, when, ren
           onClick={() => setOpen((v) => !v)}
           className="mt-3 inline-flex items-center gap-1 font-head text-[14px] font-bold underline underline-offset-[3px] hover:bg-marker"
         >
-          {open ? "Kevesebb" : "Olvasd végig"}
+          {open ? "Kevesebb" : `Olvasd végig (${minutes} perc)`}
           <ChevronDown className={`h-4 w-4 transition-transform ${open ? "rotate-180" : ""}`} aria-hidden />
         </button>
       )}

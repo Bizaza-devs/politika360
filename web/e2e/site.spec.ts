@@ -73,15 +73,23 @@ async function mockWorker(page: Page, reply: WorkerReply) {
 }
 
 const WIKI = /https:\/\/(hu|en)\.wikipedia\.org\//;
-type WikiPage = { title: string; description?: string; extract: string; thumbnail?: boolean };
+type WikiPage = { title: string; description?: string; extract: string; thumbnail?: boolean; qid?: string };
+type WikidataEntity = { claims?: Record<string, unknown[]>; labels?: Record<string, { value: string }> };
+const WIKIDATA = /https:\/\/www\.wikidata\.org\//;
 const fold = (t: string) => t.toLocaleLowerCase("hu").replace(/"/g, "").trim();
 
 /**
  * Fakes Wikipedia (hu and en): the search API finds a page whose title equals, or contains as a word, one of the
  * OR-ed candidates; page/summary returns it. Returns the search queries it received.
  */
-async function mockWiki(page: Page, pages: Record<"hu" | "en", WikiPage[]> = { hu: [], en: [] }) {
+async function mockWiki(page: Page, pages: Record<"hu" | "en", WikiPage[]> = { hu: [], en: [] }, wikidata: Record<string, WikidataEntity> = {}) {
   const queries: string[] = [];
+  await page.unroute(WIKIDATA);
+  await page.route(WIKIDATA, (route) => {
+    const ids = (new URL(route.request().url()).searchParams.get("ids") ?? "").split("|");
+    const entities = Object.fromEntries(ids.filter((id) => wikidata[id]).map((id) => [id, wikidata[id]]));
+    return route.fulfill({ headers: { "access-control-allow-origin": "*", "content-type": "application/json" }, body: JSON.stringify({ entities }) });
+  });
   await page.unroute(WIKI);
   await page.route(WIKI, async (route) => {
     const url = new URL(route.request().url());
@@ -103,6 +111,7 @@ async function mockWiki(page: Page, pages: Record<"hu" | "en", WikiPage[]> = { h
         type: "standard",
         title: hit.title,
         description: hit.description,
+        ...(hit.qid ? { wikibase_item: hit.qid } : {}),
         extract: hit.extract,
         content_urls: { desktop: { page: `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(hit.title.replace(/ /g, "_"))}` } },
         ...(hit.thumbnail
@@ -338,10 +347,22 @@ test.describe("written-out stories (pipeline output)", () => {
     const story = kiirva(page).locator("article").first();
     const paras = story.locator("[data-para]");
     await expect(paras).toHaveCount(1);
+    await expect(story.locator("[data-reading-time]")).toHaveText(/^\d+ perc olvasás$/);
     await story.getByRole("button", { name: "Olvasd végig" }).click();
     expect(await paras.count()).toBeGreaterThan(1);
     await story.getByRole("button", { name: "Kevesebb" }).click();
     await expect(paras).toHaveCount(1);
+  });
+
+  test("v4 subheadings appear before their paragraph once the story is opened", async ({ page }) => {
+    await page.goto("./");
+    const story = kiirva(page).locator("article#s-b0e4a08d93");
+    const sub = story.getByRole("heading", { level: 4, name: "Mit mondanak a felek?" });
+    await expect(sub).toHaveCount(0);
+    await story.getByRole("button", { name: "Olvasd végig" }).click();
+    await expect(sub).toBeVisible();
+    // The subheading sits right before the second paragraph, never before the first.
+    expect(await sub.evaluate((h) => h.nextElementSibling?.getAttribute("data-para"))).toBe("1");
   });
 
   test("a highlighted term explains what it means in this story and in general", async ({ page }) => {
@@ -351,8 +372,9 @@ test.describe("written-out stories (pipeline output)", () => {
     await term.click();
     const panel = note(page);
     await expect(panel.getByText("AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Általában" })).toBeVisible();
+    // Flowing prose, not fixed "Ebben a hírben / Általában / Például" blocks.
+    await expect(panel.getByText("Ebben a hírben:", { exact: true })).toBeVisible();
+    await expect(panel.getByRole("heading", { name: "Általában" })).toHaveCount(0);
     await expect(panel.getByText("A hírről írt:")).toBeVisible();
     await panel.getByRole("button", { name: "Mentés" }).click();
     await expect(panel.getByRole("button", { name: "Elmentve" })).toBeVisible();
@@ -373,9 +395,9 @@ test.describe("written-out stories (pipeline output)", () => {
     const panel = note(page);
     await expect(panel.getByRole("heading", { name: "Mit jelent ez itt?" })).toBeVisible();
     await expect(panel.getByRole("heading", { name: "Miért fontos?" })).toBeVisible();
-    await expect(panel.getByText(/Ebben a hírben:/)).toBeVisible();
+    await expect(panel.getByText(/^A hír:/)).toBeVisible();
     await panel.locator("button.chip").first().click();
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(panel.getByText("Ebben a hírben:", { exact: true })).toBeVisible();
   });
 
   test("a paragraph's note button opens the same note", async ({ page }) => {
@@ -397,7 +419,7 @@ test.describe("written-out stories (pipeline output)", () => {
     await page.goto("./");
     await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"] button[data-term]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
-    await expect(note(page).getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
+    await expect(note(page).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
     await expect(note(page).getByRole("heading", { name: "Mit jelent ez itt?" })).toHaveCount(0);
   });
 
@@ -473,7 +495,14 @@ test.describe("live explanations (explain Worker, mocked)", () => {
   test("when nothing pre-written fits, Joey thinks and shows the Worker's answer in context", async ({ page }) => {
     const bodies = await mockWorker(page, {
       delayMs: 600,
-      body: { term: "Időpont", inGeneral: "Egy hír megjelenésének ideje, óra és perc pontossággal.", inContext: "Itt azt mutatja, mikor írt a hírről utoljára egy lap.", example: "Például 09:21 azt jelenti, reggel kilenc óra huszonegy perc." },
+      body: {
+        term: "Időpont",
+        kind: "concept",
+        text: "Egy hír megjelenésének ideje, óra és perc pontossággal. Itt azt mutatja, mikor írt a hírről utoljára egy lap.",
+        inStory: "Itt azt mutatja, mikor írt a hírről utoljára egy lap.",
+        example: "09:21 azt jelenti, reggel kilenc óra huszonegy perc.",
+        facts: [{ label: "Formátum", value: "óra:perc" }],
+      },
     });
     await page.goto("./");
     await select(page);
@@ -482,15 +511,17 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await expect(panel.getByText("Gondolkodom…")).toBeVisible();
     await expect(panel.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
     await expect(panel.getByRole("heading", { level: 3 })).toHaveText("Időpont");
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Általában" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Például" })).toBeVisible();
+    // One short piece of prose, quick facts and an example: no fixed headings.
+    await expect(panel.getByText(/^Egy hír megjelenésének ideje, óra és perc pontossággal\. Itt azt mutatja/)).toBeVisible();
+    await expect(panel.locator("dt", { hasText: "Formátum" })).toBeVisible();
+    await expect(panel.getByText("Például:", { exact: true })).toBeVisible();
+    await expect(panel.getByRole("heading", { level: 4 })).toHaveCount(0);
     await expect(panel.getByText("A hírről írt:")).toBeVisible();
     expect(bodies).toHaveLength(1);
     expect(bodies[0]).toMatchObject({ text: expect.any(String), storyId: expect.stringMatching(/^s-/), title: expect.any(String) });
   });
 
-  test("a headline that is not written out sends its outlets and date as context", async ({ page }) => {
+  test("a headline that is not written out sends its outlets and date as context (and the Worker's earlier answer shape still works)", async ({ page }) => {
     const bodies = await mockWorker(page, {
       body: { term: "Magyar Péter", inGeneral: "Magyar politikus; a cikk idején a hír szereplője.", inContext: "A címben ő a hír főszereplője.", example: "" },
     });
@@ -498,12 +529,13 @@ test.describe("live explanations (explain Worker, mocked)", () => {
     await selectText(page, 'section[aria-labelledby="friss"] li h4', "start");
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
+    await expect(note(page).getByText(/^Magyar politikus; a cikk idején a hír szereplője\. A címben/)).toBeVisible();
     expect(bodies[0]).toMatchObject({ outlets: expect.stringMatching(/\w/), date: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/), title: expect.any(String) });
   });
 
   test("plain words in a written story get a live answer, without the paragraph note", async ({ page }) => {
     const bodies = await mockWorker(page, {
-      body: { term: "Tesztbekezdés", inGeneral: "Egy próbaszöveg, amely a felület működését mutatja be.", inContext: "Itt a kiírt hír első bekezdése.", example: "" },
+      body: { term: "Tesztbekezdés", kind: "other", text: "Egy próbaszöveg, amely a felület működését mutatja be.", inStory: "", example: "", facts: [] },
     });
     await page.goto("./");
     await selectText(page, 'section[aria-labelledby="kiirva"] [data-para="0"]', "start");
@@ -542,14 +574,42 @@ test.describe("Wikipedia lookups", () => {
     description: "amerikai politikus",
     extract: "Marco Rubio amerikai politikus, a Republikánus Párt tagja. Korábban Florida szenátora volt.",
     thumbnail: true,
+    qid: "Q1",
+  };
+  const item = (id: string) => ({ mainsnak: { datavalue: { value: { id } } } });
+  const hu = (v: string) => ({ labels: { hu: { value: v } } });
+  const wikidata = {
+    Q1: {
+      labels: { hu: { value: "Marco Rubio" } },
+      claims: {
+        P31: [item("Q5")],
+        P106: [item("Q82955")],
+        P39: [{ ...item("Q11"), qualifiers: { P580: [{ datavalue: { value: { time: "+2025-01-21T00:00:00Z" } } }] } }, { ...item("Q12"), qualifiers: { P582: [{ datavalue: { value: { time: "+2025-01-20T00:00:00Z" } } }] } }],
+        P102: [item("Q29468")],
+        P569: [{ mainsnak: { datavalue: { value: { time: "+1971-05-28T00:00:00Z", precision: 11 } } } }],
+        P19: [item("Q8652")],
+      },
+    },
+    Q82955: hu("politikus"),
+    Q11: hu("az Egyesült Államok külügyminisztere"),
+    Q12: hu("szenátor"),
+    Q29468: hu("Republikánus Párt"),
+    Q8652: hu("Miami"),
   };
   const amerika: WikiPage = { title: "Amerikai Egyesült Államok", description: "állam Észak-Amerikában", extract: "Az Amerikai Egyesült Államok szövetségi köztársaság Észak-Amerikában." };
   const amerikaShort: WikiPage = { title: "Amerika", description: "kontinens", extract: "Amerika a nyugati félteke két kontinensének együttes neve." };
 
-  test("a selected person gets a Wikipedia summary with attribution, and the live note says what it means here", async ({ page }, info) => {
-    const queries = await mockWiki(page, { hu: [rubio], en: [] });
+  test("a selected person gets an infobox (Wikipedia + Wikidata) with attribution, and the live note says what it means here", async ({ page }, info) => {
+    const queries = await mockWiki(page, { hu: [rubio], en: [] }, wikidata);
     const bodies = await mockWorker(page, {
-      body: { term: "Marco Rubio", inGeneral: "Amerikai politikus.", inContext: "A hírben ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.", example: "" },
+      body: {
+        term: "Marco Rubio",
+        kind: "person",
+        text: "Amerikai politikus. A hírben ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.",
+        inStory: "Ő figyelmeztette a NATO-t az orosz–ukrán háború terjedésének kockázatára.",
+        example: "",
+        facts: [],
+      },
     });
     await page.goto("./");
     await page.locator('section[aria-labelledby="friss"]').getByRole("button", { name: /^Továbbiak/ }).click();
@@ -558,12 +618,19 @@ test.describe("Wikipedia lookups", () => {
     const panel = note(page);
     await expect(panel.getByRole("heading", { level: 3 })).toHaveText("Marco Rubio");
     await expect(panel.getByText("amerikai politikus", { exact: true })).toBeVisible();
+    const box = panel.getByRole("region", { name: "Adatlap" });
+    await expect(box.locator("dt", { hasText: "Tisztség" }).locator("xpath=following-sibling::dd[1]")).toHaveText("az Egyesült Államok külügyminisztere");
+    await expect(box.locator("dt", { hasText: "Párt" }).locator("xpath=following-sibling::dd[1]")).toHaveText("Republikánus Párt");
+    await expect(box.locator("dt", { hasText: "Született" }).locator("xpath=following-sibling::dd[1]")).toHaveText("1971. május 28., Miami");
+    await expect(box.locator("dt", { hasText: "Foglalkozás" }).locator("xpath=following-sibling::dd[1]")).toHaveText("politikus");
+    await expect(box.getByRole("img", { name: "Marco Rubio" })).toBeVisible();
     await expect(panel.getByRole("link", { name: /Wikipédia: Marco Rubio/ })).toHaveAttribute("href", /hu\.wikipedia\.org\/wiki\/Marco_Rubio/);
     await expect(panel.getByRole("link", { name: "CC BY-SA 4.0" })).toBeVisible();
-    await expect(panel.getByRole("heading", { name: "Ebben a hírben" })).toBeVisible();
-    await expect(panel.getByText(/figyelmeztette a NATO-t/)).toBeVisible();
+    // Under the card only the person's part in this story, introduced to fit a person.
+    await expect(panel.getByText("Szerepe ebben a hírben:", { exact: true })).toBeVisible();
+    await expect(panel.getByText(/^Szerepe ebben a hírben: Ő figyelmeztette a NATO-t/)).toBeVisible();
     await expect(panel.getByText("Élő AI-magyarázat, nem ellenőriztük kézzel")).toBeVisible();
-    expect(queries[0]).toBe("hu:\"Marco Rubio\"");
+    expect(queries).toEqual([]); // the exact title was found directly, no search needed
     expect(bodies[0]).toMatchObject({ text: "Marco Rubio", title: expect.stringContaining("Rubio") });
     await page.waitForTimeout(400);
     if (SHOTS) await page.screenshot({ path: `${SHOTS}/explain-person-${info.project.name}.png` });
