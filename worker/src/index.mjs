@@ -101,4 +101,39 @@ export async function handle(request, env, ctx, { fetchImpl = fetch, cache = glo
   return json(200, { ...value, cached: false }, cors);
 }
 
-export default { fetch: (request, env, ctx) => handle(request, env, ctx) };
+/**
+ * Cron trigger: starts the news pipeline on GitHub. GitHub's own schedule runs only every few hours
+ * on free repositories, so the Worker's cron (see wrangler.toml) asks for a run every 30 minutes.
+ * Needs the GH_DISPATCH_TOKEN secret: a fine-grained token for this one repository with
+ * "Actions: read and write" and nothing else. Without it the trigger logs and does nothing.
+ */
+export async function dispatchPipeline(env, fetchImpl = fetch) {
+  if (!env.GH_DISPATCH_TOKEN) {
+    console.log("pipeline dispatch skipped: GH_DISPATCH_TOKEN is not set");
+    return { ok: false, reason: "not_configured" };
+  }
+  const repo = env.PIPELINE_REPO || "Bizaza-devs/politika360";
+  const workflow = env.PIPELINE_WORKFLOW || "news-pipeline.yml";
+  const res = await fetchImpl(`https://api.github.com/repos/${repo}/actions/workflows/${encodeURIComponent(workflow)}/dispatches`, {
+    method: "POST",
+    headers: {
+      accept: "application/vnd.github+json",
+      authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
+      "content-type": "application/json",
+      "user-agent": "politika360-worker",
+      "x-github-api-version": "2022-11-28",
+    },
+    body: JSON.stringify({ ref: env.PIPELINE_REF || "main" }),
+  });
+  // GitHub answers 204 No Content on success. The token is never logged.
+  if (res.status !== 204) {
+    console.log(`pipeline dispatch failed: GitHub HTTP ${res.status}`);
+    return { ok: false, reason: `http_${res.status}` };
+  }
+  return { ok: true };
+}
+
+export default {
+  fetch: (request, env, ctx) => handle(request, env, ctx),
+  scheduled: (controller, env, ctx) => ctx.waitUntil(dispatchPipeline(env)),
+};
