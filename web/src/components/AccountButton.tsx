@@ -4,16 +4,31 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { X } from "lucide-react";
 import { Joey, type JoeyState } from "./Joey";
-import { getSaved, SAVED_EVENT, toggleSaved, type Saved } from "@/lib/saved";
+import { AuthPanel, PrefsPanel, SavedPanel } from "./AccountPanels";
+import { getSaved, SAVED_EVENT, type Saved, type SavedEventDetail } from "@/lib/saved";
+import { useAccount } from "@/lib/useAccount";
 
-/** The account entry: Joey lives here. Reacts when you save a highlight; opens your saved list. */
+type Tab = "saved" | "prefs" | "account";
+const TABS: { id: Tab; label: string }[] = [
+  { id: "saved", label: "Mentések" },
+  { id: "prefs", label: "Mi érdekel?" },
+  { id: "account", label: "Fiók" },
+];
+
+/**
+ * The account entry: Joey lives here. Reacts when you save a highlight; opens your saved list, what you care about
+ * (outlets, authors, categories, topics) and the sign-in. Everything works without an account, in this browser.
+ */
 export function AccountButton() {
   const [open, setOpen] = useState(false);
+  const [tab, setTab] = useState<Tab>("saved");
   const [mood, setMood] = useState<JoeyState>("idle");
   const [saved, setSaved] = useState<Saved[]>([]);
   const timer = useRef<number | undefined>(undefined);
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const account = useAccount();
+  const signedIn = account.state.status === "signedIn";
 
   // Close on Escape (focus returns to the button) and on a click outside the panel.
   useEffect(() => {
@@ -38,18 +53,28 @@ export function AccountButton() {
     const sync = () => setSaved(getSaved());
     const onSaved = (e: Event) => {
       sync();
-      const isNew = (e as CustomEvent<{ saved: boolean }>).detail?.saved;
-      setMood(isNew ? "celebrate" : "curious");
+      const d = (e as CustomEvent<SavedEventDetail>).detail ?? {};
+      if (d.sync) return;
+      setMood(d.saved ? "celebrate" : "curious");
       window.clearTimeout(timer.current);
       timer.current = window.setTimeout(() => setMood("idle"), 2200);
     };
     const onThinking = (e: Event) => setMood((e as CustomEvent<boolean>).detail ? "thinking" : "idle");
+    // Other parts of the page open a given tab, e.g. "Neked" opens "Mi érdekel?".
+    const onOpen = (e: Event) => {
+      const t = (e as CustomEvent<Tab>).detail;
+      setTab(TABS.some((x) => x.id === t) ? t : "saved");
+      setOpen(true);
+      buttonRef.current?.scrollIntoView({ block: "nearest" });
+    };
     sync();
     window.addEventListener(SAVED_EVENT, onSaved);
     window.addEventListener("p360:thinking", onThinking);
+    window.addEventListener("p360:open-account", onOpen);
     return () => {
       window.removeEventListener(SAVED_EVENT, onSaved);
       window.removeEventListener("p360:thinking", onThinking);
+      window.removeEventListener("p360:open-account", onOpen);
     };
   }, []);
 
@@ -66,7 +91,7 @@ export function AccountButton() {
         <span className="flex h-9 w-9 items-center justify-center overflow-visible rounded-full bg-mist">
           <Joey state={mood} size={34} followPointer label="Joey, a fiókod" />
         </span>
-        Fiókom
+        {account.state.status === "signedIn" ? account.state.username : "Fiókom"}
         {saved.length > 0 && (
           <span className="rounded-full bg-marker px-1.5 text-[12px] tabular-nums ring-1 ring-ink">{saved.length}</span>
         )}
@@ -81,48 +106,44 @@ export function AccountButton() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -6, scale: 0.98 }}
             transition={{ type: "spring", stiffness: 420, damping: 32 }}
-            className="absolute right-0 top-[calc(100%+10px)] z-50 w-[300px] origin-top-right rounded-2xl border-2 border-ink bg-paper p-5 shadow-[5px_5px_0_var(--color-ink)]"
+            className="absolute right-0 top-[calc(100%+10px)] z-50 flex max-h-[min(78vh,680px)] w-[min(calc(100vw-24px),380px)] origin-top-right flex-col rounded-2xl border-2 border-ink bg-paper shadow-[5px_5px_0_var(--color-ink)]"
           >
-            <div className="flex items-start justify-between">
-              <Joey state={saved.length ? "happy" : "curious"} size={88} />
+            <div className="flex items-start justify-between px-5 pt-4">
+              <div className="flex items-center gap-3">
+                <Joey state={saved.length ? "happy" : "curious"} size={56} />
+                <p className="font-head text-[17px] font-extrabold leading-tight">
+                  Szia, Joey vagyok.
+                  <span className="block font-text text-[14px] font-normal text-ink-soft">Itt gyűjtöm, amit elmentettél, és ami érdekel.</span>
+                </p>
+              </div>
               <button onClick={() => setOpen(false)} aria-label="Bezárás" className="rounded p-1 text-ink-soft hover:text-ink">
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <p className="mt-2 font-head text-[18px] font-extrabold">Szia, Joey vagyok.</p>
-            <p className="mt-1 font-text text-[15px] leading-snug text-ink-soft">
-              Itt gyűjtöm, amit elmentettél. A bejelentkezés az app indulásával jön; addig csak ebben a böngészőben
-              őrzöm.
-            </p>
-            <p className="mt-4 font-head text-[13px] font-bold">Mentett fogalmak ({saved.length})</p>
-            {saved.length === 0 ? (
-              <p className="mt-1 font-text text-[15px] italic text-ink-soft">
-                Még üres. Nyiss meg egy magyarázatot, és nyomd meg a „Mentés” gombot.
-              </p>
-            ) : (
-              <ul className="mt-2 flex max-h-48 flex-wrap gap-1.5 overflow-y-auto">
-                {saved.map((s) => (
-                  <li key={s.id} className="flex items-center rounded-full border-[1.5px] border-ink bg-paper">
-                    <button
-                      className="py-1 pl-3 pr-1 font-head text-[13px] font-semibold hover:underline"
-                      onClick={() => {
-                        window.dispatchEvent(new CustomEvent("p360:open-term", { detail: s.id }));
-                        setOpen(false);
-                      }}
-                    >
-                      {s.term}
-                    </button>
-                    <button
-                      aria-label={`${s.term} törlése`}
-                      className="mr-1 rounded-full p-0.5 text-ink-soft hover:bg-mist hover:text-ink"
-                      onClick={() => toggleSaved(s.id, s.term)}
-                    >
-                      <X className="h-3.5 w-3.5" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
+            <div role="tablist" aria-label="Fiókom részei" className="mt-3 flex gap-1 border-b-2 border-ink px-4">
+              {TABS.map((t) => (
+                <button
+                  key={t.id}
+                  role="tab"
+                  type="button"
+                  id={`fiok-tab-${t.id}`}
+                  aria-selected={tab === t.id}
+                  aria-controls={`fiok-panel-${t.id}`}
+                  onClick={() => setTab(t.id)}
+                  className={`-mb-0.5 rounded-t-lg border-2 px-3 py-1.5 font-head text-[13px] font-bold ${
+                    tab === t.id ? "border-ink border-b-paper bg-paper" : "border-transparent text-ink-soft hover:text-ink"
+                  }`}
+                >
+                  {t.label}
+                  {t.id === "saved" && saved.length > 0 && <span className="ml-1 tabular-nums text-ink-soft">{saved.length}</span>}
+                </button>
+              ))}
+            </div>
+            <div role="tabpanel" id={`fiok-panel-${tab}`} aria-labelledby={`fiok-tab-${tab}`} className="min-h-0 overflow-y-auto px-5 pb-5 pt-3">
+              {tab === "saved" && <SavedPanel saved={saved} onClose={() => setOpen(false)} />}
+              {tab === "prefs" && <PrefsPanel signedIn={signedIn} />}
+              {tab === "account" && <AuthPanel account={account} />}
+            </div>
           </motion.div>
         )}
       </AnimatePresence>

@@ -80,8 +80,10 @@ If you prefer fewer commits, change the cron to hourly (`"7 * * * *"`) or daily 
 
 ## What the site shows
 
-1. **Napi kiemelés (today's highlights):** a dateline with when the page was updated and what it is built from, then "Ma ennyit érdemes tudni." with a highlighter stroke drawn over it once. Below it today's top three written stories, numbered: the lead (most sources in the last 12 hours, Hungarian first) with its lede and "Olvasd el, elmagyarázva", each with its category, time, reading time, coverage dots and its key terms as highlighted words you can tap to open their explanation.
+1. **Napi kiemelés (today's highlights):** a dateline with when the page was updated and what it is built from, then "Ma ennyit érdemes tudni." with a highlighter stroke drawn over it once. Below it today's top three written stories, numbered: the written stories from the last 24 hours with the most sources, Hungarian and EU first (a world story counts half, so it leads only when clearly more covered; `pickTop` in `web/src/lib/personalize.ts`), the first with its lede and "Olvasd el, elmagyarázva", each with its category, time, reading time, coverage dots and its key terms as highlighted words you can tap to open their explanation.
    **Joey in 3D** sits beside the stories (above them on phones) with his one-line how-to. He is built with three.js from the same Avatar Lab character file as the 2D Joey (`web/src/joey.avatar.json`): each body part is a rounded primitive (capsule body, cylinder cap, clip, feet) with toon shading and an ink outline, so he matches the 2D figure from every side. He breathes, looks toward the pointer, wiggles while an answer loads and hops when an explanation opens. three.js (about 540 KB) is only downloaded for the 3D version: on wide screens after the page loads, on phones only when Joey scrolls into view or is tapped, with data saver on only when tapped. With reduced motion or without WebGL the 2D Joey stays.
+   **3 perc alatt a nap**, right under the landing: 5-7 one- or two-sentence items about the day's top stories, each linking to the story (or, if it is not written out, to the outlet), with the date and "kb. 3 perc". Written by the pipeline (`pipeline/src/daily.mjs`) under the same rules as the stories: every item cites one story, numbers must appear in it, the banned and loaded word lists apply, long runs copied from a headline are dropped, and the verification call removes items the story does not support. It is written once a day (the first run after midnight, Budapest time) and again when at least two of the top five stories change (at most every two hours); otherwise the previous one is kept. Stored as `daily` in `data/articles.json`; hidden when older than two days.
+   **Neked:** stories matching the reader's outlets, authors, categories and topics ("Mi érdekel?" in the Fiókom panel), most matches first, then the newest, with the reason ("Mert érdekel: Telex, EU"). Shown once: they are left out of the lists below. Without preferences it is a one-line prompt. Preferences work without an account (this browser only).
 2. **Category tabs** (Mind / Magyarország / EU / Világ) that filter every list.
 3. **Friss hírek, elmagyarázva:** the main content. Written-out stories, newest first, 6 at a time with a "Továbbiak" button, as compact cards: category, time, headline, a one- or two-sentence summary, coverage dots and "Olvasd el". The pipeline adds new stories and rewrites a story once two more sources cover it, every 30 minutes, with no manual step; both lists show when the data was last updated.
    **Each written story has its own page** (`/hir/<story id>/`, built at deploy time, so it can be shared): headline, reading time, lede, Joey, a table of contents when there are subheadings, "Amit tudunk" (the shared facts, with highlighted terms), "Ki mit ír" (each outlet's own version in a column with its author and a link to the original, stacked on phones), "Miért fontos?", the "Háttér" section with each sentence's source, the terms, every source with its headline and link, the AI note with how many sentences the source check removed, and "Hibát találtam". The top three on the front page link there too.
@@ -105,6 +107,31 @@ Selecting text works like following a link on Wikipedia: the note is about the t
    - **"Ebben a hírben"** from the explain Worker (below), when it is configured: one or two sentences on what the selection means in this story, labelled "Élő AI-magyarázat". It gets the paragraph and headline for written stories, otherwise the headline, its outlets and its date. People and parties are explained neutrally: who they are and their role in this story. The Worker names the term in its base form ("Eisenkotot" → "Gadi Eisenkot", "izraeli" → "Izrael"). The answer is short natural prose that fits the selection (who a person is and their part in the story; a place's basics and why it matters here; a term in plain words woven with its meaning in the story), with optional quick facts and an example only when it helps. Under a Wikipedia card only the "part in this story" line is shown; there are no fixed "Általában / Például" blocks.
    - Wikipedia works on its own: without the Worker, the note shows only the Wikipedia part and no AI label. If neither finds anything, the reader is told so and offered the explained terms nearby.
 4. Every note has a **"Kérdezz erről…"** box. It is a demo: marked "Hamarosan", and nothing typed in it is sent anywhere.
+
+## Accounts (Supabase)
+
+Readers can sign in with a **username and password**; saved terms and the "Mi érdekel?" preferences then follow them to other devices. Without an account everything still works and stays in the browser (localStorage). localStorage is always written first; on sign-in the browser's and the account's data are merged (union, nothing is lost) and every later change is mirrored to the account. Signing out keeps the browser's copy.
+
+How it works: Supabase Auth is email-based, so the site maps a username to a synthetic address, `<username>@users.politika360.invalid`, which never receives mail. Usernames are 3-20 characters of `a-z 0-9 _ . -`, lower-cased. Passwords go straight to Supabase; the site never stores or logs them. The tables (`profiles`, `saved_items`, `preferences`) and their Row Level Security policies are in `supabase/migrations/`: each user can read and write only their own rows, the username cannot be changed, anonymous visitors can read nothing. `cd supabase && npm test` checks the policies on an in-process Postgres (PGlite). Without the two variables below the site is built exactly as before and the account tab says accounts are coming.
+
+**Forgotten passwords:** without an email there is no automatic reset. At sign-up a reader may add a real email for recovery (stored in `profiles.recovery_email`, readable only by them and by you in the dashboard). If such a reader writes to you from that address: Supabase dashboard → Authentication → Users → the user (`<username>@users.politika360.invalid`) → set a new password (or send them a temporary one) and tell them to sign in with it. Without a recovery email the account cannot be handed back; the reader makes a new one, and their browser's saves are merged into it.
+
+### Setup (once, about 10 minutes)
+
+1. **Create the project:** sign in at <https://supabase.com/dashboard>, "New project", pick a name (e.g. `politika360`), a database password (keep it, the site does not need it) and an EU region (e.g. Frankfurt). Wait until it is ready.
+2. **Turn off email confirmation:** Authentication → Sign In / Providers → Email: keep "Enable Email provider" on, turn **"Confirm email" off**, Save. (With it on, nobody can finish signing up: the synthetic addresses cannot receive the confirmation mail. The site says so if it is still on.) Optionally set "Minimum password length" to 8.
+3. **Create the tables:** SQL Editor → New query → paste the whole of `supabase/migrations/20261209000000_accounts.sql` → Run. It should end with "Success. No rows returned". (It is safe to run again.)
+4. **Copy the keys:** Project Settings → API (or "Connect" / "API Keys"): copy the **Project URL** and the **anon public** key (on newer projects the **publishable** key, `sb_publishable_...`, works the same). Both are public by design; never copy the `service_role` / secret key.
+5. **Give them to the build** (from the repo folder, with the GitHub CLI):
+   ```bash
+   gh variable set SUPABASE_URL --body "https://<project-ref>.supabase.co"
+   gh variable set SUPABASE_ANON_KEY --body "<anon or publishable key>"
+   ```
+6. **Redeploy:** `gh workflow run pages.yml` (or wait for the next pipeline run). Then open the site → Fiókom → Fiók → "Új fiók", create a test account, save a term, and check Table Editor → `saved_items` in Supabase.
+
+If sign-up says the login address domain is not accepted (Supabase rejects some reserved domains), set a domain you own instead, **before anyone signs up** (changing it later locks existing accounts out): `gh variable set AUTH_EMAIL_DOMAIN --body "users.<your-domain>"`, then redeploy.
+
+Privacy: preferred outlets can say something about a reader's views, so they are stored only in the browser unless the reader signs in, and then only in their own row; "Mindet törlöm" clears them. Deleting a user in Authentication → Users deletes all their rows.
 
 ## Live explanations (Cloudflare Worker)
 
@@ -182,6 +209,8 @@ npm start                     # serves web/out at http://localhost:4173/politika
 ```bash
 cd pipeline && npm test       # unit tests: parsing, filtering, grouping, Gemini calls (mocked), copy guard
 cd worker && npm test         # unit tests: input validation, CORS, rate limit, daily cap, cache, errors
+cd supabase && npm test       # Row Level Security of supabase/migrations on PGlite (Postgres in WebAssembly)
+cd web && npm test            # unit tests (vitest): username auth with a mocked client, sync/merge, feed ordering
 cd web && npx playwright install chromium
 cd web && npm run test:e2e    # builds with e2e/fixtures/articles.json, then runs Playwright on desktop and mobile
 ```
