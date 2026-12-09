@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T21:33:43.923Z",
+ "generatedAt": "2026-12-09T00:02:02.227Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -271,6 +271,102 @@
    }
   },
   {
+   "id": "s-b52a00a996",
+   "group": "hu",
+   "title": "Új alapokra helyezi a kormány a határon túli magyar közösségek támogatási rendszerét",
+   "latest": "2026-12-08T22:37:00.000Z",
+   "firstSeen": "2026-12-08T21:11:09.091Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Új alapokra helyezi a kormány a határon túli magyar közösségek támogatási rendszerét",
+     "url": "https://telex.hu/belfold/2026/12/08/hataron-tuli-magyar-kozossegek-tamogatasi-rendszer-atalakitas-tkkm",
+     "published": "2026-12-08T13:39:41.000Z",
+     "author": "Aradi Hanga Zsófia"
+    },
+    {
+     "outlet": "index",
+     "title": "Átalakítja a határon túli magyarok támogatását a Tisza-kormány",
+     "url": "https://index.hu/belfold/2026/12/08/magyar-allando-ertekezlet-kapocs-tarr-zoltan-magyarsagpolitika-hataron-tuli-magyarok/",
+     "published": "2026-12-08T16:19:00.000Z"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Megújulnak a határon túli magyar közösségek támogatásának keretei",
+     "url": "http://www.klubradio.hu/hirek/megujulnak-a-hataron-tuli-magyar-kozossegek-tamogatasanak-keretei-166242",
+     "published": "2026-12-08T22:37:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Átalakítja a kormány a határon túli magyar közösségek támogatási rendszerét",
+    "lede": "A kormány módosítja a határon túli magyar közösségek támogatási rendszerének kereteit.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "intézményfinanszírozás",
+      "surface": "intézményfinanszírozás",
+      "explanation": "Intézmények működéséhez szükséges pénzügyi források rendszeres biztosítása.",
+      "inContext": "A támogatási rendszer egyik alapelve a kiszámítható intézményfinanszírozás megteremtése.",
+      "example": "Az iskolák fenntartásához szükséges éves költségvetés biztosítása."
+     }
+    ],
+    "background": [
+     {
+      "text": "Tarr Zoltán József magyar politikus, aki korábban református lelkészként is dolgozott.",
+      "kind": "wikipedia",
+      "title": "Tarr Zoltán",
+      "url": "https://hu.wikipedia.org/wiki/Tarr_Zolt%C3%A1n"
+     },
+     {
+      "text": "2024 júliusától a Tisztelet és Szabadság Párt alelnöki tisztségét tölti be.",
+      "kind": "wikipedia",
+      "title": "Tarr Zoltán",
+      "url": "https://hu.wikipedia.org/wiki/Tarr_Zolt%C3%A1n"
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "telex",
+      "author": "Aradi Hanga Zsófia",
+      "title": "Új alapokra helyezi a kormány a határon túli magyar közösségek támogatási rendszerét",
+      "url": "https://telex.hu/belfold/2026/12/08/hataron-tuli-magyar-kozossegek-tamogatasi-rendszer-atalakitas-tkkm",
+      "sentences": [
+       "Tarr Zoltán nyilatkozata alapján a módosítások célja olyan forráselosztás létrehozása, amelyben a helyi szükségletek érvényesülnek."
+      ]
+     },
+     {
+      "outlet": "index",
+      "title": "Átalakítja a határon túli magyarok támogatását a Tisza-kormány",
+      "url": "https://index.hu/belfold/2026/12/08/magyar-allando-ertekezlet-kapocs-tarr-zoltan-magyarsagpolitika-hataron-tuli-magyarok/",
+      "sentences": [
+       "Az Index beszámolója szerint hat fontos változást jelentettek be a támogatások átalakításával kapcsolatban."
+      ]
+     },
+     {
+      "outlet": "klubradio",
+      "title": "Megújulnak a határon túli magyar közösségek támogatásának keretei",
+      "url": "http://www.klubradio.hu/hirek/megujulnak-a-hataron-tuli-magyar-kozossegek-tamogatasanak-keretei-166242",
+      "sentences": [
+       "A rendszer alapelvei közé tartozik az egyeduralom kizárása, a kiszámítható intézményfinanszírozás, az átlátható pályázati rendszer, a helyi igények elsődlegessége, az anyanyelvi oktatás elsőbbsége, az önálló érdekképviselet tiszteletben tartása, valamint az aktív szomszédságpolitika.",
+       "A Magyar Állandó Értekezlet szerepét a KAPOCS nevű fórum veszi át, míg a Kárpát-medencei Magyar Képviselők Fóruma megújult formában működik tovább."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-09T00:02:36.379Z",
+    "basedOn": 3
+   }
+  },
+  {
    "id": "s-b2c4067e58",
    "group": "hu",
    "title": "Hivatalvesztéssel sújtotta Fürcht Pált Fejes Péter legfőbb ügyész",
@@ -487,7 +583,44 @@
      "url": "https://magyarnemzet.hu/belfold/2026/12/fidesz-gyavan-megfutamodott-magyar-peter-es-a-tisza-part-az-ugynokbotrany-reszleteinek-nyilvanossagra-hozasatol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-08T18:23:34.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "A Fidesz szerint a Tisza megakadályozta egy vizsgálóbizottság felállítását",
+    "lede": "A Fidesz szerint Magyar Péter és a Tisza Párt gyáván megfutamodott és meghátrált a döntés miatt.",
+    "framing": "same",
+    "terms": [],
+    "body": [
+     "A Fidesz úgy nyilatkozott, hogy a párt akadályozza a felelősség tisztázását."
+    ],
+    "views": [
+     {
+      "outlet": "origo",
+      "title": "A Tisza megakadályozta az ügynökbotrányt vizsgáló bizottság felállítását, a Fidesz szerint gyáván megfutamodott Magyar Péter",
+      "url": "https://www.origo.hu/belpol/2026/12/ugynokbotrany-vizsgalo-bizottsag-magyar-peter-fidesz",
+      "sentences": [
+       "Az Origo úgy fogalmaz, hogy a Tisza megakadályozta az ügynökbotrányt vizsgáló bizottság felállítását."
+      ]
+     },
+     {
+      "outlet": "magyarnemzet",
+      "title": "Fidesz: Gyáván megfutamodott Magyar Péter és a Tisza Párt az ügynökbotrány részleteinek nyilvánosságra hozásától",
+      "url": "https://magyarnemzet.hu/belfold/2026/12/fidesz-gyavan-megfutamodott-magyar-peter-es-a-tisza-part-az-ugynokbotrany-reszleteinek-nyilvanossagra-hozasatol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "sentences": [
+       "A Magyar Nemzet beszámolója alapján a tiszás képviselők már a bizottsági ülésen elgáncsolták a testület létrehozását."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 3,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-09T00:02:47.900Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-1a08176148",
@@ -667,6 +800,30 @@
    }
   },
   {
+   "id": "s-156c275275",
+   "group": "hu",
+   "title": "Sokéves tökölés után az Európai Néppárt végre felfüggesztette Vučić pártját",
+   "latest": "2026-12-08T21:51:18.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Sokéves tökölés után az Európai Néppárt végre felfüggesztette Vučić pártját",
+     "url": "https://444.hu/2026/12/08/sokeves-tokoles-utan-az-europai-neppart-vegre-felfuggesztette-vucic-partjat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-08T13:51:02.000Z",
+     "author": "Kolozsi Ádám"
+    },
+    {
+     "outlet": "telex",
+     "title": "Az Európai Néppárt felfüggesztette Aleksandar Vučić pártjának tagságát",
+     "url": "https://telex.hu/kulfold/2026/12/08/az-europai-neppart-felfuggesztette-aleksandar-vucic-partjanak-tagsagat-sns-szerb-halado-part",
+     "published": "2026-12-08T21:51:18.000Z",
+     "author": "Pál Tamás"
+    }
+   ]
+  },
+  {
    "id": "s-228108e151",
    "group": "hu",
    "title": "2027 első felében fogadhatják el az új klímatörvényt a minisztérium szerint",
@@ -689,104 +846,6 @@
      "author": "Pál Tamás"
     }
    ]
-  },
-  {
-   "id": "s-09dc78297f",
-   "group": "hu",
-   "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
-   "latest": "2026-12-08T12:38:00.000Z",
-   "firstSeen": "2026-12-08T13:04:59.642Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
-     "url": "https://telex.hu/kulfold/2026/12/08/nemetorszag-tartomanyi-valasztas-afd-gyozelem-miniszterelnok-valasztas",
-     "published": "2026-12-08T12:17:56.000Z",
-     "author": "Aradi Hanga Zsófia"
-    },
-    {
-     "outlet": "444",
-     "title": "Másodjára megszavazták, először lesz szélsőjobbos miniszterelnöke egy német tartománynak a II. világháború óta",
-     "url": "https://444.hu/2026/12/08/masodjara-megszavaztak-eloszor-lesz-szelsojobbos-miniszterelnoke-egy-nemet-tartomanynak-a-ii-vilaghaboru-ota?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-08T12:29:43.000Z",
-     "author": "Gazda Albert"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Először választottak AfD-s miniszterelnököt Németországban",
-     "url": "https://magyarhirlap.hu/kulfold/20261208-eloszor-valasztottak-afd-s-miniszterelnokot-nemetorszagban",
-     "published": "2026-12-08T12:38:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Először alakíthat kormányt az AfD Szász-Anhaltban",
-    "lede": "Ulrich Siegmund személyében először választottak miniszterelnököt egy németországi tartományban a második világháború óta a Alternatíva Németországért párttól.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "miniszterelnök",
-      "surface": "miniszterelnököt",
-      "explanation": "A kormány vezetője egy parlamentáris rendszerben.",
-      "inContext": "Ulrich Siegmund lett Szász-Anhalt tartomány miniszterelnöke.",
-      "example": "Az ország kormányát a miniszterelnök irányítja a miniszterek segítségével."
-     },
-     {
-      "term": "tartomány",
-      "surface": "tartományban",
-      "explanation": "Egy szövetségi állam önálló jogkörökkel rendelkező területi egysége.",
-      "inContext": "Szász-Anhalt egy németországi tartomány, ahol a kormányalakítás történt.",
-      "example": "Németország szövetségi köztársaság, amely több önálló tartományból áll."
-     }
-    ],
-    "background": [
-     {
-      "text": "Ulrich Siegmund német politikus és az Alternatíva Németországért párt tagja.",
-      "kind": "wikipedia",
-      "title": "Ulrich Siegmund",
-      "url": "https://hu.wikipedia.org/wiki/Ulrich_Siegmund"
-     },
-     {
-      "text": "Szász-Anhalt Németország egyik szövetségi tartománya az ország keleti részén.",
-      "kind": "wikipedia",
-      "title": "Szász-Anhalt",
-      "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1sz-Anhalt"
-     }
-    ],
-    "body": [
-     "A politikus a második fordulóban szerezte meg a kormányalakításhoz szükséges többséget Szász-Anhalt tartományban. A döntéshez több más párt képviselőinek átszavazására is szükség volt."
-    ],
-    "views": [
-     {
-      "outlet": "telex",
-      "author": "Aradi Hanga Zsófia",
-      "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
-      "url": "https://telex.hu/kulfold/2026/12/08/nemetorszag-tartomanyi-valasztas-afd-gyozelem-miniszterelnok-valasztas",
-      "sentences": [
-       "A Telex cikkéből kiderül, hogy az AfD szeptemberben nyerte meg a szász-anhalti tartományi választást."
-      ]
-     },
-     {
-      "outlet": "444",
-      "author": "Gazda Albert",
-      "title": "Másodjára megszavazták, először lesz szélsőjobbos miniszterelnöke egy német tartománynak a II. világháború óta",
-      "url": "https://444.hu/2026/12/08/masodjara-megszavaztak-eloszor-lesz-szelsojobbos-miniszterelnoke-egy-nemet-tartomanynak-a-ii-vilaghaboru-ota?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "sentences": [
-       "A 444 úgy írja, hogy Ulrich Siegmund nehezen kapta meg a többséget."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-08T21:36:24.725Z",
-    "basedOn": 3
-   }
   },
   {
    "id": "s-839067384d",
@@ -1091,25 +1150,35 @@
    ]
   },
   {
-   "id": "s-b52a00a996",
+   "id": "s-93caf126b4",
    "group": "hu",
-   "title": "Új alapokra helyezi a kormány a határon túli magyar közösségek támogatási rendszerét",
-   "latest": "2026-12-08T16:19:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
+   "title": "A női egészségügy kérdése kiemelt fontosságú a kormány számára",
+   "latest": "2026-12-08T23:23:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "telex",
-     "title": "Új alapokra helyezi a kormány a határon túli magyar közösségek támogatási rendszerét",
-     "url": "https://telex.hu/belfold/2026/12/08/hataron-tuli-magyar-kozossegek-tamogatasi-rendszer-atalakitas-tkkm",
-     "published": "2026-12-08T13:39:41.000Z",
-     "author": "Aradi Hanga Zsófia"
-    },
+     "outlet": "magyarhirlap",
+     "title": "A női egészségügy kérdése kiemelt fontosságú a kormány számára",
+     "url": "https://magyarhirlap.hu/belfold/20261208-a-noi-egeszsegugy-kerdese-kiemelt-fontossagu-a-kormany-szamara",
+     "published": "2026-12-08T23:23:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ca0a30fe89",
+   "group": "hu",
+   "title": "Mindenki másra mutogat",
+   "latest": "2026-12-08T23:08:09.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Magyarország",
+   "reports": [
     {
-     "outlet": "index",
-     "title": "Átalakítja a határon túli magyarok támogatását a Tisza-kormány",
-     "url": "https://index.hu/belfold/2026/12/08/magyar-allando-ertekezlet-kapocs-tarr-zoltan-magyarsagpolitika-hataron-tuli-magyarok/",
-     "published": "2026-12-08T16:19:00.000Z"
+     "outlet": "444",
+     "title": "Mindenki másra mutogat",
+     "url": "https://444.hu/2026/12/09/mindenki-masra-mutogat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-08T23:08:09.000Z",
+     "author": "Herczeg Márk"
     }
    ]
   },
@@ -1133,6 +1202,86 @@
      "title": "Berecz András is kiállt Varga-Bajusz Veronika mellett",
      "url": "https://magyarnemzet.hu/belfold/2026/12/berecz-andras-varga-bajusz-veronika-tuntetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-08T15:05:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f4c3f13c3f",
+   "group": "hu",
+   "title": "Rettenetesek az állapotok a Népligeti aluljáróban",
+   "latest": "2026-12-08T22:58:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Rettenetesek az állapotok a Népligeti aluljáróban",
+     "url": "https://magyarhirlap.hu/belfold/20261208-rettenetesek-az-allapotok-a-nepligeti-aluljaroban",
+     "published": "2026-12-08T22:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e2b525822a",
+   "group": "hu",
+   "title": "Oktatási bizottsági elnök: Átmeneti megoldás a tankönyvek korlátozása, amúgyis át kell gondolni a szerepüket",
+   "latest": "2026-12-08T22:11:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Oktatási bizottsági elnök: Átmeneti megoldás a tankönyvek korlátozása, amúgyis át kell gondolni a szerepüket",
+     "url": "http://www.klubradio.hu/adasok/oktatasi-bizottsagi-elnok-atmeneti-megoldas-a-tankonyvek-korlatozasa-amugyis-at-kell-gondolni-a-szerepuket-166241",
+     "published": "2026-12-08T22:11:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-83ad4e48cb",
+   "group": "hu",
+   "title": "Mérsékelheti a háború közvetlen kockázatát az izraeli kormányváltás és Trump veresége",
+   "latest": "2026-12-08T22:04:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Mérsékelheti a háború közvetlen kockázatát az izraeli kormányváltás és Trump veresége",
+     "url": "https://magyarhirlap.hu/gazdasag/20261208-mersekelheti-a-haboru-kozvetlen-kockazatat-az-izraeli-kormanyvaltas-es-trump-veresege",
+     "published": "2026-12-08T22:04:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3581a8da8f",
+   "group": "hu",
+   "title": "Közel negyvenmillió euró támogatást bocsát Ukrajna rendelkezésre az EU",
+   "latest": "2026-12-08T21:36:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Közel negyvenmillió euró támogatást bocsát Ukrajna rendelkezésre az EU",
+     "url": "https://magyarhirlap.hu/europai-unio/20261208-kozel-negyvenmillio-euro-tamogatast-bocsat-ukrajna-rendelkezesre-az-eu",
+     "published": "2026-12-08T21:36:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-66681538ff",
+   "group": "hu",
+   "title": "Döbbentes számok érkeztek: soha nem úszott még ekkora adósságban a világ",
+   "latest": "2026-12-08T21:26:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Döbbentes számok érkeztek: soha nem úszott még ekkora adósságban a világ",
+     "url": "https://www.portfolio.hu/gazdasag/20261208/dobbentes-szamok-erkeztek-soha-nem-uszott-meg-ekkora-adossagban-a-vilag-882386",
+     "published": "2026-12-08T21:26:00.000Z"
     }
    ]
   },
@@ -1201,6 +1350,98 @@
    ]
   },
   {
+   "id": "s-09dc78297f",
+   "group": "hu",
+   "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
+   "latest": "2026-12-08T12:29:43.000Z",
+   "firstSeen": "2026-12-08T13:04:59.642Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
+     "url": "https://telex.hu/kulfold/2026/12/08/nemetorszag-tartomanyi-valasztas-afd-gyozelem-miniszterelnok-valasztas",
+     "published": "2026-12-08T12:17:56.000Z",
+     "author": "Aradi Hanga Zsófia"
+    },
+    {
+     "outlet": "444",
+     "title": "Másodjára megszavazták, először lesz szélsőjobbos miniszterelnöke egy német tartománynak a II. világháború óta",
+     "url": "https://444.hu/2026/12/08/masodjara-megszavaztak-eloszor-lesz-szelsojobbos-miniszterelnoke-egy-nemet-tartomanynak-a-ii-vilaghaboru-ota?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-08T12:29:43.000Z",
+     "author": "Gazda Albert"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Először alakíthat kormányt az AfD Szász-Anhaltban",
+    "lede": "Ulrich Siegmund személyében először választottak miniszterelnököt egy németországi tartományban a második világháború óta a Alternatíva Németországért párttól.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnököt",
+      "explanation": "A kormány vezetője egy parlamentáris rendszerben.",
+      "inContext": "Ulrich Siegmund lett Szász-Anhalt tartomány miniszterelnöke.",
+      "example": "Az ország kormányát a miniszterelnök irányítja a miniszterek segítségével."
+     },
+     {
+      "term": "tartomány",
+      "surface": "tartományban",
+      "explanation": "Egy szövetségi állam önálló jogkörökkel rendelkező területi egysége.",
+      "inContext": "Szász-Anhalt egy németországi tartomány, ahol a kormányalakítás történt.",
+      "example": "Németország szövetségi köztársaság, amely több önálló tartományból áll."
+     }
+    ],
+    "background": [
+     {
+      "text": "Ulrich Siegmund német politikus és az Alternatíva Németországért párt tagja.",
+      "kind": "wikipedia",
+      "title": "Ulrich Siegmund",
+      "url": "https://hu.wikipedia.org/wiki/Ulrich_Siegmund"
+     },
+     {
+      "text": "Szász-Anhalt Németország egyik szövetségi tartománya az ország keleti részén.",
+      "kind": "wikipedia",
+      "title": "Szász-Anhalt",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%A1sz-Anhalt"
+     }
+    ],
+    "body": [
+     "A politikus a második fordulóban szerezte meg a kormányalakításhoz szükséges többséget Szász-Anhalt tartományban. A döntéshez több más párt képviselőinek átszavazására is szükség volt."
+    ],
+    "views": [
+     {
+      "outlet": "telex",
+      "author": "Aradi Hanga Zsófia",
+      "title": "A második világháború óta először választottak szélsőjobboldali miniszterelnököt egy németországi tartományban",
+      "url": "https://telex.hu/kulfold/2026/12/08/nemetorszag-tartomanyi-valasztas-afd-gyozelem-miniszterelnok-valasztas",
+      "sentences": [
+       "A Telex cikkéből kiderül, hogy az AfD szeptemberben nyerte meg a szász-anhalti tartományi választást."
+      ]
+     },
+     {
+      "outlet": "444",
+      "author": "Gazda Albert",
+      "title": "Másodjára megszavazták, először lesz szélsőjobbos miniszterelnöke egy német tartománynak a II. világháború óta",
+      "url": "https://444.hu/2026/12/08/masodjara-megszavaztak-eloszor-lesz-szelsojobbos-miniszterelnoke-egy-nemet-tartomanynak-a-ii-vilaghaboru-ota?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "sentences": [
+       "A 444 úgy írja, hogy Ulrich Siegmund nehezen kapta meg a többséget."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T21:36:24.725Z",
+    "basedOn": 3
+   }
+  },
+  {
    "id": "s-d348636020",
    "group": "hu",
    "title": "Európában egyetlen ország sem tudna egy hétnél tovább kitartani egy orosz támadással szemben az észt védelmi miniszter szerint",
@@ -1220,14 +1461,14 @@
   {
    "id": "s-7cc4ae9d36",
    "group": "hu",
-   "title": "Még kimondani sem szabadott Magyar Péter nevét a vajdasági Pannon RTV-nél",
+   "title": "Még kimondani sem volt szabad Magyar Péter nevét a vajdasági Pannon RTV-nél",
    "latest": "2026-12-08T20:27:00.000Z",
    "firstSeen": "2026-12-08T21:11:09.091Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "hang",
-     "title": "Még kimondani sem szabadott Magyar Péter nevét a vajdasági Pannon RTV-nél",
+     "title": "Még kimondani sem volt szabad Magyar Péter nevét a vajdasági Pannon RTV-nél",
      "url": "https://hang.hu/kulfold/meg-kimondani-sem-szabadott-magyar-peter-nevet-a-vajdasagi-pannon-rtv-nel-194503",
      "published": "2026-12-08T20:27:00.000Z"
     }
@@ -1378,22 +1619,6 @@
    ]
   },
   {
-   "id": "s-53fbd69b6c",
-   "group": "hu",
-   "title": "Meglépi a Trump-adminisztráció: korszakos fordulat jön az amerikai nyugdíjpénzeknél",
-   "latest": "2026-12-08T19:57:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Meglépi a Trump-adminisztráció: korszakos fordulat jön az amerikai nyugdíjpénzeknél",
-     "url": "https://www.portfolio.hu/befektetes/20261208/meglepi-a-trump-adminisztracio-korszakos-fordulat-jon-az-amerikai-nyugdijpenzeknel-882356",
-     "published": "2026-12-08T19:57:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-849e65e8c8",
    "group": "hu",
    "title": "Fideszesek a kórházban hagyott csecsemőkről: Nem sikerült megoldani – videó",
@@ -1426,29 +1651,6 @@
    ]
   },
   {
-   "id": "s-2d8c74c938",
-   "group": "hu",
-   "title": "Dull Szabolcs: Forsthoffer Ágnes HVG-interjújában azt üzente, a Tiszában van Magyar Péterétől különböző hang is",
-   "latest": "2026-12-08T11:46:00.000Z",
-   "firstSeen": "2026-12-08T13:04:59.642Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Dull Szabolcs: Forsthoffer Ágnes HVG-interjújában azt üzente, a Tiszában van Magyar Péterétől különböző hang is",
-     "url": "https://hvg.hu/itthon/20261207_dull-szabolcs-forsthoffer-agnes-hvg-interju-uzenet-tisza-magyar-petere-kulonbozo-hang",
-     "published": "2026-12-07T13:59:33.000Z"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Forsthoffer Ágnes megmutatta, hogy van Magyar Péterétől eltérő hang is a Tiszában",
-     "url": "https://magyarhirlap.hu/hatter/20261208-forsthoffer-agnes-megmutatta-hogy-van-magyar-peteretol-eltero-hang-is-a-tiszaban",
-     "published": "2026-12-08T11:46:00.000Z",
-     "author": "Kárpáti Maja"
-    }
-   ]
-  },
-  {
    "id": "s-4a7e212c4c",
    "group": "hu",
    "title": "Orbán Viktor és Bóka János is gratuláltak a szász-anhalti AfD-s miniszterelnöknek",
@@ -1461,38 +1663,6 @@
      "title": "Orbán Viktor és Bóka János is gratuláltak a szász-anhalti AfD-s miniszterelnöknek",
      "url": "https://hvg.hu/itthon/20261208_orban-boka-siegmund-gratulacio-ejzenkot",
      "published": "2026-12-08T19:45:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b7bc630970",
-   "group": "hu",
-   "title": "Online hitelekkel hódítaná el az EU lakosságát a legnagyobb moldáv bank",
-   "latest": "2026-12-08T19:43:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Online hitelekkel hódítaná el az EU lakosságát a legnagyobb moldáv bank",
-     "url": "https://www.portfolio.hu/bank/20261208/online-hitelekkel-hoditana-el-az-eu-lakossagat-a-legnagyobb-moldav-bank-882352",
-     "published": "2026-12-08T19:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e47b6341ac",
-   "group": "hu",
-   "title": "Végső republikánus kísérlet: az utolsó pillanatban betiltanák a részvényvásárlást a politikusoknak",
-   "latest": "2026-12-08T19:39:00.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Végső republikánus kísérlet: az utolsó pillanatban betiltanák a részvényvásárlást a politikusoknak",
-     "url": "https://www.portfolio.hu/befektetes/20261208/vegso-republikanus-kiserlet-az-utolso-pillanatban-betiltanak-a-reszvenyvasarlast-a-politikusoknak-882348",
-     "published": "2026-12-08T19:39:00.000Z"
     }
    ]
   },
@@ -1683,29 +1853,6 @@
    ]
   },
   {
-   "id": "s-c26cc53c5f",
-   "group": "hu",
-   "title": "Novák Katalin: „Ezt a szakma nem javasolta, én sem tartottam szükségesnek, de Orbán Viktor támogatta”",
-   "latest": "2026-12-08T10:24:54.000Z",
-   "firstSeen": "2026-12-08T08:58:46.454Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Novák Katalin: „Ezt a szakma nem javasolta, én sem tartottam szükségesnek, de Orbán Viktor támogatta”",
-     "url": "https://hvg.hu/itthon/20261208_novak-katalin-vizsgalobizottsag-meghallgatas-elo-kozvetites",
-     "published": "2026-12-08T07:57:57.000Z"
-    },
-    {
-     "outlet": "telex",
-     "title": "Mit mondott pontosan Novák Katalin Orbán Viktorról?",
-     "url": "https://telex.hu/belfold/2026/12/08/novak-katalin-meghallgatas-gyermekvedelem-magyar-peter-miniszterelnok",
-     "published": "2026-12-08T10:24:54.000Z",
-     "author": "Nádor András"
-    }
-   ]
-  },
-  {
    "id": "s-b0ff98b8e3",
    "group": "hu",
    "title": "„A politikai bebörtönzés ellen fel kell lépni“ – csendes demonstrációnak indult, erőteljes kiállás lett a tüntetés Varga-Bajusz Veronika mellett",
@@ -1800,55 +1947,6 @@
      "title": "Felfüggesztette a Szerb Haladó Párt tagságát az Európai Néppárt",
      "url": "https://magyarhirlap.hu/kulfold/20261208-felfuggesztette-a-szerb-halado-part-tagsagat-az-europai-neppart",
      "published": "2026-12-08T18:08:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-87e5b473a4",
-   "group": "hu",
-   "title": "Ki volt 2026-ban az Év Embere? Szavazzon!",
-   "latest": "2026-12-08T18:06:39.000Z",
-   "firstSeen": "2026-12-08T21:33:43.923Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Ki volt 2026-ban az Év Embere? Szavazzon!",
-     "url": "https://hvg.hu/itthon/20261208_ev-embere-szavazas",
-     "published": "2026-12-08T18:06:39.000Z",
-     "author": "Galicza Dorina"
-    }
-   ]
-  },
-  {
-   "id": "s-648f08d2dd",
-   "group": "hu",
-   "title": "Horváth Lóránt: Az ügyészség már augusztusban tudott Hajdu János és Orbán Viktor folyamatos telefonkapcsolatáról",
-   "latest": "2026-12-08T17:58:00.000Z",
-   "firstSeen": "2026-12-08T21:33:43.923Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Horváth Lóránt: Az ügyészség már augusztusban tudott Hajdu János és Orbán Viktor folyamatos telefonkapcsolatáról",
-     "url": "http://www.klubradio.hu/adasok/horvath-lorant-az-ugyeszseg-mar-augusztusban-tudott-hajdu-janos-es-orban-viktor-folyamatos-telefonkapcsolatarol-166238",
-     "published": "2026-12-08T17:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9e68a5ec58",
-   "group": "hu",
-   "title": "Az EU nem törölheti a tagállami választásokat, hiába terjednek a posztok",
-   "latest": "2026-12-08T17:40:05.000Z",
-   "firstSeen": "2026-12-08T21:33:43.923Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "euronews",
-     "title": "Az EU nem törölheti a tagállami választásokat, hiába terjednek a posztok",
-     "url": "https://hu.euronews.com/2026/12/08/az-eu-nem-torolheti-a-tagallami-valasztasokat-hiaba-terjednek-a-posztok",
-     "published": "2026-12-08T17:40:05.000Z"
     }
    ]
   },
@@ -1990,7 +2088,34 @@
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
      "published": "2026-12-08T13:49:18.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "EU",
+    "headline": "Megtartotta első ülését az Európai Bizottság egyszerűsítési bizottsága",
+    "lede": "Az Európai Bizottság közlése szerint az eseményen elhangzott, hogy Európának meg kell erősítenie a versenyképességét.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "Európai Bizottság",
+      "surface": "Európai Bizottság",
+      "explanation": "Az Európai Unió egyik fő intézménye, amely a jogszabályokat javasolja és ellenőrzi az uniós szerződések betartását.",
+      "inContext": "Az Európai Bizottság szervezte meg az egyszerűsítési panel első ülését Brüsszelben.",
+      "example": "Az intézmény dolgozza ki a közös uniós költségvetés tervezetét is."
+     }
+    ],
+    "body": [
+     "A testület első ülésén elhangzott nyitóbeszéd témája volt a kihívásokkal teli világ és a gazdasági rugalmasság növelése is."
+    ],
+    "check": {
+     "sentences": 3,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-09T00:03:36.876Z",
+    "basedOn": 1
+   }
   },
   {
    "id": "s-13353cd7e3",
@@ -2006,7 +2131,34 @@
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742",
      "published": "2026-12-08T12:39:11.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "EU",
+    "headline": "A korrupció elleni küzdelemről nyilatkozott az Európai Bizottság",
+    "lede": "Az Európai Bizottság tisztségviselői nyilatkozatot adtak ki a korrupció elleni nemzetközi nap alkalmából Brüsszelben.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "Európai Bizottság",
+      "surface": "Európai Bizottság",
+      "explanation": "Az Európai Unió végrehajtó szerve, amely javaslatokat készít elő és ellenőrzi az uniós jog betartását.",
+      "inContext": "Az Európai Bizottság tisztségviselői adták ki a nyilatkozatot a korrupció elleni nemzetközi nap előtt.",
+      "example": "Új uniós szabályok kidolgozásáról dönt."
+     }
+    ],
+    "body": [
+     "A testület megerősítette elkötelezettségét a korrupció megelőzése és az integritás kultúrájának erősítése mellett."
+    ],
+    "check": {
+     "sentences": 2,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-09T00:04:05.402Z",
+    "basedOn": 1
+   }
   },
   {
    "id": "s-857215e806",
@@ -2359,7 +2511,7 @@
    "id": "s-b48c70cb2c",
    "group": "world",
    "title": "Alexandria Ocasio-Cortez announces run for US Senate",
-   "latest": "2026-12-08T21:13:18.000Z",
+   "latest": "2026-12-08T23:53:26.000Z",
    "firstSeen": "2026-12-08T13:04:59.642Z",
    "category": "Világ",
    "reports": [
@@ -2379,7 +2531,7 @@
      "outlet": "guardian",
      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-     "published": "2026-12-08T21:13:18.000Z",
+     "published": "2026-12-08T23:53:26.000Z",
      "author": "Robert Mackey, Shrai Popat, Léonie Chao-Fong, Tom Ambrose"
     }
    ],
@@ -2625,69 +2777,65 @@
     }
    ],
    "ai": {
-    "v": 4,
+    "v": 5,
     "category": "Világ",
-    "headline": "Új tartományi miniszterelnököt választanak Németországban",
-    "lede": "Szász-Anhalt tartományi parlamentje kedden új miniszterelnökről szavaz titkos eljárásban, miközben tüntetések zajlanak az épületen kívül és zavarok történnek a teremben. Ez a helyzet történelmi jelentőségű pillanatot hozhat az ország háború utáni történetében, mivel a folyamat eredményeként az Alternatíva Németországért párt közel került az első regionális kormányának megalakításához.",
-    "body": [
-     "A keddi nap folyamán a németországi Szász-Anhalt tartomány képviselői összeültek a parlamentben, hogy megválasszák a régió új miniszterelnökét egy titkos szavazás keretében. A folyamat hátterében az áll, hogy a megelőző szeptemberi választásokon jelentős sikereket ért el az Alternatíva Németországért párt, amely így most lehetőséget kaphat az első saját vezetésű tartományi kormány megalakítására a második világháború óta. A hírforrások beszámolói szerint a törvényhozás épülete előtt tüntetők csoportjai gyűltek össze, hogy kifejezzék véleményüket az eseményekkel kapcsolatban. Ezzel párhuzamosan magában a plenáris teremben is adódtak rendbontások, amelyek némileg megzavarták a hivatalos menetrendet. A jelenlévő politikusok és a sajtó képviselői feszült légkörben követték az eseményeket, amelyek alapjaiban rengethetik meg a helyi politikai erőviszonyokat. A választás kimenetele nemcsak a térség jövőjét határozhatja meg, hanem az egész ország szövetségi szintű politikájára is hatással lehet a következő időszakban.",
-     "A France 24 hírportál tudósítása szerint a képviselők döntése egy kifejezetten sorsfordító pillanatot hozhat az ország egészének politikai életében, mivel eddig nem fordult elő hasonló eset a történelemben. A The Guardian helyszíni tudósítója ezzel szemben részletesen beszámolt a parlament falain kívül zajló demonstrációkról, valamint az épületen belül történt váratlan eseményekről is. A brit lap megemlítette, hogy az egyik baloldali politikus egy fekete aktatáskából előhúzott hangszórón keresztül kezdett el kiabálni a tárgyalóteremben, ami miatt azonnali beavatkozásra volt szükség. A leírások alapján a biztonságiak és a parlamenti tisztségviselők gyorsan reagáltak a váratlan helyzetre, és az említett tárgyakat haladéktalanul elkobozták a rendbontótól. Ezen részletek jól mutatják, hogy a szavazás rendkívül felfokozott indulatokat váltott ki mind a törvényhozás tagjai, mind pedig a helyi lakosság körében. A különböző hírforrások együttesen rávilágítanak arra, hogy a politikai feszültség a tetőfokára hágott a szász-anhalti régióban.",
-     "A történetben szereplő főbb politikai szereplők közé tartoznak a tartományi parlament törvényhozói, valamint a különböző pártok képviselői, akik részt vesznek a döntéshozatali folyamatban. Az Alternatíva Németországért nevű formáció kulcsszerepet játszik az eseményekben, hiszen a korábbi választási eredményeik révén most esélyük nyílt a kormányzásra. Ezzel szemben a parlamentben jelen lévő többi párt, például a baloldali Die Linke politikusai aktívan fellépnek a folyamatok ellen, ahogyan azt a hangszórós eset is mutatja. A kinti tüntetéseken részt vevő civilek és aktivisták szintén fontos szereplői a társadalmi diskurzusnak, hiszen ők utcai tiltakozásokkal hallatják a hangjukat. A politikai intézmények és a választott tisztségviselők felelőssége most az, hogy a jogszabályoknak megfelelően vezessék le a folyamatot a fellépő nehézségek ellenére is. Az egyes szereplők cselekvései hűen tükrözik a német társadalomban jelen lévő mélyebb politikai és világnézeti megosztottságot.",
-     "A politikai felek részéről eltérő megközelítések figyelhetők meg a kialakult helyzettel kapcsolatban, miközben mindenki a saját álláspontját hangsúlyozza a nyilvánosság előtt. Az érintett jobboldali párt támogatói és képviselői a demokratikus felhatalmazásra és a választói akarat érvényesítésére hivatkoznak a kormányzati törekvéseik igazolásaként. Ezzel szemben a bírálók és a baloldali politikusok attól tartanak, hogy egy ilyen kormány megalakulása káros hatással lehet a demokratikus normákra és az intézmények működésére. A tüntetők és a parlamenten belüli ellenzékiek szerint határozott fellépésre van szükség a szélsőjobboldali erők hatalomra jutásának megakadályozása érdekében a régióban. A felek érvei jól mutatják, hogy a társadalom teljesen kettészakadt a kérdésben, és mindkét oldal a saját igazát tartja szem előtt a viták során. A nyilvános nyilatkozatok és a parlamenti felszólalások mind azt a célt szolgálják, hogy a választók mellett a szélesebb közvélemény támogatását is elnyerjék.",
-     "A németországi tartományi rendszerekben a miniszterelnök megválasztása egy szigorúan szabályozott parlamenti eljárás keretében zajlik, amely biztosítja a törvényes rend fenntartását. A képviselők titkos szavazással döntenek a jelöltekről, ami azt jelenti, hogy a leadott voksok titokban maradnak, így a politikusok a saját lelkiismeretük szerint szavazhatnak. Ez a módszer védi a képviselőket a pártfegyelem általi közvetlen nyomástól, bár a frakciók ettől függetlenül szigorú egyeztetéseket folytatnak a szavazás előtt. Ha egy párt vagy koalíció megszerzi a szükséges többséget a törvényhozásban, akkor joguk nyílik arra, hogy átvegyék a végrehajtó hatalmat és kinevezzék a minisztereket. A német alkotmányos keretek mindezek mellett garanciákat nyújtanak arra, hogy az intézmények működése a belső viták dacára is fennmaradjon. Ez a demokratikus mechanizmus teszi lehetővé, hogy a választások eredménye közvetlenül átültetődjön a napi politikai gyakorlatba és a kormányzati struktúrákba.",
-     "A mostani események közvetlen előzményét a szeptemberben tartott tartományi választások jelzik, amelyeken rekorderedményt ért el a viták középpontjában álló párt. Az elmúlt hónapok során a helyi pártok hosszas egyeztetéseket és tárgyalásokat folytattak arról, hogy milyen koalíciós vagy támogatási formában tudják majd irányítani a tartományt. A kampányidőszakban a gazdasági és társadalmi kérdések mellett a migráció és a biztonság témái domináltak, amelyek erősen megosztották a szavazókat. A korábbi évek választási tendenciái már előre vetítették, hogy a hagyományos pártok támogatottsága csökkenhet a keleti régiókban, ami kedvezett az új politikai erőknek. Ezek a történelmi előzmények teremtették meg azt a helyzetet, amelyben most a parlamentnek döntenie kell az új vezetőség személyéről. A politikai elemzők már a választás éjszakáján jelezték, hogy nehéz és vitatott kormányalakítási folyamat elé néz a tartomány.",
-     "A következő lépések során a parlamentben lefolytatott szavazás eredményének hivatalos kihirdetése következik, amely eldönti a kormányalakítás sorsát a régióban. Amennyiben a többség támogatja a jelöltet, megkezdődhet az új kormány minisztereinek kinevezése és a hivatalos program összeállítása a következő évekre. Ezzel párhuzamosan a rendfenntartó erők és a parlament biztonsági felelősei felülvizsgálják a házon belüli szabályok betartását a keddi incidensek után. A tüntetések a szavazás lezárulta után is folytatódhatnak az utcákon, mivel a civil szervezetek továbbra is hangot kívánnak adni a véleményüknek. A szövetségi szintű politikai szereplők szintén kiemelten fogják figyelni a fejleményeket, hiszen a szász-anhalti modell más tartományok jövőjére is mintaként szolgálhat. A hivatalos szervek közlései szerint minden szükséges intézkedést megtesznek a közrend és a törvényes működés fenntartása érdekében.",
-     "A rendelkezésre álló információkból egyelőre nem tudható pontosan, hogy a titkos szavazás végül milyen pontos számszerű eredménnyel zárul majd a képviselők körében. Az sem teljesen világos, hogy a parlamenten belüli feszültségek milyen hosszútávú következményekkel járnak a frakciók együttműködésére nézve a jövőben. Azt sem lehet még biztosan tudni, hogy a kinti tüntetések felerősödnek-e a hivatalos végeredmény nyilvánosságra hozatala után a következő órákban. A politikai elemzők megjegyzik, hogy a háttéralkuk részletei szintén rejtve maradnak a nagyközönség elől a titkos egyeztetések zárt jellege miatt. Ezek a tisztázatlan részletek arra emlékeztetnek, hogy a politika világában sokszor az utolsó pillanatig nyitottak maradnak a fontos kérdések. A válaszokat a hivatalos szervek későbbi közleményei és a szavazás lezárulása adhatja majd meg a nyilvánosság számára.",
-     "A kialakult politikai helyzet elsősorban Szász-Anhalt lakosait érinti közvetlenül, hiszen az újonnan felálló tartományi kormány fog dönteni a helyi közszolgáltatásokról és fejlesztésekről. Ezen túlmenően a németországi ifjúság és a diákok számára is fontos kérdés, hogy milyen irányt vesz a régió oktatási és szociális politikája a jövőben. Az országos közvélemény szintén érintett, mivel a szövetségi állam egészének politikai stabilitását és nemzetközi megítélését is befolyásolhatja a kormányalakítás. A gazdasági szereplők és a befektetők ugyancsak figyelemmel kísérik az eseményeket, mert a politikai stabilitás alapvetően határozza meg a helyi piaci környezetet. A társadalom minden rétege számára kérdéses, hogy a változások miként hatnak majd a mindennapi életükre és a közösségi együttélésre a következő években. A történések így messze túlmutatnak egy egyszerű helyi választáson, és az egész ország jövőjét érintő kérdéseket vetnek fel."
-    ],
-    "subheads": [
-     "",
-     "Tüntetések és rendbontások",
-     "A folyamat szereplői",
-     "Eltérő álláspontok",
-     "A választás menete",
-     "A történelmi előzmények",
-     "A következők",
-     "Nyitott kérdések",
-     "Kit érint a helyzet"
-    ],
-    "notes": [
-     "Ez a bekezdés bemutatja a szász-anhalti miniszterelnök-választás alaphelyzetét, amely fontos a helyi hatalomgyakorlás szempontjából.",
-     "Itt a hírforrások eltérő beszámolói szerepelnek a helyszíni tüntetésekről és a teremben történt rendbontásokról.",
-     "Ez a rész összefoglalja a történetben érintett politikai szereplők csoportjait és azok alapvető szerepét a folyamatban.",
-     "A felek ellentétes véleményeit mutatja be ez a bekezdés, szemléltetve a társadalmi és politikai megosztottságot.",
-     "Ez a rész elmagyarázza a német tartományi miniszterelnök-választás jogi és intézményi hátterét a fiatal olvasóknak.",
-     "Az előzmények ismertetése segít megérteni, hogy a szeptemberi választások mi vezettek a jelenlegi helyzethez.",
-     "A lehetséges következő lépéseket és a folyamat szokásos menetét írja le ez a bekezdés.",
-     "Itt azok a kérdések szerepelnek, amelyekre a források alapján még nincsenek pontos válaszok.",
-     "Ez a rész mutatja be, hogy a helyi lakosok és az egész társadalom számára miért fontos a döntés."
-    ],
-    "why": "A hír azért fontos, mert egy német tartományban most alakulhat meg az első olyan kormány, amely alapvetően formálhatja át az ország politikai palettáját és a demokratikus intézmények működését.",
+    "headline": "Először választottak az Alternatíva Németországért jelöltjét tartományi miniszterelnökké",
+    "lede": "A tartományi parlament képviselői Szász-Anhaltban miniszterelnökké választották az Alternatíva Németországért jelöltjét.",
+    "framing": "same",
     "terms": [
      {
       "term": "miniszterelnök",
-      "surface": "miniszterelnök",
-      "explanation": "A kormány feje egy parlamentáris rendszerben, aki a végrehajtó hatalmat irányítja.",
-      "inContext": "Szász-Anhalt tartomány új vezetőjét választják meg ebben a folyamatban.",
-      "example": "A parlament ma szavaz az új miniszterelnök személyéről."
-     },
-     {
-      "term": "titkos szavazás",
-      "surface": "titkos szavazás",
-      "explanation": "Olyan választási eljárás, amelyben a szavazó leplezve adja le voksát, így senki sem tudja meg, kire szavazott.",
-      "inContext": "A képviselők titkos eljárásban döntenek a tartomány jövőjéről a parlamentben.",
-      "example": "A képviselők titkos szavazással döntöttek a törvényjavaslatról."
-     },
-     {
-      "term": "koalíció",
-      "surface": "koalíció",
-      "explanation": "Különböző pártok szövetsége a közös kormányzás vagy parlamenti többség érdekében.",
-      "inContext": "A helyi pártok arról tárgyaltak, hogy milyen koalíciós formában irányítsák a tartományt.",
-      "example": "A választások után két párt lépett koalícióra egymással."
+      "surface": "miniszterelnökké",
+      "explanation": "Egy kormány vagy tartományi kormány vezetője, aki irányítja a végrehajtó hatalmat.",
+      "inContext": "Ulrich Siegmundot Szász-Anhalt miniszterelnökévé választották.",
+      "example": "A tartományi parlament megválasztja a miniszterelnököt."
      }
     ],
+    "background": [
+     {
+      "text": "Friedrich Merz német ügyvéd, lobbista és politikus, a Kereszténydemokrata Unió elnöke, valamint Németország kancellárja.",
+      "kind": "wikipedia",
+      "title": "Friedrich Merz",
+      "url": "https://hu.wikipedia.org/wiki/Friedrich_Merz"
+     },
+     {
+      "text": "Ulrich Siegmund politikus, aki a tartományi parlament szavazásán elnyerte Szász-Anhalt miniszterelnöki tisztségét.",
+      "kind": "wikipedia",
+      "title": "Ulrich Siegmund",
+      "url": "https://hu.wikipedia.org/wiki/Ulrich_Siegmund"
+     }
+    ],
+    "body": [
+     "A képviselők kedden szavaztak Ulrich Siegmund jelöltségéről. Ez az első alkalom a második világháború óta, hogy a párt hatalomra került egy német tartományban."
+    ],
+    "views": [
+     {
+      "outlet": "guardian",
+      "author": "Kate Connolly",
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "sentences": [
+       "A The Guardian cikke szerint a kancellár, Friedrich Merz mély fordulópontnak nevezte az eseményt.",
+       "A lap megjegyzi, hogy az ország 1945 óta tűzfal fenntartására törekedett."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "AfD forms Germany's first far-right state govt since World War II",
+      "url": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
+      "sentences": [
+       "A France 24 úgy számol be, hogy a győzelmet arató párt oroszbarát és pro-trump irányultságú.",
+       "A jelentés hozzáteszi, hogy a kelet-németországi tartományban elért eredmény a náci korszak bűneiért vezekelni próbáló országban politikai földrengésnek számít."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-08T09:35:36.170Z",
+    "generatedAt": "2026-12-09T00:03:26.544Z",
     "basedOn": 2
    }
   },
@@ -2773,16 +2921,100 @@
    }
   },
   {
+   "id": "s-9c4a86b326",
+   "group": "world",
+   "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+   "latest": "2026-12-08T23:32:00.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+     "published": "2026-12-08T23:32:00.000Z",
+     "author": "George Chidi"
+    }
+   ]
+  },
+  {
+   "id": "s-1be51a28c7",
+   "group": "world",
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "latest": "2026-12-08T23:10:52.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "What we know about New York subway killing of chef Liang Jie Cai",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T23:10:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e8ec00b934",
+   "group": "world",
+   "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
+   "latest": "2026-12-08T23:03:39.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
+     "published": "2026-12-08T23:03:39.000Z",
+     "author": "Nadeem Badshah"
+    }
+   ]
+  },
+  {
+   "id": "s-0e55e0fc7d",
+   "group": "world",
+   "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+   "latest": "2026-12-08T22:27:50.000Z",
+   "firstSeen": "2026-12-08T21:11:09.091Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+     "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+     "published": "2026-12-08T22:27:50.000Z",
+     "author": "Kiran Stacey, Patrick Butler"
+    }
+   ]
+  },
+  {
+   "id": "s-7e4341a249",
+   "group": "world",
+   "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+   "latest": "2026-12-08T21:58:33.000Z",
+   "firstSeen": "2026-12-09T00:02:02.227Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+     "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+     "published": "2026-12-08T21:58:33.000Z",
+     "author": "Nick Visser"
+    }
+   ]
+  },
+  {
    "id": "s-eb4d435fca",
    "group": "world",
-   "title": "Steven Cheung stepping down as Trump’s White House communications director",
+   "title": "Steven Cheung to step down as Trump’s White House communications director",
    "latest": "2026-12-08T21:08:57.000Z",
    "firstSeen": "2026-12-08T21:33:43.923Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "guardian",
-     "title": "Steven Cheung stepping down as Trump’s White House communications director",
+     "title": "Steven Cheung to step down as Trump’s White House communications director",
      "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
      "published": "2026-12-08T21:08:57.000Z",
      "author": "Shrai Popat"
@@ -2873,40 +3105,6 @@
    ]
   },
   {
-   "id": "s-f607892ea3",
-   "group": "world",
-   "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
-   "latest": "2026-12-08T20:28:57.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
-     "published": "2026-12-08T20:28:57.000Z",
-     "author": "Anna Betts"
-    }
-   ]
-  },
-  {
-   "id": "s-de3b8d0c9c",
-   "group": "world",
-   "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
-   "latest": "2026-12-08T20:25:40.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
-     "published": "2026-12-08T20:25:40.000Z",
-     "author": "Melody Schreiber"
-    }
-   ]
-  },
-  {
    "id": "s-1116e32927",
    "group": "world",
    "title": "Australian police charge accountant with spying for China",
@@ -2980,23 +3178,6 @@
    ]
   },
   {
-   "id": "s-0e55e0fc7d",
-   "group": "world",
-   "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
-   "latest": "2026-12-08T20:00:47.000Z",
-   "firstSeen": "2026-12-08T21:11:09.091Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
-     "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
-     "published": "2026-12-08T20:00:47.000Z",
-     "author": "Kiran Stacey, Patrick Butler"
-    }
-   ]
-  },
-  {
    "id": "s-172c335d82",
    "group": "world",
    "title": "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
@@ -3010,23 +3191,6 @@
      "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
      "published": "2026-12-08T20:00:47.000Z",
      "author": "Haroon Siddique, David Conn"
-    }
-   ]
-  },
-  {
-   "id": "s-d4a2e859f3",
-   "group": "world",
-   "title": "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
-   "latest": "2026-12-08T19:56:15.000Z",
-   "firstSeen": "2026-12-08T13:04:59.642Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-     "published": "2026-12-08T19:56:15.000Z",
-     "author": "Andrew Sparrow"
     }
    ]
   },
@@ -3060,29 +3224,6 @@
      "url": "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad",
      "published": "2026-12-08T19:46:25.000Z",
      "author": "François PICARD"
-    }
-   ]
-  },
-  {
-   "id": "s-ea827ddca3",
-   "group": "world",
-   "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-   "latest": "2026-12-08T11:35:44.000Z",
-   "firstSeen": "2026-12-08T08:58:46.454Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-     "published": "2026-12-08T08:38:37.000Z",
-     "author": "Cait Kelly"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-08T11:35:44.000Z"
     }
    ]
   },
