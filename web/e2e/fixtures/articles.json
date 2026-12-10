@@ -512,7 +512,8 @@
      "outlet": "vg",
      "title": "Ukrán aranykonvoj: rendkívüli bejelentést tesz Fejes Péter legfőbb ügyész csütörtök reggel",
      "url": "https://www.vg.hu/kozelet/2026/12/ukran-aranykonvoj-fejes-peter-ugyesz-sajtotajekoztato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-02T20:49:44.000Z"
+     "published": "2026-12-02T20:49:44.000Z",
+     "author": "Teszt Szerző"
     },
     {
      "outlet": "klubradio",
@@ -1017,5 +1018,57 @@
     }
    ]
   }
- ]
+ ],
+ "daily": {
+  "v": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T08:30:50.037Z",
+  "model": "test-model",
+  "minutes": 3,
+  "items": [
+   {
+    "text": "Teszt összefoglaló 1: Tesztcím 2: így néz ki egy kiírt, semleges hír.",
+    "storyId": "s-5325884def",
+    "url": "https://telex.hu/belfold/2026/12/02/kulugyminiszterium-53-millio-forintot-fizettek-szijjartoek-azert-hogy-rogan-antal-lekeruljon-az-amerikai-szankcios-listarol"
+   },
+   {
+    "text": "Teszt összefoglaló 2: Tesztcím 1: így néz ki egy kiírt, semleges hír.",
+    "storyId": "s-b0e4a08d93",
+    "url": "https://24.hu/belfold/2026/12/03/ujra-indul-a-nyomozas-az-elios-ugyben/"
+   },
+   {
+    "text": "Teszt összefoglaló 3: Tesztcím 5: így néz ki egy kiírt, semleges hír.",
+    "storyId": "s-fbd39cf3f3",
+    "url": "https://index.hu/belfold/2026/12/03/meghalt-glatz-ferenc-miniszter-tortenesz/"
+   },
+   {
+    "text": "Teszt összefoglaló 4: Juhász Hajnalka Abu-Dzabiból válaszolt Magyar Péternek.",
+    "storyId": "s-8736d9df1f",
+    "url": "https://hang.hu/vendegoldal/retvari-bence-szereptevesztese-194382"
+   },
+   {
+    "text": "Teszt összefoglaló 5: Ukrán aranykonvoj: rendkívüli bejelentést tesz Fejes Péter legfőbb ügyész csütörtök reggel.",
+    "storyId": "s-e52d636d8a",
+    "url": "https://www.vg.hu/kozelet/2026/12/ukran-aranykonvoj-fejes-peter-ugyesz-sajtotajekoztato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "text": "Teszt összefoglaló 6: Tesztcím 7: így néz ki egy kiírt, semleges hír.",
+    "storyId": "s-d4123b09f7",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672"
+   }
+  ],
+  "basedOn": [
+   "s-5325884def",
+   "s-b0e4a08d93",
+   "s-fbd39cf3f3",
+   "s-8736d9df1f",
+   "s-e52d636d8a",
+   "s-d4123b09f7"
+  ],
+  "check": {
+   "items": 7,
+   "dropped": 1,
+   "verified": true
+  }
+ }
 }

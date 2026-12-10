@@ -133,6 +133,28 @@ export interface Feed {
   outlets: Outlet[];
   failed: { id: string; error: string }[];
   stories: FeedStory[];
+  /** "3 perc alatt a nap", written by the pipeline once a day and when the top stories change (pipeline/src/daily.mjs). */
+  daily?: DailySummary;
+}
+
+/** One line of the daily summary, about one story. */
+export interface DailyItem {
+  text: string;
+  storyId: string;
+  /** The first outlet's article, for when the story is no longer in the feed. */
+  url: string;
+}
+
+export interface DailySummary {
+  v: number;
+  /** Budapest calendar day, "2026-12-09". */
+  date: string;
+  generatedAt: string;
+  model: string;
+  minutes: number;
+  items: DailyItem[];
+  basedOn: string[];
+  check?: { items: number; dropped: number; verified: boolean };
 }
 
 /** The written-out version of a story, if the pipeline produced one in the current format. */

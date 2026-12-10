@@ -1,0 +1,15 @@
+{
+  "name": "politika360-supabase",
+  "private": true,
+  "type": "module",
+  "description": "Row Level Security tests for supabase/migrations, run against an in-process Postgres (PGlite) with a stub of Supabase's auth schema.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  }
+}
