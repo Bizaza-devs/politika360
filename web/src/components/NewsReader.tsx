@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { ArrowDown, ArrowRight, Highlighter } from "lucide-react";
+import { ArrowDown, ArrowRight, Highlighter, Map as MapIcon } from "lucide-react";
 import {
   aiExplains,
   aiTermId,
@@ -557,6 +557,14 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
               {t} <span className={`ml-1 font-semibold tabular-nums ${tab === t ? "text-paper/70" : "text-ink-soft"}`}>{count(t)}</span>
             </button>
           ))}
+          {/* A quiet way into the EU map, right after the EU tab. */}
+          <Link
+            href="/eu/"
+            data-eu-map-link
+            className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 font-head text-[13.5px] font-semibold text-ink-soft underline underline-offset-[3px] hover:bg-mist hover:text-ink"
+          >
+            <MapIcon className="h-4 w-4" aria-hidden /> EU-térkép
+          </Link>
         </div>
       </nav>
       </>

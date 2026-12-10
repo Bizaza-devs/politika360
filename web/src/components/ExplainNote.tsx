@@ -2,12 +2,13 @@
 
 import { useEffect, useId, useState } from "react";
 import { ReportError } from "./ReportError";
-import { ArrowUpRight, Bookmark, BookmarkCheck, Send, Sparkles, X } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, BookOpen, Bookmark, BookmarkCheck, Send, Sparkles, X } from "lucide-react";
+import { topicFor, type TopicLink } from "@/lib/topicLinks";
 import type { Explain, NewsItem } from "@/lib/types";
 import type { LiveExplanation, LiveKind } from "@/lib/liveExplain";
 import type { WikiSummary } from "@/lib/wiki";
 import { Diagram } from "./Diagram";
-import Link from "next/link";
 import { personByWikiTitle } from "@/lib/people";
 import { Joey } from "./Joey";
 import { isSaved, SAVED_EVENT, toggleSaved } from "@/lib/saved";
@@ -136,6 +137,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
             </ul>
           </>
         )}
+        <BasicsLink topic={topicFor(wiki?.title, answer?.term, state.text)} />
         <AskBox about={wiki?.title ?? answer?.term ?? state.text} />
         {c && c.sources.length > 0 && <Sources label="A hírről írt:" sources={c.sources} />}
         <ReportError what={`magyarázat: ${wiki?.title ?? answer?.term ?? state.text}`} path={here()} className="mt-4" />
@@ -236,6 +238,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
       </section>
       )}
 
+      <BasicsLink topic={topicFor(e.term, e.aliases?.join(" · "), e.short)} />
       <AskBox about={e.term} />
 
       <div className="mt-6 flex items-center justify-between gap-3 border-t border-ink/15 pt-3">
@@ -254,6 +257,22 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
       </div>
       <ReportError what={`magyarázat: ${e.term}`} path={here()} className="mt-3" />
     </article>
+  );
+}
+
+/** A quiet link to the matching "Alapok" topic page, when the term belongs to one (see lib/topicLinks.ts). */
+function BasicsLink({ topic }: { topic: TopicLink | null }) {
+  if (!topic) return null;
+  return (
+    <p className="mt-5 flex items-start gap-1.5 font-head text-[13.5px] leading-snug" data-basics-link={topic.slug}>
+      <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-ink-soft" aria-hidden />
+      <span>
+        <span className="text-ink-soft">Alapok: </span>
+        <Link href={`/alapok/${topic.slug}/`} className="font-semibold underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+          {topic.title}
+        </Link>
+      </span>
+    </p>
   );
 }
 

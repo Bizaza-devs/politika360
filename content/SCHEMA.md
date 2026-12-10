@@ -31,6 +31,19 @@
 
 Plusz egy `content/topics/index.json`: `[{ "slug", "title", "category", "icon" }]` a megjelenítési sorrendben.
 
+## `content/topics/links.json` — melyik hír melyik témához linkel
+
+```jsonc
+{
+  "orszaggyules": {
+    "group": "Magyarország",            // "Magyarország" | "EU": ez alatt jelenik meg az /alapok/ oldalon
+    "keywords": ["országgyűlés", "interpelláció"]  // kisbetűs szótövek; szó elején illeszkednek, a toldalék mindegy
+  }
+}
+```
+
+Ha egy hír kiemelt fogalma vagy annak magyarázata tartalmaz egy kulcsszót, a magyarázat mellett megjelenik az „Alapok: <téma címe>” link. Nincs találgatás: csak ami ebben a listában van.
+
 ## `content/eu-countries.json`
 
 ```jsonc
