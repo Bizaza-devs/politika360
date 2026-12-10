@@ -754,8 +754,15 @@ test.describe("Wikipedia lookups", () => {
     await page.locator('[data-term="kata"]').first().click();
     const panel = note(page);
     await expect(panel.getByText("Hamarosan")).toBeVisible();
+    // Next.js prefetches the site's own pages (GET, same origin) when links come into view; those are not the
+    // question. Anything else (another origin, a POST, or a URL carrying the question) would be.
     const requests: string[] = [];
-    page.on("request", (r) => requests.push(r.url()));
+    const origin = new URL(page.url()).origin;
+    page.on("request", (r) => {
+      const url = r.url();
+      const ownPrefetch = r.method() === "GET" && url.startsWith(origin) && !/kata|Mennyi/i.test(decodeURIComponent(url));
+      if (!ownPrefetch) requests.push(`${r.method()} ${url}`);
+    });
     await panel.getByLabel("Kérdezz erről…").fill("Mennyi a kata?");
     await panel.getByRole("button", { name: "Kérdés elküldése (bemutató)" }).click();
     await expect(panel.getByText(/A kérdésedet nem küldtük el sehova/)).toBeVisible();
