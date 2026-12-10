@@ -9,7 +9,6 @@ import type { Explain, NewsItem } from "@/lib/types";
 import type { LiveExplanation, LiveKind } from "@/lib/liveExplain";
 import type { WikiSummary } from "@/lib/wiki";
 import { Diagram } from "./Diagram";
-import Link from "next/link";
 import { personByWikiTitle } from "@/lib/people";
 import { Joey } from "./Joey";
 import { isSaved, SAVED_EVENT, toggleSaved } from "@/lib/saved";
