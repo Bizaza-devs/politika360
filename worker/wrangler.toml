@@ -9,6 +9,15 @@ ALLOWED_ORIGIN = "https://bizaza-devs.github.io"
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 # Gemini calls per day for the whole site; after that the Worker answers 503 until midnight UTC.
 DAILY_CAP = "400"
+# The news pipeline this Worker's cron starts (see [triggers] below).
+PIPELINE_REPO = "Bizaza-devs/politika360"
+PIPELINE_WORKFLOW = "news-pipeline.yml"
+PIPELINE_REF = "main"
+
+# Every 30 minutes (UTC): start the news pipeline on GitHub, because GitHub's own schedule only
+# runs every few hours. Needs the GH_DISPATCH_TOKEN secret (see README); without it nothing happens.
+[triggers]
+crons = ["7,37 * * * *"]
 
 # Per-IP limit: 6 new explanations per minute per visitor (counted per Cloudflare location).
 [[ratelimits]]
@@ -25,3 +34,4 @@ binding = "USAGE"
 id = "43cbcfac1c9a4a318b71d45d3920c9fc"
 
 # GEMINI_API_KEY is a secret: set it with `npx wrangler secret put GEMINI_API_KEY`. Never put it in this file.
+# GH_DISPATCH_TOKEN is a secret too: `npx wrangler secret put GH_DISPATCH_TOKEN` (see README).

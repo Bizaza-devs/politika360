@@ -203,3 +203,55 @@ test("validateOutput removes sentences with stock phrasing", () => {
   assert.equal(out.inStory, undefined);
   assert.throws(() => validateOutput({ term: "x", text: "Összességében ez meghatározó szerepet játszik." }), /unusable/);
 });
+
+// --- Cron trigger: starting the news pipeline -------------------------------------------------
+import { dispatchPipeline } from "../src/index.mjs";
+
+function github(status = 204) {
+  const calls = [];
+  const impl = async (url, init) => {
+    calls.push({ url, init });
+    return new Response(null, { status });
+  };
+  return { impl, calls };
+}
+
+test("dispatch: without a token it does nothing", async () => {
+  const gh = github();
+  const r = await dispatchPipeline({}, gh.impl);
+  assert.deepEqual(r, { ok: false, reason: "not_configured" });
+  assert.equal(gh.calls.length, 0);
+});
+
+test("dispatch: posts a workflow_dispatch for main with the token", async () => {
+  const gh = github(204);
+  const r = await dispatchPipeline({ GH_DISPATCH_TOKEN: "t0k" }, gh.impl);
+  assert.deepEqual(r, { ok: true });
+  assert.equal(gh.calls.length, 1);
+  const { url, init } = gh.calls[0];
+  assert.equal(url, "https://api.github.com/repos/Bizaza-devs/politika360/actions/workflows/news-pipeline.yml/dispatches");
+  assert.equal(init.method, "POST");
+  assert.equal(init.headers.authorization, "Bearer t0k");
+  assert.ok(init.headers["user-agent"]);
+  assert.deepEqual(JSON.parse(init.body), { ref: "main" });
+});
+
+test("dispatch: reports a GitHub error without leaking the token", async () => {
+  const gh = github(401);
+  const logs = [];
+  const orig = console.log;
+  console.log = (m) => logs.push(String(m));
+  try {
+    const r = await dispatchPipeline({ GH_DISPATCH_TOKEN: "secret-xyz" }, gh.impl);
+    assert.deepEqual(r, { ok: false, reason: "http_401" });
+  } finally {
+    console.log = orig;
+  }
+  assert.ok(logs.every((l) => !l.includes("secret-xyz")));
+});
+
+test("dispatch: trims a pasted token's line break", async () => {
+  const gh = github(204);
+  await dispatchPipeline({ GH_DISPATCH_TOKEN: "t0k" + String.fromCharCode(13, 10) }, gh.impl);
+  assert.equal(gh.calls[0].init.headers.authorization, "Bearer t0k");
+});

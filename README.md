@@ -62,7 +62,7 @@ Optional: a repository **variable** `GEMINI_MODEL` overrides the default model (
 
 ### 3. Schedule
 
-`news-pipeline.yml` runs every 30 minutes (minutes 7 and 37). This matches the site's promise of fresh headlines. It stays cheap because Gemini only writes out new stories, or stories that at least two more sources have picked up since, capped at 10 stories per run (`MAX_AI_PER_RUN`, so a run stays well inside the job's 15-minute timeout; 12 via `MAX_AI_CATCHUP` while any written story still has an older `AI_VERSION`) and shared between the Hungarian, EU and world sections (2 : 1 : 1). A commit is only made when the data actually changed.
+`news-pipeline.yml` runs every 30 minutes (minutes 7 and 37). GitHub's own scheduler is not reliable for that: on this free repository it started the workflow only every 9-11 hours. So the Cloudflare Worker (below) has a cron trigger with the same times that starts the workflow through the GitHub API; the workflow's own `schedule` stays as a backup, and the `news-pipeline` concurrency group keeps two triggers from running at once. This matches the site's promise of fresh headlines. It stays cheap because Gemini only writes out new stories, or stories that at least two more sources have picked up since, capped at 10 stories per run (`MAX_AI_PER_RUN`, so a run stays well inside the job's 15-minute timeout; 12 via `MAX_AI_CATCHUP` while any written story still has an older `AI_VERSION`) and shared between the Hungarian, EU and world sections (2 : 1 : 1). A commit is only made when the data actually changed.
 
 **How a story is written (`pipeline/src/gemini.mjs`, `AI_VERSION` 5).** The only inputs are the outlets' headlines and leads, numbered F1, F2, …, plus verified background from `pipeline/src/background.mjs`: up to three hu.wikipedia summaries of the names the sources mention (W1, …) and up to two of our own explanations from `content/explain/` whose term appears in the sources (E1, …). Gemini returns every sentence with the ids it rests on. Then:
 
@@ -191,6 +191,13 @@ You need a Cloudflare account (free plan is enough) and Node 22+. Run these in P
    gh workflow run pages.yml --repo Bizaza-devs/politika360 --ref main
    ```
    Without the GitHub CLI: **Settings → Secrets and variables → Actions → Variables → New repository variable**, then **Actions → Deploy site to GitHub Pages → Run workflow**.
+
+5. Let the Worker start the news pipeline every 30 minutes. Create a fine-grained token at **GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token**: repository access *Only select repositories → politika360*, permission **Actions: Read and write**, nothing else. Then add it as a Worker secret (paste it when asked, never into a file) and deploy, so the cron in `wrangler.toml` is registered:
+   ```powershell
+   npx wrangler secret put GH_DISPATCH_TOKEN
+   npx wrangler deploy
+   ```
+   Check it after the next :07 or :37: **Actions → News pipeline** shows a `workflow_dispatch` run, and `npx wrangler tail` logs nothing (it logs only when the token is missing or GitHub refuses it). When the token expires, the pipeline falls back to GitHub's own schedule until you put a new one.
 
 To check it, select a word on the live site that has no underline (for example "EU" in a headline) and press "Magyarázd el". An answer labelled "Élő AI-magyarázat" should appear.
 
