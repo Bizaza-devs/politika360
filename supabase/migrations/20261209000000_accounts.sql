@@ -84,3 +84,5 @@ grant update (recovery_email) on public.profiles to authenticated;
 grant select on public.profiles to authenticated;
 grant select, insert, update, delete on public.saved_items, public.preferences to authenticated;
 revoke all on public.profiles, public.saved_items, public.preferences from anon;
+-- handle_new_user only runs as the auth.users trigger; nobody may call it through the API (/rest/v1/rpc).
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
