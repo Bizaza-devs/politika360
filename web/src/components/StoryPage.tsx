@@ -2,7 +2,8 @@
 
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, MessageCircleQuestion, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, BookOpen, MessageCircleQuestion, Sparkles } from "lucide-react";
+import { topicsForTerms } from "@/lib/topicLinks";
 import { aiTermId, markAiTerms, type FeedStory, type Outlet, type Segment, type StoryAi } from "@/lib/types";
 import { Coverage } from "./Coverage";
 import { Joey3D } from "./Joey3D";
@@ -56,6 +57,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
   const reportOf = (url: string) => story.reports.find((r) => r.url === url);
   const group = outlets.filter((o) => o.group === story.group);
   const path = `/hir/${story.id}/`;
+  const basics = topicsForTerms(ai.terms.map((t) => t.term));
 
   return (
     <article id={story.id} data-story={story.id} className="pb-14 pt-2">
@@ -228,6 +230,22 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
             ))}
           </ul>
         </section>
+      )}
+
+      {basics.length > 0 && (
+        <nav aria-label="Alapok ehhez a hírhez" data-basics className="mt-6 max-w-[64ch] space-y-1.5 font-head text-[14px] leading-snug">
+          {basics.map((t) => (
+            <p key={t.slug} className="flex items-start gap-1.5">
+              <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-ink-soft" aria-hidden />
+              <span>
+                <span className="text-ink-soft">Alapok: </span>
+                <Link href={`/alapok/${t.slug}/`} className="font-semibold underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+                  {t.title}
+                </Link>
+              </span>
+            </p>
+          ))}
+        </nav>
       )}
 
       <section aria-labelledby={`${story.id}-forrasok`} className="mt-8 max-w-[64ch] border-t-2 border-ink pt-5">
