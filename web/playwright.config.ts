@@ -5,8 +5,8 @@ import { defineConfig, devices } from "@playwright/test";
 const port = Number(process.env.PORT ?? 4173);
 export default defineConfig({
   testDir: "e2e",
-  // site.spec.ts needs the fixture build; real-data.spec.ts needs a build from real pipeline output.
-  testIgnore: process.env.REAL_DATA ? ["**/site.spec.ts"] : ["**/real-data.spec.ts"],
+  // site.spec.ts and alapok-eu.spec.ts need the fixture build; real-data.spec.ts needs a build from real pipeline output.
+  testIgnore: process.env.REAL_DATA ? ["**/site.spec.ts", "**/alapok-eu.spec.ts"] : ["**/real-data.spec.ts"],
   // Generous timeout: the link-audit tests load many pages and shared CI runners can be slow.
   timeout: 60_000,
   fullyParallel: true,
