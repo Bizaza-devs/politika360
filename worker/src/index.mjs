@@ -108,7 +108,9 @@ export async function handle(request, env, ctx, { fetchImpl = fetch, cache = glo
  * "Actions: read and write" and nothing else. Without it the trigger logs and does nothing.
  */
 export async function dispatchPipeline(env, fetchImpl = fetch) {
-  if (!env.GH_DISPATCH_TOKEN) {
+  // Trim: a secret piped in from PowerShell (Get-Clipboard | wrangler secret put) ends with a line break.
+  const token = String(env.GH_DISPATCH_TOKEN ?? "").trim();
+  if (!token) {
     console.log("pipeline dispatch skipped: GH_DISPATCH_TOKEN is not set");
     return { ok: false, reason: "not_configured" };
   }
@@ -118,7 +120,7 @@ export async function dispatchPipeline(env, fetchImpl = fetch) {
     method: "POST",
     headers: {
       accept: "application/vnd.github+json",
-      authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
+      authorization: `Bearer ${token}`,
       "content-type": "application/json",
       "user-agent": "politika360-worker",
       "x-github-api-version": "2022-11-28",
