@@ -93,6 +93,8 @@ Who covered a story is shown as a quiet row of dots, one per outlet in its group
 5. **A hét hírei, ellenőrzött forrásból:** hand-written news items with checked explanations (`content/news/`).
 6. **Hogyan dolgozunk** (`/hogyan-dolgozunk/`): the sources, how the AI is used and checked, the neutrality rules, what we never do, and how to report an error. Every story and explanation has a "Hibát találtam" link that opens a prefilled GitHub issue (no backend).
 
+7. **Politikusok** (`/politikusok/`, in the menu): a quick wiki of about 20 Hungarian politicians, searchable and grouped by office (never by "side"). Each person has a page (`/politikusok/<slug>/`) with a photo (Wikimedia Commons, with author and licence), base facts from Wikidata, and a **timeline read top to bottom**: each period has its years and a short neutral title beside it (above it on phones), 2-4 sentences in our own words with footnotes, its sources, and "Cikkek ebből az időszakból", our archived stories from that time. Periods slide in one by one as you scroll (not with reduced motion). At the end: "Legutóbbi cikkek róla". A politician's name in a story (lede, body, "Ki mit ír", "Háttér") links to their page once per story, and a Wikipedia person card in the explanation note links there too. See "Politicians" below.
+
 Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 2 outlets cover them.
 
 ### Explanations in context
@@ -132,6 +134,23 @@ How it works: Supabase Auth is email-based, so the site maps a username to a syn
 If sign-up says the login address domain is not accepted (Supabase rejects some reserved domains), set a domain you own instead, **before anyone signs up** (changing it later locks existing accounts out): `gh variable set AUTH_EMAIL_DOMAIN --body "users.<your-domain>"`, then redeploy.
 
 Privacy: preferred outlets can say something about a reader's views, so they are stored only in the browser unless the reader signs in, and then only in their own row; "Mindet törlöm" clears them. Deleting a user in Authentication → Users deletes all their rows.
+
+## News archive
+
+`data/articles.json` only keeps a 48-hour window. Every pipeline run also folds its stories into the archive, `data/archive/YYYY-MM/YYYY-MM-DD.json` (by the UTC day a story was first seen, one story per line so diffs stay small; `pipeline/src/archive.mjs`, one call in `run.mjs`):
+
+- A story is stored once, by id. Once archived it changes only when the pipeline changed it: a new write-up (`ai.generatedAt` differs) or new outlets reporting it. An archived write-up is never replaced by "no write-up", and nothing is deleted.
+- Written stories keep their full text, so their page `/hir/<id>/` is still built after they leave the feed: links never break. Headline clusters keep their outlets' links.
+- Each entry is tagged with the politicians it names (`people`, full names in base form or with a Hungarian ending; never a surname alone).
+- `node pipeline/scripts/backfill-archive.mjs` rebuilt the archive from every committed version of `articles.json` (safe to re-run). The news workflow commits `data/archive` together with `articles.json`.
+
+## Politicians
+
+- `content/politicians/index.json`: who is on the list and **why** (the written criterion: the President, the Speaker, the PM, every parliamentary party's chair and group leader, the Budapest mayor, the Hungarian EP delegation heads, and the 8 ministers our archive mentions most), their group, role and Wikipedia title. A hand-checked `parties` list can override a wrong Wikidata entry (with `partiesSource`).
+- `content/politicians/<slug>.json`: `facts` and `photo` (written by the refresh script) and `timeline`: periods with `from`, `to` (null = ongoing), `title`, `sentences` (each with `refs` into the period's `sources`). The first timelines were written by hand (no Gemini key was available) from hu.wikipedia, kormany.hu, europarl.europa.eu, valasztas.hu, sandorpalota.hu and news articles, in our own words; a period with thin sources was left out rather than padded. People without a timeline show only facts and articles, never an empty section.
+- `content/politicians/REVIEW.md` (generated): every timeline sentence with the sources it cites, for a human read-through.
+- `cd pipeline && node scripts/check-politicians.mjs` checks every page under the pipeline's rules (each sentence cites a source of its period; no `BANNED` stock phrases, no `LOADED` words or party labels in our own voice; 2-4 sentences, short titles, time order) and rewrites REVIEW.md. The same check runs in `npm test`.
+- `cd pipeline && node scripts/refresh-politicians.mjs` (by hand or weekly, **not** in the 30-minute job): updates the Wikidata facts and Commons photo credits, keeps the timelines, re-tags the archive with the current list, and prints how often each person appears in the archive (the minister part of the list follows this).
 
 ## Live explanations (Cloudflare Worker)
 
@@ -207,12 +226,12 @@ npm start                     # serves web/out at http://localhost:4173/politika
 ## Tests
 
 ```bash
-cd pipeline && npm test       # unit tests: parsing, filtering, grouping, Gemini calls (mocked), copy guard
+cd pipeline && npm test       # unit tests: parsing, filtering, grouping, Gemini calls (mocked), copy guard, archive, politician pages
 cd worker && npm test         # unit tests: input validation, CORS, rate limit, daily cap, cache, errors
 cd supabase && npm test       # Row Level Security of supabase/migrations on PGlite (Postgres in WebAssembly)
 cd web && npm test            # unit tests (vitest): username auth with a mocked client, sync/merge, feed ordering
 cd web && npx playwright install chromium
-cd web && npm run test:e2e    # builds with e2e/fixtures/articles.json, then runs Playwright on desktop and mobile
+cd web && npm run test:e2e    # builds with e2e/fixtures/articles.json and e2e/fixtures/archive, then runs Playwright on desktop and mobile
 ```
 
 The Playwright suite clicks every interactive part: header and footer navigation, term buttons, explanation chips, text selection, AI summaries and terms, saving and the account panel, the waitlist form and the mobile bottom sheet. It also fails on any console error or broken request. CI (`ci.yml`) runs both suites on pull requests.

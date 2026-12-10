@@ -1,7 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 // End-to-end tests run against the static export (npm run build) served under /politika360.
-// PORT picks another port when 4173 is taken (e.g. by another checkout's server, which would be reused).
+// PORT (default 4173) lets several checkouts run their suites at the same time without sharing a server.
 const port = Number(process.env.PORT ?? 4173);
 export default defineConfig({
   testDir: "e2e",
