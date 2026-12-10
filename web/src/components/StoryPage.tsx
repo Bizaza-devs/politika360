@@ -8,6 +8,7 @@ import { Coverage } from "./Coverage";
 import { Joey3D } from "./Joey3D";
 import type { JoeyState } from "./Joey";
 import { ReportError } from "./ReportError";
+import { linkNames } from "./PeopleText";
 
 type Props = {
   story: FeedStory;
@@ -37,6 +38,10 @@ const H = "font-head text-[13px] font-bold uppercase tracking-[0.1em]";
 export function StoryPage({ story, ai, outlets, failed, outletName, when, renderSegs, onOpenTerm, onParagraph, mood, narrow }: Props) {
   const used = new Set<number>();
   const paras = ai.body.map((p) => markAiTerms(p, story.id, ai.terms, used));
+  // Politicians' names link to their page, once per story, at the first mention (lede, then body, then the rest).
+  const seenNames = new Set<string>();
+  const withNames = (segs: Segment[]) =>
+    segs.map((s, k) => (s.kind === "text" ? <Fragment key={k}>{linkNames(s.text, seenNames)}</Fragment> : <Fragment key={k}>{renderSegs([s])}</Fragment>));
   const words = [ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length;
   const minutes = Math.max(1, Math.round(words / 200));
   const anchor = (i: number) => `${story.id}-r${i}`;
@@ -76,7 +81,9 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
           {story.reports.length} forrás alapján{story.group !== "hu" && " (angol nyelvű források)"}
         </span>
       </div>
-      <p className="mt-5 max-w-[60ch] font-text text-[21px] leading-[1.45]">{ai.lede}</p>
+      <p className="mt-5 max-w-[60ch] font-text text-[21px] leading-[1.45]">
+        {linkNames(ai.lede, seenNames)}
+      </p>
 
       {/* Joey beside the text: he is the one who explains what you select. */}
       <div className="mt-6 flex max-w-[64ch] items-center gap-3 rounded-2xl bg-mist/50 p-3 pr-5">
@@ -118,7 +125,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
               </h3>
             )}
             <p data-para={i}>
-              {renderSegs(segs)}
+              {withNames(segs)}
               {ai.notes?.[i]?.trim() && (
                 <button
                   type="button"
@@ -156,7 +163,9 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
                   {(v.author ?? r?.author) && <p className="font-head text-[13px] text-ink-soft">Szerző: {v.author ?? r?.author}</p>}
                   <ul className="mt-2.5 flex-1 space-y-2 font-text text-[17px] leading-[1.5]">
                     {v.sentences.map((t, k) => (
-                      <li key={k}>{t}</li>
+                      <li key={k}>
+                        {linkNames(t, seenNames)}
+                      </li>
                     ))}
                   </ul>
                   <a
@@ -193,7 +202,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
           <ul className="mt-3 space-y-3 font-text text-[17px] leading-[1.55]">
             {ai.background.map((b, k) => (
               <li key={k}>
-                {b.text}{" "}
+                {linkNames(b.text, seenNames)}{" "}
                 <span className="whitespace-nowrap font-head text-[12.5px] text-ink-soft">
                   (
                   {b.kind === "wikipedia" && b.url ? (

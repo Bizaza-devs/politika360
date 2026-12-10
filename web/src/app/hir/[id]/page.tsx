@@ -3,12 +3,29 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { NewsReader } from "@/components/NewsReader";
 import { getExplains, getFeed, getNews } from "@/lib/news";
-import { writeUp } from "@/lib/types";
+import { archivedWritten } from "@/lib/politicians";
+import { writeUp, type Feed } from "@/lib/types";
 
-// One static page per written-out story; the site is rebuilt whenever the pipeline commits new data.
+// One static page per written-out story, today's and archived ones (data/archive), so a story's link keeps
+// working after it leaves the 48-hour feed. The site is rebuilt whenever the pipeline commits new data.
 export const dynamicParams = false;
 
-const written = () => (getFeed()?.stories ?? []).filter((s) => writeUp(s));
+const written = () => {
+  const live = (getFeed()?.stories ?? []).filter((s) => writeUp(s));
+  const ids = new Set(live.map((s) => s.id));
+  return [...live, ...archivedWritten().filter((s) => !ids.has(s.id))];
+};
+
+/** The feed for a story page: an archived story that is no longer live is added to it, so the reader can show it. */
+function feedFor(id: string): Feed | null {
+  const feed = getFeed();
+  if (feed?.stories.some((s) => s.id === id)) return feed;
+  const old = archivedWritten().find((s) => s.id === id);
+  if (!old) return feed;
+  const { people: _people, ...story } = old;
+  void _people;
+  return feed ? { ...feed, stories: [...feed.stories, story] } : { version: 2, generatedAt: story.latest, windowHours: 48, outlets: [], failed: [], stories: [story] };
+}
 
 export function generateStaticParams() {
   const ids = written().map((s) => ({ id: s.id }));
@@ -28,7 +45,7 @@ const dateFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", month: "long
 
 export default async function StoryRoute({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const feed = getFeed();
+  const feed = feedFor(id);
   return (
     <>
       <Header date={dateFmt.format(feed ? new Date(feed.generatedAt) : new Date())} />
