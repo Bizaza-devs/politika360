@@ -50,13 +50,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: node src/run.mjs ${{ inputs.no_ai && '--no-ai' || '' }}
-      - name: Commit data/articles.json
+      - name: Commit data/articles.json and data/archive
         if: steps.run.outputs.changed == 'true'
         working-directory: .
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/articles.json
+          git add data/articles.json data/archive
           git commit -m "data: update articles ($(date -u +%Y-%m-%dT%H:%MZ))"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"

@@ -6,6 +6,7 @@
 //         MAX_AI_PER_RUN   (default 10)   new Gemini write-ups per run, keeps cost, run time and rate limits low
 //         MAX_AI_CATCHUP   (default 12)   the same while any written story still has an older AI_VERSION
 //         ARTICLES_PATH    (default ../data/articles.json)
+//         ARCHIVE_DIR      (default: archive/ next to ARTICLES_PATH) monthly story archive, see archive.mjs
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -14,6 +15,7 @@ import { fetchOutlet, guessCategory, isRelevant } from "./feeds.mjs";
 import { cluster, rank, storyId } from "./cluster.mjs";
 import { AI_VERSION, DEFAULT_MODEL, explainStory, FatalGeminiError } from "./gemini.mjs";
 import { gatherBackground } from "./background.mjs";
+import { archiveFeed } from "./archive.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(process.env.ARTICLES_PATH ?? join(here, "..", "..", "data", "articles.json"));
@@ -154,7 +156,8 @@ async function main() {
   };
 
   const comparable = (d) => JSON.stringify({ failed: d?.failed, stories: d?.stories });
-  const changed = comparable(doc) !== comparable(prev);
+  const archived = archiveFeed(doc, { dir: process.env.ARCHIVE_DIR ?? join(dirname(OUT), "archive") }); // see archive.mjs
+  const changed = archived.length > 0 || comparable(doc) !== comparable(prev);
   if (changed) {
     mkdirSync(dirname(OUT), { recursive: true });
     writeFileSync(OUT, JSON.stringify(doc, null, 1) + "\n");
@@ -168,7 +171,8 @@ async function main() {
   console.log(
     `pipeline: ${headlines} headlines -> ${doc.stories.length} stories (${byGroup}; ${withAi} written out, ${made} new); ` +
       `failed sources: ${failed.map((f) => `${f.id} (${f.error})`).join(", ") || "none"}; ` +
-      (changed ? `wrote ${OUT}` : "no changes, file left as is"),
+      (changed ? `wrote ${OUT}` : "no changes, file left as is") +
+      (archived.length ? `; archive: ${archived.join(", ")}` : ""),
   );
 }
 
