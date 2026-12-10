@@ -14,6 +14,7 @@ import { fetchOutlet, guessCategory, isRelevant } from "./feeds.mjs";
 import { cluster, rank, storyId } from "./cluster.mjs";
 import { AI_VERSION, DEFAULT_MODEL, explainStory, FatalGeminiError } from "./gemini.mjs";
 import { gatherBackground } from "./background.mjs";
+import { updateDaily } from "./daily.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(process.env.ARTICLES_PATH ?? join(here, "..", "..", "data", "articles.json"));
@@ -152,8 +153,11 @@ async function main() {
     failed,
     stories: stories.map(publicStory),
   };
+  // "3 perc alatt a nap": rewritten once a day and when the top stories change, otherwise carried over (daily.mjs).
+  const daily = await updateDaily(prev?.daily, doc.stories, { apiKey, model, now });
+  if (daily) doc.daily = daily;
 
-  const comparable = (d) => JSON.stringify({ failed: d?.failed, stories: d?.stories });
+  const comparable = (d) => JSON.stringify({ failed: d?.failed, stories: d?.stories, daily: d?.daily });
   const changed = comparable(doc) !== comparable(prev);
   if (changed) {
     mkdirSync(dirname(OUT), { recursive: true });

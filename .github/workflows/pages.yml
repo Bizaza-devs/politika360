@@ -40,6 +40,11 @@ jobs:
         env:
           # Public URL of the explain Worker (repository variable, not a secret). Empty = live explanations off.
           NEXT_PUBLIC_EXPLAIN_API: ${{ vars.EXPLAIN_API_URL }}
+          # Accounts (repository variables, public by design; Row Level Security protects the data). Empty = accounts
+          # off: saves and preferences stay in the browser. See README "Accounts (Supabase)".
+          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          NEXT_PUBLIC_AUTH_EMAIL_DOMAIN: ${{ vars.AUTH_EMAIL_DOMAIN }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

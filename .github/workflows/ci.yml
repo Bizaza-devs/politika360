@@ -26,6 +26,21 @@ jobs:
       - run: npm ci
       - run: npm test
 
+  supabase:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: supabase
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: supabase/package-lock.json
+      - run: npm ci
+      - run: npm test # the migration's Row Level Security policies, on PGlite
+
   worker:
     runs-on: ubuntu-latest
     defaults:
@@ -52,6 +67,8 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
       - run: npm ci
+      - run: npm run lint
+      - run: npm test # unit tests: auth (mocked client), sync, feed ordering
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e # next build (includes the type check) with e2e/fixtures/articles.json, then Playwright
       - uses: actions/upload-artifact@v4

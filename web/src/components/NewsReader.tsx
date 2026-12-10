@@ -28,6 +28,9 @@ import Link from "next/link";
 import { StoryRow } from "./StoryRow";
 import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
 import { lookupWikipedia, type WikiSummary } from "@/lib/wiki";
+import { forYou, pickTop } from "@/lib/personalize";
+import { getPrefs, hasPrefs, PREFS_EVENT, emptyPrefs, type Prefs } from "@/lib/prefs";
+import { DailyBrief, dailyIsFresh } from "./DailyBrief";
 
 const tz = "Europe/Budapest";
 const dateFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", timeZone: tz });
@@ -52,23 +55,6 @@ function when(iso: string, ref: string) {
 }
 
 const newestFirst = (a: FeedStory, b: FeedStory) => b.latest.localeCompare(a.latest);
-
-/**
- * The hero: the written-out story most sources covered in the last 12 hours (Hungarian first, newest
- * wins a tie), so the first thing a reader sees can be read and explained. Without written stories,
- * the most-covered Hungarian headline.
- */
-function pickLead(stories: FeedStory[], ref: string): FeedStory | undefined {
-  const since = Date.parse(ref) - 12 * 3600e3;
-  const best = (pool: FeedStory[]) =>
-    [...pool].sort((a, b) => Number(b.group === "hu") - Number(a.group === "hu") || b.reports.length - a.reports.length || newestFirst(a, b))[0];
-  const written = stories.filter((s) => writeUp(s));
-  const recentWritten = written.filter((s) => Date.parse(s.latest) >= since);
-  if (recentWritten.length) return best(recentWritten);
-  if (written.length) return best(written);
-  const recent = stories.filter((s) => s.group === "hu" && Date.parse(s.latest) >= since);
-  return best(recent.length ? recent : stories.filter((s) => s.group === "hu")) ?? stories[0];
-}
 
 type Props = {
   news: NewsItem[];
@@ -123,10 +109,23 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
   const stories = useMemo(() => feed?.stories ?? [], [feed]);
   const page = storyId ? stories.find((s) => s.id === storyId) : undefined;
   const pageAi = page ? writeUp(page) : null;
-  const lead = useMemo(() => pickLead(stories, ref), [stories, ref]);
-  const leadAi = lead ? writeUp(lead) : null;
-  const written = useMemo(() => stories.filter((s) => writeUp(s)).sort(newestFirst), [stories]);
-  const headlines = useMemo(() => stories.filter((s) => !writeUp(s)).sort(newestFirst), [stories]);
+  // The reader's preferences live in this browser (and their account): read after mount, so the static page and
+  // the first render match; "Neked" appears once they are known.
+  const [prefs, setPrefsState] = useState<Prefs>(emptyPrefs);
+  useEffect(() => {
+    const sync = () => setPrefsState(getPrefs());
+    sync();
+    window.addEventListener(PREFS_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(PREFS_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
+  const mine = useMemo(() => (pageAi ? [] : forYou(stories, prefs, (id) => outletName(id).replace(/­/g, ""))), [stories, prefs, pageAi, outletName]);
+  const mineIds = useMemo(() => new Set(mine.map((m) => m.story.id)), [mine]);
+  const written = useMemo(() => stories.filter((s) => writeUp(s) && !mineIds.has(s.id)).sort(newestFirst), [stories, mineIds]);
+  const headlines = useMemo(() => stories.filter((s) => !writeUp(s) && !mineIds.has(s.id)).sort(newestFirst), [stories, mineIds]);
   const inTab = (c: Category) => tab === "Mind" || c === tab;
   const writtenInTab = written.filter((s) => inTab(writeUp(s)!.category));
   const writtenShown = writtenInTab.slice(0, storyLimit);
@@ -135,9 +134,9 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
   const newsShown = news.filter((n) => inTab(n.category));
   const count = (c: Tab) =>
     c === "Mind" ? stories.length + news.length : stories.filter((s) => (writeUp(s)?.category ?? s.category) === c).length + news.filter((n) => n.category === c).length;
-  const more = written.filter((s) => s.id !== lead?.id).slice(0, 3);
-  // Today's top three: the lead story first when it is written out, then the next written ones.
-  const top = leadAi && lead ? [lead, ...more].slice(0, 3) : written.slice(0, 3).length ? written.slice(0, 3) : lead ? [lead] : [];
+  // Today's top three: written-out stories from the last day, Hungarian and EU first (see pickTop).
+  const top = useMemo(() => pickTop(stories, ref), [stories, ref]);
+  const writtenCount = useMemo(() => stories.filter((s) => writeUp(s)).length, [stories]);
   const groupNames = (g: string) => outlets.filter((o) => o.group === g).map((o) => o.name.replace(/­/g, ""));
 
   // Checked explanations win over the pipeline's AI ones when both exist.
@@ -343,6 +342,8 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
     clearActive();
   };
 
+  const openPrefs = () => window.dispatchEvent(new CustomEvent("p360:open-account", { detail: "prefs" }));
+
   const openNews = (slug: string) => {
     setSheetOpen(false);
     setTab("Mind");
@@ -372,7 +373,7 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
             <p className="font-bold uppercase tracking-[0.14em]">Napi kiemelés</p>
             <p className="text-ink-soft">
               Frissítve <time dateTime={ref}>{at(ref)}</time> · {groupNames("hu").length} magyar lap, {groupNames("eu").length} uniós intézmény,{" "}
-              {groupNames("world").length} nemzetközi lap · ma {written.length} hír kiírva, {Object.keys(aiMap).length} fogalom elmagyarázva
+              {groupNames("world").length} nemzetközi lap · ma {writtenCount} hír kiírva, {Object.keys(aiMap).length} fogalom elmagyarázva
             </p>
           </div>
 
@@ -460,10 +461,75 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
                 );
               })}
             </ol>
-            <a href={written.length ? "#kiirva" : "#friss"} className="mt-5 inline-flex items-center gap-2 font-head text-[15px] font-bold underline underline-offset-[4px] hover:bg-marker">
+            <a href={writtenCount ? "#kiirva" : "#friss"} className="mt-5 inline-flex items-center gap-2 font-head text-[15px] font-bold underline underline-offset-[4px] hover:bg-marker">
               Az összes friss hír <ArrowDown className="h-4 w-4" aria-hidden />
             </a>
           </div>
+        </div>
+      </section>
+
+      {dailyIsFresh(feed?.daily, ref) && <DailyBrief daily={feed!.daily!} stories={stories} />}
+
+      {/* FOR YOU: stories matching the reader's outlets, authors, categories and topics; a prompt when none are set. */}
+      <section aria-labelledby="neked" data-section="neked" className="border-b-2 border-ink">
+        <div className="mx-auto max-w-[1240px] px-5 py-8">
+          {mine.length > 0 ? (
+            <>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h2 id="neked" className="font-head text-[30px] font-extrabold tracking-[-0.03em] sm:text-[34px]">
+                  Neked
+                </h2>
+                <button type="button" onClick={openPrefs} className="font-head text-[13px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+                  Mi érdekel? Beállítás
+                </button>
+              </div>
+              <p className="mt-1 max-w-[62ch] font-text text-[16px] leading-snug text-ink-soft">
+                Az általad választott lapok, szerzők, rovatok és témák hírei, a legtöbb egyezés elöl.
+              </p>
+              <ol className="mt-3">
+                {mine.map(({ story: s, reasons }) => {
+                  const ai = writeUp(s);
+                  return (
+                    <li key={s.id} id={s.id} data-story={s.id} data-foryou={s.id} className="scroll-mt-24 border-t border-ink/12 py-4 first:border-t-0">
+                      <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[12.5px] text-ink-soft">
+                        <span className="font-semibold text-ink">{ai?.category ?? s.category}</span>
+                        <span aria-hidden>/</span>
+                        <time dateTime={s.latest}>{at(s.latest)}</time>
+                        <span aria-hidden>/</span>
+                        <span>Mert érdekel: {reasons.join(", ")}</span>
+                      </p>
+                      <h3 className="mt-1 font-head text-[20px] font-extrabold leading-[1.2] tracking-[-0.015em] sm:text-[22px]">
+                        {ai ? (
+                          <Link href={`/hir/${s.id}/`} className="underline decoration-transparent decoration-2 underline-offset-[4px] hover:decoration-ink">
+                            {ai.headline}
+                          </Link>
+                        ) : (
+                          <a href={s.reports[0].url} target="_blank" rel="noopener" className="underline decoration-transparent decoration-2 underline-offset-[4px] hover:decoration-ink">
+                            {s.title}
+                          </a>
+                        )}
+                      </h3>
+                      <div className="mt-1.5">
+                        <Coverage outlets={outlets.filter((o) => o.group === s.group)} reported={s.reports.map((r) => r.outlet)} failed={failed} />
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          ) : (
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-2 font-head text-[15px]">
+              <span id="neked" className="font-extrabold">
+                Neked
+              </span>
+              <span className="text-ink-soft">
+                {hasPrefs(prefs) ? "Most nincs a beállításaidnak megfelelő hír." : "Válaszd ki, mely lapok, szerzők és témák érdekelnek, és ezek hírei kerülnek előre."}
+              </span>
+              <button type="button" onClick={openPrefs} className="rounded-full border-2 border-ink px-4 py-1 font-bold hover:bg-marker">
+                {hasPrefs(prefs) ? "Beállítások" : "Beállítom"}
+              </button>
+            </p>
+          )}
         </div>
       </section>
 
