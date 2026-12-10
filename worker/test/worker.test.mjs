@@ -252,7 +252,6 @@ test("dispatch: reports a GitHub error without leaking the token", async () => {
 
 test("dispatch: trims a pasted token's line break", async () => {
   const gh = github(204);
-  await dispatchPipeline({ GH_DISPATCH_TOKEN: "t0k
-" }, gh.impl);
+  await dispatchPipeline({ GH_DISPATCH_TOKEN: "t0k" + String.fromCharCode(13, 10) }, gh.impl);
   assert.equal(gh.calls[0].init.headers.authorization, "Bearer t0k");
 });
