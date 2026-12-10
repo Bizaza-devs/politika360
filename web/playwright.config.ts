@@ -1,6 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
 
 // End-to-end tests run against the static export (npm run build) served under /politika360.
+// PORT (default 4173) lets several checkouts run their suites at the same time without sharing a server.
+const port = Number(process.env.PORT ?? 4173);
 export default defineConfig({
   testDir: "e2e",
   // site.spec.ts needs the fixture build; real-data.spec.ts needs a build from real pipeline output.
@@ -10,10 +12,10 @@ export default defineConfig({
   fullyParallel: true,
   retries: process.env.CI ? 1 : 0,
   reporter: [["list"]],
-  use: { baseURL: "http://localhost:4173/politika360/", trace: "retain-on-failure" },
+  use: { baseURL: `http://localhost:${port}/politika360/`, trace: "retain-on-failure" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1360, height: 900 } } },
     { name: "mobile", use: { ...devices["Pixel 7"] } },
   ],
-  webServer: { command: "node e2e/serve.mjs", url: "http://localhost:4173/politika360/", reuseExistingServer: true },
+  webServer: { command: "node e2e/serve.mjs", url: `http://localhost:${port}/politika360/`, reuseExistingServer: true },
 });

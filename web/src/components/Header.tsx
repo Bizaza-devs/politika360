@@ -22,6 +22,9 @@ export function Header({ date }: { date?: string }) {
             <Link href="/#mi-ez" className="hover:underline">
               Mi ez?
             </Link>
+            <Link href="/politikusok/" className="hover:underline">
+              Politikusok
+            </Link>
             <Link href="/hogyan-dolgozunk/" className="hover:underline">
               Hogyan dolgozunk
             </Link>
@@ -29,6 +32,10 @@ export function Header({ date }: { date?: string }) {
               Iskoláknak
             </Link>
           </nav>
+          {/* Phones have no menu row; the politicians' pages get a short link of their own. */}
+          <Link href="/politikusok/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] sm:hidden">
+            Politikusok
+          </Link>
           {date && <p className="hidden font-head text-[13px] text-ink-soft first-letter:uppercase xl:block">{date}</p>}
           <AccountButton />
         </div>

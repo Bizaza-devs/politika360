@@ -7,6 +7,8 @@ import type { Explain, NewsItem } from "@/lib/types";
 import type { LiveExplanation, LiveKind } from "@/lib/liveExplain";
 import type { WikiSummary } from "@/lib/wiki";
 import { Diagram } from "./Diagram";
+import Link from "next/link";
+import { personByWikiTitle } from "@/lib/people";
 import { Joey } from "./Joey";
 import { isSaved, SAVED_EVENT, toggleSaved } from "@/lib/saved";
 
@@ -374,6 +376,8 @@ const LABEL = "font-head text-[12px] font-bold uppercase tracking-[0.06em] text-
  */
 function WikiBlock({ wiki }: { wiki: WikiSummary }) {
   const box = wiki.kind !== "other" && wiki.facts.length > 0;
+  // A politician we have a page about: link their timeline here, before the Wikipedia link.
+  const ours = wiki.kind === "person" ? personByWikiTitle(wiki.title) : undefined;
   const photo = wiki.thumbnail && (
     // eslint-disable-next-line @next/next/no-img-element -- a remote Wikimedia thumbnail on a static site
     <img
@@ -418,6 +422,15 @@ function WikiBlock({ wiki }: { wiki: WikiSummary }) {
             {wiki.extract}
           </p>
         </div>
+      )}
+      {ours && (
+        <Link
+          href={`/politikusok/${ours.slug}/`}
+          data-person-link={ours.slug}
+          className="block border-t border-ink/10 bg-note px-4 py-2 font-head text-[13.5px] font-bold underline underline-offset-[3px] hover:bg-marker"
+        >
+          {ours.name} életútja időrendben, forrásokkal (Politikusok)
+        </Link>
       )}
       <div className="border-t border-ink/10 bg-mist/40 px-4 py-2">
         <a href={wiki.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-head text-[13px] font-bold underline underline-offset-[3px] hover:text-ink-soft">

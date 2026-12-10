@@ -1,7 +1,8 @@
 // Copies the shared content (../content) into src/content so the app can import it at build time,
 // and the pipeline's ../data/articles.json next to it. The articles file is also published at
 // <site>/data/articles.json so anyone can reuse or check the data.
-// ARTICLES_FILE overrides the articles source (the e2e tests use a fixture).
+// ARTICLES_FILE overrides the articles source (the e2e tests use a fixture); ARCHIVE_DIR does the same for the
+// news archive (../data/archive, see pipeline/src/archive.mjs), which is copied to src/content/archive.
 import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,6 +12,7 @@ const src = join(here, "..", "..", "content");
 const dest = join(here, "..", "src", "content");
 const articles = resolve(process.env.ARTICLES_FILE ?? join(here, "..", "..", "data", "articles.json"));
 const publicData = join(here, "..", "public", "data");
+const archive = resolve(process.env.ARCHIVE_DIR ?? join(here, "..", "..", "data", "archive"));
 
 if (!existsSync(src)) {
   console.error(`sync-content: missing ${src}`);
@@ -28,4 +30,11 @@ if (existsSync(articles)) {
   console.log(`sync-content: copied ../content and ${articles}`);
 } else {
   console.warn(`sync-content: ${articles} not found; the live feed will be empty (run the pipeline: cd pipeline && npm run update)`);
+}
+
+if (existsSync(archive)) {
+  cpSync(archive, join(dest, "archive"), { recursive: true });
+  console.log(`sync-content: copied the archive from ${archive}`);
+} else {
+  console.warn(`sync-content: ${archive} not found; only the stories of the last 48 hours get pages`);
 }
