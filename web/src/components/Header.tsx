@@ -10,14 +10,20 @@ export function Header({ date }: { date?: string }) {
           <Link href="/" aria-label="Politika360, a mai hírek">
             <Logo />
           </Link>
-          <p className="hidden font-text text-[16px] italic text-ink-soft md:block">
+          <p className="hidden font-text text-[16px] italic text-ink-soft xl:block">
             Nem mondjuk meg, kire szavazz. Megmutatjuk, miről szól.
           </p>
         </div>
         <div className="flex items-center gap-5">
-          <nav aria-label="Fő navigáció" className="hidden gap-5 font-head text-[14px] font-semibold sm:flex">
+          <nav aria-label="Fő navigáció" className="hidden gap-5 whitespace-nowrap font-head text-[14px] font-semibold lg:flex">
             <Link href="/#friss" className="hover:underline">
               Hírek
+            </Link>
+            <Link href="/alapok/" className="hover:underline">
+              Alapok
+            </Link>
+            <Link href="/eu/" className="hover:underline">
+              EU-térkép
             </Link>
             <Link href="/#mi-ez" className="hover:underline">
               Mi ez?
@@ -33,6 +39,24 @@ export function Header({ date }: { date?: string }) {
           <AccountButton />
         </div>
       </div>
+      {/* Phones and tablets: the same menu as a scrollable row under the logo. */}
+      <nav aria-label="Menü" className="flex gap-5 overflow-x-auto border-t border-ink/15 px-5 py-2 font-head text-[14px] font-semibold lg:hidden">
+        <Link href="/#friss" className="shrink-0 hover:underline">
+          Hírek
+        </Link>
+        <Link href="/alapok/" className="shrink-0 hover:underline">
+          Alapok
+        </Link>
+        <Link href="/eu/" className="shrink-0 hover:underline">
+          EU-térkép
+        </Link>
+        <Link href="/hogyan-dolgozunk/" className="shrink-0 hover:underline">
+          Hogyan dolgozunk
+        </Link>
+        <Link href="/iskolaknak/" className="shrink-0 hover:underline">
+          Iskoláknak
+        </Link>
+      </nav>
     </header>
   );
 }
