@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-18T18:21:02.719Z",
+ "generatedAt": "2026-12-18T22:24:12.398Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -124,190 +124,21 @@
    "group": "world"
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "id": "telex",
+   "error": "HTTP 403"
+  },
+  {
+   "id": "klubradio",
+   "error": "HTTP 403"
+  },
+  {
+   "id": "france24",
+   "error": "HTTP 403"
+  }
+ ],
  "stories": [
-  {
-   "id": "s-5b2339a873",
-   "group": "hu",
-   "title": "Velkey: Nyomoznak a Rogán Antal amerikai szankciós ügyére költött több tízmilliónyi közpénz miatt",
-   "latest": "2026-12-18T15:29:00.000Z",
-   "firstSeen": "2026-12-18T13:17:06.028Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "Velkey: Nyomoznak a Rogán Antal amerikai szankciós ügyére költött több tízmilliónyi közpénz miatt",
-     "url": "https://444.hu/2026/12/18/velkey-nyomoznak-a-rogan-antal-amerikai-szankcios-ugyere-koltott-tobb-tizmillionyi-kozpenz-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-18T10:01:50.000Z",
-     "author": "Benics Márk"
-    },
-    {
-     "outlet": "hvg",
-     "title": "Hűtlen kezelés miatt indult nyomozás, mert Rogán Antalt közpénzből vetették le az amerikai szankciós listáról",
-     "url": "https://hvg.hu/itthon/20261218_hutlen-kezeles-miatt-indult-nyomozas-rogan-antalnak-az-amerikai-szankcios-listarol-lekerulese-ugyeben",
-     "published": "2026-12-18T10:25:43.000Z"
-    },
-    {
-     "outlet": "hang",
-     "title": "Velkey szerint nyomozás indult a Rogán Antal szankciós ügyére költött közpénz miatt",
-     "url": "https://hang.hu/belfold/velkey-szerint-nyomozas-indult-a-rogan-antal-szankcios-ugyere-koltott-kozpenz-miatt-194770",
-     "published": "2026-12-18T10:42:00.000Z"
-    },
-    {
-     "outlet": "index",
-     "title": "Nyomozás indult Rogán Antal amerikai szankciós listájának ügyében",
-     "url": "https://index.hu/belfold/2026/12/18/velkey-gyorgy-hutlen-kezeles-nemzeti-nyomozo-iroda-nyomzas-rogan-antal-szankcios-lista/",
-     "published": "2026-12-18T12:08:00.000Z",
-     "author": "Szántó Dávid István"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Nyomozás indult Rogán Antal amerikai szankciós listás ügyében",
-     "url": "http://www.klubradio.hu/hirek/nyomozas-indult-rogan-antal-amerikai-szankcios-listas-ugyeben-166577",
-     "published": "2026-12-18T15:29:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Nyomozás indult a Rogán Antal amerikai szankciós ügyére költött közpénz miatt",
-    "lede": "Hűtlen kezelés miatt nyomozást indított a Nemzeti Nyomozó Iroda a Rogán Antal amerikai szankciós ügyére költött közpénzek ügyében.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "hűtlen kezelés",
-      "surface": "Hűtlen kezelés",
-      "explanation": "Olyan bűncselekmény, amelyet az követ el, aki a kezelésére bízott idegen vagyon felügyeletéből eredő kötelességét megszegve vagyoni hátrányt okoz.",
-      "inContext": "A Nemzeti Nyomozó Iroda hűtlen kezelés gyanújával indított nyomozást a közpénzek felhasználása miatt.",
-      "example": "Amikor egy cég vezetője indokolatlanul drága szerződést köt a saját ismerősével a cég pénzéből."
-     }
-    ],
-    "background": [
-     {
-      "text": "Rogán Antal magyar politikus és közgazdász, aki 1998 és 2026 között országgyűlési képviselő.",
-      "kind": "wikipedia",
-      "title": "Rogán Antal",
-      "url": "https://hu.wikipedia.org/wiki/Rog%C3%A1n_Antal"
-     },
-     {
-      "text": "A Készenléti Rendőrség Nemzeti Nyomozó Iroda bűnügyi feladatokat ellátó nyomozó hatóság.",
-      "kind": "wikipedia",
-      "title": "Nemzeti Nyomozó Iroda",
-      "url": "https://hu.wikipedia.org/wiki/Nemzeti_Nyomoz%C3%B3_Iroda"
-     },
-     {
-      "text": "A külügyminisztérium a független államok külpolitikájának végrehajtó szerve.",
-      "kind": "wikipedia",
-      "title": "Külügyminisztérium",
-      "url": "https://hu.wikipedia.org/wiki/K%C3%BCl%C3%BCgyminiszt%C3%A9rium"
-     }
-    ],
-    "body": [
-     "A Külügyminisztérium államtitkára, Velkey György tett feljelentést az ügyben."
-    ],
-    "views": [
-     {
-      "outlet": "index",
-      "author": "Szántó Dávid István",
-      "title": "Nyomozás indult Rogán Antal amerikai szankciós listájának ügyében",
-      "url": "https://index.hu/belfold/2026/12/18/velkey-gyorgy-hutlen-kezeles-nemzeti-nyomozo-iroda-nyomzas-rogan-antal-szankcios-lista/",
-      "sentences": [
-       "A feljelentést december elején nyújtották be."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-18T13:17:43.848Z",
-    "basedOn": 4
-   }
-  },
-  {
-   "id": "s-6ff6ab296f",
-   "group": "hu",
-   "title": "Magyar Péter: Lehet követni Balog Zoltán példáját, és felelősséget vállalni",
-   "latest": "2026-12-18T12:26:00.000Z",
-   "firstSeen": "2026-12-18T13:17:06.028Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Magyar Péter: Lehet követni Balog Zoltán példáját, és felelősséget vállalni",
-     "url": "https://magyarhirlap.hu/kronika/20261218-magyar-peter-lehet-kovetni-balog-zoltan-peldajat-es-felelosseget-vallalni",
-     "published": "2026-12-18T12:01:00.000Z"
-    },
-    {
-     "outlet": "telex",
-     "title": "Magyar Péter Balog bocsánatkéréséről: Lehet követni a példáját, és felelősséget vállalni!",
-     "url": "https://telex.hu/belfold/2026/12/18/magyar-peter-reagalt-balog-zoltan-meghallgatasara",
-     "published": "2026-12-18T12:19:22.000Z",
-     "author": "Vida Benjámin"
-    },
-    {
-     "outlet": "index",
-     "title": "Magyar Péter Balog Zoltán bocsánatkéréséről: Lehet követni a példáját, és felelősséget vállalni!",
-     "url": "https://index.hu/belfold/2026/12/18/magyar-peter-balog-zoltan-bocsanatkeres-bizottsagi-ules/",
-     "published": "2026-12-18T12:22:00.000Z",
-     "author": "Szántó Dávid István"
-    },
-    {
-     "outlet": "hang",
-     "title": "Magyar Péter: Lehet követni Balog Zoltán példáját",
-     "url": "https://hang.hu/belfold/magyar-peter-lehet-kovetni-balog-zoltan-peldajat-194772",
-     "published": "2026-12-18T12:26:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Magyar Péter szerint lehet követni Balog Zoltán példáját",
-    "lede": "Balog Zoltán meghallgatásán bocsánatot kért a rendszer áldozataitól, amire Magyar Péter reagált.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "vizsgálóbizottság",
-      "surface": "vizsgálóbizottság",
-      "explanation": "Olyan ideiglenes testület, amelyet a parlament hoz létre egy adott ügy feltárására.",
-      "inContext": "Balog Zoltánt a kegyelmi ügy felelőseit feltáró vizsgálóbizottság hallgatta meg.",
-      "example": "A képviselők bizottságot alakítanak egy közpénzköltési ügy kivizsgálására."
-     }
-    ],
-    "body": [
-     "Balog Zoltán a vizsgálóbizottság ülésén elismerte a felelősségét a gyermekvédelmi rendszer hiányosságaival kapcsolatban. A volt minisztert a vizsgálóbizottság hallgatta meg. Magyar Péter úgy nyilatkozott, hogy lehet követni a példáját és felelősséget vállalni."
-    ],
-    "views": [
-     {
-      "outlet": "24hu",
-      "author": "Dienes Gábriel",
-      "title": "Magyar Péter: Lehet követni Balog Zoltán példáját",
-      "url": "https://24.hu/belfold/2026/12/18/magyar-balog-bocsanat-pelda/",
-      "sentences": [
-       "A 24.hu cikke idézi Balog szavait, amely szerint mindenkitől bocsánatot kér, akik a rendszer hiányosságai miatt áldozattá váltak."
-      ]
-     },
-     {
-      "outlet": "hang",
-      "title": "Magyar Péter: Lehet követni Balog Zoltán példáját",
-      "url": "https://hang.hu/belfold/magyar-peter-lehet-kovetni-balog-zoltan-peldajat-194772",
-      "sentences": [
-       "A Magyar Hang beszámolója alapján Magyar Péter felelősségvállalást vár a miniszterelnöktől."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 6,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-18T13:17:27.810Z",
-    "basedOn": 5
-   }
-  },
   {
    "id": "s-22dbc4ff72",
    "group": "hu",
@@ -397,20 +228,167 @@
    }
   },
   {
-   "id": "s-d5a90f9d86",
+   "id": "s-712d87bbf6",
    "group": "hu",
-   "title": "Hétmilliárdos kormányzati kölcsönt kap Miskolc, 4,5-et Dunaújváros",
-   "latest": "2026-12-18T15:32:00.000Z",
+   "title": "Nagy bejelentés Vitézytől: aláírták az autópálya-koncesszió megszüntetését",
+   "latest": "2026-12-18T20:55:32.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Nagy bejelentés Vitézytől: aláírták az autópálya-koncesszió megszüntetését",
+     "url": "https://www.portfolio.hu/gazdasag/20261218/nagy-bejelentes-vitezytol-alairtak-az-autopalya-koncesszio-megszunteteset-884736",
+     "published": "2026-12-18T19:51:00.000Z"
+    },
+    {
+     "outlet": "24hu",
+     "title": "Aláírta a kormány, vége az autópálya-koncessziónak",
+     "url": "https://24.hu/belfold/2026/12/18/autopalya-koncesszio-megszuntetes-szerzodes-kormanyhatarozat/",
+     "published": "2026-12-18T20:55:32.000Z",
+     "author": "Kovács Barna"
+    }
+   ]
+  },
+  {
+   "id": "s-9f50edd3be",
+   "group": "hu",
+   "title": "Csapdába kerültünk a migrációs paktummal? – Deutsch Tamás lapunknak beszélt a legnagyobb veszélyekről",
+   "latest": "2026-12-18T19:09:07.000Z",
    "firstSeen": "2026-12-18T18:21:02.719Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "telex",
-     "title": "Hétmilliárdos kormányzati kölcsönt kap Miskolc, 4,5-et Dunaújváros",
-     "url": "https://telex.hu/belfold/2026/12/18/miskolc-kolcson-felugyelobiztos-diosgyori-acelmuvek-diosgyori-var-barlangfurdo",
-     "published": "2026-12-18T15:24:48.000Z",
-     "author": "Bakró-Nagy Ferenc"
+     "outlet": "magyarnemzet",
+     "title": "Csapdába kerültünk a migrációs paktummal? – Deutsch Tamás lapunknak beszélt a legnagyobb veszélyekről",
+     "url": "https://magyarnemzet.hu/kulfold/2026/12/migracios-paktum-eu-tisza-kormany-deutsch-tamas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T17:34:49.000Z"
     },
+    {
+     "outlet": "origo",
+     "title": "Milliárdos terhek és veszélybe kerülő határvédelem – Deutsch Tamás a migrációs paktum következményeire figyelmeztet",
+     "url": "https://www.origo.hu/kulpol/2026/12/migracios-paktum-deutsch-tamas-hatarvedelem-tisza",
+     "published": "2026-12-18T19:09:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5b2339a873",
+   "group": "hu",
+   "title": "Velkey: Nyomoznak a Rogán Antal amerikai szankciós ügyére költött több tízmilliónyi közpénz miatt",
+   "latest": "2026-12-18T10:42:00.000Z",
+   "firstSeen": "2026-12-18T13:17:06.028Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Velkey: Nyomoznak a Rogán Antal amerikai szankciós ügyére költött több tízmilliónyi közpénz miatt",
+     "url": "https://444.hu/2026/12/18/velkey-nyomoznak-a-rogan-antal-amerikai-szankcios-ugyere-koltott-tobb-tizmillionyi-kozpenz-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-18T10:01:50.000Z",
+     "author": "Benics Márk"
+    },
+    {
+     "outlet": "hvg",
+     "title": "Hűtlen kezelés miatt indult nyomozás, mert Rogán Antalt közpénzből vetették le az amerikai szankciós listáról",
+     "url": "https://hvg.hu/itthon/20261218_hutlen-kezeles-miatt-indult-nyomozas-rogan-antalnak-az-amerikai-szankcios-listarol-lekerulese-ugyeben",
+     "published": "2026-12-18T10:25:43.000Z"
+    },
+    {
+     "outlet": "hang",
+     "title": "Velkey szerint nyomozás indult a Rogán Antal szankciós ügyére költött közpénz miatt",
+     "url": "https://hang.hu/belfold/velkey-szerint-nyomozas-indult-a-rogan-antal-szankcios-ugyere-koltott-kozpenz-miatt-194770",
+     "published": "2026-12-18T10:42:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Nyomozás indult a Rogán Antal amerikai szankciós ügyére költött közpénz miatt",
+    "lede": "Hűtlen kezelés miatt nyomozást indított a Nemzeti Nyomozó Iroda a Rogán Antal amerikai szankciós ügyére költött közpénzek ügyében.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "hűtlen kezelés",
+      "surface": "Hűtlen kezelés",
+      "explanation": "Olyan bűncselekmény, amelyet az követ el, aki a kezelésére bízott idegen vagyon felügyeletéből eredő kötelességét megszegve vagyoni hátrányt okoz.",
+      "inContext": "A Nemzeti Nyomozó Iroda hűtlen kezelés gyanújával indított nyomozást a közpénzek felhasználása miatt.",
+      "example": "Amikor egy cég vezetője indokolatlanul drága szerződést köt a saját ismerősével a cég pénzéből."
+     }
+    ],
+    "background": [
+     {
+      "text": "Rogán Antal magyar politikus és közgazdász, aki 1998 és 2026 között országgyűlési képviselő.",
+      "kind": "wikipedia",
+      "title": "Rogán Antal",
+      "url": "https://hu.wikipedia.org/wiki/Rog%C3%A1n_Antal"
+     },
+     {
+      "text": "A Készenléti Rendőrség Nemzeti Nyomozó Iroda bűnügyi feladatokat ellátó nyomozó hatóság.",
+      "kind": "wikipedia",
+      "title": "Nemzeti Nyomozó Iroda",
+      "url": "https://hu.wikipedia.org/wiki/Nemzeti_Nyomoz%C3%B3_Iroda"
+     },
+     {
+      "text": "A külügyminisztérium a független államok külpolitikájának végrehajtó szerve.",
+      "kind": "wikipedia",
+      "title": "Külügyminisztérium",
+      "url": "https://hu.wikipedia.org/wiki/K%C3%BCl%C3%BCgyminiszt%C3%A9rium"
+     }
+    ],
+    "body": [
+     "A Külügyminisztérium államtitkára, Velkey György tett feljelentést az ügyben."
+    ],
+    "views": [
+     {
+      "outlet": "index",
+      "author": "Szántó Dávid István",
+      "title": "Nyomozás indult Rogán Antal amerikai szankciós listájának ügyében",
+      "url": "https://index.hu/belfold/2026/12/18/velkey-gyorgy-hutlen-kezeles-nemzeti-nyomozo-iroda-nyomzas-rogan-antal-szankcios-lista/",
+      "sentences": [
+       "A feljelentést december elején nyújtották be."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-18T13:17:43.848Z",
+    "basedOn": 4
+   }
+  },
+  {
+   "id": "s-6f0f30155a",
+   "group": "hu",
+   "title": "Magyar Péter: 4,5 milliárd forintos segítséget kap Dunaújváros",
+   "latest": "2026-12-18T17:43:25.000Z",
+   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Magyar Péter: 4,5 milliárd forintos segítséget kap Dunaújváros",
+     "url": "https://magyarhirlap.hu/belfold/20261218-magyar-peter-45-milliard-forintos-segitseget-kap-dunaujvaros",
+     "published": "2026-12-18T16:57:00.000Z"
+    },
+    {
+     "outlet": "vg",
+     "title": "Valóságos csődhullám söpör végig az önkormányzatoknál: Magyar Péter péntek este bejelentette, újabb nagyvárost segít ki a kormány – több milliárdos mentőcsomagot kap Dunaújváros",
+     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-dunaujvaros-kormanyzati-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T17:43:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d5a90f9d86",
+   "group": "hu",
+   "title": "Magyar Péter bejelentette: hétmilliárdot ad a kormány Miskolcnak, hogy ne álljon le a helyi közlekedés",
+   "latest": "2026-12-18T15:32:00.000Z",
+   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "category": "Magyarország",
+   "reports": [
     {
      "outlet": "index",
      "title": "Magyar Péter bejelentette: hétmilliárdot ad a kormány Miskolcnak, hogy ne álljon le a helyi közlekedés",
@@ -503,6 +481,206 @@
    }
   },
   {
+   "id": "s-db7faf64e5",
+   "group": "hu",
+   "title": "Uniós pénzből újulhat meg a Nagykörút",
+   "latest": "2026-12-18T15:23:00.000Z",
+   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Uniós pénzből újulhat meg a Nagykörút",
+     "url": "https://444.hu/2026/12/18/unios-penzbol-ujulhat-meg-a-nagykorut?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-18T14:40:21.000Z",
+     "author": "Czinkóczi Sándor"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Uniós forrásból újulhat meg a Nagykörút",
+     "url": "https://magyarhirlap.hu/kronika/20261218-unios-forrasbol-ujulhat-meg-a-nagykorut",
+     "published": "2026-12-18T15:23:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5df2d90894",
+   "group": "hu",
+   "title": "A Nyugat igyekszik megőrizni globális vezető szerepét",
+   "latest": "2026-12-18T21:57:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "A Nyugat igyekszik megőrizni globális vezető szerepét",
+     "url": "https://magyarhirlap.hu/oroszorszag-ukrajna/20261218-a-nyugat-igyekszik-megorizni-globalis-vezeto-szerepet",
+     "published": "2026-12-18T21:57:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a19959f71c",
+   "group": "hu",
+   "title": "Ukrajna és Moldova előtt is megnyílik a csatlakozási folyamat utolsó két klasztere a magyar vétó feloldásával",
+   "latest": "2026-12-18T21:56:53.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Ukrajna és Moldova előtt is megnyílik a csatlakozási folyamat utolsó két klasztere a magyar vétó feloldásával",
+     "url": "https://hu.euronews.com/2026/12/18/ukrajna-es-moldova-elott-is-megnyilik-a-csatlakozasi-folyamat-utolso-ket-klasztere-a-magya",
+     "published": "2026-12-18T21:56:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-61ce2978e8",
+   "group": "hu",
+   "title": "Egyre szűkül Donald Trump mozgástere Washingtonban",
+   "latest": "2026-12-18T21:50:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Egyre szűkül Donald Trump mozgástere Washingtonban",
+     "url": "https://magyarhirlap.hu/kulfold/20261218-egyre-szukul-donald-trump-mozgastere-washingtonban",
+     "published": "2026-12-18T21:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dbd9533b18",
+   "group": "hu",
+   "title": "A tél közepén vágja el magát Európa egyik legfontosabb gázforrásától",
+   "latest": "2026-12-18T21:37:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "A tél közepén vágja el magát Európa egyik legfontosabb gázforrásától",
+     "url": "https://magyarhirlap.hu/gazdasag/20261218-a-tel-kozepen-vagja-el-magat-europa-egyik-legfontosabb-gazforrasatol",
+     "published": "2026-12-18T21:37:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-848cb4fbbe",
+   "group": "hu",
+   "title": "Szankciókat szabott ki az EU egy orosz üzletemberre",
+   "latest": "2026-12-18T21:27:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Szankciókat szabott ki az EU egy orosz üzletemberre",
+     "url": "https://magyarhirlap.hu/europai-unio/20261218-szankciokat-szabott-ki-az-eu-egy-orosz-uzletemberre",
+     "published": "2026-12-18T21:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-69bb1ed412",
+   "group": "hu",
+   "title": "Hivatalosan is elvette a kormány Mészároséktól az autópályák üzemeltetését",
+   "latest": "2026-12-18T21:07:59.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Hivatalosan is elvette a kormány Mészároséktól az autópályák üzemeltetését",
+     "url": "https://444.hu/2026/12/18/hivatalosan-is-elvette-a-kormany-meszarosektol-az-autopalyak-uzemelteteset?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-18T21:07:59.000Z",
+     "author": "Czinkóczi Sándor"
+    }
+   ]
+  },
+  {
+   "id": "s-be691df3ea",
+   "group": "hu",
+   "title": "Tisza-kormány: hétfőtől új vezetése lesz a közmédiának, megpecsételődött az autópálya-koncesszió sorsa",
+   "latest": "2026-12-18T21:01:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Tisza-kormány: hétfőtől új vezetése lesz a közmédiának, megpecsételődött az autópálya-koncesszió sorsa",
+     "url": "https://www.portfolio.hu/gazdasag/20261218/tisza-kormany-hetfotol-uj-vezetese-lesz-a-kozmedianak-megpecsetelodott-az-autopalya-koncesszio-sorsa-884466",
+     "published": "2026-12-18T21:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-95fae61dad",
+   "group": "hu",
+   "title": "Bóna Szabolcs közölte a történelmi döntést: szabad az út az ukrán kukorica előtt Magyarországon – újabb ígéretét szegte meg a Tisza-kormány",
+   "latest": "2026-12-18T20:59:36.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Bóna Szabolcs közölte a történelmi döntést: szabad az út az ukrán kukorica előtt Magyarországon – újabb ígéretét szegte meg a Tisza-kormány",
+     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/kukorica-import-kvota-gabona-termes-agrarpiac-behozatal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T20:59:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d47064ea55",
+   "group": "hu",
+   "title": "Két újabb hajót találtak el drónok Románia partjainál - videó",
+   "latest": "2026-12-18T20:50:23.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Két újabb hajót találtak el drónok Románia partjainál - videó",
+     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/dron-drontamadas-romania-fekete-tenger-hajok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T20:50:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-be9192ee82",
+   "group": "hu",
+   "title": "Váratlan fordulat Ukrajnában: megmozdult az ember, aki Zelenszkij helyére léphet",
+   "latest": "2026-12-18T20:38:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Váratlan fordulat Ukrajnában: megmozdult az ember, aki Zelenszkij helyére léphet",
+     "url": "https://www.portfolio.hu/global/20261218/varatlan-fordulat-ukrajnaban-megmozdult-az-ember-aki-zelenszkij-helyere-lephet-884752",
+     "published": "2026-12-18T20:38:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6737a954bc",
+   "group": "hu",
+   "title": "Ismét arabokra és újságírókra támadtak kormányellenes tüntetők Izraelben",
+   "latest": "2026-12-18T20:37:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Ismét arabokra és újságírókra támadtak kormányellenes tüntetők Izraelben",
+     "url": "https://magyarhirlap.hu/kulfold/20261218-ismet-arabokra-es-ujsagirokra-tamadtak-kormanyellenes-tuntetok-izraelben",
+     "published": "2026-12-18T20:37:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-0a924e476d",
    "group": "hu",
    "title": "Kéri László: Kezdettől drukkoltunk Magyar Péternek, de nem tetszik, hogy a médiával nem képes differenciált viszonyt kialakítani",
@@ -516,12 +694,6 @@
      "url": "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
      "published": "2026-12-17T18:53:43.000Z",
      "author": "Matalin Dóra"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Kéri László: Magyar Péter nem alakított ki megfelelő viszonyt a médiával",
-     "url": "http://www.klubradio.hu/hirek/keri-laszlo-magyar-peter-nem-alakitott-ki-megfelelo-viszonyt-a-mediaval-166560",
-     "published": "2026-12-18T09:52:00.000Z"
     },
     {
      "outlet": "hang",
@@ -559,162 +731,311 @@
    }
   },
   {
-   "id": "s-bd39c4ff5f",
+   "id": "s-2725eece1a",
    "group": "hu",
-   "title": "A Tisza-kormány 7 milliárdos mentőcsomagot ad a fideszes vezetésű Miskolcnak",
-   "latest": "2026-12-18T18:02:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
+   "title": "Drámai küzdelemben kerekedett felül a francia kormány, sikerült átvinni a jövő évi büdzsét",
+   "latest": "2026-12-18T20:29:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
    "reports": [
-    {
-     "outlet": "444",
-     "title": "A Tisza-kormány 7 milliárdos mentőcsomagot ad a fideszes vezetésű Miskolcnak",
-     "url": "https://444.hu/2026/12/18/a-tisza-kormany-7-milliardos-mentocsomagot-ad-a-fideszes-vezetesu-miskolcnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-18T16:15:58.000Z",
-     "author": "Czinkóczi Sándor"
-    },
     {
      "outlet": "portfolio",
-     "title": "Tisza-kormány: hétfőtől új vezetése lesz a közmédiának, milliárdos kölcsönt kapott Miskolc",
-     "url": "https://www.portfolio.hu/gazdasag/20261218/tisza-kormany-hetfotol-uj-vezetese-lesz-a-kozmedianak-milliardos-kolcsont-kapott-miskolc-884466",
-     "published": "2026-12-18T18:02:00.000Z"
+     "title": "Drámai küzdelemben kerekedett felül a francia kormány, sikerült átvinni a jövő évi büdzsét",
+     "url": "https://www.portfolio.hu/global/20261218/dramai-kuzdelemben-kerekedett-felul-a-francia-kormany-sikerult-atvinni-a-jovo-evi-budzset-884748",
+     "published": "2026-12-18T20:29:00.000Z"
     }
    ]
   },
   {
-   "id": "s-6f0f30155a",
+   "id": "s-30992e23a5",
    "group": "hu",
-   "title": "Magyar Péter: 4,5 milliárd forintos segítséget kap Dunaújváros",
-   "latest": "2026-12-18T17:43:25.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "title": "Magyar Péter bejelentette, hogy megszűnik az autópálya-koncesszió, áprilistól a Magyar Közút üzemelteti",
+   "latest": "2026-12-18T20:26:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "magyarhirlap",
-     "title": "Magyar Péter: 4,5 milliárd forintos segítséget kap Dunaújváros",
-     "url": "https://magyarhirlap.hu/belfold/20261218-magyar-peter-45-milliard-forintos-segitseget-kap-dunaujvaros",
-     "published": "2026-12-18T16:57:00.000Z"
-    },
-    {
-     "outlet": "vg",
-     "title": "Valóságos csődhullám söpör végig az önkormányzatoknál: Magyar Péter péntek este bejelentette, újabb nagyvárost segít ki a kormány – több milliárdos mentőcsomagot kap Dunaújváros",
-     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-dunaujvaros-kormanyzati-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-18T17:43:25.000Z"
+     "outlet": "index",
+     "title": "Magyar Péter bejelentette, hogy megszűnik az autópálya-koncesszió, áprilistól a Magyar Közút üzemelteti",
+     "url": "https://index.hu/belfold/2026/12/18/magyar-peter-miniszterelnok-kormany-autopalya-koncesszio/",
+     "published": "2026-12-18T20:26:00.000Z",
+     "author": "Tóth Sára"
     }
    ]
   },
   {
-   "id": "s-8673a1b8f2",
+   "id": "s-e6b3cf0b0d",
    "group": "hu",
-   "title": "A Fidesz és a DK is nekiment Karácsonynak a 20 milliárdos spórolásról szóló intézkedések miatt a Fővárosi Közgyűlésben",
-   "latest": "2026-12-18T17:13:37.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "A Fidesz és a DK is nekiment Karácsonynak a 20 milliárdos spórolásról szóló intézkedések miatt a Fővárosi Közgyűlésben",
-     "url": "https://telex.hu/belfold/2026/12/18/fovarosi-kozgyules-december-18-karacsonyi-ajandekozas-sporolas-20-milliard",
-     "published": "2026-12-18T09:08:17.000Z",
-     "author": "Nádor András"
-    },
-    {
-     "outlet": "hvg",
-     "title": "A leépítés után a 20 milliárdos spórolásról szóló csomagot is megszavazta a Fővárosi Közgyűlés",
-     "url": "https://hvg.hu/itthon/20261218_budapest-fovarosi-kozgyules-20-milliard-sporolas-leepites-megszoritas-csomag-szavazas",
-     "published": "2026-12-18T17:13:37.000Z",
-     "author": "Szentirmai Áron"
-    }
-   ]
-  },
-  {
-   "id": "s-89627c29ae",
-   "group": "hu",
-   "title": "Balog Zoltán: A bicskei gyermekotthonban történteknek és a kegyelmi ügynek nincs köze egymáshoz",
-   "latest": "2026-12-18T16:55:47.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Balog Zoltán: A bicskei gyermekotthonban történteknek és a kegyelmi ügynek nincs köze egymáshoz",
-     "url": "http://www.klubradio.hu/adasok/balog-zoltan-a-bicskei-gyermekotthonban-tortenteknek-es-a-kegyelmi-ugynek-nincs-koze-egymashoz-166549",
-     "published": "2026-12-18T08:30:00.000Z"
-    },
-    {
-     "outlet": "telex",
-     "title": "Balog Zoltán: Minden ember kegyelemre szorul, én is",
-     "url": "https://telex.hu/video/2026/12/18/balog-zoltan-meghallgatas-kegyelmi-ugy-vizsgalobizottsag",
-     "published": "2026-12-18T16:55:47.000Z",
-     "author": "Strbka Anna"
-    }
-   ]
-  },
-  {
-   "id": "s-db7faf64e5",
-   "group": "hu",
-   "title": "Uniós pénzből újulhat meg a Nagykörút",
-   "latest": "2026-12-18T15:23:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "title": "Ukrajna rekordot akar dönteni, le akarja zárni uniós csatlakozási tárgyalásait 2028-ig",
+   "latest": "2026-12-18T20:20:35.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
    "category": "EU",
    "reports": [
     {
-     "outlet": "444",
-     "title": "Uniós pénzből újulhat meg a Nagykörút",
-     "url": "https://444.hu/2026/12/18/unios-penzbol-ujulhat-meg-a-nagykorut?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-18T14:40:21.000Z",
-     "author": "Czinkóczi Sándor"
-    },
+     "outlet": "euronews",
+     "title": "Ukrajna rekordot akar dönteni, le akarja zárni uniós csatlakozási tárgyalásait 2028-ig",
+     "url": "https://hu.euronews.com/2026/12/18/ukrajna-rekordot-akar-donteni-le-akarja-zarni-unios-csatlakozasi-targyalasait-2028-ig",
+     "published": "2026-12-18T20:20:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5338143ea7",
+   "group": "hu",
+   "title": "Újabb fordulat Trump vámháborújában: 30 milliárd dollárt fizethet vissza a kormány",
+   "latest": "2026-12-18T20:19:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Újabb fordulat Trump vámháborújában: 30 milliárd dollárt fizethet vissza a kormány",
+     "url": "https://www.portfolio.hu/gazdasag/20261218/ujabb-fordulat-trump-vamhaborujaban-30-milliard-dollart-fizethet-vissza-a-kormany-884746",
+     "published": "2026-12-18T20:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-53bb79d4ac",
+   "group": "hu",
+   "title": "Lépett az Egyesült Államok: újabb csapást mérnek az iráni olajbizniszre",
+   "latest": "2026-12-18T20:14:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Lépett az Egyesült Államok: újabb csapást mérnek az iráni olajbizniszre",
+     "url": "https://www.portfolio.hu/global/20261218/lepett-az-egyesult-allamok-ujabb-csapast-mernek-az-irani-olajbizniszre-884720",
+     "published": "2026-12-18T20:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fd12a3d09c",
+   "group": "hu",
+   "title": "Busás jutalmakat osztogat év vége előtt a Tisza-kormány: negyedmilliárd forintot oszt szét a paksi fenékküszöb építésében résztvevőknek",
+   "latest": "2026-12-18T20:06:18.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Busás jutalmakat osztogat év vége előtt a Tisza-kormány: negyedmilliárd forintot oszt szét a paksi fenékküszöb építésében résztvevőknek",
+     "url": "https://www.vg.hu/kozelet/2026/12/jutalom-penz-paksi-fenekkuszob-epitese?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T20:06:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-df22539c77",
+   "group": "hu",
+   "title": "Kiszivárgott, kit nevezhet ki külügyminiszternek az új brazil elnök",
+   "latest": "2026-12-18T20:03:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Kiszivárgott, kit nevezhet ki külügyminiszternek az új brazil elnök",
+     "url": "https://www.portfolio.hu/global/20261218/kiszivargott-kit-nevezhet-ki-kulugyminiszternek-az-uj-brazil-elnok-884732",
+     "published": "2026-12-18T20:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-de851a58db",
+   "group": "hu",
+   "title": "Milyen legyen a jövő magyar egyeteme?",
+   "latest": "2026-12-18T20:02:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
     {
      "outlet": "magyarhirlap",
-     "title": "Uniós forrásból újulhat meg a Nagykörút",
-     "url": "https://magyarhirlap.hu/kronika/20261218-unios-forrasbol-ujulhat-meg-a-nagykorut",
-     "published": "2026-12-18T15:23:00.000Z"
+     "title": "Milyen legyen a jövő magyar egyeteme?",
+     "url": "https://magyarhirlap.hu/oktatas/20261218-milyen-legyen-a-jovo-magyar-egyeteme",
+     "published": "2026-12-18T20:02:00.000Z"
     }
    ]
   },
   {
-   "id": "s-b2e08d744c",
+   "id": "s-cf00fc0683",
    "group": "hu",
-   "title": "Mészáros Lőrinc ajándékot küldött Magyar Péternek, de ő visszaküldte",
-   "latest": "2026-12-18T14:40:33.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "title": "Schadl György nem tartja kizártnak, hogy a Fideszen belüli belháború miatt robbant ki az ő ügye",
+   "latest": "2026-12-18T19:52:59.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "klubradio",
-     "title": "Mészáros Lőrinc ajándékot küldött Magyar Péternek, de ő visszaküldte",
-     "url": "http://www.klubradio.hu/hirek/meszaros-lorinc-ajandekot-kuldott-magyar-peternek-de-o-visszakuldte-166570",
-     "published": "2026-12-18T13:51:00.000Z"
-    },
-    {
-     "outlet": "hvg",
-     "title": "Magyar Péter: Mészáros Lőrinc a bankján keresztül küldött nekem karácsonyi ajándékot",
-     "url": "https://hvg.hu/itthon/20261218_magyar-peter-meszaros-lorinc-mbh-bank-karacsonyi-ajandek",
-     "published": "2026-12-18T14:40:33.000Z"
+     "outlet": "24hu",
+     "title": "Schadl György nem tartja kizártnak, hogy a Fideszen belüli belháború miatt robbant ki az ő ügye",
+     "url": "https://24.hu/belfold/2026/12/18/schadl-gyorgy-kozmedia-interju/",
+     "published": "2026-12-18T19:52:59.000Z",
+     "author": "Rugli Tamás"
     }
    ]
   },
   {
-   "id": "s-ea0b3bb3fa",
+   "id": "s-fc0a7646a4",
    "group": "hu",
-   "title": "Magyarországot választotta az év országává a The Economist",
-   "latest": "2026-12-18T13:05:23.000Z",
-   "firstSeen": "2026-12-18T13:17:06.028Z",
+   "title": "Mind a 27 tagállam támogatja Ukrajna uniós jövőjét",
+   "latest": "2026-12-18T19:47:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Mind a 27 tagállam támogatja Ukrajna uniós jövőjét",
+     "url": "https://magyarhirlap.hu/kulfold/20261218-mind-a-27-tagallam-tamogatja-ukrajna-unios-jovojet",
+     "published": "2026-12-18T19:47:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fc31cec9ce",
+   "group": "hu",
+   "title": "„Minden ember kegyelemre szorul. Én is\" – mondta Balog Zoltán",
+   "latest": "2026-12-18T19:41:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "hang",
-     "title": "Magyarországot választotta az év országává a The Economist",
-     "url": "https://hang.hu/kulfold/article-194760",
-     "published": "2026-12-17T18:36:00.000Z"
-    },
+     "outlet": "index",
+     "title": "„Minden ember kegyelemre szorul. Én is\" – mondta Balog Zoltán",
+     "url": "https://index.hu/belfold/2026/12/18/kegyelmi-botrany-balog-zoltan-vizsgalobizottsag-meghallgatas/",
+     "published": "2026-12-18T19:41:00.000Z",
+     "author": "Szikora Tamás Zsolt, Brehovszki Anita"
+    }
+   ]
+  },
+  {
+   "id": "s-860e9e7a0e",
+   "group": "hu",
+   "title": "Rendkívüli helyzet egy NATO-tagállamban: olajszállító hajót érhetett dróntámadás – lángba borult a tanker, eltűnt a kapitánya",
+   "latest": "2026-12-18T19:33:13.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "EU",
+   "reports": [
     {
-     "outlet": "telex",
-     "title": "Kémprogrammal vették célba a Politico újságíróját, a kiszivárgott beszélgetést a magyar választási kampányban is használták",
-     "url": "https://telex.hu/kulfold/2026/12/18/politico-unios-forras-ujsagiro-kiszivargott-beszelgetes-nyomozas-lehallgatas",
-     "published": "2026-12-18T13:05:23.000Z",
-     "author": "Szántó-Nagy Bálint"
+     "outlet": "vg",
+     "title": "Rendkívüli helyzet egy NATO-tagállamban: olajszállító hajót érhetett dróntámadás – lángba borult a tanker, eltűnt a kapitánya",
+     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/olajszallito-romania-fekete-tenger-drontamadas-kapitany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T19:33:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ad478ebf42",
+   "group": "hu",
+   "title": "Négy magyar nagyvállalat szállhat be Ukrajna újjáépítésébe",
+   "latest": "2026-12-18T19:21:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Négy magyar nagyvállalat szállhat be Ukrajna újjáépítésébe",
+     "url": "https://www.portfolio.hu/gazdasag/20261218/negy-magyar-nagyvallalat-szallhat-be-ukrajna-ujjaepitesebe-884728",
+     "published": "2026-12-18T19:21:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8740b1812d",
+   "group": "hu",
+   "title": "Ezermilliárdos üzletet kötött a gyógyszeripari óriás, egy magyar gyár is gazdát cserélhet",
+   "latest": "2026-12-18T19:17:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Ezermilliárdos üzletet kötött a gyógyszeripari óriás, egy magyar gyár is gazdát cserélhet",
+     "url": "https://www.portfolio.hu/gazdasag/20261218/ezermilliardos-uzletet-kotott-a-gyogyszeripari-orias-egy-magyar-gyar-is-gazdat-cserelhet-884726",
+     "published": "2026-12-18T19:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c8d5664b2f",
+   "group": "hu",
+   "title": "Nem verte nagy dobra a Tisza-kormány: új szupertraffipaxok lepik el Magyarországot − itt a lista, mutatjuk, hol találkozhat velük",
+   "latest": "2026-12-18T19:09:45.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Nem verte nagy dobra a Tisza-kormány: új szupertraffipaxok lepik el Magyarországot − itt a lista, mutatjuk, hol találkozhat velük",
+     "url": "https://www.vg.hu/kozelet/2026/12/traffipax-magyaroszag-lista-helyszinek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T19:09:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0cefc94bad",
+   "group": "hu",
+   "title": "Negyvenmilliárd forintos folyószámla-hitelkeretet vesz igénybe április végéig Budapest",
+   "latest": "2026-12-18T18:44:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Negyvenmilliárd forintos folyószámla-hitelkeretet vesz igénybe április végéig Budapest",
+     "url": "https://magyarhirlap.hu/belfold/20261218-negyvenmilliard-forintos-folyoszamla-hitelkeretet-vesz-igenybe-aprilis-vegeig-budapest",
+     "published": "2026-12-18T18:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1e04b96206",
+   "group": "hu",
+   "title": "„Se füle, se farka” – Dúró Dóra bírálta a Tisza gyermekvédelmi vizsgálóbizottságban folytatott tevékenységét",
+   "latest": "2026-12-18T18:37:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "„Se füle, se farka” – Dúró Dóra bírálta a Tisza gyermekvédelmi vizsgálóbizottságban folytatott tevékenységét",
+     "url": "https://index.hu/belfold/2026/12/18/egyreszt-masreszt-duro-dora-mi-hazank-mozgalom-oktatas-parlamenti-vizsgalobizottsag/",
+     "published": "2026-12-18T18:37:00.000Z",
+     "author": "Grica Eszter"
+    }
+   ]
+  },
+  {
+   "id": "s-3970beb924",
+   "group": "hu",
+   "title": "Ezzel a csavarral hoznák ki a börtönből Varga-Bajusz Veronikát",
+   "latest": "2026-12-18T18:31:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Ezzel a csavarral hoznák ki a börtönből Varga-Bajusz Veronikát",
+     "url": "https://index.hu/belfold/2026/12/18/varga-bajusz-veronika-huth-gergely-mentelmi-jog/",
+     "published": "2026-12-18T18:31:00.000Z",
+     "author": "Balogh Gábor"
+    }
+   ]
+  },
+  {
+   "id": "s-4337f845e9",
+   "group": "hu",
+   "title": "Már a Facebookon magyarázkodik Kapitány István, miután kiderült: botrányszagú a Tisza-kormány szélerőmű-tendere – a korábbi államtitkár cége nyert nagyot",
+   "latest": "2026-12-18T18:29:22.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Már a Facebookon magyarázkodik Kapitány István, miután kiderült: botrányszagú a Tisza-kormány szélerőmű-tendere – a korábbi államtitkár cége nyert nagyot",
+     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/kapitany-istvan-szeleromu-tender-botrany-totth-andras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-18T18:29:22.000Z"
     }
    ]
   },
@@ -747,62 +1068,6 @@
      "title": "Megkérdezték Vitézy Dávidot, hogy mikor lesz járható az M1-es autópálya: elképesztően cinikus választ adott a miniszter – \"Ez adottság, nem tudok sávokat varázsolni\"",
      "url": "https://www.vg.hu/kozelet/2026/12/vitezy-david-autopalya-kivitelezes-forgalom-ujjaepites?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-18T18:12:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fd09769975",
-   "group": "hu",
-   "title": "Új szupertraffipaxokat telepítettek Magyarországon – mutatjuk a helyszíneket",
-   "latest": "2026-12-18T18:08:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Új szupertraffipaxokat telepítettek Magyarországon – mutatjuk a helyszíneket",
-     "url": "https://www.portfolio.hu/gazdasag/20261218/uj-szupertraffipaxokat-telepitettek-magyarorszagon-mutatjuk-a-helyszineket-884698",
-     "published": "2026-12-18T18:08:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-71d7ce3572",
-   "group": "hu",
-   "title": "Republikon: gyengült a Fidesz, arányos rendszerben is kétharmadot szerezne a Tisza",
-   "latest": "2026-12-18T18:07:06.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "24hu",
-     "title": "Republikon: gyengült a Fidesz, arányos rendszerben is kétharmadot szerezne a Tisza",
-     "url": "https://24.hu/belfold/2026/12/18/republikon-intezet-december-partpreferencia-gyengult-fidesz-ketharmad-tisza/",
-     "published": "2026-12-18T18:07:06.000Z",
-     "author": "Kovács Barna"
-    }
-   ]
-  },
-  {
-   "id": "s-4db588716e",
-   "group": "hu",
-   "title": "Két és félméteres árhullám érkezik a Dunán Bajához",
-   "latest": "2026-12-18T10:06:00.000Z",
-   "firstSeen": "2026-12-18T13:17:06.028Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "Két és félméteres árhullám érkezik a Dunán Bajához",
-     "url": "https://444.hu/2026/12/18/ket-es-fel-meteres-arhullam-erkezik-a-dunan-bajahoz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-18T09:07:25.000Z",
-     "author": "Benics Márk"
-    },
-    {
-     "outlet": "hang",
-     "title": "Két és fél méteres árhullám érkezik a Dunán",
-     "url": "https://hang.hu/belfold/ket-es-fel-meteres-arhullam-erkezik-a-dunan-194769",
-     "published": "2026-12-18T10:06:00.000Z"
     }
    ]
   },
@@ -856,38 +1121,6 @@
    ]
   },
   {
-   "id": "s-102eb8ae0e",
-   "group": "hu",
-   "title": "Fővárosi közgyűlés: 40 milliárd forint hitelkerethez jut Budapest, elfogadták a környezetvédelmi programot",
-   "latest": "2026-12-18T17:43:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Fővárosi közgyűlés: 40 milliárd forint hitelkerethez jut Budapest, elfogadták a környezetvédelmi programot",
-     "url": "https://www.portfolio.hu/gazdasag/20261218/fovarosi-kozgyules-40-milliard-forint-hitelkerethez-jut-budapest-elfogadtak-a-kornyezetvedelmi-programot-884692",
-     "published": "2026-12-18T17:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b6423ea0d8",
-   "group": "hu",
-   "title": "Bíróságon támadták meg Donald Trump egyik legbizarrabb döntését",
-   "latest": "2026-12-18T17:43:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Bíróságon támadták meg Donald Trump egyik legbizarrabb döntését",
-     "url": "https://www.portfolio.hu/gazdasag/20261218/birosagon-tamadtak-meg-donald-trump-egyik-legbizarrabb-donteset-884694",
-     "published": "2026-12-18T17:43:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-eedd4ed0b5",
    "group": "hu",
    "title": "Euronews Verify: hamis állítások ellenőrzése a spanyol választás után",
@@ -900,22 +1133,6 @@
      "title": "Euronews Verify: hamis állítások ellenőrzése a spanyol választás után",
      "url": "https://hu.euronews.com/2026/12/18/euronews-verify-hamis-allitasok-ellenorzese-a-spanyol-valasztas-utan",
      "published": "2026-12-18T17:35:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9f50edd3be",
-   "group": "hu",
-   "title": "Csapdába kerültünk a migrációs paktummal? – Deutsch Tamás lapunknak beszélt a legnagyobb veszélyekről",
-   "latest": "2026-12-18T17:34:49.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Csapdába kerültünk a migrációs paktummal? – Deutsch Tamás lapunknak beszélt a legnagyobb veszélyekről",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/migracios-paktum-eu-tisza-kormany-deutsch-tamas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-18T17:34:49.000Z"
     }
    ]
   },
@@ -969,19 +1186,19 @@
    ]
   },
   {
-   "id": "s-6c27ffa344",
+   "id": "s-8673a1b8f2",
    "group": "hu",
-   "title": "Republikon: A volt kormánypártok híveinek háromnegyede szerint a KDNP a Fidesz nélkül is bejutna a parlamentbe",
-   "latest": "2026-12-18T17:17:33.000Z",
+   "title": "A leépítés után a 20 milliárdos spórolásról szóló csomagot is megszavazta a Fővárosi Közgyűlés",
+   "latest": "2026-12-18T17:13:37.000Z",
    "firstSeen": "2026-12-18T18:21:02.719Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "24hu",
-     "title": "Republikon: A volt kormánypártok híveinek háromnegyede szerint a KDNP a Fidesz nélkül is bejutna a parlamentbe",
-     "url": "https://24.hu/belfold/2026/12/18/kdnp-onallo-indulas-kozvelemeny-kutatas/",
-     "published": "2026-12-18T17:17:33.000Z",
-     "author": "Rugli Tamás"
+     "outlet": "hvg",
+     "title": "A leépítés után a 20 milliárdos spórolásról szóló csomagot is megszavazta a Fővárosi Közgyűlés",
+     "url": "https://hvg.hu/itthon/20261218_budapest-fovarosi-kozgyules-20-milliard-sporolas-leepites-megszoritas-csomag-szavazas",
+     "published": "2026-12-18T17:13:37.000Z",
+     "author": "Szentirmai Áron"
     }
    ]
   },
@@ -1018,22 +1235,6 @@
    ]
   },
   {
-   "id": "s-d167404d41",
-   "group": "hu",
-   "title": "Meglépi a kormány: 4,5 milliárd forintos mentőövet kap a kritikus helyzetben lévő iparváros",
-   "latest": "2026-12-18T17:06:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Meglépi a kormány: 4,5 milliárd forintos mentőövet kap a kritikus helyzetben lévő iparváros",
-     "url": "https://www.portfolio.hu/gazdasag/20261218/meglepi-a-kormany-45-milliard-forintos-mentoovet-kap-a-kritikus-helyzetben-levo-iparvaros-884674",
-     "published": "2026-12-18T17:06:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-28f38ab10a",
    "group": "hu",
    "title": "„Felelős nincs, gyávaság van” – a Fidesz felelősségvállalásra szólította fel Magyar Pétert az ügynökakták miatt",
@@ -1046,22 +1247,6 @@
      "title": "„Felelős nincs, gyávaság van” – a Fidesz felelősségvállalásra szólította fel Magyar Pétert az ügynökakták miatt",
      "url": "https://www.origo.hu/belpol/2026/12/ugynokaktak-magyar-peter-fidesz-felelosseg-tarr-zoltan",
      "published": "2026-12-18T17:03:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7f6fed8ef2",
-   "group": "hu",
-   "title": "Tök mindegy már, hogy miért kapott kegyelmet Kónya Endre – Selmeci János jegyzete a felelősségvállalásról",
-   "latest": "2026-12-18T17:03:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Tök mindegy már, hogy miért kapott kegyelmet Kónya Endre – Selmeci János jegyzete a felelősségvállalásról",
-     "url": "http://www.klubradio.hu/adasok/tok-mindegy-mar-hogy-miert-kapott-kegyelmet-konya-endre-selmeci-janos-jegyzete-a-felelossegvallalasrol-166580",
-     "published": "2026-12-18T17:03:00.000Z"
     }
    ]
   },
@@ -1098,85 +1283,21 @@
    ]
   },
   {
-   "id": "s-7c20011fe3",
+   "id": "s-bd39c4ff5f",
    "group": "hu",
-   "title": "Külföldről rendelt karácsonyra? Csomagok ezrei akadtak el a Magyar Postánál",
-   "latest": "2026-12-18T16:47:00.000Z",
+   "title": "A Tisza-kormány 7 milliárdos mentőcsomagot ad a fideszes vezetésű Miskolcnak",
+   "latest": "2026-12-18T16:15:58.000Z",
    "firstSeen": "2026-12-18T18:21:02.719Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "portfolio",
-     "title": "Külföldről rendelt karácsonyra? Csomagok ezrei akadtak el a Magyar Postánál",
-     "url": "https://www.portfolio.hu/gazdasag/20261218/kulfoldrol-rendelt-karacsonyra-csomagok-ezrei-akadtak-el-a-magyar-postanal-884670",
-     "published": "2026-12-18T16:47:00.000Z"
+     "outlet": "444",
+     "title": "A Tisza-kormány 7 milliárdos mentőcsomagot ad a fideszes vezetésű Miskolcnak",
+     "url": "https://444.hu/2026/12/18/a-tisza-kormany-7-milliardos-mentocsomagot-ad-a-fideszes-vezetesu-miskolcnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-18T16:15:58.000Z",
+     "author": "Czinkóczi Sándor"
     }
    ]
-  },
-  {
-   "id": "s-f89bc5baa1",
-   "group": "hu",
-   "title": "Molnár Áron beperelte Orbán Viktort",
-   "latest": "2026-12-18T08:03:00.000Z",
-   "firstSeen": "2026-12-17T10:27:52.301Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Molnár Áron beperelte Orbán Viktort",
-     "url": "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
-     "published": "2026-12-17T15:09:00.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Molnár Áron becsületsértés miatt eljárást kezdeményezett Orbán Viktor ellen",
-     "url": "http://www.klubradio.hu/hirek/molnar-aron-becsuletsertes-miatt-eljarast-kezdemenyezett-orban-viktor-ellen-166550",
-     "published": "2026-12-18T08:03:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Orbán Viktor nem szólalt fel a Fidesz-frakció évzáróján",
-    "lede": "Orbán Viktor jelen volt, de nem mondott beszédet a Fidesz képviselőcsoportjának évzáró rendezvényén.",
-    "framing": "same",
-    "terms": [],
-    "background": [
-     {
-      "text": "Orbán Viktor magyar jogász és politikus, a Fidesz elnöke.",
-      "kind": "wikipedia",
-      "title": "Orbán Viktor",
-      "url": "https://hu.wikipedia.org/wiki/Orb%C3%A1n_Viktor"
-     },
-     {
-      "text": "Rétvári Bence magyar jogász, politikus és országgyűlési képviselő.",
-      "kind": "wikipedia",
-      "title": "Rétvári Bence",
-      "url": "https://hu.wikipedia.org/wiki/R%C3%A9tv%C3%A1ri_Bence"
-     }
-    ],
-    "body": [
-     "A Fidesz-frakció évzáró összetartását tartották. A pártelnök jelen volt a helyszínen, de nem szólalt fel a rendezvényen."
-    ],
-    "views": [
-     {
-      "outlet": "klubradio",
-      "title": "Orbán Viktor nem szólalt fel a Fidesz-frakció évzáróján",
-      "url": "http://www.klubradio.hu/hirek/orban-viktor-nem-szolalt-fel-a-fidesz-frakcio-evzarojan-166535",
-      "sentences": [
-       "A Klubrádió úgy írja, hogy Deutsch Tamás előrehozott választásokra számít."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T21:07:49.434Z",
-    "basedOn": 5
-   }
   },
   {
    "id": "s-b0b0ab64b5",
@@ -1229,14 +1350,14 @@
   {
    "id": "s-b827c355e9",
    "group": "hu",
-   "title": "Republikon: 16 százalékra zuhant a Fidesz, a külön mért KDNP nulla százalékon áll",
+   "title": "Republikon: 16 százalékra zuhant a Fidesz, a külön mért KDNP 0 százalékon áll",
    "latest": "2026-12-18T15:53:00.000Z",
    "firstSeen": "2026-12-18T18:21:02.719Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
-     "title": "Republikon: 16 százalékra zuhant a Fidesz, a külön mért KDNP nulla százalékon áll",
+     "title": "Republikon: 16 százalékra zuhant a Fidesz, a külön mért KDNP 0 százalékon áll",
      "url": "https://index.hu/belfold/2026/12/18/republikon-tisza-fidesz-kdnp-kozvelemeny-kutatas-szazalek-tamogatottsag/",
      "published": "2026-12-18T15:53:00.000Z",
      "author": "Budai Balázs"
@@ -1273,285 +1394,6 @@
      "url": "https://444.hu/2026/12/18/a-bundesrat-megpenditette-az-afd-betiltasanak-lehetoseget-de-merz-kancellar-nem-vevo-az-otletre?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
      "published": "2026-12-18T15:28:07.000Z",
      "author": "Szily László"
-    }
-   ]
-  },
-  {
-   "id": "s-241c08c9a9",
-   "group": "hu",
-   "title": "Forsthoffer Ágnes nem fogadja el a levéltár vezetőjének lemondását, a Fidesz szerint ez gyávaság",
-   "latest": "2026-12-18T15:28:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Forsthoffer Ágnes nem fogadja el a levéltár vezetőjének lemondását, a Fidesz szerint ez gyávaság",
-     "url": "https://index.hu/belfold/2026/12/18/forsthoffer-agnes-allamfo-valasztas-alkotmany-parlament/",
-     "published": "2026-12-18T15:28:00.000Z",
-     "author": "Budai Balázs"
-    }
-   ]
-  },
-  {
-   "id": "s-673345e0c2",
-   "group": "hu",
-   "title": "Európa rövidítené az ipari MI-fejlesztések útját a laborok és a gyárak között, de van-e tanúsítási rendszer?",
-   "latest": "2026-12-18T15:23:07.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "euronews",
-     "title": "Európa rövidítené az ipari MI-fejlesztések útját a laborok és a gyárak között, de van-e tanúsítási rendszer?",
-     "url": "https://hu.euronews.com/2026/12/18/europa-roviditene-az-ipari-mi-fejlesztesek-utjat-a-laborok-es-a-gyarak-kozott-de-van-e-tan",
-     "published": "2026-12-18T15:23:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7337fa1f52",
-   "group": "hu",
-   "title": "Újraosztaná a felszámolói piacot a kormány: Kármán András tárcájához kerülhet a felügyelet, cégek tucatjai szorulhatnak ki az ágazatból",
-   "latest": "2026-12-18T15:20:10.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Újraosztaná a felszámolói piacot a kormány: Kármán András tárcájához kerülhet a felügyelet, cégek tucatjai szorulhatnak ki az ágazatból",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/felszamolok-palyaztatasa-karman-andras-csodtorveny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-18T15:20:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-33fddd450d",
-   "group": "hu",
-   "title": "Hillary Clinton szerint Trump Oroszország győzelmét akarja",
-   "latest": "2026-12-18T15:02:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Hillary Clinton szerint Trump Oroszország győzelmét akarja",
-     "url": "https://magyarhirlap.hu/kulfold/20261218-hillary-clinton-szerint-trump-oroszorszag-gyozelmet-akarja",
-     "published": "2026-12-18T15:02:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a17c354e1e",
-   "group": "hu",
-   "title": "Hezbollah-tüntetés Bejrútban, tűz ütött ki a libanoni kormányfői palota közelében",
-   "latest": "2026-12-18T14:59:48.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "euronews",
-     "title": "Hezbollah-tüntetés Bejrútban, tűz ütött ki a libanoni kormányfői palota közelében",
-     "url": "https://hu.euronews.com/video/2026/12/18/hezbollah-tuntetes-bejrutban-tuz-utott-ki-a-libanoni-kormanyfoi-palota-kozeleben",
-     "published": "2026-12-18T14:59:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dc2eccad8c",
-   "group": "hu",
-   "title": "Forsthoffer Ágnes nemet mondott Magyar Péternek",
-   "latest": "2026-12-18T14:47:50.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "origo",
-     "title": "Forsthoffer Ágnes nemet mondott Magyar Péternek",
-     "url": "https://www.origo.hu/belpol/2026/12/forsthoffer-agnes-nemet-mondott-magyar-peternek",
-     "published": "2026-12-18T14:47:50.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b6d79b0f64",
-   "group": "hu",
-   "title": "Elvették az Elios-ügyet a Pest Megyei Főügyészségtől, amely 2018-ban lezárta a nyomozást",
-   "latest": "2026-12-18T14:44:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Elvették az Elios-ügyet a Pest Megyei Főügyészségtől, amely 2018-ban lezárta a nyomozást",
-     "url": "http://www.klubradio.hu//elvettek-az-elios-ugyet-a-pest-megyei-fougyeszsegtol-amely-2018-ban-lezarta-a-nyomozast-166579",
-     "published": "2026-12-18T14:44:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4bb25be450",
-   "group": "hu",
-   "title": "Októberben lemondott, az államtitkárhoz köthető kilencnapos cég máris nyert egy pályázaton",
-   "latest": "2026-12-18T14:44:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Októberben lemondott, az államtitkárhoz köthető kilencnapos cég máris nyert egy pályázaton",
-     "url": "https://index.hu/belfold/2026/12/18/szeleromu-palyazat-totth-andras-volt-energetikai-allamtitkar/",
-     "published": "2026-12-18T14:44:00.000Z",
-     "author": "Balogh Gábor"
-    }
-   ]
-  },
-  {
-   "id": "s-e82fbbfa1f",
-   "group": "hu",
-   "title": "Róna Dániel: Magyar Péternek az oxigén a szavazat, a figyelem, a lájk",
-   "latest": "2026-12-18T14:38:52.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Róna Dániel: Magyar Péternek az oxigén a szavazat, a figyelem, a lájk",
-     "url": "https://telex.hu/belfold/2026/12/18/rona-daniel-21-kutatokozpont-tisza-fidesz-evvegi-elemzes",
-     "published": "2026-12-18T14:38:52.000Z",
-     "author": "Háberman Dávid"
-    }
-   ]
-  },
-  {
-   "id": "s-9759078c11",
-   "group": "hu",
-   "title": "Orbán Balázs a Libriről: államosították, mint a kommunizmusban",
-   "latest": "2026-12-18T14:30:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Orbán Balázs a Libriről: államosították, mint a kommunizmusban",
-     "url": "http://www.klubradio.hu/hirek/orban-balazs-a-librirol-allamositottak-mint-a-kommunizmusban-166574",
-     "published": "2026-12-18T14:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-701df683a1",
-   "group": "hu",
-   "title": "Levelet írt egy spanyol férfi Meloni olasz miniszterelnöknek, hogy javítsa meg az utat a környékén, mert itt utoljára a rómaiak foglalkoztak ilyesmivel",
-   "latest": "2026-12-18T14:18:16.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "Levelet írt egy spanyol férfi Meloni olasz miniszterelnöknek, hogy javítsa meg az utat a környékén, mert itt utoljára a rómaiak foglalkoztak ilyesmivel",
-     "url": "https://444.hu/2026/12/18/levelet-irt-egy-spanyol-ferfi-meloni-olasz-miniszterelnoknek-hogy-javitsa-meg-az-utat-a-kornyeken-mert-itt-utoljara-a-romaiak-foglalkoztak-ilyesmivel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-18T14:18:16.000Z",
-     "author": "Szily László"
-    }
-   ]
-  },
-  {
-   "id": "s-df8709a9b6",
-   "group": "hu",
-   "title": "„A Nemzetközi Bíróság a legnehezebb helyzetben van, amibe bármelyik nemzetközi intézmény került az emberiség történetében”",
-   "latest": "2026-12-18T14:00:08.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "„A Nemzetközi Bíróság a legnehezebb helyzetben van, amibe bármelyik nemzetközi intézmény került az emberiség történetében”",
-     "url": "https://444.hu/2026/12/18/a-nemzetkozi-birosag-a-legnehezebb-helyzetben-van-amibe-barmelyik-nemzetkozi-intezmeny-kerult-az-emberiseg-torteneteben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-18T14:00:08.000Z",
-     "author": "Mohos Máté"
-    }
-   ]
-  },
-  {
-   "id": "s-16d949132e",
-   "group": "hu",
-   "title": "Átrendeződhet-e a jobboldal, és milyen politikai mozgástere van a két ellenzéki pártnak?",
-   "latest": "2026-12-18T13:58:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Átrendeződhet-e a jobboldal, és milyen politikai mozgástere van a két ellenzéki pártnak?",
-     "url": "https://index.hu/belfold/2026/12/18/egyreszt-masreszt-duro-dora-panyi-miklos/",
-     "published": "2026-12-18T13:58:00.000Z",
-     "author": "Gerencsér Tamás"
-    }
-   ]
-  },
-  {
-   "id": "s-5f14aa24b0",
-   "group": "hu",
-   "title": "Alantas kérdések, temetésre megyek, hagyjanak – videón, ahogy Balog Zoltán távozik a bizottsági meghallgatása után",
-   "latest": "2026-12-18T13:56:32.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Alantas kérdések, temetésre megyek, hagyjanak – videón, ahogy Balog Zoltán távozik a bizottsági meghallgatása után",
-     "url": "https://hvg.hu/itthon/20261218_alantas-kerdesek-mondta-balog-a-vizsgalobizottsagi-meghallgatasa-utan",
-     "published": "2026-12-18T13:56:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5fff3acd45",
-   "group": "hu",
-   "title": "Az ügyészség elmagyarázta, miért kellett törölni a Schadlnál talált, politikusokat és közszereplőket érintő dokumentumokat",
-   "latest": "2026-12-18T13:55:07.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Az ügyészség elmagyarázta, miért kellett törölni a Schadlnál talált, politikusokat és közszereplőket érintő dokumentumokat",
-     "url": "https://telex.hu/belfold/2026/12/18/schadl-gyorgy-megsemmisitett-dokumentumok-ugyeszseg-schadl-volner-ugy",
-     "published": "2026-12-18T13:55:07.000Z",
-     "author": "Nádor András"
-    }
-   ]
-  },
-  {
-   "id": "s-2ff882b4ee",
-   "group": "hu",
-   "title": "Szólásszabadság – Pápai Gábor karikatúrái a Klubrádióban",
-   "latest": "2026-12-18T13:43:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Szólásszabadság – Pápai Gábor karikatúrái a Klubrádióban",
-     "url": "http://www.klubradio.hu/adasok/szolasszabadsag-papai-gabor-karikaturai-a-klubradioban-166568",
-     "published": "2026-12-18T13:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0c0a7fec00",
-   "group": "hu",
-   "title": "Házszabály-módosítás: Magyar Péter végtelen beszédeit megelégelhette a kormánypárti frakció – nem csak másokat korlátoznak",
-   "latest": "2026-12-18T13:41:05.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Házszabály-módosítás: Magyar Péter végtelen beszédeit megelégelhette a kormánypárti frakció – nem csak másokat korlátoznak",
-     "url": "https://www.vg.hu/kozelet/2026/12/hazszabaly-modositas-ellenzeki-jogok-megvagas-parlament?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-18T13:41:05.000Z"
     }
    ]
   },
@@ -2297,68 +2139,10 @@
    }
   },
   {
-   "id": "s-a0ce67d8c1",
-   "group": "eu",
-   "title": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
-   "latest": "2026-12-16T21:33:00.000Z",
-   "firstSeen": "2026-12-16T22:45:06.202Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "europarl",
-     "title": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385/",
-     "published": "2026-12-16T21:33:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "EU",
-    "headline": "Közös jogalkotási prioritásokat írtak alá az EU intézményeinek elnökei Brüsszelben",
-    "lede": "Az Európai Unió intézményeinek elnökei közös nyilatkozatot írtak alá a jogalkotási prioritásokról Brüsszelben.",
-    "framing": "same",
-    "why": "A döntés az unió jogalkotási irányvonalát határozza meg a megjelölt időszak végéig.",
-    "terms": [
-     {
-      "term": "jogalkotási prioritások",
-      "surface": "jogalkotási prioritások",
-      "explanation": "Azok a fontos témák és törvénytervek, amelyekkel egy szervezet kiemelten szeretne foglalkozni.",
-      "inContext": "Az uniós intézmények vezetői a közös jogalkotási prioritásokról írtak alá közös nyilatkozatot.",
-      "example": "Ha egy parlament a gazdaság fejlesztését tűzi ki fő célul, akkor a gazdasági törvények elfogadása élvez prioritást."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Európai Unió huszonhét európai ország gazdasági és politikai egyesülése.",
-      "kind": "wikipedia",
-      "title": "Európai Unió",
-      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
-     },
-     {
-      "text": "Brüsszel Belgium fővárosa, amely az Európai Unió székhelye is.",
-      "kind": "wikipedia",
-      "title": "Brüsszel",
-      "url": "https://hu.wikipedia.org/wiki/Br%C3%BCsszel"
-     }
-    ],
-    "body": [
-     "A felek az európai versenyképesség, a biztonság és a szociális modell megerősítését határozták el. A megállapodás a 2027 végéig tartó időszakra vonatkozó közös célokat határozza meg."
-    ],
-    "check": {
-     "sentences": 6,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-16T22:45:35.573Z",
-    "basedOn": 2
-   }
-  },
-  {
    "id": "s-09694ced3c",
    "group": "world",
    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "latest": "2026-12-18T11:15:55.000Z",
+   "latest": "2026-12-18T21:35:59.000Z",
    "firstSeen": "2026-12-17T10:27:52.301Z",
    "category": "Világ",
    "reports": [
@@ -2375,10 +2159,11 @@
      "published": "2026-12-17T19:15:00.000Z"
     },
     {
-     "outlet": "france24",
-     "title": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-     "url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-     "published": "2026-12-18T11:15:55.000Z"
+     "outlet": "guardian",
+     "title": "‘Embarrassingly dumb’: Republicans rebuke Trump veto of Epstein files bill",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+     "published": "2026-12-18T21:35:59.000Z",
+     "author": "Ariana Baio"
     }
    ],
    "ai": {
@@ -2437,25 +2222,88 @@
    }
   },
   {
+   "id": "s-add6f83706",
+   "group": "world",
+   "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "latest": "2026-12-18T21:45:15.000Z",
+   "firstSeen": "2026-12-18T13:17:06.028Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "published": "2026-12-18T13:22:23.000Z",
+     "author": "Dan Sabbagh Defence"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T21:45:15.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Ukrán támadás érte a Krími hidat",
+    "lede": "Pénteken ukrán támadás érte az Oroszországot a Krím félszigettel összekötő hidat.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "vasúti közlekedés",
+      "surface": "vasúti közlekedést",
+      "explanation": "A vonatok menetrend szerinti haladása a síneken.",
+      "inContext": "A támadás miatt a vasúti közlekedést ideiglenesen felfüggesztették.",
+      "example": "A pályaudvaron ideiglenesen szünetelt a vasúti közlekedés egy baleset miatt."
+     }
+    ],
+    "body": [
+     "A vasúti közlekedést az eset után ideiglenesen felfüggesztették. A vonatok forgalma később újraindult. A kár mértéke egyelőre nem tisztázott."
+    ],
+    "views": [
+     {
+      "outlet": "france24",
+      "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+      "sentences": [
+       "A France 24 szerint a Krími híd katonai célpont Ukrajna számára, és a múltban már több támadás is érte."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Dan Sabbagh",
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "sentences": [
+       "Az orosz közlekedési minisztérium tájékoztatása alapján a vonatközlekedés rövidebb szünet után újraindult."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-18T13:18:32.020Z",
+    "basedOn": 3
+   }
+  },
+  {
    "id": "s-dc33ceaa87",
    "group": "world",
-   "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-   "latest": "2026-12-18T18:00:10.000Z",
+   "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+   "latest": "2026-12-18T22:01:13.000Z",
    "firstSeen": "2026-12-17T16:53:53.842Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "france24",
-     "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-     "published": "2026-12-18T15:42:49.000Z"
-    },
-    {
      "outlet": "guardian",
-     "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+     "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-     "published": "2026-12-18T18:00:10.000Z",
-     "author": "Anna Betts, Lucy Campbell, Frances Mao"
+     "published": "2026-12-18T22:01:13.000Z",
+     "author": "Robert Mackey, Lucy Campbell, Anna Betts, Frances Mao"
     }
    ],
    "ai": {
@@ -2514,79 +2362,208 @@
    }
   },
   {
-   "id": "s-add6f83706",
+   "id": "s-9c6fb3e141",
    "group": "world",
-   "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-   "latest": "2026-12-18T15:16:26.000Z",
-   "firstSeen": "2026-12-18T13:17:06.028Z",
+   "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+   "latest": "2026-12-18T22:00:36.000Z",
+   "firstSeen": "2026-12-18T18:21:02.719Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "guardian",
-     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-     "published": "2026-12-18T13:22:23.000Z",
-     "author": "Dan Sabbagh Defence"
-    },
+     "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+     "published": "2026-12-18T22:00:36.000Z",
+     "author": "Léonie Chao-Fong, Anna Betts"
+    }
+   ]
+  },
+  {
+   "id": "s-7fde5c3513",
+   "group": "world",
+   "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+   "latest": "2026-12-18T21:54:43.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+     "published": "2026-12-18T21:54:43.000Z",
+     "author": "David Smith"
+    }
+   ]
+  },
+  {
+   "id": "s-f1bbc44a7e",
+   "group": "world",
+   "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+   "latest": "2026-12-18T21:45:18.000Z",
+   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+     "published": "2026-12-18T21:45:18.000Z",
+     "author": "Victoria Bekiempis"
+    }
+   ]
+  },
+  {
+   "id": "s-029ccae4c6",
+   "group": "world",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "latest": "2026-12-18T21:18:24.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
     {
      "outlet": "bbc",
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-18T15:16:26.000Z"
+     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+     "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T21:18:24.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Ukrán támadás érte a Krími hidat",
-    "lede": "Pénteken ukrán támadás érte az Oroszországot a Krím félszigettel összekötő hidat.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "vasúti közlekedés",
-      "surface": "vasúti közlekedést",
-      "explanation": "A vonatok menetrend szerinti haladása a síneken.",
-      "inContext": "A támadás miatt a vasúti közlekedést ideiglenesen felfüggesztették.",
-      "example": "A pályaudvaron ideiglenesen szünetelt a vasúti közlekedés egy baleset miatt."
-     }
-    ],
-    "body": [
-     "A vasúti közlekedést az eset után ideiglenesen felfüggesztették. A vonatok forgalma később újraindult. A kár mértéke egyelőre nem tisztázott."
-    ],
-    "views": [
-     {
-      "outlet": "france24",
-      "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-      "sentences": [
-       "A France 24 szerint a Krími híd katonai célpont Ukrajna számára, és a múltban már több támadás is érte."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Dan Sabbagh",
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "sentences": [
-       "Az orosz közlekedési minisztérium tájékoztatása alapján a vonatközlekedés rövidebb szünet után újraindult."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-18T13:18:32.020Z",
-    "basedOn": 3
-   }
+   ]
+  },
+  {
+   "id": "s-8249537042",
+   "group": "world",
+   "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
+   "latest": "2026-12-18T20:55:57.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+     "published": "2026-12-18T20:55:57.000Z",
+     "author": "Priya Bharadia, Patrick Greenfield"
+    }
+   ]
+  },
+  {
+   "id": "s-9d3aae27a8",
+   "group": "world",
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "latest": "2026-12-18T20:23:54.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T20:23:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5e68c4bcf6",
+   "group": "world",
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "latest": "2026-12-18T20:06:26.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+     "published": "2026-12-18T20:06:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-52bd824d3c",
+   "group": "world",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "latest": "2026-12-18T19:57:35.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T19:57:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9b3776562e",
+   "group": "world",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "latest": "2026-12-18T19:55:02.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+     "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T19:55:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-17cdd019e5",
+   "group": "world",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "latest": "2026-12-18T19:23:13.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "published": "2026-12-18T19:23:13.000Z",
+     "author": "Tiago Rogero South"
+    }
+   ]
+  },
+  {
+   "id": "s-d18c8edd92",
+   "group": "world",
+   "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+   "latest": "2026-12-18T19:17:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "dw",
+     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-18T19:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-156d7bca4d",
+   "group": "world",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "latest": "2026-12-18T19:13:43.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+     "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+     "published": "2026-12-18T19:13:43.000Z",
+     "author": "Priya Bharadia"
+    }
+   ]
   },
   {
    "id": "s-cdce1ee2cb",
    "group": "world",
    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-   "latest": "2026-12-18T18:08:12.000Z",
+   "latest": "2026-12-18T19:09:26.000Z",
    "firstSeen": "2026-12-18T18:21:02.719Z",
    "category": "Világ",
    "reports": [
@@ -2594,24 +2571,7 @@
      "outlet": "bbc",
      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-18T18:08:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9c6fb3e141",
-   "group": "world",
-   "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-   "latest": "2026-12-18T18:00:34.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-     "published": "2026-12-18T18:00:34.000Z",
-     "author": "Anna Betts, Léonie Chao-Fong"
+     "published": "2026-12-18T19:09:26.000Z"
     }
    ]
   },
@@ -2635,14 +2595,14 @@
   {
    "id": "s-da4686ccf1",
    "group": "world",
-   "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
+   "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
    "latest": "2026-12-18T17:56:38.000Z",
    "firstSeen": "2026-12-18T13:17:06.028Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "guardian",
-     "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
+     "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
      "published": "2026-12-18T17:56:38.000Z",
      "author": "Frances Mao, Taz Ali"
@@ -2680,23 +2640,6 @@
      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
      "published": "2026-12-18T17:47:02.000Z",
      "author": "Peter Walker, Caroline Davies, Aletha Adu, Alexandra Topping"
-    }
-   ]
-  },
-  {
-   "id": "s-a5e2d02b5d",
-   "group": "world",
-   "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-   "latest": "2026-12-18T17:34:43.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-     "published": "2026-12-18T17:34:43.000Z",
-     "author": "Edward Helmore"
     }
    ]
   },
@@ -2767,23 +2710,6 @@
    ]
   },
   {
-   "id": "s-f1bbc44a7e",
-   "group": "world",
-   "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
-   "latest": "2026-12-18T17:05:45.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-     "published": "2026-12-18T17:05:45.000Z",
-     "author": "Victoria Bekiempis"
-    }
-   ]
-  },
-  {
    "id": "s-0952a6af72",
    "group": "world",
    "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
@@ -2814,23 +2740,6 @@
      "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
      "published": "2026-12-18T16:58:07.000Z",
      "author": "Mark Brown"
-    }
-   ]
-  },
-  {
-   "id": "s-2ac0b9d21d",
-   "group": "world",
-   "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
-   "latest": "2026-12-18T16:45:20.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
-     "published": "2026-12-18T16:45:20.000Z",
-     "author": "Ariana Baio"
     }
    ]
   },
@@ -2867,72 +2776,6 @@
    ]
   },
   {
-   "id": "s-89e543c293",
-   "group": "world",
-   "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-   "latest": "2026-12-18T16:10:16.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-     "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-     "published": "2026-12-18T16:10:16.000Z",
-     "author": "Charlotte Lam"
-    }
-   ]
-  },
-  {
-   "id": "s-b117fd461a",
-   "group": "world",
-   "title": "Haiti: Gangs under pressure, residents still at their mercy",
-   "latest": "2026-12-18T16:09:43.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Haiti: Gangs under pressure, residents still at their mercy",
-     "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-     "published": "2026-12-18T16:09:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5b06d002ef",
-   "group": "world",
-   "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-   "latest": "2026-12-18T16:07:13.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-     "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-     "published": "2026-12-18T16:07:13.000Z",
-     "author": "Sarah Butler, Miatta Mbriwa"
-    }
-   ]
-  },
-  {
-   "id": "s-e3a050f659",
-   "group": "world",
-   "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-   "latest": "2026-12-18T15:55:31.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-     "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-     "published": "2026-12-18T15:55:31.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-ed1af532a8",
    "group": "world",
    "title": "German states back commission to assess possible ban on far-right AfD",
@@ -2949,83 +2792,18 @@
    ]
   },
   {
-   "id": "s-2e0cb070fd",
+   "id": "s-0a871da250",
    "group": "world",
-   "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-   "latest": "2026-12-18T15:50:58.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
+   "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+   "latest": "2026-12-18T14:51:00.000Z",
+   "firstSeen": "2026-12-18T22:24:12.398Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "france24",
-     "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-     "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
-     "published": "2026-12-18T15:50:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bdf90aa508",
-   "group": "world",
-   "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-   "latest": "2026-12-18T15:48:57.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-     "published": "2026-12-18T15:48:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d8fc419a27",
-   "group": "world",
-   "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-   "latest": "2026-12-18T15:45:57.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-     "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
-     "published": "2026-12-18T15:45:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6003bcede7",
-   "group": "world",
-   "title": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
-   "latest": "2026-12-18T15:42:44.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
-     "url": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
-     "published": "2026-12-18T15:42:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b038758336",
-   "group": "world",
-   "title": "The news stories we loved in 2026",
-   "latest": "2026-12-18T15:42:00.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "The news stories we loved in 2026",
-     "url": "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026",
-     "published": "2026-12-18T15:42:00.000Z",
-     "author": "William HILDERBRANDT"
+     "outlet": "dw",
+     "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+     "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-18T14:51:00.000Z"
     }
    ]
   }
@@ -3033,53 +2811,58 @@
  "daily": {
   "v": 1,
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T13:17:06.028Z",
+  "generatedAt": "2026-12-18T22:24:12.398Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
    {
-    "text": "Balog Zoltán elismerte felelősségét a vizsgálóbizottság ülésén a gyermekvédelmi rendszer hiányosságai miatt, és bocsánatot kért az áldozatoktól. Magyar Péter kijelentette, hogy követni kell ezt a példát a felelősségvállalásban.",
-    "storyId": "s-6ff6ab296f",
-    "url": "https://24.hu/belfold/2026/12/18/magyar-balog-bocsanat-pelda/"
+    "text": "A kormány átmeneti pénzügyi segítséget nyújt Miskolcnak.",
+    "storyId": "s-22dbc4ff72",
+    "url": "https://hvg.hu/itthon/20261218_magyar-peter-tisza-kormany-miskolc-penzugyi-tamogatas-diosgyori-var-vizsgalat"
    },
    {
-    "text": "A Nemzeti Nyomozó Iroda hűtlen kezelés miatt nyomozást indított a Rogán Antal amerikai szankciós ügyére költött közpénzek ügyében. A feljelentést Velkey György államtitkár tette.",
+    "text": "A Nemzeti Nyomozó Iroda hűtlen kezelés miatt nyomozást indított a Rogán Antal amerikai szankciós ügyére költött közpénzek ügyében. Velkey György, a Külügyminisztérium államtitkára tett feljelentést.",
     "storyId": "s-5b2339a873",
     "url": "https://444.hu/2026/12/18/velkey-nyomoznak-a-rogan-antal-amerikai-szankcios-ugyere-koltott-tobb-tizmillionyi-kozpenz-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    },
    {
-    "text": "Kéri László politológus egy interjúban elmondta, hogy kezdettől fogva támogatta Magyar Pétert. Kritizálta azonban a politikus sajtókapcsolatait, és kijelentette, hogy nem vállal szerepet egy lehetséges Tisza-kormányban.",
+    "text": "A kormány hétmilliárd forintos kölcsönt ad Miskolcnak. Dunaújváros 4,5 milliárd forintos támogatást kap.",
+    "storyId": "s-d5a90f9d86",
+    "url": "https://index.hu/belfold/2026/12/18/magyar-peter-miskolc-kozlekedes-kormany-tisza-kozszolgaltatas/"
+   },
+   {
+    "text": "Kéri László politológus egy interjúban értékelte a Tisza Párt működését. Elmondása szerint nem vállal hivatalos szerepet egy esetleges kormány mellett.",
     "storyId": "s-0a924e476d",
     "url": "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer"
    },
    {
-    "text": "A Kongresszus mindkét kamarája felülírta Donald Trump elnöki vétóját az Epstein-iratok ügyében.",
-    "storyId": "s-3a723cf1e9",
-    "url": "https://444.hu/2026/12/18/hiaba-irta-felul-a-kongresszus-trump-vetojat-a-kormany-meg-birosagon-megakadalyozhatja-az-epstein-iratok-kiadasat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+    "text": "Az Egyesült Államok Kongresszusa felülbírálta Donald Trump elnök vétóját az Epstein-iratok nyilvánosságra hozataláról. A jogszabály kötelezi a hatóságokat a dokumentumok kiadására.",
+    "storyId": "s-09694ced3c",
+    "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
    },
    {
-    "text": "Orbán Viktor jelen volt a Fidesz képviselőcsoportjának évzáró rendezvényén. A pártelnök a helyszínen tartózkodott, de nem mondott beszédet.",
-    "storyId": "s-f89bc5baa1",
-    "url": "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes"
-   },
-   {
-    "text": "Ukrán támadás érte pénteken az Oroszországot a Krím félszigettel összekötő hidat. A vasúti forgalmat ideiglenesen felfüggesztették, de később újraindult.",
+    "text": "Pénteken ukrán támadás érte a Krími hidat. A vasúti közlekedést ideiglenesen felfüggesztették, de a vonatok forgalma később újraindult.",
     "storyId": "s-add6f83706",
-    "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+    "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+   },
+   {
+    "text": "Az Európai Unió és az Egyesült Királyság megállapodott a 2027-es halászati lehetőségekről. Az uniós nagykereskedelmi árakon alapuló becsült érték meghaladja az 1,55 milliárd eurót.",
+    "storyId": "s-759bc47c3d",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885"
    }
   ],
   "basedOn": [
-   "s-6ff6ab296f",
+   "s-22dbc4ff72",
    "s-5b2339a873",
+   "s-d5a90f9d86",
    "s-0a924e476d",
-   "s-3a723cf1e9",
-   "s-f89bc5baa1",
    "s-09694ced3c",
    "s-add6f83706",
-   "s-dc33ceaa87"
+   "s-759bc47c3d",
+   "s-fb5ac27d5f"
   ],
   "check": {
-   "items": 6,
+   "items": 7,
    "dropped": 0,
    "verified": true
   }
