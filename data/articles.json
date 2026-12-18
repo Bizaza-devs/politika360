@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-17T21:07:37.287Z",
+ "generatedAt": "2026-12-18T00:58:07.770Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -124,7 +124,12 @@
    "group": "world"
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "id": "telex",
+   "error": "HTTP 403"
+  }
+ ],
  "stories": [
   {
    "id": "s-f89bc5baa1",
@@ -211,245 +216,6 @@
    }
   },
   {
-   "id": "s-bfb9e77065",
-   "group": "hu",
-   "title": "Az Economist Magyarországot választotta az év országának",
-   "latest": "2026-12-17T20:06:20.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "Az Economist Magyarországot választotta az év országának",
-     "url": "https://444.hu/2026/12/17/az-economist-magyarorszagot-valasztotta-az-ev-orszaganak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-17T17:44:40.000Z",
-     "author": "Fődi Kitti"
-    },
-    {
-     "outlet": "index",
-     "title": "Magyarországot választotta az év országának a The Economist Orbán Viktor leváltása miatt",
-     "url": "http://index.hu/belfold/2026/12/17/economist-magyarorszag-ev-orszaga-orban-viktor-europai-unio/",
-     "published": "2026-12-17T18:33:00.000Z",
-     "author": "Gerák Zoltán"
-    },
-    {
-     "outlet": "hang",
-     "title": "Magyarországot választotta az év országává a The Economist",
-     "url": "https://hang.hu/kulfold/article-194760",
-     "published": "2026-12-17T18:36:00.000Z"
-    },
-    {
-     "outlet": "telex",
-     "title": "Az Economistnál az év országa: Magyarország",
-     "url": "https://telex.hu/kulfold/2026/12/17/az-economistnal-az-ev-orszaga-magyarorszag",
-     "published": "2026-12-17T20:06:20.000Z",
-     "author": "Molnár Zoltán"
-    }
-   ]
-  },
-  {
-   "id": "s-8b75819038",
-   "group": "hu",
-   "title": "Módosítják a házszabályt: Magyar Péternek is heti egy napirend előtti felszólalásra lesz lehetősége",
-   "latest": "2026-12-17T14:52:00.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Módosítják a házszabályt: Magyar Péternek is heti egy napirend előtti felszólalásra lesz lehetősége",
-     "url": "https://telex.hu/belfold/2026/12/17/hantosi-istvan-idokeret-felszolalas-modositas-hazszabaly",
-     "published": "2026-12-17T11:58:30.000Z",
-     "author": "Németh-Halász Nikolett"
-    },
-    {
-     "outlet": "hvg",
-     "title": "A Tisza-frakció korlátozná Magyar Péter napirend előtti felszólalásainak számát",
-     "url": "https://hvg.hu/itthon/20261217_a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
-     "published": "2026-12-17T13:10:48.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Módosítják a házszabályt: Magyar Péternek is heti egy napirend előtti felszólalása lehet",
-     "url": "http://www.klubradio.hu/hirek/modositjak-a-hazszabalyt-magyar-peternek-is-heti-egy-napirend-elotti-felszolalasa-lehet-166526",
-     "published": "2026-12-17T13:29:00.000Z"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "A Tisza-javaslata szerint heti egyszer szólalhatna fel a miniszterelnök napirend előtt",
-     "url": "https://magyarhirlap.hu/kronika/20261217-a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
-     "published": "2026-12-17T14:52:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Módosítják a házszabályt Magyar Péter felszólalási lehetőségeiről",
-    "lede": "Módosítják a házszabályt, ami után Magyar Péternek heti egy napirend előtti felszólalása lesz.",
-    "framing": "differ",
-    "terms": [
-     {
-      "term": "házszabály",
-      "surface": "házszabály",
-      "explanation": "A parlament belső működését, eljárási rendjét és a képviselők jogait szabályozó dokumentum.",
-      "inContext": "A tervezett módosítások érintik a parlament belső működésének szabályait.",
-      "example": "A házszabály határozza meg a parlamenti viták levezetésének pontos menetét."
-     }
-    ],
-    "background": [
-     {
-      "text": "Hantosi István magyar jogász, egyetemi oktató és politikus, aki 2026 óta a TISZA Párt országgyűlési képviselője.",
-      "kind": "wikipedia",
-      "title": "Hantosi István",
-      "url": "https://hu.wikipedia.org/wiki/Hantosi_Istv%C3%A1n"
-     }
-    ],
-    "body": [
-     "A módosítás értelmében a frakciókhoz hasonlóan Magyar Péter is heti egy alkalommal kap lehetőséget a napirend előtti felszólalásra. A javaslatról a Tisza képviselője is nyilatkozott."
-    ],
-    "views": [
-     {
-      "outlet": "origo",
-      "title": "Módosul a házszabály, heti egy napirend előtti felszólalása lehet Magyar Péternek",
-      "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-hantosi-istvan-hazszabaly",
-      "sentences": [
-       "Több ponton is kiegészítették a Ház működését szabályozó tervezetet."
-      ]
-     },
-     {
-      "outlet": "hvg",
-      "title": "A Tisza-frakció korlátozná Magyar Péter napirend előtti felszólalásainak számát",
-      "url": "https://hvg.hu/itthon/20261217_a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
-      "sentences": [
-       "A HVG úgy írja, hogy a Tisza-frakció korlátozná Magyar Péter felszólalásainak számát."
-      ]
-     },
-     {
-      "outlet": "klubradio",
-      "title": "Módosítják a házszabályt: Magyar Péternek is heti egy napirend előtti felszólalása lehet",
-      "url": "http://www.klubradio.hu/hirek/modositjak-a-hazszabalyt-magyar-peternek-is-heti-egy-napirend-elotti-felszolalasa-lehet-166526",
-      "sentences": [
-       "A Klubrádió közlése szerint a frakcióknak és a miniszterelnöknek is heti egy napirend előtti felszólalása lesz, amelyre minden frakció egyformán reagálhat."
-      ]
-     },
-     {
-      "outlet": "magyarhirlap",
-      "title": "A Tisza-javaslata szerint heti egyszer szólalhatna fel a miniszterelnök napirend előtt",
-      "url": "https://magyarhirlap.hu/kronika/20261217-a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
-      "sentences": [
-       "A Magyar Hírlap beszámolója alapján az európai nemzeti parlamentek gyakorlatához igazodva változtatják meg a felszólalási időket."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 10,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T16:54:05.636Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-71eb2c7eec",
-   "group": "hu",
-   "title": "Orbán Viktor: Van ma egyáltalán másik párt Magyarországon a Fidesz–KDNP-n kívül?",
-   "latest": "2026-12-17T20:38:00.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Orbán Viktor: Van ma egyáltalán másik párt Magyarországon a Fidesz–KDNP-n kívül?",
-     "url": "https://telex.hu/belfold/2026/12/17/orban-viktor-fidesz-gyules-2027-koltsegvetes-frusztralt-emberek-vallakozasok-csalodott-tomeg",
-     "published": "2026-12-17T17:59:50.000Z",
-     "author": "Angel Marianna"
-    },
-    {
-     "outlet": "hvg",
-     "title": "Orbán a Fidesz-évzárón: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
-     "url": "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
-     "published": "2026-12-17T19:53:20.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Orbán: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
-     "url": "http://www.klubradio.hu/hirek/orban-fontos-kerdes-hogy-van-e-ma-magyarorszagon-a-fidesz-kdnp-n-kivul-masik-part-166537",
-     "published": "2026-12-17T20:38:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Orbán Viktor nyilatkozott a Fidesz rendezvénye után",
-    "lede": "Orbán Viktor csütörtök este, egy eseményen nyilatkozott a Fidesz–KDNP helyzetéről.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "párt",
-      "surface": "párt",
-      "explanation": "Politikai szervezet, amelynek célja a hatalom megszerzése és a állami döntések befolyásolása.",
-      "inContext": "Orbán Viktor arra kérdezett rá, hogy létezik-e más ilyen szervezet a kormánypártokon kívül.",
-      "example": "A választásokon több különböző szervezet is indít jelölteket."
-     }
-    ],
-    "background": [
-     {
-      "text": "Orbán Viktor magyar jogász és politikus, aki a Fidesz elnöke volt.",
-      "kind": "wikipedia",
-      "title": "Orbán Viktor",
-      "url": "https://hu.wikipedia.org/wiki/Orb%C3%A1n_Viktor"
-     },
-     {
-      "text": "A Fidesz – Magyar Polgári Szövetség egy nemzeti konzervatív párt, amely szövetségben áll a Kereszténydemokrata Néppárttal.",
-      "kind": "wikipedia",
-      "title": "Fidesz – Magyar Polgári Szövetség",
-      "url": "https://hu.wikipedia.org/wiki/Fidesz_%E2%80%93_Magyar_Polg%C3%A1ri_Sz%C3%B6vets%C3%A9g"
-     }
-    ],
-    "body": [
-     "A politikus azt a kérdést vetette fel, hogy létezik-e jelenleg más párt az országban a kormánypártokon kívül."
-    ],
-    "views": [
-     {
-      "outlet": "telex",
-      "author": "Angel Marianna",
-      "title": "Orbán Viktor: Van ma egyáltalán másik párt Magyarországon a Fidesz–KDNP-n kívül?",
-      "url": "https://telex.hu/belfold/2026/12/17/orban-viktor-fidesz-gyules-2027-koltsegvetes-frusztralt-emberek-vallakozasok-csalodott-tomeg",
-      "sentences": [
-       "Szót ejtett arról is, hogy rossz érzés számára látni az elmúlt évtizedek munkájának lerombolását.",
-       "A Telex beszámolója szerint a korábbi kormányfő arról is beszélt, hogy rossz érzéssel tölti el a tizenhat évig kormányzó szervezet munkájának szétszedése."
-      ]
-     },
-     {
-      "outlet": "hvg",
-      "title": "Orbán a Fidesz-évzárón: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
-      "url": "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
-      "sentences": [
-       "Kijelentette, hogy a 2027-es esztendő eltérő jellegű lesz, és néhány hónapon belül sok frusztrált ember jelenik majd meg."
-      ]
-     },
-     {
-      "outlet": "klubradio",
-      "title": "Orbán: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
-      "url": "http://www.klubradio.hu/hirek/orban-fontos-kerdes-hogy-van-e-ma-magyarorszagon-a-fidesz-kdnp-n-kivul-masik-part-166537",
-      "sentences": [
-       "A Klubrádió úgy tudja, hogy a politikus a rendezvényt követően a Különutas nevű YouTube-csatornának adott interjút."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T21:09:04.932Z",
-    "basedOn": 3
-   }
-  },
-  {
    "id": "s-196d3efd54",
    "group": "hu",
    "title": "Magyar Péter félreérthetetlenül üzent az ügyészségnek, hogy mit kellene tenniük Rogán Antallal – „simogatás nem kell, egészen más módon hallgassák ki!\"",
@@ -472,7 +238,7 @@
     {
      "outlet": "index",
      "title": "Magyar Péter: Rogán Antalt az ügyészségnek kellene kihallgatnia egészen más módon",
-     "url": "http://index.hu/belfold/2026/12/17/magyar-peter-rogan-antal-toroczkai-laszlo-kihallgatas/",
+     "url": "https://index.hu/belfold/2026/12/17/magyar-peter-rogan-antal-toroczkai-laszlo-kihallgatas/",
      "published": "2026-12-17T20:01:00.000Z",
      "author": "Gerák Zoltán"
     }
@@ -558,6 +324,36 @@
     "generatedAt": "2026-12-17T21:09:14.395Z",
     "basedOn": 3
    }
+  },
+  {
+   "id": "s-bfb9e77065",
+   "group": "hu",
+   "title": "Az Economist Magyarországot választotta az év országának",
+   "latest": "2026-12-17T18:36:00.000Z",
+   "firstSeen": "2026-12-17T21:07:37.287Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Az Economist Magyarországot választotta az év országának",
+     "url": "https://444.hu/2026/12/17/az-economist-magyarorszagot-valasztotta-az-ev-orszaganak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-17T17:44:40.000Z",
+     "author": "Fődi Kitti"
+    },
+    {
+     "outlet": "index",
+     "title": "Magyarországot választotta az év országának a The Economist Orbán Viktor leváltása miatt",
+     "url": "https://index.hu/belfold/2026/12/17/economist-magyarorszag-ev-orszaga-orban-viktor-europai-unio/",
+     "published": "2026-12-17T18:33:00.000Z",
+     "author": "Gerák Zoltán"
+    },
+    {
+     "outlet": "hang",
+     "title": "Magyarországot választotta az év országává a The Economist",
+     "url": "https://hang.hu/kulfold/article-194760",
+     "published": "2026-12-17T18:36:00.000Z"
+    }
+   ]
   },
   {
    "id": "s-6f15eb3931",
@@ -655,272 +451,147 @@
    }
   },
   {
-   "id": "s-a4aee1874b",
+   "id": "s-96318215c4",
    "group": "hu",
-   "title": "A XIII. kerület nem nyugszik bele az elcsatolt területe elvesztésébe: közel 8 ezer aláírást gyűjtöttek a Margitsziget visszaszerzéséért",
-   "latest": "2026-12-17T17:42:00.000Z",
+   "title": "Aleksandar Vucicot választották a Szerb Haladó Párt elnökévé",
+   "latest": "2026-12-17T22:22:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Aleksandar Vucicot választották a Szerb Haladó Párt elnökévé",
+     "url": "https://444.hu/2026/12/17/aleksandar-vucicot-valasztottak-a-szerb-halado-part-elnokeve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-17T16:49:26.000Z",
+     "author": "Fődi Kitti"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Ismét Aleksandar Vucicot választották meg a Szerb Haladó Párt elnökévé",
+     "url": "https://magyarhirlap.hu/kulfold/20261217-ismet-aleksandar-vucicot-valasztottak-meg-a-szerb-halado-part-elnokeve",
+     "published": "2026-12-17T22:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8b75819038",
+   "group": "hu",
+   "title": "A Tisza javaslatára Magyar Péter felszólalási jogát is korlátozhatják a parlamentben",
+   "latest": "2026-12-17T13:31:15.000Z",
    "firstSeen": "2026-12-17T16:53:53.842Z",
    "category": "Magyarország",
    "reports": [
     {
+     "outlet": "index",
+     "title": "A Tisza javaslatára Magyar Péter felszólalási jogát is korlátozhatják a parlamentben",
+     "url": "https://index.hu/belfold/2026/12/17/orszaggyules-parlament-tisza-part-magyar-peter-hantosi-istvan-hazszabaly/",
+     "published": "2026-12-17T12:51:00.000Z"
+    },
+    {
      "outlet": "hvg",
-     "title": "A XIII. kerület nem nyugszik bele az elcsatolt területe elvesztésébe: közel 8 ezer aláírást gyűjtöttek a Margitsziget visszaszerzéséért",
-     "url": "https://hvg.hu/itthon/20261217_xiii-kerulet-8-ezer-alairas-gyujtottes-margitsziget",
-     "published": "2026-12-17T15:33:51.000Z"
+     "title": "A Tisza-frakció korlátozná Magyar Péter napirend előtti felszólalásainak számát",
+     "url": "https://hvg.hu/itthon/20261217_a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
+     "published": "2026-12-17T13:10:48.000Z"
     },
     {
-     "outlet": "telex",
-     "title": "Több ezer aláírást gyűjtöttek Újlipótvárosban, hogy kapja vissza a kerület a Margitszigetet",
-     "url": "https://telex.hu/belfold/2026/12/17/budapest-xiii-kerulet-ujlipotvaros-margitsziget-alairasgyujtes-toth-jozsef",
-     "published": "2026-12-17T17:25:25.000Z",
-     "author": "Kovács Pál"
-    },
-    {
-     "outlet": "portfolio",
-     "title": "Visszakérné a Margitszigetet a XIII. kerület",
-     "url": "https://www.portfolio.hu/gazdasag/20261217/visszakerne-a-margitszigetet-a-xiii-kerulet-884396",
-     "published": "2026-12-17T17:42:00.000Z"
+     "outlet": "444",
+     "title": "Magyar Péter kevesebbet beszélhet majd a parlamentben napirend előtt",
+     "url": "https://444.hu/2026/12/17/magyar-peter-kevesebbet-beszelhet-majd-a-parlamentben-napirend-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-17T13:31:15.000Z",
+     "author": "Fődi Kitti"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Magyarország",
-    "headline": "A Margitsziget visszaszerzéséért gyűjtenek aláírásokat a XIII. kerületben",
-    "lede": "Közel nyolcezer aláírást gyűjtöttek össze a XIII. kerületben a Margitsziget visszaszerzéséért.",
-    "framing": "same",
+    "headline": "Módosítják a házszabályt Magyar Péter felszólalási lehetőségeiről",
+    "lede": "Módosítják a házszabályt, ami után Magyar Péternek heti egy napirend előtti felszólalása lesz.",
+    "framing": "differ",
     "terms": [
      {
-      "term": "önkormányzat",
-      "surface": "önkormányzat",
-      "explanation": "Egy település vagy kerület saját vezetése, amely a helyi ügyekben dönt.",
-      "inContext": "A Margitszigetet 2013-ban a fővárosi önkormányzat joghatósága alá helyezték.",
-      "example": "A kerületi önkormányzat dönt a helyi parkok fenntartásáról."
-     },
-     {
-      "term": "polgármester",
-      "surface": "polgármester",
-      "explanation": "Egy település vezetője, akit a helyi lakosok választanak.",
-      "inContext": "Tóth József polgármester levélben sürgette a terület visszaszolgáltatását.",
-      "example": "A polgármester képviseli a várost a hivatalos tárgyalásokon."
+      "term": "házszabály",
+      "surface": "házszabály",
+      "explanation": "A parlament belső működését, eljárási rendjét és a képviselők jogait szabályozó dokumentum.",
+      "inContext": "A tervezett módosítások érintik a parlament belső működésének szabályait.",
+      "example": "A házszabály határozza meg a parlamenti viták levezetésének pontos menetét."
      }
     ],
     "background": [
      {
-      "text": "A Margit-sziget egy 2,5 kilométer hosszú és 500 méter széles sziget a Dunán, Budapest területén.",
+      "text": "Hantosi István magyar jogász, egyetemi oktató és politikus, aki 2026 óta a TISZA Párt országgyűlési képviselője.",
       "kind": "wikipedia",
-      "title": "Margit-sziget",
-      "url": "https://hu.wikipedia.org/wiki/Margit-sziget"
-     },
-     {
-      "text": "A terület önkormányzati felügyelete 2013. július 20-áig tartozott Budapest XIII. kerületéhez.",
-      "kind": "wikipedia",
-      "title": "Margit-sziget",
-      "url": "https://hu.wikipedia.org/wiki/Margit-sziget"
+      "title": "Hantosi István",
+      "url": "https://hu.wikipedia.org/wiki/Hantosi_Istv%C3%A1n"
      }
     ],
     "body": [
-     "Tóth József polgármester levelet írt az ügyben az illetékes miniszternek."
-    ],
-    "views": [
-     {
-      "outlet": "hvg",
-      "title": "A XIII. kerület nem nyugszik bele az elcsatolt területe elvesztésébe: közel 8 ezer aláírást gyűjtöttek a Margitsziget visszaszerzéséért",
-      "url": "https://hvg.hu/itthon/20261217_xiii-kerulet-8-ezer-alairas-gyujtottes-margitsziget",
-      "sentences": [
-       "A Margitszigetet 2013-ban csatolták el a kerülettől a fővárosi önkormányzat joghatósága alá.",
-       "A HVG úgy fogalmaz, hogy a kerület nem nyugszik bele az elcsatolt területe elvesztésébe."
-      ]
-     },
-     {
-      "outlet": "portfolio",
-      "title": "Visszakérné a Margitszigetet a XIII. kerület",
-      "url": "https://www.portfolio.hu/gazdasag/20261217/visszakerne-a-margitszigetet-a-xiii-kerulet-884396",
-      "sentences": [
-       "A Portfolio beszámolója szerint az aláírásokat egy helyi civil szervezet gyűjtötte össze, a polgármester pedig a jelentős lakossági támogatásra hivatkozik."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T21:09:50.093Z",
-    "basedOn": 3
-   }
-  },
-  {
-   "id": "s-3fb8f72a3c",
-   "group": "hu",
-   "title": "Felszámolná a Lordok Házát a brit miniszterelnök",
-   "latest": "2026-12-17T15:36:33.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Felszámolná a Lordok Házát a brit miniszterelnök",
-     "url": "https://telex.hu/kulfold/2026/12/17/andy-burnham-terv-lordok-haza-megszuntetes",
-     "published": "2026-12-17T12:59:24.000Z",
-     "author": "Aradi Hanga Zsófia"
-    },
-    {
-     "outlet": "444",
-     "title": "Megszünteti a Lordok Házát a brit kormány",
-     "url": "https://444.hu/2026/12/17/megszunteti-a-lordok-hazat-a-brit-kormany?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-17T13:18:27.000Z",
-     "author": "Fődi Kitti"
-    },
-    {
-     "outlet": "origo",
-     "title": "Megszünteti a brit kormány a csaknem ezeréves Lordok Házát",
-     "url": "https://www.origo.hu/nagyvilag/2026/12/lordok-haza-megszuntetese-brit-kormany-felsohaz",
-     "published": "2026-12-17T15:36:33.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "A brit kormány felszámolná a Lordok Házát",
-    "lede": "A brit kormány tervezi a Lordok Háza megszüntetését Nagy-Britanniában.",
-    "framing": "same",
-    "terms": [],
-    "background": [
-     {
-      "text": "A Lordok Háza az Egyesült Királyság parlamentjének felsőháza, amelynek a tagsága megbízatás, öröklődés vagy hivatalos funkció alapján történik.",
-      "kind": "wikipedia",
-      "title": "Lordok Háza",
-      "url": "https://hu.wikipedia.org/wiki/Lordok_H%C3%A1za"
-     },
-     {
-      "text": "Andrew Murray Burnham brit munkáspárti politikus, parlamenti képviselő és Greater Manchester volt polgármestere.",
-      "kind": "wikipedia",
-      "title": "Andy Burnham",
-      "url": "https://hu.wikipedia.org/wiki/Andy_Burnham"
-     }
-    ],
-    "body": [
-     "A miniszterelnök nyilatkozata szerint a testületnek már nincs helye a brit demokráciában. Andy Burnham tervei alapján egy választott szenátus vehetné át a helyét már 2030-ra."
+     "A módosítás értelmében a frakciókhoz hasonlóan Magyar Péter is heti egy alkalommal kap lehetőséget a napirend előtti felszólalásra. A javaslatról a Tisza képviselője is nyilatkozott."
     ],
     "views": [
      {
       "outlet": "origo",
-      "title": "Megszünteti a brit kormány a csaknem ezeréves Lordok Házát",
-      "url": "https://www.origo.hu/nagyvilag/2026/12/lordok-haza-megszuntetese-brit-kormany-felsohaz",
+      "title": "Módosul a házszabály, heti egy napirend előtti felszólalása lehet Magyar Péternek",
+      "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-hantosi-istvan-hazszabaly",
       "sentences": [
-       "Az Origo úgy fogalmaz, hogy történelmi átalakításra készül az ország a csaknem ezeréves intézmény megszüntetésével."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T16:55:09.664Z",
-    "basedOn": 3
-   }
-  },
-  {
-   "id": "s-4db6b3ae48",
-   "group": "hu",
-   "title": "Rogán Antal: Nem ismertem Schadl Györgyöt",
-   "latest": "2026-12-17T15:06:00.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Rogán Antal: Nem ismertem Schadl Györgyöt",
-     "url": "https://magyarhirlap.hu/belfold/20261217-rogan-antal-meghallgatas-parlamenti-vizsgalobizottsag",
-     "published": "2026-12-17T13:34:00.000Z",
-     "author": "Szabó Bálint"
-    },
-    {
-     "outlet": "hvg",
-     "title": "Matolcsy György azt mondta a meghallgatásán, háborúban állt az Orbán-kormánnyal, Rogán Antal pedig az ÁSZ-elnököt is felhasználhatta ellene",
-     "url": "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
-     "published": "2026-12-17T14:53:04.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Matolcsy György szerint az Orbán-kormány háborúban állt az MNB-vel",
-     "url": "http://www.klubradio.hu/adasok/matolcsy-gyorgy-szerint-az-orban-kormany-166528",
-     "published": "2026-12-17T15:06:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Parlamenti vizsgálóbizottság előtt hallgatták meg Matolcsy Györgyöt",
-    "lede": "A parlamenti vizsgálóbizottság meghallgatást tartott Matolcsy György volt jegybankelnök részvételével.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "jegybankelnök",
-      "surface": "volt jegybankelnök",
-      "explanation": "A jegybank élén álló vezető, aki a monetáris politikáért felelős.",
-      "inContext": "Matolcsy György volt az az személy, akit a börtönben hallgatott meg a parlamenti bizottság.",
-      "example": "A jegybankelnök bejelenti az alapkamat változását."
-     }
-    ],
-    "background": [
-     {
-      "text": "Rogán Antal 2015-től miniszteri rangban a Miniszterelnöki Kabinetirodát vezette.",
-      "kind": "wikipedia",
-      "title": "Rogán Antal",
-      "url": "https://hu.wikipedia.org/wiki/Rog%C3%A1n_Antal"
-     },
-     {
-      "text": "Schadl György önálló bírósági végrehajtó volt.",
-      "kind": "wikipedia",
-      "title": "Schadl György",
-      "url": "https://hu.wikipedia.org/wiki/Schadl_Gy%C3%B6rgy"
-     }
-    ],
-    "body": [
-     "A meghallgatás helyszíne a maglódi börtön volt. Matolcsy György kijelentette, hogy háború állt fenn a kormány és a jegybank között."
-    ],
-    "views": [
-     {
-      "outlet": "magyarhirlap",
-      "author": "Szabó Bálint",
-      "title": "Rogán Antal: Nem ismertem Schadl Györgyöt",
-      "url": "https://magyarhirlap.hu/belfold/20261217-rogan-antal-meghallgatas-parlamenti-vizsgalobizottsag",
-      "sentences": [
-       "A Magyar Hírlap szerint Rogán Antal a vizsgálóbizottság előtt minden, a Schadl–Völner-üggyel kapcsolatos felvetést visszautasított."
+       "Több ponton is kiegészítették a Ház működését szabályozó tervezetet."
       ]
      },
      {
       "outlet": "hvg",
-      "title": "Matolcsy György azt mondta a meghallgatásán, háborúban állt az Orbán-kormánnyal, Rogán Antal pedig az ÁSZ-elnököt is felhasználhatta ellene",
-      "url": "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
+      "title": "A Tisza-frakció korlátozná Magyar Péter napirend előtti felszólalásainak számát",
+      "url": "https://hvg.hu/itthon/20261217_a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
       "sentences": [
-       "A HVG úgy számol be, hogy a volt jegybankelnököt több mint öt órán át faggatta a bizottság.",
-       "A cikk szerint Rogán Antal az ÁSZ elnökét is felhasználhatta a jegybank elleni fellépésben."
+       "A HVG úgy írja, hogy a Tisza-frakció korlátozná Magyar Péter felszólalásainak számát."
       ]
      },
      {
       "outlet": "klubradio",
-      "title": "Matolcsy György szerint az Orbán-kormány háborúban állt az MNB-vel",
-      "url": "http://www.klubradio.hu/adasok/matolcsy-gyorgy-szerint-az-orban-kormany-166528",
+      "title": "Módosítják a házszabályt: Magyar Péternek is heti egy napirend előtti felszólalása lehet",
+      "url": "http://www.klubradio.hu/hirek/modositjak-a-hazszabalyt-magyar-peternek-is-heti-egy-napirend-elotti-felszolalasa-lehet-166526",
       "sentences": [
-       "A Klubrádió arról ír, hogy a vita alapja a jegybank függetlenségének eltérő értelmezése volt.",
-       "A beszámoló szerint a jegybanki alapítványok ügyében vizsgálat indulhatott az ÁSZ akkori vezetőjének megkeresése nyomán."
+       "A Klubrádió közlése szerint a frakcióknak és a miniszterelnöknek is heti egy napirend előtti felszólalása lesz, amelyre minden frakció egyformán reagálhat."
+      ]
+     },
+     {
+      "outlet": "magyarhirlap",
+      "title": "A Tisza-javaslata szerint heti egyszer szólalhatna fel a miniszterelnök napirend előtt",
+      "url": "https://magyarhirlap.hu/kronika/20261217-a-tisza-javaslata-szerint-heti-egyszer-szolalhatna-fel-a-miniszterelnok-napirend-elott",
+      "sentences": [
+       "A Magyar Hírlap beszámolója alapján az európai nemzeti parlamentek gyakorlatához igazodva változtatják meg a felszólalási időket."
       ]
      }
     ],
     "check": {
      "sentences": 10,
-     "dropped": 0,
+     "dropped": 1,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T16:57:11.278Z",
-    "basedOn": 3
+    "generatedAt": "2026-12-17T16:54:05.636Z",
+    "basedOn": 5
    }
+  },
+  {
+   "id": "s-4f9db254e5",
+   "group": "hu",
+   "title": "Orbán Viktor: A talpra állás után 2027 az offenzíva éve lesz",
+   "latest": "2026-12-17T21:22:00.000Z",
+   "firstSeen": "2026-12-17T21:07:37.287Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Orbán Viktor: A talpra állás után 2027 az offenzíva éve lesz",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/orban-viktor-a-talpra-allas-utan-2027-az-offenziva-eve-lesz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-17T17:15:23.000Z"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Orbán Viktor: 2026 a talpra állás, 2027 az előrelépés éve lesz a Fidesznek",
+     "url": "https://magyarhirlap.hu/belfold/20261217-orban-viktor-2026-a-talpra-allas-2027-az-elorelepes-eve-lesz-a-fidesznek",
+     "published": "2026-12-17T21:22:00.000Z"
+    }
+   ]
   },
   {
    "id": "s-f2f54639ea",
@@ -946,26 +617,95 @@
    ]
   },
   {
-   "id": "s-6ff15c57b8",
+   "id": "s-71eb2c7eec",
    "group": "hu",
-   "title": "Izrael: újabb döntés született a ciszjordániai építésekről",
-   "latest": "2026-12-17T20:17:00.000Z",
+   "title": "Orbán a Fidesz-évzárón: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
+   "latest": "2026-12-17T20:38:00.000Z",
    "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "magyarhirlap",
-     "title": "Izrael: újabb döntés született a ciszjordániai építésekről",
-     "url": "https://magyarhirlap.hu/kulfold/20261217-izrael-ujabb-dontes-szuletett-a-ciszjordaniai-epitesekrol",
-     "published": "2026-12-17T11:52:00.000Z"
+     "outlet": "hvg",
+     "title": "Orbán a Fidesz-évzárón: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
+     "url": "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
+     "published": "2026-12-17T19:53:20.000Z"
     },
     {
-     "outlet": "portfolio",
-     "title": "Döntés született a paksi fenékküszöb építésén dolgozók pénzbeli elismeréséről",
-     "url": "https://www.portfolio.hu/gazdasag/20261217/dontes-szuletett-a-paksi-fenekkuszob-epitesen-dolgozok-penzbeli-elismereserol-884420",
-     "published": "2026-12-17T20:17:00.000Z"
+     "outlet": "klubradio",
+     "title": "Orbán: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
+     "url": "http://www.klubradio.hu/hirek/orban-fontos-kerdes-hogy-van-e-ma-magyarorszagon-a-fidesz-kdnp-n-kivul-masik-part-166537",
+     "published": "2026-12-17T20:38:00.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Orbán Viktor nyilatkozott a Fidesz rendezvénye után",
+    "lede": "Orbán Viktor csütörtök este, egy eseményen nyilatkozott a Fidesz–KDNP helyzetéről.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "párt",
+      "surface": "párt",
+      "explanation": "Politikai szervezet, amelynek célja a hatalom megszerzése és a állami döntések befolyásolása.",
+      "inContext": "Orbán Viktor arra kérdezett rá, hogy létezik-e más ilyen szervezet a kormánypártokon kívül.",
+      "example": "A választásokon több különböző szervezet is indít jelölteket."
+     }
+    ],
+    "background": [
+     {
+      "text": "Orbán Viktor magyar jogász és politikus, aki a Fidesz elnöke volt.",
+      "kind": "wikipedia",
+      "title": "Orbán Viktor",
+      "url": "https://hu.wikipedia.org/wiki/Orb%C3%A1n_Viktor"
+     },
+     {
+      "text": "A Fidesz – Magyar Polgári Szövetség egy nemzeti konzervatív párt, amely szövetségben áll a Kereszténydemokrata Néppárttal.",
+      "kind": "wikipedia",
+      "title": "Fidesz – Magyar Polgári Szövetség",
+      "url": "https://hu.wikipedia.org/wiki/Fidesz_%E2%80%93_Magyar_Polg%C3%A1ri_Sz%C3%B6vets%C3%A9g"
+     }
+    ],
+    "body": [
+     "A politikus azt a kérdést vetette fel, hogy létezik-e jelenleg más párt az országban a kormánypártokon kívül."
+    ],
+    "views": [
+     {
+      "outlet": "telex",
+      "author": "Angel Marianna",
+      "title": "Orbán Viktor: Van ma egyáltalán másik párt Magyarországon a Fidesz–KDNP-n kívül?",
+      "url": "https://telex.hu/belfold/2026/12/17/orban-viktor-fidesz-gyules-2027-koltsegvetes-frusztralt-emberek-vallakozasok-csalodott-tomeg",
+      "sentences": [
+       "Szót ejtett arról is, hogy rossz érzés számára látni az elmúlt évtizedek munkájának lerombolását.",
+       "A Telex beszámolója szerint a korábbi kormányfő arról is beszélt, hogy rossz érzéssel tölti el a tizenhat évig kormányzó szervezet munkájának szétszedése."
+      ]
+     },
+     {
+      "outlet": "hvg",
+      "title": "Orbán a Fidesz-évzárón: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
+      "url": "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
+      "sentences": [
+       "Kijelentette, hogy a 2027-es esztendő eltérő jellegű lesz, és néhány hónapon belül sok frusztrált ember jelenik majd meg."
+      ]
+     },
+     {
+      "outlet": "klubradio",
+      "title": "Orbán: Fontos kérdés, hogy van-e ma Magyarországon a Fidesz-KDNP-n kívül másik párt",
+      "url": "http://www.klubradio.hu/hirek/orban-fontos-kerdes-hogy-van-e-ma-magyarorszagon-a-fidesz-kdnp-n-kivul-masik-part-166537",
+      "sentences": [
+       "A Klubrádió úgy tudja, hogy a politikus a rendezvényt követően a Különutas nevű YouTube-csatornának adott interjút."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-17T21:09:04.932Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-4313a6c7b8",
@@ -1084,29 +824,6 @@
      "title": "Tiltakoznak a szakszervezetek, amiért az óvodapedagógusok kimaradnak a jubileumi jutalmak kifizetéséből",
      "url": "https://hvg.hu/itthon/20261217_tiltakozas-szakszervezet-ovodapedagogus-kimarad-jubileum-jutalom-kifizetes",
      "published": "2026-12-17T19:14:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4f9db254e5",
-   "group": "hu",
-   "title": "Orbán Viktor: A talpra állás után 2027 az offenzíva éve lesz",
-   "latest": "2026-12-17T18:35:45.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Orbán Viktor: A talpra állás után 2027 az offenzíva éve lesz",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/orban-viktor-a-talpra-allas-utan-2027-az-offenziva-eve-lesz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-17T17:15:23.000Z"
-    },
-    {
-     "outlet": "24hu",
-     "title": "Orbán: 2027 egy másfajta év lesz",
-     "url": "https://24.hu/belfold/2026/12/17/orban-2027-egy-masfajta-ev-lesz/",
-     "published": "2026-12-17T18:35:45.000Z",
-     "author": "Ürmös Dániel"
     }
    ]
   },
@@ -1251,27 +968,191 @@
    ]
   },
   {
-   "id": "s-23abd4ed42",
+   "id": "s-a4aee1874b",
    "group": "hu",
-   "title": "Újabb milliárdokat utalt Brüsszel Ukrajnának",
-   "latest": "2026-12-17T15:40:26.000Z",
-   "firstSeen": "2026-12-17T10:27:52.301Z",
-   "category": "EU",
+   "title": "A XIII. kerület nem nyugszik bele az elcsatolt területe elvesztésébe: közel 8 ezer aláírást gyűjtöttek a Margitsziget visszaszerzéséért",
+   "latest": "2026-12-17T17:42:00.000Z",
+   "firstSeen": "2026-12-17T16:53:53.842Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "A XIII. kerület nem nyugszik bele az elcsatolt területe elvesztésébe: közel 8 ezer aláírást gyűjtöttek a Margitsziget visszaszerzéséért",
+     "url": "https://hvg.hu/itthon/20261217_xiii-kerulet-8-ezer-alairas-gyujtottes-margitsziget",
+     "published": "2026-12-17T15:33:51.000Z"
+    },
+    {
+     "outlet": "portfolio",
+     "title": "Visszakérné a Margitszigetet a XIII. kerület",
+     "url": "https://www.portfolio.hu/gazdasag/20261217/visszakerne-a-margitszigetet-a-xiii-kerulet-884396",
+     "published": "2026-12-17T17:42:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "A Margitsziget visszaszerzéséért gyűjtenek aláírásokat a XIII. kerületben",
+    "lede": "Közel nyolcezer aláírást gyűjtöttek össze a XIII. kerületben a Margitsziget visszaszerzéséért.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "önkormányzat",
+      "surface": "önkormányzat",
+      "explanation": "Egy település vagy kerület saját vezetése, amely a helyi ügyekben dönt.",
+      "inContext": "A Margitszigetet 2013-ban a fővárosi önkormányzat joghatósága alá helyezték.",
+      "example": "A kerületi önkormányzat dönt a helyi parkok fenntartásáról."
+     },
+     {
+      "term": "polgármester",
+      "surface": "polgármester",
+      "explanation": "Egy település vezetője, akit a helyi lakosok választanak.",
+      "inContext": "Tóth József polgármester levélben sürgette a terület visszaszolgáltatását.",
+      "example": "A polgármester képviseli a várost a hivatalos tárgyalásokon."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Margit-sziget egy 2,5 kilométer hosszú és 500 méter széles sziget a Dunán, Budapest területén.",
+      "kind": "wikipedia",
+      "title": "Margit-sziget",
+      "url": "https://hu.wikipedia.org/wiki/Margit-sziget"
+     },
+     {
+      "text": "A terület önkormányzati felügyelete 2013. július 20-áig tartozott Budapest XIII. kerületéhez.",
+      "kind": "wikipedia",
+      "title": "Margit-sziget",
+      "url": "https://hu.wikipedia.org/wiki/Margit-sziget"
+     }
+    ],
+    "body": [
+     "Tóth József polgármester levelet írt az ügyben az illetékes miniszternek."
+    ],
+    "views": [
+     {
+      "outlet": "hvg",
+      "title": "A XIII. kerület nem nyugszik bele az elcsatolt területe elvesztésébe: közel 8 ezer aláírást gyűjtöttek a Margitsziget visszaszerzéséért",
+      "url": "https://hvg.hu/itthon/20261217_xiii-kerulet-8-ezer-alairas-gyujtottes-margitsziget",
+      "sentences": [
+       "A Margitszigetet 2013-ban csatolták el a kerülettől a fővárosi önkormányzat joghatósága alá.",
+       "A HVG úgy fogalmaz, hogy a kerület nem nyugszik bele az elcsatolt területe elvesztésébe."
+      ]
+     },
+     {
+      "outlet": "portfolio",
+      "title": "Visszakérné a Margitszigetet a XIII. kerület",
+      "url": "https://www.portfolio.hu/gazdasag/20261217/visszakerne-a-margitszigetet-a-xiii-kerulet-884396",
+      "sentences": [
+       "A Portfolio beszámolója szerint az aláírásokat egy helyi civil szervezet gyűjtötte össze, a polgármester pedig a jelentős lakossági támogatásra hivatkozik."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-17T21:09:50.093Z",
+    "basedOn": 3
+   }
+  },
+  {
+   "id": "s-b46e2143ce",
+   "group": "hu",
+   "title": "Netanjahu: Elfogadhatatlanok az erőszakos cselekmények",
+   "latest": "2026-12-18T00:07:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
    "reports": [
     {
      "outlet": "magyarhirlap",
-     "title": "Újabb milliárdokat utalt Brüsszel Ukrajnának",
-     "url": "https://magyarhirlap.hu/europai-unio/20261217-ujabb-milliardokat-utalt-brusszel-ukrajnanak",
-     "published": "2026-12-17T13:34:00.000Z",
-     "author": "Magyar Tibor"
-    },
-    {
-     "outlet": "vg",
-     "title": "Nem volt elég a fegyverszállítás: új védelmi megállapodást kötött Ukrajna az Európai Unióval, milliárdokat költenének a közös hadiiparra",
-     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/vedelmi-megallapodas-eu-ukrajna-hadiipar-zelenszkij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-17T15:40:26.000Z"
+     "title": "Netanjahu: Elfogadhatatlanok az erőszakos cselekmények",
+     "url": "https://magyarhirlap.hu/kulfold/20261218-netanjahu-elfogadhatatlanok-az-eroszakos-cselekmenyek",
+     "published": "2026-12-18T00:07:00.000Z"
     }
    ]
+  },
+  {
+   "id": "s-3966fa2187",
+   "group": "hu",
+   "title": "Újraindítaná globális imázsát az új izraeli kormány",
+   "latest": "2026-12-17T23:52:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Újraindítaná globális imázsát az új izraeli kormány",
+     "url": "https://magyarhirlap.hu/kulfold/20261217-ujrainditana-globalis-imazsat-az-uj-izraeli-kormany",
+     "published": "2026-12-17T23:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3fb8f72a3c",
+   "group": "hu",
+   "title": "Megszünteti a Lordok Házát a brit kormány",
+   "latest": "2026-12-17T15:36:33.000Z",
+   "firstSeen": "2026-12-17T16:53:53.842Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Megszünteti a Lordok Házát a brit kormány",
+     "url": "https://444.hu/2026/12/17/megszunteti-a-lordok-hazat-a-brit-kormany?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-17T13:18:27.000Z",
+     "author": "Fődi Kitti"
+    },
+    {
+     "outlet": "origo",
+     "title": "Megszünteti a brit kormány a csaknem ezeréves Lordok Házát",
+     "url": "https://www.origo.hu/nagyvilag/2026/12/lordok-haza-megszuntetese-brit-kormany-felsohaz",
+     "published": "2026-12-17T15:36:33.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "A brit kormány felszámolná a Lordok Házát",
+    "lede": "A brit kormány tervezi a Lordok Háza megszüntetését Nagy-Britanniában.",
+    "framing": "same",
+    "terms": [],
+    "background": [
+     {
+      "text": "A Lordok Háza az Egyesült Királyság parlamentjének felsőháza, amelynek a tagsága megbízatás, öröklődés vagy hivatalos funkció alapján történik.",
+      "kind": "wikipedia",
+      "title": "Lordok Háza",
+      "url": "https://hu.wikipedia.org/wiki/Lordok_H%C3%A1za"
+     },
+     {
+      "text": "Andrew Murray Burnham brit munkáspárti politikus, parlamenti képviselő és Greater Manchester volt polgármestere.",
+      "kind": "wikipedia",
+      "title": "Andy Burnham",
+      "url": "https://hu.wikipedia.org/wiki/Andy_Burnham"
+     }
+    ],
+    "body": [
+     "A miniszterelnök nyilatkozata szerint a testületnek már nincs helye a brit demokráciában. Andy Burnham tervei alapján egy választott szenátus vehetné át a helyét már 2030-ra."
+    ],
+    "views": [
+     {
+      "outlet": "origo",
+      "title": "Megszünteti a brit kormány a csaknem ezeréves Lordok Házát",
+      "url": "https://www.origo.hu/nagyvilag/2026/12/lordok-haza-megszuntetese-brit-kormany-felsohaz",
+      "sentences": [
+       "Az Origo úgy fogalmaz, hogy történelmi átalakításra készül az ország a csaknem ezeréves intézmény megszüntetésével."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-17T16:55:09.664Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-8ed166e201",
@@ -1290,7 +1171,7 @@
     {
      "outlet": "index",
      "title": "„Aminek ki kell derülnie, annak ki kell derülnie” – véget ért Matolcsy György meghallgatása a börtönben",
-     "url": "http://index.hu/belfold/2026/12/17/matolcsy-gyorgy-meghallgatas-magyar-nemzeti-bank-mnb-borton/",
+     "url": "https://index.hu/belfold/2026/12/17/matolcsy-gyorgy-meghallgatas-magyar-nemzeti-bank-mnb-borton/",
      "published": "2026-12-17T15:23:00.000Z",
      "author": "Molnár Gergő"
     }
@@ -1341,91 +1222,110 @@
    }
   },
   {
-   "id": "s-4b10f4c95b",
+   "id": "s-0b71ca879e",
    "group": "hu",
-   "title": "Molnár Áron feljelentette Orbán Viktort az „ÁVH-figyelő” miatt",
-   "latest": "2026-12-17T15:09:00.000Z",
+   "title": "Állami támogatás híján megszűnhet a közösségi közlekedés Komlón",
+   "latest": "2026-12-17T23:07:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Állami támogatás híján megszűnhet a közösségi közlekedés Komlón",
+     "url": "https://magyarhirlap.hu/belfold/20261217-allami-tamogatas-hijan-megszunhet-a-kozossegi-kozlekedes-komlon",
+     "published": "2026-12-17T23:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4db6b3ae48",
+   "group": "hu",
+   "title": "Matolcsy György azt mondta a meghallgatásán, háborúban állt az Orbán-kormánnyal, Rogán Antal pedig az ÁSZ-elnököt is felhasználhatta ellene",
+   "latest": "2026-12-17T15:06:00.000Z",
    "firstSeen": "2026-12-17T16:53:53.842Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "telex",
-     "title": "Molnár Áron feljelentette Orbán Viktort az „ÁVH-figyelő” miatt",
-     "url": "https://telex.hu/belfold/2026/12/17/molnar-aron-noar-feljelentes-fidesz-avh-figyelo-orban-viktor",
-     "published": "2026-12-17T15:06:08.000Z",
-     "author": "Angel Marianna"
+     "outlet": "hvg",
+     "title": "Matolcsy György azt mondta a meghallgatásán, háborúban állt az Orbán-kormánnyal, Rogán Antal pedig az ÁSZ-elnököt is felhasználhatta ellene",
+     "url": "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
+     "published": "2026-12-17T14:53:04.000Z"
     },
     {
-     "outlet": "hvg",
-     "title": "Molnár Áron beperelte Orbán Viktort",
-     "url": "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
-     "published": "2026-12-17T15:09:00.000Z"
+     "outlet": "klubradio",
+     "title": "Matolcsy György szerint az Orbán-kormány háborúban állt az MNB-vel",
+     "url": "http://www.klubradio.hu/adasok/matolcsy-gyorgy-szerint-az-orban-kormany-166528",
+     "published": "2026-12-17T15:06:00.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Magyarország",
-    "headline": "Molnár Áron beperelte Orbán Viktort az ÁVH-figyelő miatt",
-    "lede": "Molnár Áron színművész polgári pert indított Orbán Viktor ellen a Fidesz által fenntartott ÁVH-figyelő miatt.",
+    "headline": "Parlamenti vizsgálóbizottság előtt hallgatták meg Matolcsy Györgyöt",
+    "lede": "A parlamenti vizsgálóbizottság meghallgatást tartott Matolcsy György volt jegybankelnök részvételével.",
     "framing": "same",
     "terms": [
      {
-      "term": "polgári per",
-      "surface": "pert indított",
-      "explanation": "Olyan bírósági eljárás, amelyet magánszemélyek vagy szervezetek indítanak egymás ellen vitás ügyek rendezésére.",
-      "inContext": "Molnár Áron polgári pert indított Orbán Viktor ellen a Fidesz által közzétett adatok miatt.",
-      "example": "Két szomszéd bírósági eljárása a telekhatár vitája miatt."
+      "term": "jegybankelnök",
+      "surface": "volt jegybankelnök",
+      "explanation": "A jegybank élén álló vezető, aki a monetáris politikáért felelős.",
+      "inContext": "Matolcsy György volt az az személy, akit a börtönben hallgatott meg a parlamenti bizottság.",
+      "example": "A jegybankelnök bejelenti az alapkamat változását."
      }
     ],
     "background": [
      {
-      "text": "Orbán Viktor magyar jogász és politikus, a Fidesz elnöke, valamint Magyarország miniszterelnöke volt.",
+      "text": "Rogán Antal 2015-től miniszteri rangban a Miniszterelnöki Kabinetirodát vezette.",
       "kind": "wikipedia",
-      "title": "Orbán Viktor",
-      "url": "https://hu.wikipedia.org/wiki/Orb%C3%A1n_Viktor"
+      "title": "Rogán Antal",
+      "url": "https://hu.wikipedia.org/wiki/Rog%C3%A1n_Antal"
      },
      {
-      "text": "A Fidesz – Magyar Polgári Szövetség Magyarország vezető kormánypártja volt 2010 és 2026 között.",
+      "text": "Schadl György önálló bírósági végrehajtó volt.",
       "kind": "wikipedia",
-      "title": "Fidesz – Magyar Polgári Szövetség",
-      "url": "https://hu.wikipedia.org/wiki/Fidesz_%E2%80%93_Magyar_Polg%C3%A1ri_Sz%C3%B6vets%C3%A9g"
-     },
-     {
-      "text": "Panyi Szabolcs magyar oknyomozó újságíró, a Direkt36 munkatársa.",
-      "kind": "wikipedia",
-      "title": "Panyi Szabolcs",
-      "url": "https://hu.wikipedia.org/wiki/Panyi_Szabolcs"
+      "title": "Schadl György",
+      "url": "https://hu.wikipedia.org/wiki/Schadl_Gy%C3%B6rgy"
      }
     ],
     "body": [
-     "A Fidesz az ÁVH-figyelő nevű oldalon tüntette fel a színészt a feljelentők között."
+     "A meghallgatás helyszíne a maglódi börtön volt. Matolcsy György kijelentette, hogy háború állt fenn a kormány és a jegybank között."
     ],
     "views": [
      {
-      "outlet": "telex",
-      "author": "Angel Marianna",
-      "title": "Molnár Áron feljelentette Orbán Viktort az „ÁVH-figyelő” miatt",
-      "url": "https://telex.hu/belfold/2026/12/17/molnar-aron-noar-feljelentes-fidesz-avh-figyelo-orban-viktor",
+      "outlet": "magyarhirlap",
+      "author": "Szabó Bálint",
+      "title": "Rogán Antal: Nem ismertem Schadl Györgyöt",
+      "url": "https://magyarhirlap.hu/belfold/20261217-rogan-antal-meghallgatas-parlamenti-vizsgalobizottsag",
       "sentences": [
-       "Az oldalon más közéleti szereplők is szerepelnek."
+       "A Magyar Hírlap szerint Rogán Antal a vizsgálóbizottság előtt minden, a Schadl–Völner-üggyel kapcsolatos felvetést visszautasított."
       ]
      },
      {
       "outlet": "hvg",
-      "title": "Molnár Áron beperelte Orbán Viktort",
-      "url": "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
+      "title": "Matolcsy György azt mondta a meghallgatásán, háborúban állt az Orbán-kormánnyal, Rogán Antal pedig az ÁSZ-elnököt is felhasználhatta ellene",
+      "url": "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
       "sentences": [
-       "A lap megemlíti az NKA-botrányt robbantó színészt, aki a perindítás kapcsán úgy nyilatkozott, hogy miért kellene hagynia ezt."
+       "A HVG úgy számol be, hogy a volt jegybankelnököt több mint öt órán át faggatta a bizottság.",
+       "A cikk szerint Rogán Antal az ÁSZ elnökét is felhasználhatta a jegybank elleni fellépésben."
+      ]
+     },
+     {
+      "outlet": "klubradio",
+      "title": "Matolcsy György szerint az Orbán-kormány háborúban állt az MNB-vel",
+      "url": "http://www.klubradio.hu/adasok/matolcsy-gyorgy-szerint-az-orban-kormany-166528",
+      "sentences": [
+       "A Klubrádió arról ír, hogy a vita alapja a jegybank függetlenségének eltérő értelmezése volt.",
+       "A beszámoló szerint a jegybanki alapítványok ügyében vizsgálat indulhatott az ÁSZ akkori vezetőjének megkeresése nyomán."
       ]
      }
     ],
     "check": {
-     "sentences": 9,
-     "dropped": 2,
+     "sentences": 10,
+     "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T16:55:39.358Z",
+    "generatedAt": "2026-12-17T16:57:11.278Z",
     "basedOn": 3
    }
   },
@@ -1525,25 +1425,18 @@
    }
   },
   {
-   "id": "s-c3ef4e1631",
+   "id": "s-233a80308a",
    "group": "hu",
-   "title": "Elfogadta az Oroszország elleni 22. szankciós csomagot az Európai Unió",
-   "latest": "2026-12-17T13:52:00.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "EU",
+   "title": "A Legfőbb Ügyészség elutasította az eljárások elkülönítésével szemben tett panaszt",
+   "latest": "2026-12-17T22:37:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "telex",
-     "title": "Elfogadta az Oroszország elleni 22. szankciós csomagot az Európai Unió",
-     "url": "https://telex.hu/kulfold/2026/12/17/elfogadta-az-oroszorszag-elleni-22-szankcios-csomagot-az-europai-unio",
-     "published": "2026-12-17T12:35:49.000Z",
-     "author": "Aradi Hanga Zsófia"
-    },
-    {
      "outlet": "magyarhirlap",
-     "title": "Elfogadta az Oroszország elleni 22. szankciós csomagot az Európai Unió",
-     "url": "https://magyarhirlap.hu/kulfold/20261217-elfogadta-az-oroszorszag-elleni-22-szankcios-csomagot-az-europai-unio",
-     "published": "2026-12-17T13:52:00.000Z"
+     "title": "A Legfőbb Ügyészség elutasította az eljárások elkülönítésével szemben tett panaszt",
+     "url": "https://magyarhirlap.hu/bunugy/20261217-a-legfobb-ugyeszseg-elutasitotta-az-eljarasok-elkulonitesevel-szemben-tett-panaszt",
+     "published": "2026-12-17T22:37:00.000Z"
     }
    ]
   },
@@ -1596,30 +1489,6 @@
    ]
   },
   {
-   "id": "s-3a4ff58c5c",
-   "group": "hu",
-   "title": "Rogán Antal a vizsgálóbizottság előtt – a teljes meghallgatás és elemzés",
-   "latest": "2026-12-17T12:58:21.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Rogán Antal a vizsgálóbizottság előtt – a teljes meghallgatás és elemzés",
-     "url": "https://telex.hu/video/2026/12/17/parlamenti-vizsgalobizottsag-vegrehatoi-visszaeles-rogan-antal-schadl-volner-ugy",
-     "published": "2026-12-17T12:38:16.000Z",
-     "author": "Fábián Tamás"
-    },
-    {
-     "outlet": "444",
-     "title": "Vége Rogán meghallgatásának, ő volt az utolsó, akit a vizsgálóbizottság kérdezett",
-     "url": "https://444.hu/2026/12/17/rogan-antal-a-vegrehajtoi-botrany-vizsgalobizottsaga-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-17T12:58:21.000Z",
-     "author": "Maurer Kristóf"
-    }
-   ]
-  },
-  {
    "id": "s-8e2b2c2408",
    "group": "hu",
    "title": "Tilos lenne mozgóképet készíteni az Országgyűlés üléstermében",
@@ -1636,23 +1505,6 @@
    ]
   },
   {
-   "id": "s-6efbc35dda",
-   "group": "hu",
-   "title": "Lemondatná a kecskeméti polgármestert az ÁSZ-jelentés miatt egy helyi egyesület",
-   "latest": "2026-12-17T20:49:46.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Lemondatná a kecskeméti polgármestert az ÁSZ-jelentés miatt egy helyi egyesület",
-     "url": "https://telex.hu/gazdasag/2026/12/17/neumann-alapitvany-kecskemeti-egyetem-asz-jelentes-hiros-varos-szemereyne-pataki-klaudia",
-     "published": "2026-12-17T20:49:46.000Z",
-     "author": "Molnár Zoltán"
-    }
-   ]
-  },
-  {
    "id": "s-b8d7cac964",
    "group": "hu",
    "title": "Súlyos vád az Egyesült Államokban: a miniszter családja kaszálhatott a chipóriás részvényein",
@@ -1665,23 +1517,6 @@
      "title": "Súlyos vád az Egyesült Államokban: a miniszter családja kaszálhatott a chipóriás részvényein",
      "url": "https://www.portfolio.hu/gazdasag/20261217/sulyos-vad-az-egyesult-allamokban-a-miniszter-csaladja-kaszalhatott-a-chiporias-reszvenyein-884422",
      "published": "2026-12-17T20:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ccb62400a5",
-   "group": "hu",
-   "title": "Egyre erősödik egy olyan politikus, aki izgalmassá teszi a versenyt a francia elnökválasztáson",
-   "latest": "2026-12-17T20:44:16.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Egyre erősödik egy olyan politikus, aki izgalmassá teszi a versenyt a francia elnökválasztáson",
-     "url": "https://telex.hu/kulfold/2026/12/17/david-lisnard-cannes-polgarmestere-francia-elnokvalasztas-jobbkozep-konzervativ-jelolt",
-     "published": "2026-12-17T20:44:16.000Z",
-     "author": "Bozsó Ágnes"
     }
    ]
   },
@@ -1750,25 +1585,18 @@
    ]
   },
   {
-   "id": "s-770d545f8b",
+   "id": "s-6ff15c57b8",
    "group": "hu",
-   "title": "Hegedűs Zsolt képet közölt a Porsche Cayenne-ről, amit szerinte vérszállítás címen számoltak el",
-   "latest": "2026-12-17T12:07:00.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
+   "title": "Döntés született a paksi fenékküszöb építésén dolgozók pénzbeli elismeréséről",
+   "latest": "2026-12-17T20:17:00.000Z",
+   "firstSeen": "2026-12-17T21:07:37.287Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "index",
-     "title": "Hegedűs Zsolt képet közölt a Porsche Cayenne-ről, amit szerinte vérszállítás címen számoltak el",
-     "url": "http://index.hu/belfold/2026/12/17/hegedus-zsolt-takacs-peter-porsche-verszallitas/",
-     "published": "2026-12-17T11:40:00.000Z",
-     "author": "Grica Eszter"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Hegedűs Zsolt: Bizonyíték van a Porsche Cayenne vásárlására",
-     "url": "https://magyarhirlap.hu/belfold/20261217-hegedus-zsolt-bizonyitek-van-a-porsche-cayenne-vasarlasara",
-     "published": "2026-12-17T12:07:00.000Z"
+     "outlet": "portfolio",
+     "title": "Döntés született a paksi fenékküszöb építésén dolgozók pénzbeli elismeréséről",
+     "url": "https://www.portfolio.hu/gazdasag/20261217/dontes-szuletett-a-paksi-fenekkuszob-epitesen-dolgozok-penzbeli-elismereserol-884420",
+     "published": "2026-12-17T20:17:00.000Z"
     }
    ]
   },
@@ -1821,128 +1649,6 @@
      "author": "Kerner Zsolt"
     }
    ]
-  },
-  {
-   "id": "s-e874d13481",
-   "group": "hu",
-   "title": "Fejes Péter megtiltotta egyes volt ügyészségi vezetők személyes autóhasználatát",
-   "latest": "2026-12-17T19:57:24.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Fejes Péter megtiltotta egyes volt ügyészségi vezetők személyes autóhasználatát",
-     "url": "https://telex.hu/belfold/2026/12/17/fejes-peter-megtiltotta-a-volt-ugyeszsegi-vezetok-szemelyes-autohasznalatat",
-     "published": "2026-12-17T19:57:24.000Z",
-     "author": "Angel Marianna"
-    }
-   ]
-  },
-  {
-   "id": "s-44b04184bd",
-   "group": "hu",
-   "title": "Schadl György válaszai botrányt kavartak, Völner Pál tagadott – ilyen volt a maratoni meghallgatás",
-   "latest": "2026-12-17T11:50:51.000Z",
-   "firstSeen": "2026-12-17T10:27:52.301Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Schadl György válaszai botrányt kavartak, Völner Pál tagadott – ilyen volt a maratoni meghallgatás",
-     "url": "https://hvg.hu/itthon/20261216_schadl-gyorgy-volner-pal-parlament-vegrehajtas-vizsgalobizottsag-elo",
-     "published": "2026-12-16T13:06:47.000Z"
-    },
-    {
-     "outlet": "telex",
-     "title": "Ezek voltak Schadl György és Völner Pál meghallgatásának legerősebb pillanatai",
-     "url": "https://telex.hu/video/2026/12/17/schadl-gyorgy-volner-pal-meghallgatas-parlament-vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag",
-     "published": "2026-12-17T11:50:51.000Z",
-     "author": "Simor Dániel"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Völner Pál diplomata-útlevelet kért Schadl Györgynek Szijjártó Pétertől",
-    "lede": "Völner Pál volt államtitkár diplomata-útlevelet kért Schadl György részére Szijjártó Péter külügyminisztertől.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "diplomata-útlevél",
-      "surface": "diplomata-útlevelet",
-      "explanation": "Különleges utazási okmány, amelyet az állam hivatalos képviselőinek vagy küldötteinek adnak ki.",
-      "inContext": "Völner Pál ilyen okmányt kért Schadl György számára a nemzetközi utazások megkönnyítésére.",
-      "example": "A nagykövetek hivatalos külföldi kiküldetésükhöz ezt az úti célt szolgáló dokumentumot használják."
-     },
-     {
-      "term": "államtitkár",
-      "surface": "államtitkár",
-      "explanation": "Magas rangú kormányzati tisztségviselő, aki egy miniszter munkáját segíti és irányítja.",
-      "inContext": "Völner Pál korábbi igazságügyi államtitkárként nyújtotta be a kérést a külügyminiszterhez.",
-      "example": "Az egészségügyért felelős államtitkár felügyeli a kórházak működését."
-     }
-    ],
-    "background": [
-     {
-      "text": "Völner Pál politikus, aki 2010 és 2022 között országgyűlési képviselőként dolgozott, valamint 2015-től 2021-ig az Igazságügyi Minisztérium parlamenti államtitkári tisztségét töltötte be.",
-      "kind": "wikipedia",
-      "title": "Völner Pál",
-      "url": "https://hu.wikipedia.org/wiki/V%C3%B6lner_P%C3%A1l"
-     },
-     {
-      "text": "Schadl György jogász és önálló bírósági végrehajtó volt, aki 2016 és 2023 között a Magyar Bírósági Végrehajtói Kar elnöki pozícióját látta el.",
-      "kind": "wikipedia",
-      "title": "Schadl György",
-      "url": "https://hu.wikipedia.org/wiki/Schadl_Gy%C3%B6rgy"
-     },
-     {
-      "text": "Velkey György László szociológus, irodalomtörténész és a Külügyminisztérium államtitkára.",
-      "kind": "wikipedia",
-      "title": "Velkey György László",
-      "url": "https://hu.wikipedia.org/wiki/Velkey_Gy%C3%B6rgy_L%C3%A1szl%C3%B3"
-     }
-    ],
-    "body": [
-     "A dokumentum szerint Schadl György nemzetközi konferenciákon való részvétele tette szükségessé az okmányt."
-    ],
-    "views": [
-     {
-      "outlet": "telex",
-      "author": "Cseke Balázs",
-      "title": "Nyilvános lett a levél, amelyben Völner Pál diplomata-útlevelet kért Schadl Györgynek Szijjártó Pétertől",
-      "url": "https://telex.hu/belfold/2026/12/17/volner-pal-level-szijjarto-peter-schadl-gyorgy-nyilvanos",
-      "sentences": [
-       "A korábbi igazságügyi tisztségviselő a járványhelyzet nehézségeire hivatkozva indokolta a kérelmet.",
-       "A cikk részletezi, hogy a volt államtitkár 2021-ben az utazási nehézségeket és a külföldi rendezvényeket jelölte meg érvként."
-      ]
-     },
-     {
-      "outlet": "hvg",
-      "title": "Nyilvánosságra került, hogyan járta ki Völner Pál Szijjártó Péternél, hogy Schadl és felesége diplomata-útlevelet kaphasson",
-      "url": "https://hvg.hu/itthon/20261217_nyilvanossagra-kerult-hogyan-jarta-ki-volner-pal-szijjarto-peternel-hogy-schadl-es-felesege-diplomatautlevelet-kaphasson",
-      "sentences": [
-       "A hírportál megemlíti Velkey György László külügyi államtitkár megjegyzését, aki az átvilágítás során bukkant az érdekes iratokra, és azt is hozzáteszi, hogy Schadl felesége szintén igényelt ilyen útlevelet."
-      ]
-     },
-     {
-      "outlet": "magyarhirlap",
-      "title": "Völner Pál kérte a diplomata-útlevelet Schadl Györgynek",
-      "url": "https://magyarhirlap.hu/belfold/20261217-volner-pal-kerte-a-diplomata-utlevelet-schadl-gyorgynek",
-      "sentences": [
-       "Az írás kiemeli a képzéseken való részvételt mint indokot a kérelmezés hátterében."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T10:28:39.332Z",
-    "basedOn": 3
-   }
   },
   {
    "id": "s-d632b3d839",
@@ -2053,23 +1759,6 @@
      "title": "Tömegek tolongtak, hogy egy szelfit csinálhassanak Orbán Viktorral",
      "url": "https://www.origo.hu/belpol/2026/12/orban-viktor-szelfi",
      "published": "2026-12-17T19:35:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-053f5a7c7c",
-   "group": "hu",
-   "title": "Csőszi Attila: Az MNB ötlete volt az alapítványok létrehozása, az Orbán-kormány pedig elősegítette ezt",
-   "latest": "2026-12-17T19:27:24.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Csőszi Attila: Az MNB ötlete volt az alapítványok létrehozása, az Orbán-kormány pedig elősegítette ezt",
-     "url": "https://telex.hu/belfold/2026/12/17/csoszi-attila-matolcsy-gyorgy-vizsgalobizottsag-atv-egyenes-beszed",
-     "published": "2026-12-17T19:27:24.000Z",
-     "author": "Kovács Pál"
     }
    ]
   },
@@ -2271,6 +1960,95 @@
      "title": "Flaszter 438. – Tisza-kormány örökkön-örökké?",
      "url": "https://hang.hu/flaszter/flaszter-438-tisza-kormany-orokkon-orokke-194759",
      "published": "2026-12-17T18:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0a924e476d",
+   "group": "hu",
+   "title": "Kéri László: Kezdettől drukkoltunk Magyar Péternek, de nem tetszik, hogy a médiával nem képes differenciált viszonyt kialakítani",
+   "latest": "2026-12-17T18:53:43.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Kéri László: Kezdettől drukkoltunk Magyar Péternek, de nem tetszik, hogy a médiával nem képes differenciált viszonyt kialakítani",
+     "url": "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+     "published": "2026-12-17T18:53:43.000Z",
+     "author": "Matalin Dóra"
+    }
+   ]
+  },
+  {
+   "id": "s-05e0bb8b89",
+   "group": "hu",
+   "title": "Nem áll le a törvénygyár, ezekről szavaz még karácsony előtt az Országgyűlés",
+   "latest": "2026-12-17T18:51:50.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Nem áll le a törvénygyár, ezekről szavaz még karácsony előtt az Országgyűlés",
+     "url": "https://hvg.hu/itthon/20261217_torvenyjavaslat-szavazas-orszaggyules-karacsony",
+     "published": "2026-12-17T18:51:50.000Z",
+     "author": "Domány András"
+    }
+   ]
+  },
+  {
+   "id": "s-8a0c7d928d",
+   "group": "hu",
+   "title": "Szembesítették a Boeinget a 737 MAX balesetek áldozatainak hozzátartozóival",
+   "latest": "2026-12-17T18:47:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Szembesítették a Boeinget a 737 MAX balesetek áldozatainak hozzátartozóival",
+     "url": "https://www.portfolio.hu/gazdasag/20261217/szembesitettek-a-boeinget-a-737-max-balesetek-aldozatainak-hozzatartozoival-884406",
+     "published": "2026-12-17T18:47:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c2ffe8a997",
+   "group": "hu",
+   "title": "Népszabadság: hazatért Baliról a lélegeztetőgép-botrány fő gyanúsítottja",
+   "latest": "2026-12-17T10:44:00.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hang",
+     "title": "Népszabadság: hazatért Baliról a lélegeztetőgép-botrány fő gyanúsítottja",
+     "url": "https://hang.hu/belfold/nepszabadsag-hazatert-balirol-a-lelegeztetogep-botrany-fo-gyanusitottja-194714",
+     "published": "2026-12-16T17:54:00.000Z"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Vallomást tett a lélegeztetőgép-botrány fő gyanúsítottja",
+     "url": "http://www.klubradio.hu/hirek/vallomast-tett-a-lelegeztetogep-botrany-fo-gyanusitottja-166517",
+     "published": "2026-12-17T10:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-31636d4231",
+   "group": "hu",
+   "title": "A Matolcsy-rokon fideszes polgármester távozását követelik Kecskeméten",
+   "latest": "2026-12-17T18:42:53.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "24hu",
+     "title": "A Matolcsy-rokon fideszes polgármester távozását követelik Kecskeméten",
+     "url": "https://24.hu/belfold/2026/12/17/a-matolcsy-rokon-fideszes-polgarmester-tavozasat-kovetelik-kecskemeten/",
+     "published": "2026-12-17T18:42:53.000Z",
+     "author": "Kassai Zsigmond"
     }
    ]
   },
@@ -2544,7 +2322,42 @@
      "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/",
      "published": "2026-12-17T11:23:01.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "EU",
+    "headline": "Tárgyalásokat kezd az Európai Parlament az európai gyártás támogatásáról",
+    "lede": "Az Európai Parlament csütörtökön úgy határozott, hogy megkezdi az egyeztetéseket a tagállamokkal a made in Europe szabályokról.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "Európai Parlament",
+      "surface": "Európai Parlament",
+      "explanation": "Az Európai Unió közvetlenül megválasztott törvényhozó szerve, amely részt vesz az uniós jogszabályok elfogadásában.",
+      "inContext": "Az Európai Parlament csütörtökön határozott a tárgyalások megkezdéséről.",
+      "example": "Az uniós polgárok ötévente választják meg képviselőiket ebbe a testületbe."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Európai Unió huszonhét európai ország gazdasági és politikai egyesülése.",
+      "kind": "wikipedia",
+      "title": "Európai Unió",
+      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
+     }
+    ],
+    "body": [
+     "A javasolt szabályozás célja az uniós cégek támogatása. A jogszabály a közösség területén termelő, befektető és versenyző vállalatokat segíti."
+    ],
+    "check": {
+     "sentences": 4,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-18T00:58:41.177Z",
+    "basedOn": 1
+   }
   },
   {
    "id": "s-d53de3d02b",
@@ -2936,87 +2749,302 @@
    ]
   },
   {
-   "id": "s-6fdc72a9b0",
+   "id": "s-dc33ceaa87",
    "group": "world",
-   "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-   "latest": "2026-12-17T19:15:50.000Z",
+   "title": "US Congress override veto of Epstein bill",
+   "latest": "2026-12-18T00:37:46.000Z",
    "firstSeen": "2026-12-17T16:53:53.842Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "france24",
-     "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-     "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
-     "published": "2026-12-17T15:48:53.000Z"
+     "title": "US Congress override veto of Epstein bill",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+     "published": "2026-12-17T21:59:01.000Z",
+     "author": "Monte FRANCIS"
+    },
+    {
+     "outlet": "bbc",
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T23:57:19.000Z"
     },
     {
      "outlet": "guardian",
-     "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-     "published": "2026-12-17T19:15:50.000Z",
-     "author": "David Smith, Johana Bhuiyan"
+     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "published": "2026-12-18T00:37:46.000Z",
+     "author": "Uwa Ede-Osifo, Sam Levin, Lucy Campbell, Marina Dunbar, Taz Ali"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Meghallgatáson vett részt Howard Lutnick az Nvidia-ügy miatt",
-    "lede": "Howard Lutnick amerikai kereskedelmi miniszter csütörtökön a szenátus előtt tanúskodott az Nvidia-üggyel kapcsolatban.",
+    "headline": "A Képviselőház szavazott a Jeffrey Epstein iratainak nyilvánosságra hozataláról",
+    "lede": "A képviselőház szavazást tartott Donald Trump elnöki vétójának felülbírálásáról.",
     "framing": "same",
     "terms": [
      {
-      "term": "kereskedelmi miniszter",
-      "surface": "kereskedelmi miniszter",
-      "explanation": "Egy ország kormányának a gazdasági kapcsolatokért, a külkereskedelemért és a vállalkozások támogatásáért felelős tagja.",
-      "inContext": "Howard Lutnick az Egyesült Államok kereskedelmi minisztereként vett részt a szenátusi meghallgatáson.",
-      "example": "A kereskedelmi miniszter tárgyalásokat folytat más országokkal a vámokról és a kiviteli szabályokról."
+      "term": "Vétó",
+      "surface": "vétójának",
+      "explanation": "Az államfő joga arra, hogy megakadályozza egy elfogadott törvény hatályba lépését.",
+      "inContext": "Donald Trump elnök saját hatáskörében élt a vétójával a törvényjavaslat ellen.",
+      "example": "Amikor az elnök elutasítja a parlament által elfogadott jogszabályt."
      }
     ],
     "background": [
      {
-      "text": "Howard William Lutnick amerikai üzletember, aki 2025 óta tölti be az Egyesült Államok kereskedelmi miniszterének tisztségét.",
+      "text": "Jeffrey Edward Epstein amerikai pénzügyi szakember és elítélt szexuális bűnelkövető volt, aki elit társadalmi körökben mozgott.",
       "kind": "wikipedia",
-      "title": "Howard Lutnick",
-      "url": "https://hu.wikipedia.org/wiki/Howard_Lutnick"
-     },
-     {
-      "text": "Az NVIDIA Corporation egy amerikai székhelyű számítástechnikai vállalat, amely elsősorban korszerű grafikus processzorairól ismert.",
-      "kind": "wikipedia",
-      "title": "Nvidia",
-      "url": "https://hu.wikipedia.org/wiki/Nvidia"
+      "title": "Jeffrey Epstein",
+      "url": "https://hu.wikipedia.org/wiki/Jeffrey_Epstein"
      }
     ],
     "body": [
-     "A minisztert a törvényhozók kérdésekre válaszolva faggatták az ügyről."
+     "Donald Trump korábban élt elnöki jogkörével a törvényjavaslat kapcsán. A törvényjavaslat célja a Jeffrey Epstein ügyéhez kapcsolódó iratok mielőbbi kiadása."
     ],
     "views": [
      {
       "outlet": "france24",
-      "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-      "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+      "title": "Trump claims will veto Epstein bill 'again and again'",
+      "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
       "sentences": [
-       "A France 24 szerint Howard Lutnick harcias hangnemet vett fel a bizottság előtt, és visszautasította azokat a vádakat, amelyek szerint elnéző lett volna a nemzetbiztonsággal szemben."
+       "A France 24 beszámolója szerint az elnök úgy nyilatkozott, hogy ismételten meg fogja vétózni a jogszabályt, amennyiben a törvényhozók felülbírálják a döntését."
       ]
      },
      {
       "outlet": "guardian",
-      "author": "David Smith, Johana Bhuiyan",
-      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "author": "Lucy Campbell, Taz Ali",
+      "title": "House overrides Trump’s veto of Epstein bill – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
       "sentences": [
-       "A The Guardian cikke arról ír, hogy a minisztert mindkét párt szenátorai keményen kérdőre vonták amiatt, hogy Kína miként jutott hozzá az Nvidia fejlett mesterséges intelligencia chipjeihez."
+       "A The Guardian cikke megjegyzi, hogy a lépés elutasítja az elnök határozatát, és az indítványt a Szenátus elé küldi."
       ]
      }
     ],
     "check": {
-     "sentences": 7,
-     "dropped": 1,
+     "sentences": 6,
+     "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T21:08:40.267Z",
+    "generatedAt": "2026-12-17T16:55:02.432Z",
     "basedOn": 2
    }
+  },
+  {
+   "id": "s-1f7972d8ea",
+   "group": "world",
+   "title": "Former fighter pilot extradited from Australia to face charges in US",
+   "latest": "2026-12-17T22:51:33.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Former fighter pilot extradited from Australia to face charges in US",
+     "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T06:05:08.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+     "published": "2026-12-17T22:51:33.000Z",
+     "author": "Josh Butler"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Kiadta Ausztrália az Egyesült Államoknak a kínai pilótákat képző egykori katonát",
+    "lede": "Ausztrália kiadta az Egyesült Államoknak a kínai pilóták képzésével vádolt egykori vadászpilótát.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "kiadatás",
+      "surface": "kiadta",
+      "explanation": "Jogintézmény, amely alapján egy állam átad egy másik államnak egy ott bűncselekménnyel vádolt vagy elítélt személyt.",
+      "inContext": "Ausztrália átadta Daniel Duggant az Egyesült Államoknak, hogy ott bíróság elé állítsák.",
+      "example": "Amikor egy külföldön elfogott bűnözőt hazaszállítanak a bírósági eljárás lefolytatására."
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC híradása szerint az ausztrál állampolgárságú férfit az amerikai fegyverzetellenőrzési törvények megsértésével vádolják."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Josh Butler",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "sentences": [
+       "Az Egyesült Államok Igazságügyi Minisztériuma megerősítette a kiadatást és a bíróság elé állítást.",
+       "A jelentés alapján a gyanúsított már pénteken megjelenhet az amerikai bíróság előtt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-18T00:59:00.445Z",
+    "basedOn": 2
+   }
+  },
+  {
+   "id": "s-3db9e2943a",
+   "group": "world",
+   "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+   "latest": "2026-12-18T00:44:03.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+     "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+     "published": "2026-12-18T00:44:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-aca7ea77c4",
+   "group": "world",
+   "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+   "latest": "2026-12-18T00:43:57.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+     "published": "2026-12-18T00:43:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-921f8542f6",
+   "group": "world",
+   "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
+   "latest": "2026-12-18T00:43:22.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+     "published": "2026-12-18T00:43:22.000Z",
+     "author": "Tom McIlroy, Henry Belot"
+    }
+   ]
+  },
+  {
+   "id": "s-645b9fe0ef",
+   "group": "world",
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "latest": "2026-12-18T00:42:48.000Z",
+   "firstSeen": "2026-12-17T21:07:37.287Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T00:42:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b5b4a1442e",
+   "group": "world",
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "latest": "2026-12-18T00:34:48.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+     "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T00:34:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-03c63dd3fb",
+   "group": "world",
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "latest": "2026-12-18T00:32:48.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T00:32:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e5cb9ba096",
+   "group": "world",
+   "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+   "latest": "2026-12-18T00:18:36.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+     "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+     "published": "2026-12-18T00:18:36.000Z",
+     "author": "Stephanie Convery, Luca Ittimani"
+    }
+   ]
+  },
+  {
+   "id": "s-96bff36a43",
+   "group": "world",
+   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "latest": "2026-12-18T00:17:57.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T00:17:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-808f45b522",
+   "group": "world",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "latest": "2026-12-18T00:02:50.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Amazon versus Walmart – the race for faster delivery",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T00:02:50.000Z"
+    }
+   ]
   },
   {
    "id": "s-09694ced3c",
@@ -3087,6 +3115,186 @@
    }
   },
   {
+   "id": "s-d9ea3e8ac3",
+   "group": "world",
+   "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+   "latest": "2026-12-17T23:48:50.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
+     "published": "2026-12-17T23:48:50.000Z",
+     "author": "Cris Seda Chabrier"
+    }
+   ]
+  },
+  {
+   "id": "s-0588d9fac0",
+   "group": "world",
+   "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+   "latest": "2026-12-17T23:38:32.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
+     "published": "2026-12-17T23:38:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-40c3cf6b0e",
+   "group": "world",
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "latest": "2026-12-17T23:22:33.000Z",
+   "firstSeen": "2026-12-17T21:07:37.287Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T23:22:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-736b0697b2",
+   "group": "world",
+   "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+   "latest": "2026-12-17T22:52:16.000Z",
+   "firstSeen": "2026-12-17T21:07:37.287Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+     "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+     "published": "2026-12-17T22:52:16.000Z",
+     "author": "Kiran Stacey, Patrick Butler"
+    }
+   ]
+  },
+  {
+   "id": "s-75eef53bd9",
+   "group": "world",
+   "title": "Members of Cuba’s government seek US help to leave country, official says",
+   "latest": "2026-12-17T22:46:56.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Members of Cuba’s government seek US help to leave country, official says",
+     "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+     "published": "2026-12-17T22:46:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-09f3944789",
+   "group": "world",
+   "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+   "latest": "2026-12-17T22:35:22.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+     "url": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
+     "published": "2026-12-17T22:35:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-167b0169f7",
+   "group": "world",
+   "title": "Spanish police raid Vox headquarters in EU fraud investigation",
+   "latest": "2026-12-17T22:24:15.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Spanish police raid Vox headquarters in EU fraud investigation",
+     "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+     "published": "2026-12-17T22:24:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b4b89b1f83",
+   "group": "world",
+   "title": "Lutnick grilled in US Senate over Nvidia scandal",
+   "latest": "2026-12-17T22:15:35.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Lutnick grilled in US Senate over Nvidia scandal",
+     "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+     "published": "2026-12-17T22:15:35.000Z",
+     "author": "Yuka ROYER"
+    }
+   ]
+  },
+  {
+   "id": "s-79686bb369",
+   "group": "world",
+   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "latest": "2026-12-17T22:13:02.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T22:13:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d8dcf0a7e0",
+   "group": "world",
+   "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+   "latest": "2026-12-17T21:58:47.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+     "published": "2026-12-17T21:58:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ee5d220d35",
+   "group": "world",
+   "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+   "latest": "2026-12-17T21:24:19.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+     "url": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+     "published": "2026-12-17T21:24:19.000Z",
+     "author": "Georja CALVIN-SMITH"
+    }
+   ]
+  },
+  {
    "id": "s-7a13a7ea70",
    "group": "world",
    "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
@@ -3103,75 +3311,20 @@
    ]
   },
   {
-   "id": "s-dc33ceaa87",
+   "id": "s-8da0d76881",
    "group": "world",
-   "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-   "latest": "2026-12-17T20:50:06.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "latest": "2026-12-17T20:51:07.000Z",
+   "firstSeen": "2026-12-18T00:58:07.770Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "guardian",
-     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-     "published": "2026-12-17T20:50:06.000Z",
-     "author": "Sam Levin, Lucy Campbell, Marina Dunbar, Taz Ali"
+     "outlet": "bbc",
+     "title": "At least 13 killed by mudslide in Peruvian Andes",
+     "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T20:51:07.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "A Képviselőház szavazott a Jeffrey Epstein iratainak nyilvánosságra hozataláról",
-    "lede": "A képviselőház szavazást tartott Donald Trump elnöki vétójának felülbírálásáról.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "Vétó",
-      "surface": "vétójának",
-      "explanation": "Az államfő joga arra, hogy megakadályozza egy elfogadott törvény hatályba lépését.",
-      "inContext": "Donald Trump elnök saját hatáskörében élt a vétójával a törvényjavaslat ellen.",
-      "example": "Amikor az elnök elutasítja a parlament által elfogadott jogszabályt."
-     }
-    ],
-    "background": [
-     {
-      "text": "Jeffrey Edward Epstein amerikai pénzügyi szakember és elítélt szexuális bűnelkövető volt, aki elit társadalmi körökben mozgott.",
-      "kind": "wikipedia",
-      "title": "Jeffrey Epstein",
-      "url": "https://hu.wikipedia.org/wiki/Jeffrey_Epstein"
-     }
-    ],
-    "body": [
-     "Donald Trump korábban élt elnöki jogkörével a törvényjavaslat kapcsán. A törvényjavaslat célja a Jeffrey Epstein ügyéhez kapcsolódó iratok mielőbbi kiadása."
-    ],
-    "views": [
-     {
-      "outlet": "france24",
-      "title": "Trump claims will veto Epstein bill 'again and again'",
-      "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
-      "sentences": [
-       "A France 24 beszámolója szerint az elnök úgy nyilatkozott, hogy ismételten meg fogja vétózni a jogszabályt, amennyiben a törvényhozók felülbírálják a döntését."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Lucy Campbell, Taz Ali",
-      "title": "House overrides Trump’s veto of Epstein bill – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "sentences": [
-       "A The Guardian cikke megjegyzi, hogy a lépés elutasítja az elnök határozatát, és az indítványt a Szenátus elé küldi."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 6,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T16:55:02.432Z",
-    "basedOn": 2
-   }
+   ]
   },
   {
    "id": "s-43192c708e",
@@ -3187,23 +3340,6 @@
      "url": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
      "published": "2026-12-17T20:19:30.000Z",
      "author": "Kate MOODY"
-    }
-   ]
-  },
-  {
-   "id": "s-dbc23376b5",
-   "group": "world",
-   "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-   "latest": "2026-12-17T20:14:22.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
-     "published": "2026-12-17T20:14:22.000Z",
-     "author": "Jessica Glenza"
     }
    ]
   },
@@ -3259,23 +3395,6 @@
    ]
   },
   {
-   "id": "s-6c9cd24994",
-   "group": "world",
-   "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
-   "latest": "2026-12-17T19:53:47.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-     "published": "2026-12-17T19:53:47.000Z",
-     "author": "David Smith"
-    }
-   ]
-  },
-  {
    "id": "s-d808a035ad",
    "group": "world",
    "title": "Comics to the rescue: The antidote for a post-literate world?",
@@ -3291,371 +3410,60 @@
      "author": "François PICARD"
     }
    ]
-  },
-  {
-   "id": "s-50e11367e2",
-   "group": "world",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "latest": "2026-12-17T19:32:00.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "dw",
-     "title": "Israel-Syria security deal in high demand, but details still unclear",
-     "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-17T19:32:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-736b0697b2",
-   "group": "world",
-   "title": "Higher benefits will go to people who have paid into system under Burnham’s plan",
-   "latest": "2026-12-17T19:31:24.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Higher benefits will go to people who have paid into system under Burnham’s plan",
-     "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-     "published": "2026-12-17T19:31:24.000Z",
-     "author": "Kiran Stacey, Patrick Butler"
-    }
-   ]
-  },
-  {
-   "id": "s-b7e1e12d63",
-   "group": "world",
-   "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
-   "latest": "2026-12-17T19:29:19.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
-     "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
-     "published": "2026-12-17T19:29:19.000Z",
-     "author": "Rowena Mason"
-    }
-   ]
-  },
-  {
-   "id": "s-40c3cf6b0e",
-   "group": "world",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "latest": "2026-12-17T19:29:17.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T19:29:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3c96f6176c",
-   "group": "world",
-   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "latest": "2026-12-17T19:21:42.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-     "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-     "published": "2026-12-17T19:21:42.000Z",
-     "author": "Tiago Rogero South"
-    }
-   ]
-  },
-  {
-   "id": "s-2ef78c2976",
-   "group": "world",
-   "title": "More people leaving US than arriving in reversal of historical immigration trend",
-   "latest": "2026-12-17T19:19:09.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "More people leaving US than arriving in reversal of historical immigration trend",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
-     "published": "2026-12-17T19:19:09.000Z",
-     "author": "Edward Helmore"
-    }
-   ]
-  },
-  {
-   "id": "s-7907a1c50f",
-   "group": "world",
-   "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-   "latest": "2026-12-17T18:49:19.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-     "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-     "published": "2026-12-17T18:49:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-645b9fe0ef",
-   "group": "world",
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "latest": "2026-12-17T18:26:09.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T18:26:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c900f571d1",
-   "group": "world",
-   "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-   "latest": "2026-12-17T17:52:54.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-     "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-     "published": "2026-12-17T17:52:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-520f6c0621",
-   "group": "world",
-   "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-   "latest": "2026-12-17T17:46:04.000Z",
-   "firstSeen": "2026-12-17T10:27:52.301Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T17:46:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a73a97db60",
-   "group": "world",
-   "title": "Banksy: New artwork unveiled in Wales",
-   "latest": "2026-12-17T17:03:32.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Banksy: New artwork unveiled in Wales",
-     "url": "https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales",
-     "published": "2026-12-17T17:03:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2e4e500de1",
-   "group": "world",
-   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-   "latest": "2026-12-17T16:38:44.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-     "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-     "published": "2026-12-17T16:38:44.000Z",
-     "author": "Leyland Cecco"
-    }
-   ]
-  },
-  {
-   "id": "s-1c3f7530ff",
-   "group": "world",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "latest": "2026-12-17T16:38:34.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
-     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T16:38:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f120e315de",
-   "group": "world",
-   "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
-   "latest": "2026-12-17T16:38:27.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
-     "url": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
-     "published": "2026-12-17T16:38:27.000Z",
-     "author": "Aurore Cloé DUPUIS"
-    }
-   ]
-  },
-  {
-   "id": "s-a9b66002b3",
-   "group": "world",
-   "title": "France scraps legal obligation for married couples to have sex",
-   "latest": "2026-12-17T16:37:33.000Z",
-   "firstSeen": "2026-12-17T21:07:37.287Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "France scraps legal obligation for married couples to have sex",
-     "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
-     "published": "2026-12-17T16:37:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f3a50e21ab",
-   "group": "world",
-   "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-   "latest": "2026-12-17T16:09:50.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-     "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-     "published": "2026-12-17T16:09:50.000Z",
-     "author": "Jon Henley"
-    }
-   ]
-  },
-  {
-   "id": "s-cc5ff7f16f",
-   "group": "world",
-   "title": "France ends legal obligation for married couples to have sex",
-   "latest": "2026-12-17T15:56:53.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "France ends legal obligation for married couples to have sex",
-     "url": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
-     "published": "2026-12-17T15:56:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e4daf7d33d",
-   "group": "world",
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "latest": "2026-12-17T15:55:52.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-     "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T15:55:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5e5f071060",
-   "group": "world",
-   "title": "Sicily to offer €500 a month to stop young people leaving",
-   "latest": "2026-12-17T15:54:00.000Z",
-   "firstSeen": "2026-12-17T16:53:53.842Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Sicily to offer €500 a month to stop young people leaving",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T15:54:00.000Z"
-    }
-   ]
   }
  ],
  "daily": {
   "v": 1,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T21:07:37.287Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:58:07.770Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
    {
-    "text": "Orbán Viktor jelen volt a Fidesz képviselőcsoportjának évzáró rendezvényén. A pártelnök nem mondott beszédet az eseményen.",
+    "text": "Orbán Viktor jelen volt a Fidesz képviselőcsoportjának évzáró rendezvényén, de nem mondott beszédet.",
     "storyId": "s-f89bc5baa1",
     "url": "https://hang.hu/koffein/orban-viktor-rovarvilaga-194711"
    },
    {
-    "text": "Módosítják a házszabályt Magyar Péter felszólalási lehetőségeiről. A változtatás után heti egy alkalommal kap lehetőséget a napirend előtti felszólalásra.",
-    "storyId": "s-8b75819038",
-    "url": "https://telex.hu/belfold/2026/12/17/hantosi-istvan-idokeret-felszolalas-modositas-hazszabaly"
-   },
-   {
-    "text": "Orbán Viktor nyilatkozott a Fidesz rendezvénye után csütörtök este. A politikus azt a kérdést vetette fel, hogy létezik-e más párt a kormánypártokon kívül.",
-    "storyId": "s-71eb2c7eec",
-    "url": "https://telex.hu/belfold/2026/12/17/orban-viktor-fidesz-gyules-2027-koltsegvetes-frusztralt-emberek-vallakozasok-csalodott-tomeg"
-   },
-   {
-    "text": "Magyar Péter az Országgyűlésben szólalt fel a végrehajtói korrupciós ügy kapcsán. Kijelentette, hogy az ügyészségnek kellene kihallgatnia Rogán Antalt.",
+    "text": "Magyar Péter az Országgyűlésben felszólalt a végrehajtói korrupciós ügyről. Kijelentette, hogy Rogán Antalt az ügyészségnek kellene kihallgatnia.",
     "storyId": "s-196d3efd54",
     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-rogan-antal-toroczkai-laszlo-ugyeszseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    },
    {
-    "text": "Donald Trump amerikai elnök szerdán vétózta meg az Epstein-akták nyilvánosságra hozataláról szóló törvényt. A jogszabály további nyomozati iratok nyilvánosságra hozatalát tette volna lehetővé.",
+    "text": "Donald Trump amerikai elnök szerdán megvétózta a Jeffrey Epstein iratainak nyilvánosságra hozataláról szóló törvényjavaslatot, percekkel a határidő lejárta előtt.",
     "storyId": "s-6f15eb3931",
     "url": "http://www.klubradio.hu/hirek/trump-megvetozta-az-epstein-aktak-kiadasat-kikenyszerito-torvenyt-166510"
    },
    {
-    "text": "Közel nyolcezer aláírást gyűjtöttek össze a XIII. kerületben a Margitsziget visszaszerzéséért. Tóth József polgármester levelet írt az ügyben az illetékes miniszternek.",
-    "storyId": "s-a4aee1874b",
-    "url": "https://hvg.hu/itthon/20261217_xiii-kerulet-8-ezer-alairas-gyujtottes-margitsziget"
+    "text": "Módosítják a házszabályt az Országgyűlésben. A módosítás után Magyar Péternek heti egy alkalommal lesz napirend előtti felszólalása.",
+    "storyId": "s-8b75819038",
+    "url": "https://index.hu/belfold/2026/12/17/orszaggyules-parlament-tisza-part-magyar-peter-hantosi-istvan-hazszabaly/"
    },
    {
-    "text": "A brit kormány tervezi a Lordok Háza megszüntetését. A miniszterelnök nyilatkozata szerint a testületnek már nincs helye a brit demokráciában.",
-    "storyId": "s-3fb8f72a3c",
-    "url": "https://telex.hu/kulfold/2026/12/17/andy-burnham-terv-lordok-haza-megszuntetes"
+    "text": "Hegedűs Zsolt és Takács Péter vitázik egy Porschéról, amelyet a vérszállításra kapott támogatásból vehettek. Hegedűs Zsolt fotót posztolt az autóról.",
+    "storyId": "s-4313a6c7b8",
+    "url": "https://hvg.hu/itthon/20261217_hegedus-zsolt-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-cayenne"
+   },
+   {
+    "text": "A parlamenti vizsgálóbizottság a Fővárosi Büntetés-végrehajtási Intézetben hallgatja meg Matolcsy Györgyöt a jegybank működéséről.",
+    "storyId": "s-dd42912fb3",
+    "url": "https://hvg.hu/itthon/20261216_matolcsy-gyorgy-kozlemeny-ugyved-meghallgatas-bizottsag-kozzetetel"
+   },
+   {
+    "text": "Orbán Viktor csütörtök este egy rendezvényen arról nyilatkozott, hogy létezik-e jelenleg más párt az országban a kormánypártokon kívül.",
+    "storyId": "s-71eb2c7eec",
+    "url": "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro"
    }
   ],
   "basedOn": [
    "s-f89bc5baa1",
-   "s-8b75819038",
-   "s-71eb2c7eec",
    "s-196d3efd54",
    "s-6f15eb3931",
-   "s-a4aee1874b",
-   "s-3fb8f72a3c",
-   "s-4db6b3ae48"
+   "s-8b75819038",
+   "s-4313a6c7b8",
+   "s-dd42912fb3",
+   "s-71eb2c7eec",
+   "s-a4aee1874b"
   ],
   "check": {
    "items": 7,
