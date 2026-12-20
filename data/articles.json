@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T12:48:07.858Z",
+ "generatedAt": "2026-12-20T17:42:12.535Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -126,11 +126,251 @@
  ],
  "failed": [
   {
-   "id": "klubradio",
+   "id": "telex",
    "error": "HTTP 403"
   }
  ],
  "stories": [
+  {
+   "id": "s-e76e124567",
+   "group": "hu",
+   "title": "Magyar Péter Koszovóba és Szarajevóba látogat vasárnap",
+   "latest": "2026-12-20T16:37:42.000Z",
+   "firstSeen": "2026-12-19T14:01:28.466Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Magyar Péter Koszovóba és Szarajevóba látogat vasárnap",
+     "url": "https://hvg.hu/itthon/20261219_magyar-peter-koszovoba-es-szarajevoba-latogat-vasarnap",
+     "published": "2026-12-19T11:55:00.000Z"
+    },
+    {
+     "outlet": "444",
+     "title": "Magyar Péter megkezdte látogatását a balkáni magyar békefenntartóknál",
+     "url": "https://444.hu/2026/12/20/magyar-peter-megkezdte-latogatasat-a-balkani-magyar-bekefenntartoknal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-20T10:01:56.000Z",
+     "author": "Haász János"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Magyar Péter Koszovóba és Bosznia-Hercegovinába látogat magyar békefenntartókhoz",
+     "url": "http://www.klubradio.hu/hirek/magyar-peter-koszovoba-es-bosznia-hercegovinaba-latogat-magyar-bekefenntartokhoz-166605",
+     "published": "2026-12-20T11:29:00.000Z"
+    },
+    {
+     "outlet": "hang",
+     "title": "Magyar békefenntartóknál járt Magyar Péter Koszovóban",
+     "url": "https://hang.hu/belfold/magyar-bekefenntartoknal-jart-magyar-peter-koszovoban-194827",
+     "published": "2026-12-20T15:26:00.000Z"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Magyar Péter Koszovóban látogatta meg a békefenntartókat + VIDEÓ",
+     "url": "https://magyarhirlap.hu/belfold/20261220-magyar-peter-koszovo-magyar-bekefenntartok-karacsony",
+     "published": "2026-12-20T15:43:00.000Z"
+    },
+    {
+     "outlet": "vg",
+     "title": "Koszovóba látogatott Magyar Péter: seregszemlét tartott a miniszterelnök",
+     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-latogatas-koszovo-bosznia-bekefenntartok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T16:37:42.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Magyar Péter a balkáni magyar békefenntartóknál járt",
+    "lede": "Magyar Péter miniszterelnök vasárnap Koszovóba és Bosznia-Hercegovinába látogatott a honvédelmi miniszterrel és a vezérkari főnökkel.",
+    "framing": "same",
+    "why": "A Balkánon szolgálatot teljesítő magyar békefenntartók részesültek látogatásban.",
+    "terms": [
+     {
+      "term": "békefenntartó",
+      "surface": "békefenntartókat",
+      "explanation": "Olyan fegyveres erők, amelyeket konfliktusok után küldenek a térségbe a rend és a biztonság fenntartása érdekében.",
+      "inContext": "A miniszterelnök a műveleti területeken szolgálatot teljesítő magyar békefenntartókat látogatta meg.",
+      "example": "Nemzetközi missziókban részt vevő katonák."
+     }
+    ],
+    "background": [
+     {
+      "text": "Szarajevó Bosznia-Hercegovina fővárosa, amely a Dinári-hegységben, a Miljacka folyó két partján fekszik.",
+      "kind": "wikipedia",
+      "title": "Szarajevó",
+      "url": "https://hu.wikipedia.org/wiki/Szarajev%C3%B3"
+     },
+     {
+      "text": "Koszovó vitatott jogállású terület a Balkán-félszigeten, amelynek egyoldalúan kikiáltott államiságát a világ országai csak részben ismerték el.",
+      "kind": "wikipedia",
+      "title": "Koszovó",
+      "url": "https://hu.wikipedia.org/wiki/Koszov%C3%B3"
+     }
+    ],
+    "body": [
+     "A kormányfő a műveleti területeken szolgálatot teljesítő magyar békefenntartókat kereste fel. A látogatásra a Magyar Honvédség katonai szállítógépén került sor."
+    ],
+    "views": [
+     {
+      "outlet": "hvg",
+      "title": "Magyar Péter Koszovóba és Szarajevóba látogat vasárnap",
+      "url": "https://hvg.hu/itthon/20261219_magyar-peter-koszovoba-es-szarajevoba-latogat-vasarnap",
+      "sentences": [
+       "A HVG úgy tudja, hogy a vizitek célpontjai között Koszovó mellett Szarajevó is szerepelt."
+      ]
+     },
+     {
+      "outlet": "444",
+      "author": "Haász János",
+      "title": "Magyar Péter megkezdte látogatását a balkáni magyar békefenntartóknál",
+      "url": "https://444.hu/2026/12/20/magyar-peter-megkezdte-latogatasat-a-balkani-magyar-bekefenntartoknal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "sentences": [
+       "A 444 cikkéből kiderül, hogy a lap munkatársai is jelen voltak a helyszínen."
+      ]
+     },
+     {
+      "outlet": "klubradio",
+      "title": "Magyar Péter Koszovóba és Bosznia-Hercegovinába látogat magyar békefenntartókhoz",
+      "url": "http://www.klubradio.hu/hirek/magyar-peter-koszovoba-es-bosznia-hercegovinaba-latogat-magyar-bekefenntartokhoz-166605",
+      "sentences": [
+       "A Klubrádió beszámolója szerint a vizit az érintett műveleti területeken szolgáló több száz katonát érintett, és a politikus vasárnap reggel tájékoztatott az útról."
+      ]
+     },
+     {
+      "outlet": "hang",
+      "title": "Magyar békefenntartóknál járt Magyar Péter Koszovóban",
+      "url": "https://hang.hu/belfold/magyar-bekefenntartoknal-jart-magyar-peter-koszovoban-194827",
+      "sentences": [
+       "A Magyar Hang arról ír, hogy Ruszin-Szendi Romulusszal közösen ajándékokat is átadtak az állomásozó katonáknak."
+      ]
+     },
+     {
+      "outlet": "magyarhirlap",
+      "title": "Magyar Péter Koszovóban látogatta meg a békefenntartókat + VIDEÓ",
+      "url": "https://magyarhirlap.hu/belfold/20261220-magyar-peter-koszovo-magyar-bekefenntartok-karacsony",
+      "sentences": [
+       "A Magyar Hírlap úgy számol be az eseményről, hogy a miniszterelnök az egész nemzet nevében fejezte ki köszönetét."
+      ]
+     },
+     {
+      "outlet": "vg",
+      "title": "Koszovóba látogatott Magyar Péter: seregszemlét tartott a miniszterelnök",
+      "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-latogatas-koszovo-bosznia-bekefenntartok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "sentences": [
+       "A Világgazdaság megfogalmazása szerint a kormányfő seregszemlét tartott a helyszínen."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 12,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-20T17:42:36.892Z",
+    "basedOn": 6
+   }
+  },
+  {
+   "id": "s-2ee49b5d3b",
+   "group": "hu",
+   "title": "Magyar Péter a Koszovóban állomásozó békefenntartókat méltatta, szerinte Magyarország biztonságát is szolgálják",
+   "latest": "2026-12-20T16:56:19.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Magyar Péter a Koszovóban állomásozó békefenntartókat méltatta, szerinte Magyarország biztonságát is szolgálják",
+     "url": "https://index.hu/belfold/2026/12/20/magyar-peter-bekefenntartok-koszovo-biztonsag-szolgalat-ruszin-szendi-romulusz/",
+     "published": "2026-12-20T15:36:00.000Z",
+     "author": "Szántó Dávid István"
+    },
+    {
+     "outlet": "24hu",
+     "title": "Magyar Péter: békefenntartóink Magyarország biztonságát is szolgálják",
+     "url": "https://24.hu/kulfold/2026/12/20/magyar-peter-katona-koszovo-breaking/",
+     "published": "2026-12-20T16:43:40.000Z",
+     "author": "Dienes Gábriel"
+    },
+    {
+     "outlet": "hvg",
+     "title": "Bosznia-Hercegovina biztonsági helyzetéről tárgyalt Magyar Péter",
+     "url": "https://hvg.hu/itthon/20261220_bosznia-hercegovina-biztonsagi-helyzeterol-targyalt-magyar-peter",
+     "published": "2026-12-20T16:56:19.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Magyar Péter Koszovóba és Szarajevóba látogatott",
+    "lede": "A látogatás során a magyar békefenntartókat méltatta.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "békefenntartó",
+      "surface": "békefenntartókat",
+      "explanation": "Olyan katonai vagy rendvédelmi személy, akit azért küldnek egy válságövezetbe, hogy fenntartsa a fegyvernyugvást és segítse a békefeltételek betartását.",
+      "inContext": "A Magyar Honvédség békefenntartói szolgáltak a helyszínen, akiknek a tevékenységét a látogatás során méltatták.",
+      "example": "Az ENSZ békefenntartói felügyelik a tűzszünet betartását a vitatott zónában."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Magyar Honvédség polgári irányítás alatt álló, függelmi rendszerben működő és centrálisan vezetett fegyveres állami szervezet.",
+      "kind": "wikipedia",
+      "title": "Magyar Honvédség",
+      "url": "https://hu.wikipedia.org/wiki/Magyar_Honv%C3%A9ds%C3%A9g"
+     },
+     {
+      "text": "Koszovó vitatott jogállású terület a Balkán-félszigeten, amelynek egyoldalúan kikiáltott államát a világ országai csak részben ismerték el.",
+      "kind": "wikipedia",
+      "title": "Koszovó",
+      "url": "https://hu.wikipedia.org/wiki/Koszov%C3%B3"
+     }
+    ],
+    "body": [
+     "A politikus nyilatkozata szerint a misszióban részt vevők Magyarország biztonságát is szolgálják."
+    ],
+    "views": [
+     {
+      "outlet": "index",
+      "author": "Szántó Dávid István",
+      "title": "Magyar Péter a Koszovóban állomásozó békefenntartókat méltatta, szerinte Magyarország biztonságát is szolgálják",
+      "url": "https://index.hu/belfold/2026/12/20/magyar-peter-bekefenntartok-koszovo-biztonsag-szolgalat-ruszin-szendi-romulusz/",
+      "sentences": [
+       "Az Index cikkében a szerző megemlíti a kormányfőként hivatkozott politikus köszöntő mondatát."
+      ]
+     },
+     {
+      "outlet": "24hu",
+      "author": "Dienes Gábriel",
+      "title": "Magyar Péter: békefenntartóink Magyarország biztonságát is szolgálják",
+      "url": "https://24.hu/kulfold/2026/12/20/magyar-peter-katona-koszovo-breaking/",
+      "sentences": [
+       "A delegáció egy katonai szállítógéppel utazott a helyszínre.",
+       "A 24.hu beszámolója szerint az utazásra vasárnap reggel került sor."
+      ]
+     },
+     {
+      "outlet": "hvg",
+      "title": "Bosznia-Hercegovina biztonsági helyzetéről tárgyalt Magyar Péter",
+      "url": "https://hvg.hu/itthon/20261220_bosznia-hercegovina-biztonsagi-helyzeterol-targyalt-magyar-peter",
+      "sentences": [
+       "A HVG úgy tudja, hogy Bosznia-Hercegovina biztonsági helyzetéről is tárgyaltak, valamint a Magyar Honvédség 1995 óta vesz részt a bosznia-hercegovinai békefenntartásban."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-20T17:42:22.750Z",
+    "basedOn": 3
+   }
+  },
   {
    "id": "s-94d17a28ae",
    "group": "hu",
@@ -139,13 +379,6 @@
    "firstSeen": "2026-12-20T12:48:07.858Z",
    "category": "Magyarország",
    "reports": [
-    {
-     "outlet": "telex",
-     "title": "Ismét pályázhatnak az önkormányzatok azbesztmentesítésre",
-     "url": "https://telex.hu/belfold/2026/12/20/ismet-palyazhatnak-az-onkormanyzatok-azbesztmentesitesre",
-     "published": "2026-12-20T09:14:21.000Z",
-     "author": "Dezső András"
-    },
     {
      "outlet": "hvg",
      "title": "Ismét pályázhatnak az önkormányzatok azbesztmentesítésre",
@@ -229,114 +462,32 @@
    }
   },
   {
-   "id": "s-e76e124567",
+   "id": "s-87b842559e",
    "group": "hu",
-   "title": "Magyar Péter Koszovóba és Szarajevóba látogat vasárnap",
-   "latest": "2026-12-20T11:07:10.000Z",
-   "firstSeen": "2026-12-19T14:01:28.466Z",
+   "title": "Elszabadultak az indulatok Izraelben: Netanjahu hívei megbuktatnák az új kormányt",
+   "latest": "2026-12-20T16:39:00.000Z",
+   "firstSeen": "2026-12-20T12:48:07.858Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "hvg",
-     "title": "Magyar Péter Koszovóba és Szarajevóba látogat vasárnap",
-     "url": "https://hvg.hu/itthon/20261219_magyar-peter-koszovoba-es-szarajevoba-latogat-vasarnap",
-     "published": "2026-12-19T11:55:00.000Z"
-    },
-    {
      "outlet": "vg",
-     "title": "Koszovó: Magyar Péter a balkáni békefenntartókhoz utazik – novemberben már említette az ukrajnai szerepvállalást is",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/koszovo-magyar-peter-a-balkani-bekefenntartokhoz-utazik?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-19T16:00:00.000Z"
+     "title": "Elszabadultak az indulatok Izraelben: Netanjahu hívei megbuktatnák az új kormányt",
+     "url": "https://www.vg.hu/kozelet/2026/12/elszabadultak-az-indulatok-izraelben-netanjahu-hivei-megbuktatnak-az-uj-kormanyt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T08:23:57.000Z"
     },
     {
-     "outlet": "444",
-     "title": "Magyar Péter megkezdte látogatását a balkáni magyar békefenntartóknál",
-     "url": "https://444.hu/2026/12/20/magyar-peter-megkezdte-latogatasat-a-balkani-magyar-bekefenntartoknal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-20T10:01:56.000Z",
-     "author": "Haász János"
-    },
-    {
-     "outlet": "euronews",
-     "title": "Magyar Péter meglátogatta a Koszovóban szolgáló magyar katonákat",
-     "url": "https://hu.euronews.com/2026/12/20/magyar-peter-meglatogatta-a-koszovoban-szolgalo-magyar-katonakat",
-     "published": "2026-12-20T11:07:10.000Z"
+     "outlet": "magyarhirlap",
+     "title": "Netanjahu Eisenkot kormányának megbuktatását követeli",
+     "url": "https://magyarhirlap.hu/kozel-kelet/20261220-netanjahu-eisenkot-kormanyanak-megbuktatasat-koveteli",
+     "published": "2026-12-20T16:39:00.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Koszovóba és Szarajevóba látogat Magyar Péter vasárnap",
-    "lede": "Magyar Péter vasárnap Koszovóba és Szarajevóba látogat.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "békefenntartó",
-      "surface": "békefenntartókkal",
-      "explanation": "Nemzetközi katonai vagy rendőri egység, amelynek feladata a béke fenntartása vagy helyreállítása konfliktusövezetekben.",
-      "inContext": "A miniszterelnök a nyugat-balkáni missziókban szolgáló békefenntartókat látogatja meg.",
-      "example": "Az ENSZ megbízásából érkező egységek felügyelik a tűzszünet betartását."
-     }
-    ],
-    "background": [
-     {
-      "text": "Szarajevó Bosznia-Hercegovina fővárosa, amelyet túlnyomóan bosnyákok, kisebb részben szerbek és horvátok laknak.",
-      "kind": "wikipedia",
-      "title": "Szarajevó",
-      "url": "https://hu.wikipedia.org/wiki/Szarajev%C3%B3"
-     },
-     {
-      "text": "Koszovó vitatott jogállású terület a Balkán-félszigeten, amelynek függetlenségét a világ országai csak részben ismerték el.",
-      "kind": "wikipedia",
-      "title": "Koszovó",
-      "url": "https://hu.wikipedia.org/wiki/Koszov%C3%B3"
-     }
-    ],
-    "body": [
-     "A politikus békefenntartókkal fog találkozni a helyszínen."
-    ],
-    "views": [
-     {
-      "outlet": "hvg",
-      "title": "Magyar Péter Koszovóba és Szarajevóba látogat vasárnap",
-      "url": "https://hvg.hu/itthon/20261219_magyar-peter-koszovoba-es-szarajevoba-latogat-vasarnap",
-      "sentences": [
-       "Az utazáson részt vesz a honvédelmi miniszter és a vezérkari főnök is."
-      ]
-     },
-     {
-      "outlet": "telex",
-      "author": "Gulyás Ádám",
-      "title": "Magyar Péter katonai géppel utazik Koszovóba és Szarajevóba vasárnap",
-      "url": "https://telex.hu/kulfold/2026/12/19/magyar-peter-koszovoba-es-szarajevoba-utazik-vasarnap",
-      "sentences": [
-       "A Telex úgy tudja, hogy a delegáció katonai géppel utazik."
-      ]
-     },
-     {
-      "outlet": "magyarhirlap",
-      "title": "Magyar Péter Koszovóba és Szarajevóba repül a katonákhoz",
-      "url": "https://magyarhirlap.hu/honvedelem/20261219-magyar-peter-koszovoba-es-szarajevoba-repul-a-katonakhoz",
-      "sentences": [
-       "A látogatásra advent negyedik vasárnapján kerül sor.",
-       "A Magyar Hírlap részletezi, hogy a honvédség KC-390-es szállítógépét használják az utazáshoz."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-19T18:16:41.792Z",
-    "basedOn": 3
-   }
+   ]
   },
   {
    "id": "s-de9300f912",
    "group": "hu",
    "title": "Magyar Péter Koszovóba és Bosznia-Hercegovinába utazott",
-   "latest": "2026-12-20T10:07:36.000Z",
+   "latest": "2026-12-20T12:29:00.000Z",
    "firstSeen": "2026-12-20T12:48:07.858Z",
    "category": "Magyarország",
    "reports": [
@@ -347,33 +498,11 @@
      "published": "2026-12-20T09:00:38.000Z"
     },
     {
-     "outlet": "telex",
-     "title": "Magyar Péter és Ruszin-Szendi Romulusz Koszovóba ment a magyar békefenntartókhoz",
-     "url": "https://telex.hu/belfold/2026/12/20/magyar-peter-es-ruszin-szendi-romolusz-koszovoba-ment-a-magyar-bekefenntartokhoz",
-     "published": "2026-12-20T10:07:36.000Z",
-     "author": "Dezső András"
-    }
-   ]
-  },
-  {
-   "id": "s-472c1abf7e",
-   "group": "hu",
-   "title": "A Tisza új szélenergia-pályázata legalább akkora teret enged a visszaéléseknek, mint a korábbi",
-   "latest": "2026-12-20T10:05:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "A Tisza új szélenergia-pályázata legalább akkora teret enged a visszaéléseknek, mint a korábbi",
-     "url": "https://magyarnemzet.hu/gazdasag/2026/12/szelenergia-hortay-oliver?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T07:52:18.000Z"
-    },
-    {
-     "outlet": "origo",
-     "title": "A Tisza új szélenergia-pályázata továbbra is teret enged a visszaéléseknek",
-     "url": "https://www.origo.hu/belpol/2026/12/szelenergia-palyazat-tisza-ocsa-visszaeles",
-     "published": "2026-12-20T10:05:00.000Z"
+     "outlet": "index",
+     "title": "„A sas leszállt” – Magyar Péter sütit osztogatva érkezett meg Koszovóba",
+     "url": "https://index.hu/belfold/2026/12/20/magyar-peter-ruszin-szendi-romolusz-koszovo-repulo-ejtoernyo-sas-nato/",
+     "published": "2026-12-20T12:29:00.000Z",
+     "author": "Budai Balázs"
     }
    ]
   },
@@ -400,46 +529,469 @@
    ]
   },
   {
-   "id": "s-87b842559e",
+   "id": "s-e56ba9ddca",
    "group": "hu",
-   "title": "Elszabadultak az indulatok Izraelben: Netanjahu hívei megbuktatnák az új kormányt",
-   "latest": "2026-12-20T08:48:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
+   "title": "Megszólalt a Tisza-kormány a járványhelyzetről: erre figyelmeztetnek mindenkit, aki betegnek érzi magát",
+   "latest": "2026-12-20T17:34:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "vg",
-     "title": "Elszabadultak az indulatok Izraelben: Netanjahu hívei megbuktatnák az új kormányt",
-     "url": "https://www.vg.hu/kozelet/2026/12/elszabadultak-az-indulatok-izraelben-netanjahu-hivei-megbuktatnak-az-uj-kormanyt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T08:23:57.000Z"
-    },
-    {
      "outlet": "portfolio",
-     "title": "\"Olyan volt, mint egy valódi csatatér\" - Elszabadultak az indulatok Izraelben",
-     "url": "https://www.portfolio.hu/global/20261220/olyan-volt-mint-egy-valodi-csatater-elszabadultak-az-indulatok-izraelben-884824",
-     "published": "2026-12-20T08:48:00.000Z"
+     "title": "Megszólalt a Tisza-kormány a járványhelyzetről: erre figyelmeztetnek mindenkit, aki betegnek érzi magát",
+     "url": "https://www.portfolio.hu/gazdasag/20261220/megszolalt-a-tisza-kormany-a-jarvanyhelyzetrol-erre-figyelmeztetnek-mindenkit-aki-betegnek-erzi-magat-884862",
+     "published": "2026-12-20T17:34:00.000Z"
     }
    ]
   },
   {
-   "id": "s-e6b3cf0b0d",
+   "id": "s-fb1903d0c5",
    "group": "hu",
-   "title": "Ukrajna rekordot akar dönteni, le akarja zárni uniós csatlakozási tárgyalásait 2028-ig",
-   "latest": "2026-12-20T04:54:53.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
+   "title": "Pócs János: Nincs olyan, hogy Zsolti bácsi ügy + videó",
+   "latest": "2026-12-20T17:16:50.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Pócs János: Nincs olyan, hogy Zsolti bácsi ügy + videó",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/pocs-janos-bango-sandor-zsolti-bacsi?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T17:16:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-263e489b62",
+   "group": "hu",
+   "title": "Tisza-kormány: Katonai géppel hagyta el az országot Magyar Péter, újabb szigorításokról döntöttek",
+   "latest": "2026-12-20T17:15:00.000Z",
+   "firstSeen": "2026-12-20T12:48:07.858Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Tisza-kormány: Katonai géppel hagyta el az országot Magyar Péter, újabb szigorításokról döntöttek",
+     "url": "https://www.portfolio.hu/gazdasag/20261220/tisza-kormany-katonai-geppel-hagyta-el-az-orszagot-magyar-peter-ujabb-szigoritasokrol-dontottek-884814",
+     "published": "2026-12-20T17:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1c0987750e",
+   "group": "hu",
+   "title": "Külföldi katonai támaszponton tárgyalt Magyar Péter: 50 magyar honvéd vesz részt a misszióban",
+   "latest": "2026-12-20T17:15:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Külföldi katonai támaszponton tárgyalt Magyar Péter: 50 magyar honvéd vesz részt a misszióban",
+     "url": "https://www.portfolio.hu/global/20261220/kulfoldi-katonai-tamaszponton-targyalt-magyar-peter-50-magyar-honved-vesz-reszt-a-misszioban-884860",
+     "published": "2026-12-20T17:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-796328aac0",
+   "group": "hu",
+   "title": "Új törvény szabályozza a kormányablakok működését: gyorsabbá is válik az ügyintézés?",
+   "latest": "2026-12-20T17:04:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Új törvény szabályozza a kormányablakok működését: gyorsabbá is válik az ügyintézés?",
+     "url": "https://index.hu/belfold/nagyito/2026/12/20/kozigazgatas-kormanyhivatal-kormanyablak-kormenymegbizott-ugyfelszolgalat/",
+     "published": "2026-12-20T17:04:00.000Z",
+     "author": "Sereg András"
+    }
+   ]
+  },
+  {
+   "id": "s-1cc6d18fe2",
+   "group": "hu",
+   "title": "Deutsch Tamás lapunknak vázolta, hogyan veszítettük el az összes uniós alkupozíciónkat",
+   "latest": "2026-12-20T16:46:42.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
    "category": "EU",
    "reports": [
     {
-     "outlet": "euronews",
-     "title": "Ukrajna rekordot akar dönteni, le akarja zárni uniós csatlakozási tárgyalásait 2028-ig",
-     "url": "https://hu.euronews.com/2026/12/18/ukrajna-rekordot-akar-donteni-le-akarja-zarni-unios-csatlakozasi-targyalasait-2028-ig",
-     "published": "2026-12-18T20:20:35.000Z"
-    },
+     "outlet": "magyarnemzet",
+     "title": "Deutsch Tamás lapunknak vázolta, hogyan veszítettük el az összes uniós alkupozíciónkat",
+     "url": "https://magyarnemzet.hu/kulfold/2026/12/deutsch-tamas-eu-unios-koltsegvetes-tisza-kormany-magya-peter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T16:46:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a36da59e7d",
+   "group": "hu",
+   "title": "Jövőre még a Tisza számításai alapján is alig növekedhet a fizetések vásárlóereje",
+   "latest": "2026-12-20T16:33:12.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
     {
      "outlet": "magyarnemzet",
-     "title": "Rekordot döntene Ukrajna: jövőre legalább hét uniós csatlakozási fejezetet zárnának le",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/ukrajna-rekord-unios-csatlakotas-tisza-kormany-zelenszkij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T04:54:53.000Z"
+     "title": "Jövőre még a Tisza számításai alapján is alig növekedhet a fizetések vásárlóereje",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/menczer-tamas-orban-kormany-realkereseteket-tisza-megtorpanas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T16:33:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b7ed2dc057",
+   "group": "hu",
+   "title": "Uniós forrásból újulnak meg az iskolák",
+   "latest": "2026-12-20T16:09:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Uniós forrásból újulnak meg az iskolák",
+     "url": "https://magyarhirlap.hu/oktatas/20261220-lannert-judit-unios-forras-iskolafejlesztes-bolcsode-szakkepzes",
+     "published": "2026-12-20T16:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-020831c268",
+   "group": "hu",
+   "title": "Váratlan akadályba ütközött Trump: több pénz kellene az iráni háborúhoz, az amerikai Szenátus megakasztotta a tervet",
+   "latest": "2026-12-20T16:07:50.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Váratlan akadályba ütközött Trump: több pénz kellene az iráni háborúhoz, az amerikai Szenátus megakasztotta a tervet",
+     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/amerika-szenatus-koltsegvetes-vedelmi-kiadasok-trump?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T16:07:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0fa25e0c7d",
+   "group": "hu",
+   "title": "Megosztja a magyarokat Paks II. jövője: a tiszások felmondanák az orosz szerződést, a fideszesek kitartanak mellette",
+   "latest": "2026-12-20T16:06:53.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Megosztja a magyarokat Paks II. jövője: a tiszások felmondanák az orosz szerződést, a fideszesek kitartanak mellette",
+     "url": "https://hvg.hu/itthon/20261220_megosztja-a-magyarokat-paks-ii-jovoje-a-tiszasok-felmondanak-az-orosz-szerzodest-a-fideszesek-kitartanak-mellette",
+     "published": "2026-12-20T16:06:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e06c3220e6",
+   "group": "hu",
+   "title": "Kiderült, hová tűntek Ukrajna sokat emlegetett vadászgépei: egy szövetséges országban vesztegel a flotta közel fele",
+   "latest": "2026-12-20T15:59:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Kiderült, hová tűntek Ukrajna sokat emlegetett vadászgépei: egy szövetséges országban vesztegel a flotta közel fele",
+     "url": "https://www.portfolio.hu/global/20261220/kiderult-hova-tuntek-ukrajna-sokat-emlegetett-vadaszgepei-egy-szovetseges-orszagban-vesztegel-a-flotta-kozel-fele-884854",
+     "published": "2026-12-20T15:59:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e2d19d63c2",
+   "group": "hu",
+   "title": "Senki sem akar Ukrajna washingtoni nagykövete lenni",
+   "latest": "2026-12-20T15:39:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Senki sem akar Ukrajna washingtoni nagykövete lenni",
+     "url": "https://magyarhirlap.hu/oroszorszag-ukrajna/20261220-ukrajna-washingtoni-nagykovet-zelenszkij-jeloltek-elutasitas",
+     "published": "2026-12-20T15:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f0025c3363",
+   "group": "hu",
+   "title": "A minisztérium szerint a szülők listázása miatt menesztették a fertődi igazgatót",
+   "latest": "2026-12-20T15:35:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "A minisztérium szerint a szülők listázása miatt menesztették a fertődi igazgatót",
+     "url": "https://index.hu/belfold/2026/12/20/miniszterium-igazgato-menesztes-listazas-szulo-gyerek-iskola/",
+     "published": "2026-12-20T15:35:00.000Z",
+     "author": "Budai Balázs"
+    }
+   ]
+  },
+  {
+   "id": "s-81dae1646f",
+   "group": "hu",
+   "title": "Amaltheia művelet: 700 tonnásnyi új segélyszállítmány tart Gáza felé Ciprusról",
+   "latest": "2026-12-20T15:17:35.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Amaltheia művelet: 700 tonnásnyi új segélyszállítmány tart Gáza felé Ciprusról",
+     "url": "https://hu.euronews.com/2026/12/20/amaltheia-muvelet-700-tonnasnyi-uj-segelyszallitmany-tart-gaza-fele-ciprusrol",
+     "published": "2026-12-20T15:17:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-840d3a239d",
+   "group": "hu",
+   "title": "A KDNP „érzékenyítős” nyilatkozatát töltette volna ki a szülőkkel a fertődi iskolaigazgató, ezért rúghatták ki",
+   "latest": "2026-12-20T15:11:51.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "A KDNP „érzékenyítős” nyilatkozatát töltette volna ki a szülőkkel a fertődi iskolaigazgató, ezért rúghatták ki",
+     "url": "https://444.hu/2026/12/20/a-kdnp-erzekenyitos-nyilatkozatat-toltette-volna-ki-a-szulokkel-a-fertodi-iskolaigazgato-ezert-rughattak-ki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-20T15:11:51.000Z",
+     "author": "Kaufmann Balázs"
+    }
+   ]
+  },
+  {
+   "id": "s-fe3c88d6a8",
+   "group": "hu",
+   "title": "Iráni vegyi és piszkosbomba-fenyegetés miatt aggódik Washington",
+   "latest": "2026-12-20T15:09:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Iráni vegyi és piszkosbomba-fenyegetés miatt aggódik Washington",
+     "url": "https://magyarhirlap.hu/kozel-kelet/20261220-irani-vegyi-piszkos-bomba-fenyegetes-washington-trump-kormanyzat",
+     "published": "2026-12-20T15:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6b85c02803",
+   "group": "hu",
+   "title": "Vitézy Dávid nem bontotta ki a teljes igazságot a GYSEV-ügyében, erősödik az osztrákok pozíciója",
+   "latest": "2026-12-20T14:58:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "origo",
+     "title": "Vitézy Dávid nem bontotta ki a teljes igazságot a GYSEV-ügyében, erősödik az osztrákok pozíciója",
+     "url": "https://www.origo.hu/belpol/2026/12/gysev-vitezy-david-nem-bontotta-ki-a-teljes-igazsagot",
+     "published": "2026-12-20T14:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-36ee43864f",
+   "group": "hu",
+   "title": "Van egy mutató, amelyben Magyarország látványosan tönkreveri egész Európát és ez nagy mértékben a kormányváltásnak köszönhető",
+   "latest": "2026-12-20T14:51:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Van egy mutató, amelyben Magyarország látványosan tönkreveri egész Európát és ez nagy mértékben a kormányváltásnak köszönhető",
+     "url": "https://www.portfolio.hu/gazdasag/20261220/van-egy-mutato-amelyben-magyarorszag-latvanyosan-tonkreveri-egesz-europat-es-ez-nagy-mertekben-a-kormanyvaltasnak-koszonheto-884850",
+     "published": "2026-12-20T14:51:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9355a817bc",
+   "group": "hu",
+   "title": "Újra nekifut a kormány, de most is csak pályázati pénzt kaphatnak az önkormányzatok a rákkeltő azbesztszennyezés ideiglenes kezelésére",
+   "latest": "2026-12-20T14:37:07.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "origo",
+     "title": "Újra nekifut a kormány, de most is csak pályázati pénzt kaphatnak az önkormányzatok a rákkeltő azbesztszennyezés ideiglenes kezelésére",
+     "url": "https://www.origo.hu/belpol/2026/12/azbesztszennyezes-palyazati-penz-onkormanyzatok",
+     "published": "2026-12-20T14:37:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f698095721",
+   "group": "hu",
+   "title": "Hiába a magyar többség a GySEV-ben – Nagy Bálint szerint a visszatér a Gyurcsány-korszak gyakorlata, a magyar üzem másodlagos volt akkor",
+   "latest": "2026-12-20T14:26:09.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Hiába a magyar többség a GySEV-ben – Nagy Bálint szerint a visszatér a Gyurcsány-korszak gyakorlata, a magyar üzem másodlagos volt akkor",
+     "url": "https://www.vg.hu/kozelet/2026/12/gysev-hiaba-a-magyar-tobbseg-nagy-balint-szerint?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T14:26:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-485a8d1ad9",
+   "group": "hu",
+   "title": "Megérkeztek a felvételek: a NATO-határtól alig néhány tucat kilométerre bukkant fel Oroszország vadonatúj csúcsfegyvere",
+   "latest": "2026-12-20T14:25:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Megérkeztek a felvételek: a NATO-határtól alig néhány tucat kilométerre bukkant fel Oroszország vadonatúj csúcsfegyvere",
+     "url": "https://www.portfolio.hu/global/20261220/megerkeztek-a-felvetelek-a-nato-hatartol-alig-nehany-tucat-kilometerre-bukkant-fel-oroszorszag-vadonatuj-csucsfegyvere-884848",
+     "published": "2026-12-20T14:25:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dc4c42d2ba",
+   "group": "hu",
+   "title": "WHO-főigazgató Kongóban: humanitárius tűzszünetet sürget az ebola elleni küzdelem érdekében",
+   "latest": "2026-12-20T14:22:09.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "WHO-főigazgató Kongóban: humanitárius tűzszünetet sürget az ebola elleni küzdelem érdekében",
+     "url": "https://hu.euronews.com/2026/12/20/who-foigazgato-kongoban-humanitarius-tuzszunetet-surget-az-ebola-ellen",
+     "published": "2026-12-20T14:22:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-138ed179ae",
+   "group": "hu",
+   "title": "Figyelmeztet az amerikai hírszerzés: Oroszország hamarosan megtámadja Európát",
+   "latest": "2026-12-20T13:56:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Figyelmeztet az amerikai hírszerzés: Oroszország hamarosan megtámadja Európát",
+     "url": "https://www.portfolio.hu/global/20261220/figyelmeztet-az-amerikai-hirszerzes-oroszorszag-hamarosan-megtamadja-europat-884846",
+     "published": "2026-12-20T13:56:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-20a2c8f758",
+   "group": "hu",
+   "title": "„Nem ugrasz egyet?” – kérdezte Magyar Péter a katonai repülőn Ruszin-Szendi Romulusztól",
+   "latest": "2026-12-20T13:49:55.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "„Nem ugrasz egyet?” – kérdezte Magyar Péter a katonai repülőn Ruszin-Szendi Romulusztól",
+     "url": "https://hvg.hu/itthon/20261220_nem-ugrasz-egyet-kerdezte-magyar-peter-a-katonai-repulon-ruszin-szendi-romuluszt",
+     "published": "2026-12-20T13:49:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-761db5dae7",
+   "group": "hu",
+   "title": "Tiszás kegyencjárat: Magyar Péter a kormánypárti Telex újságíróit is magával vitte Koszovóba",
+   "latest": "2026-12-20T13:47:30.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Tiszás kegyencjárat: Magyar Péter a kormánypárti Telex újságíróit is magával vitte Koszovóba",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-telex-koszovo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T13:47:30.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-48ba1ddea6",
+   "group": "hu",
+   "title": "Hosszú MSZP-s múlt, ismert ellenzéki ügyfelek: ezeket érdemes tudni Bangó Sándor ügyvédjéről",
+   "latest": "2026-12-20T13:47:11.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "origo",
+     "title": "Hosszú MSZP-s múlt, ismert ellenzéki ügyfelek: ezeket érdemes tudni Bangó Sándor ügyvédjéről",
+     "url": "https://www.origo.hu/belpol/2026/12/bango-sandor-ugyvedje-litresits-andras-tisza-mszp",
+     "published": "2026-12-20T13:47:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d37de5b793",
+   "group": "hu",
+   "title": "Magyar Péter megfúrta a 4iG megállapodását, miközben kételyek merültek fel az euróbevezetés kapcsán – a pénz- és tőkepiaci rovat legolvasottabb cikkei augusztusban",
+   "latest": "2026-12-20T13:27:19.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Magyar Péter megfúrta a 4iG megállapodását, miközben kételyek merültek fel az euróbevezetés kapcsán – a pénz- és tőkepiaci rovat legolvasottabb cikkei augusztusban",
+     "url": "https://www.vg.hu/penz-es-tokepiac/2026/12/magyar-peter-megfurta-a-4ig-megallapodasat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-20T13:27:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d105e9b983",
+   "group": "hu",
+   "title": "Putyin egyik legfontosabb munkatársa is felkerült az EU szankciós listájára",
+   "latest": "2026-12-20T13:22:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "hang",
+     "title": "Putyin egyik legfontosabb munkatársa is felkerült az EU szankciós listájára",
+     "url": "https://hang.hu/eu/putyin-egyik-legfontosabb-munkatarsa-is-felkerult-az-eu-szankcios-listajara-194821",
+     "published": "2026-12-20T13:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2d5b154934",
+   "group": "hu",
+   "title": "Megszólalt az orosz hírszerzés vezetője: elárulta, szerinte mi áll valójában a békekötés útjában",
+   "latest": "2026-12-20T13:04:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Megszólalt az orosz hírszerzés vezetője: elárulta, szerinte mi áll valójában a békekötés útjában",
+     "url": "https://www.portfolio.hu/global/20261220/megszolalt-az-orosz-hirszerzes-vezetoje-elarulta-szerinte-mi-all-valojaban-a-bekekotes-utjaban-884840",
+     "published": "2026-12-20T13:04:00.000Z"
     }
    ]
   },
@@ -456,39 +1008,6 @@
      "title": "Választási szövetséget kötött a két legnagyobb ellenzéki párt, megvan a közös jelölt személye is Horvátországban",
      "url": "https://www.portfolio.hu/global/20261220/valasztasi-szovetseget-kotott-a-ket-legnagyobb-ellenzeki-part-megvan-a-kozos-jelolt-szemelye-is-horvatorszagban-884838",
      "published": "2026-12-20T12:42:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c0d990236d",
-   "group": "hu",
-   "title": "„A sas leszállt” – Magyar Péter sütit osztogatva érkezett meg Koszovóba",
-   "latest": "2026-12-20T12:29:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "„A sas leszállt” – Magyar Péter sütit osztogatva érkezett meg Koszovóba",
-     "url": "https://index.hu/belfold/2026/12/20/magyar-peter-ruszin-szendi-romolusz-koszovo-repulo-ejtoernyo-sas-nato/",
-     "published": "2026-12-20T12:29:00.000Z",
-     "author": "Budai Balázs"
-    }
-   ]
-  },
-  {
-   "id": "s-263e489b62",
-   "group": "hu",
-   "title": "Tisza-kormány: Katonai géppel hagyta el az országot Magyar Péter, újabb szigorításokról döntöttek",
-   "latest": "2026-12-20T12:29:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Tisza-kormány: Katonai géppel hagyta el az országot Magyar Péter, újabb szigorításokról döntöttek",
-     "url": "https://www.portfolio.hu/gazdasag/20261220/tisza-kormany-katonai-geppel-hagyta-el-az-orszagot-magyar-peter-ujabb-szigoritasokrol-dontottek-884814",
-     "published": "2026-12-20T12:29:00.000Z"
     }
    ]
   },
@@ -574,23 +1093,6 @@
    ]
   },
   {
-   "id": "s-4922409093",
-   "group": "hu",
-   "title": "Jövőre indul a kísérlet, hogy kijövünk-e az EU-s fogyasztási gödörből",
-   "latest": "2026-12-20T11:37:31.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Jövőre indul a kísérlet, hogy kijövünk-e az EU-s fogyasztási gödörből",
-     "url": "https://telex.hu/g7/adat/2026/12/20/haztartas-fogyasztas-rangsor-eurostat-decilis-megtakaritas-tisza-adorendszer",
-     "published": "2026-12-20T11:37:31.000Z",
-     "author": "Hajdu Miklós"
-    }
-   ]
-  },
-  {
    "id": "s-9812fb67d6",
    "group": "hu",
    "title": "Közel háromszáz szülői nyilatkozatot semmisíthetett meg a Tisza által kinevezett új soproni tankerületi vezető",
@@ -623,6 +1125,22 @@
    ]
   },
   {
+   "id": "s-217a0a4672",
+   "group": "hu",
+   "title": "Csocsóasztalt és dartstáblát kaptak Magyar Pétertől a Koszovóban szolgáló magyar katonák",
+   "latest": "2026-12-20T11:07:10.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Csocsóasztalt és dartstáblát kaptak Magyar Pétertől a Koszovóban szolgáló magyar katonák",
+     "url": "https://hu.euronews.com/2026/12/20/magyar-peter-meglatogatta-a-koszovoban-szolgalo-magyar-katonakat",
+     "published": "2026-12-20T11:07:10.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-9bc09e53c1",
    "group": "hu",
    "title": "Megvan, ki veheti át az ENSZ irányítását – hétfőn történelmi döntés születhet",
@@ -635,39 +1153,6 @@
      "title": "Megvan, ki veheti át az ENSZ irányítását – hétfőn történelmi döntés születhet",
      "url": "https://www.vg.hu/kozelet/2026/12/ensz-fotitkar-hetfon-tortenelmi-dontes-szulethet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-20T11:01:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b67c7bca84",
-   "group": "hu",
-   "title": "Óriási pénz vár a magyar háztartásokra, de egyelőre Brüsszel asztaláig sem jutott el a terv",
-   "latest": "2026-12-20T11:00:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Óriási pénz vár a magyar háztartásokra, de egyelőre Brüsszel asztaláig sem jutott el a terv",
-     "url": "https://www.portfolio.hu/gazdasag/20261220/oriasi-penz-var-a-magyar-haztartasokra-de-egyelore-brusszel-asztalaig-sem-jutott-el-a-terv-883140",
-     "published": "2026-12-20T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-828cab7556",
-   "group": "hu",
-   "title": "Több mint 40 rendőr sérült meg Izraelben az új kormány elleni tüntetéseken",
-   "latest": "2026-12-20T10:39:52.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Több mint 40 rendőr sérült meg Izraelben az új kormány elleni tüntetéseken",
-     "url": "https://telex.hu/kulfold/2026/12/20/tuntetes-izrael-benjamin-netanjahu-gadi-ejzenkot-kormany-rendorok",
-     "published": "2026-12-20T10:39:52.000Z",
-     "author": "Madzin Emília"
     }
    ]
   },
@@ -705,6 +1190,22 @@
    ]
   },
   {
+   "id": "s-472c1abf7e",
+   "group": "hu",
+   "title": "A Tisza új szélenergia-pályázata továbbra is teret enged a visszaéléseknek",
+   "latest": "2026-12-20T10:05:00.000Z",
+   "firstSeen": "2026-12-20T12:48:07.858Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "origo",
+     "title": "A Tisza új szélenergia-pályázata továbbra is teret enged a visszaéléseknek",
+     "url": "https://www.origo.hu/belpol/2026/12/szelenergia-palyazat-tisza-ocsa-visszaeles",
+     "published": "2026-12-20T10:05:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-0dd37ab545",
    "group": "hu",
    "title": "FAZ: Pénzhegyek Orbán mocsarában",
@@ -717,22 +1218,6 @@
      "title": "FAZ: Pénzhegyek Orbán mocsarában",
      "url": "https://hvg.hu/360/20261220_faz-vagyonvisszaszerzes-magyar-orban-lapszemle",
      "published": "2026-12-20T10:04:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-82561f716c",
-   "group": "hu",
-   "title": "Kimondta az OECD: így építhetik fel újra a megcsappant közbizalmat a demokráciák",
-   "latest": "2026-12-20T10:00:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Kimondta az OECD: így építhetik fel újra a megcsappant közbizalmat a demokráciák",
-     "url": "https://www.portfolio.hu/gazdasag/20261220/kimondta-az-oecd-igy-epithetik-fel-ujra-a-megcsappant-kozbizalmat-a-demokraciak-884104",
-     "published": "2026-12-20T10:00:00.000Z"
     }
    ]
   },
@@ -802,22 +1287,6 @@
    ]
   },
   {
-   "id": "s-2d44b393c3",
-   "group": "hu",
-   "title": "Azbesztszennyezés: fontos bejelentés érkezett",
-   "latest": "2026-12-20T09:08:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Azbesztszennyezés: fontos bejelentés érkezett",
-     "url": "https://www.portfolio.hu/gazdasag/20261220/azbesztszennyezes-fontos-bejelentes-erkezett-884828",
-     "published": "2026-12-20T09:08:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-83f396f693",
    "group": "hu",
    "title": "Rendőrök is megsérültek, amikor Tel-Avivban erőszakossá váltak a kormányellenes tiltakozások",
@@ -830,6 +1299,22 @@
      "title": "Rendőrök is megsérültek, amikor Tel-Avivban erőszakossá váltak a kormányellenes tiltakozások",
      "url": "https://hu.euronews.com/2026/12/20/rendorok-is-megserultek-amikor-tel-avivban-eroszakossa-valtak-a-kormanyellenes-tiltakozaso",
      "published": "2026-12-20T09:02:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b61f353ad4",
+   "group": "hu",
+   "title": "Meteorrajok - Józsa Márta jegyzete",
+   "latest": "2026-12-20T08:54:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Meteorrajok - Józsa Márta jegyzete",
+     "url": "http://www.klubradio.hu/adasok/meteorrajok-jozsa-marta-jegyzete-166602",
+     "published": "2026-12-20T08:54:00.000Z"
     }
    ]
   },
@@ -911,402 +1396,6 @@
      "title": "Az arab pártok miatt forrnak az indulatok: véres összecsapás lett a tüntetésből Tel-Avivban",
      "url": "https://magyarnemzet.hu/kulfold/2026/12/netanjahu-tuntetes-izrael-eisenkot-zavargas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-20T08:02:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2ff224a6fa",
-   "group": "hu",
-   "title": "Molotov-koktélokkal dobálták meg az albán kormányfő pártjának székházát Tiranában a tüntetők",
-   "latest": "2026-12-20T07:59:12.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "euronews",
-     "title": "Molotov-koktélokkal dobálták meg az albán kormányfő pártjának székházát Tiranában a tüntetők",
-     "url": "https://hu.euronews.com/2026/12/20/molotov-koktelokkal-dobaltak-meg-az-alban-kormanyfo-partjanak-szekhazat-tiranaban-a-tuntet",
-     "published": "2026-12-20T07:59:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2c09cd2fd3",
-   "group": "hu",
-   "title": "Ron Prosor lesz Izrael új washingtoni nagykövete",
-   "latest": "2026-12-20T07:39:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Ron Prosor lesz Izrael új washingtoni nagykövete",
-     "url": "https://magyarhirlap.hu/kulfold/20261220-ron-prosor-lesz-izrael-uj-washingtoni-nagykovete",
-     "published": "2026-12-20T07:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-785dfa2d70",
-   "group": "hu",
-   "title": "Lázár János is táncra perdült Korda György és Balázs Klári búcsúkoncertjén",
-   "latest": "2026-12-20T07:35:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Lázár János is táncra perdült Korda György és Balázs Klári búcsúkoncertjén",
-     "url": "https://index.hu/belfold/2026/12/20/lazar-janos-korda-gyorgy-balazs-klari-koncert-arena-tanc/",
-     "published": "2026-12-20T07:35:00.000Z",
-     "author": "Budai Balázs"
-    }
-   ]
-  },
-  {
-   "id": "s-83ea5e4730",
-   "group": "hu",
-   "title": "Repedezik a brüsszeli központosítás: mit jelez a költségvetési fiaskó és klímapolitikai blokád az EU-ban?",
-   "latest": "2026-12-20T07:28:04.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Repedezik a brüsszeli központosítás: mit jelez a költségvetési fiaskó és klímapolitikai blokád az EU-ban?",
-     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/brusszeli-kozpontositas-koltsegvetesi-fiasko-klima?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T07:28:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-54872268c2",
-   "group": "hu",
-   "title": "Az év utolsó időközi önkormányzati választását rendezik",
-   "latest": "2026-12-20T07:19:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Az év utolsó időközi önkormányzati választását rendezik",
-     "url": "https://magyarhirlap.hu/belfold/20261220-az-ev-utolso-idokozi-onkormanyzati-valasztasat-rendezik",
-     "published": "2026-12-20T07:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-14e9b5a16b",
-   "group": "hu",
-   "title": "Felháborodtak a fogyatékkal élőket képviselő szervezetek Kátai-Németh Vilmos tervein",
-   "latest": "2026-12-20T07:12:25.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Felháborodtak a fogyatékkal élőket képviselő szervezetek Kátai-Németh Vilmos tervein",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/katai-nemeth-vilmos-miniszter-fogyatekosugi-tanacs?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T07:12:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b52f718079",
-   "group": "hu",
-   "title": "Elvileg baráti terepen, egy konzervatív rendezvényen fütyülték ki J. D. Vance alelnököt",
-   "latest": "2026-12-20T06:34:38.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "Elvileg baráti terepen, egy konzervatív rendezvényen fütyülték ki J. D. Vance alelnököt",
-     "url": "https://444.hu/2026/12/20/kifutyultek-jd-vance-alelnokot-egy-konzervativ-rendezvenyen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-20T06:34:38.000Z",
-     "author": "Inkei Bence"
-    }
-   ]
-  },
-  {
-   "id": "s-0ff65998b2",
-   "group": "hu",
-   "title": "Magyar Péterék még a mesterüket is felülmúlták? – bevált receptet követett a Tisza",
-   "latest": "2026-12-20T06:21:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Magyar Péterék még a mesterüket is felülmúlták? – bevált receptet követett a Tisza",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/magyar-peter-tisza-kormany-donald-tusk-lengyel-jogallamisag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T06:21:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e0e515c9e5",
-   "group": "hu",
-   "title": "Mit profitálhat a magyar gazdaság a kontinensnyi országgal kötött EU-megállapodásból?",
-   "latest": "2026-12-20T05:00:00.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Mit profitálhat a magyar gazdaság a kontinensnyi országgal kötött EU-megállapodásból?",
-     "url": "https://www.portfolio.hu/krtk/20261220/mit-profitalhat-a-magyar-gazdasag-a-kontinensnyi-orszaggal-kotott-eu-megallapodasbol-883972",
-     "published": "2026-12-20T05:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-554c2f4b4f",
-   "group": "hu",
-   "title": "„A hazaárulás díja” – Magyar Péter torkának estek az uniós milliárdokról szóló bejelentése után",
-   "latest": "2026-12-20T04:58:30.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "„A hazaárulás díja” – Magyar Péter torkának estek az uniós milliárdokról szóló bejelentése után",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-tisza-kormany-unios-forrasok-brusszel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T04:58:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a12c312692",
-   "group": "hu",
-   "title": "Elindult a lakossági meteorológiai állomások átadása + VIDEÓ",
-   "latest": "2026-12-20T04:09:00.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Elindult a lakossági meteorológiai állomások átadása + VIDEÓ",
-     "url": "https://magyarhirlap.hu/kronika/20261220-elindult-a-lakossagi-meteorologiai-allomasok-atadasa-video",
-     "published": "2026-12-20T04:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a1c6c33191",
-   "group": "hu",
-   "title": "A szembesülés éve közeleg",
-   "latest": "2026-12-20T04:00:00.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "A szembesülés éve közeleg",
-     "url": "https://magyarnemzet.hu/velemeny/2026/12/a-szembesules-eve-kozeleg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-20T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a53a20804d",
-   "group": "hu",
-   "title": "Ha nem is Bejgzilla, de egy 660 méter hosszú bejglikígyó készült Tiszabőn",
-   "latest": "2026-12-19T19:51:00.000Z",
-   "firstSeen": "2026-12-19T18:16:32.806Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Ha nem is Bejgzilla, de egy 660 méter hosszú bejglikígyó készült Tiszabőn",
-     "url": "https://telex.hu/zacc/2026/12/19/bejgli-660-meter-rekord-tiszabo",
-     "published": "2026-12-19T17:52:10.000Z",
-     "author": "Bakró-Nagy Ferenc"
-    },
-    {
-     "outlet": "index",
-     "title": "Gigantikus bejglikígyó készült Tiszabőn",
-     "url": "https://index.hu/belfold/2026/12/19/tiszabo-bejgli-kigyo-mak-felajanlas-alapanyag/",
-     "published": "2026-12-19T19:51:00.000Z",
-     "author": "Szántó Dávid István"
-    }
-   ]
-  },
-  {
-   "id": "s-a5c8315992",
-   "group": "hu",
-   "title": "Megtámadhatja Oroszország Európát?",
-   "latest": "2026-12-19T22:39:00.000Z",
-   "firstSeen": "2026-12-20T00:48:22.590Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Megtámadhatja Oroszország Európát?",
-     "url": "https://magyarhirlap.hu/kulfold/20261219-megtamadhatja-oroszorszag-europat",
-     "published": "2026-12-19T22:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-89b1a71ee7",
-   "group": "hu",
-   "title": "Bóna Szabolcs: Közel 80 milliárd forint kárenyhítési előleget kaptak a gazdák",
-   "latest": "2026-12-19T22:09:00.000Z",
-   "firstSeen": "2026-12-20T00:48:22.590Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Bóna Szabolcs: Közel 80 milliárd forint kárenyhítési előleget kaptak a gazdák",
-     "url": "https://magyarhirlap.hu/gazdasag/20261219-bona-szabolcs-kozel-80-milliard-forint-karenyhitesi-eloleget-kaptak-a-gazdak",
-     "published": "2026-12-19T22:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5a2fb54f74",
-   "group": "hu",
-   "title": "Szomáliak ezreit toloncolhatják ki Amerikából",
-   "latest": "2026-12-19T22:02:01.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Szomáliak ezreit toloncolhatják ki Amerikából",
-     "url": "https://telex.hu/kulfold/2026/12/19/szomaliak-ezreit-toloncolhatjak-ki-amerikabol-rubio",
-     "published": "2026-12-19T22:02:01.000Z",
-     "author": "Molnár Zoltán"
-    }
-   ]
-  },
-  {
-   "id": "s-dea26f602e",
-   "group": "hu",
-   "title": "Japán 3,5 milliárd dolláros támogatást ad Ukrajnának",
-   "latest": "2026-12-19T21:54:00.000Z",
-   "firstSeen": "2026-12-20T00:48:22.590Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Japán 3,5 milliárd dolláros támogatást ad Ukrajnának",
-     "url": "https://magyarhirlap.hu/kulfold/20261219-japan-35-milliard-dollaros-tamogatast-ad-ukrajnanak",
-     "published": "2026-12-19T21:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-62a5778bf5",
-   "group": "hu",
-   "title": "Lemondott Zelenszkij egyik legnagyobb riválisa, politikai átrendeződés jöhet Ukrajnában",
-   "latest": "2026-12-19T20:50:07.000Z",
-   "firstSeen": "2026-12-19T21:38:31.625Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "origo",
-     "title": "Lemondott Zelenszkij egyik legnagyobb riválisa, politikai átrendeződés jöhet Ukrajnában",
-     "url": "https://www.origo.hu/kulpol/2026/12/zaluzsnij-lemondott-zelenszkij-ukrajna-politika",
-     "published": "2026-12-19T20:50:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fb89dd3985",
-   "group": "hu",
-   "title": "Zaporizzsjáért küzd az orosz hadsereg, váratlan politikai földindulás történt Ukrajnában - Háborús híreink szombaton",
-   "latest": "2026-12-19T20:49:00.000Z",
-   "firstSeen": "2026-12-19T14:01:28.466Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Zaporizzsjáért küzd az orosz hadsereg, váratlan politikai földindulás történt Ukrajnában - Háborús híreink szombaton",
-     "url": "https://www.portfolio.hu/global/20261219/zaporizzsjaert-kuzd-az-orosz-hadsereg-varatlan-politikai-foldindulas-tortent-ukrajnaban-haborus-hireink-szombaton-884754",
-     "published": "2026-12-19T20:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8ecc5b97a2",
-   "group": "hu",
-   "title": "Zaluzsnyij lehet Zelenszkij kihívója",
-   "latest": "2026-12-19T20:39:00.000Z",
-   "firstSeen": "2026-12-19T21:38:31.625Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Zaluzsnyij lehet Zelenszkij kihívója",
-     "url": "https://magyarhirlap.hu/kulfold/20261219-zaluzsnyij-lehet-zelenszkij-kihivoja",
-     "published": "2026-12-19T20:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b77e014f83",
-   "group": "hu",
-   "title": "Hiába szűzbejglista Magyar Péter, hatalmasat bukna a Bejgzilla-versenyen",
-   "latest": "2026-12-19T19:57:34.000Z",
-   "firstSeen": "2026-12-20T06:08:08.298Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Hiába szűzbejglista Magyar Péter, hatalmasat bukna a Bejgzilla-versenyen",
-     "url": "https://telex.hu/zacc/2026/12/19/magyar-peter-bejgli",
-     "published": "2026-12-19T19:57:34.000Z",
-     "author": "Bakró-Nagy Ferenc"
-    }
-   ]
-  },
-  {
-   "id": "s-a18930f01c",
-   "group": "hu",
-   "title": "Rétvári Bence Lannert Juditot és a soproni tankerületi vezetőt is távozásra szólította fel",
-   "latest": "2026-12-19T19:24:00.000Z",
-   "firstSeen": "2026-12-19T18:16:32.806Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Rétvári Bence Lannert Juditot és a soproni tankerületi vezetőt is távozásra szólította fel",
-     "url": "https://index.hu/belfold/2026/12/19/retvari-bence-iskolaigazgato-menesztes-lannert-judit/",
-     "published": "2026-12-19T19:24:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8753eaead4",
-   "group": "hu",
-   "title": "Folyamatosak az ellenőrzések, a közétkeztetés átalakítására készül a kormány",
-   "latest": "2026-12-19T18:59:00.000Z",
-   "firstSeen": "2026-12-19T21:38:31.625Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Folyamatosak az ellenőrzések, a közétkeztetés átalakítására készül a kormány",
-     "url": "https://index.hu/belfold/2026/12/19/kozetkeztetes-elelmiszerbiztonsag-orszagos-nepegeszsegugyi-intezet/",
-     "published": "2026-12-19T18:59:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-21b9bac3bb",
-   "group": "hu",
-   "title": "Nem elég betiltani a közösségi médiát: a brit kormány újabb technológiának üzenne hadat, már a gyerekek első telefonját is szabályoznák",
-   "latest": "2026-12-19T18:44:00.000Z",
-   "firstSeen": "2026-12-19T21:38:31.625Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Nem elég betiltani a közösségi médiát: a brit kormány újabb technológiának üzenne hadat, már a gyerekek első telefonját is szabályoznák",
-     "url": "https://www.vg.hu/kozelet/2026/12/brit-kormany-kozossegi-media-tilalom-okostelefon-szulo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-19T18:44:00.000Z"
     }
    ]
   },
@@ -1397,67 +1486,10 @@
    }
   },
   {
-   "id": "s-759bc47c3d",
-   "group": "eu",
-   "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
-   "latest": "2026-12-18T14:01:51.000Z",
-   "firstSeen": "2026-12-18T18:21:02.719Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "commission",
-     "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
-     "published": "2026-12-18T14:01:51.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "EU",
-    "headline": "Megállapodott a halászati lehetőségekről az EU és az Egyesült Királyság",
-    "lede": "Az Európai Unió és az Egyesült Királyság megállapodást kötött a 2027-es halászati lehetőségekről.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "Európai Unió",
-      "surface": "Európai Unió",
-      "explanation": "Európai országok gazdasági és politikai közössége, amely közös szabályokat alakít ki a tagállamai számára.",
-      "inContext": "Az unió és az Egyesült Királyság egymással kötött megállapodást a halászati kvótákról.",
-      "example": "Az EU-n belül vámmentesen utazhatnak és kereskedhetnek a polgárok."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Egyesült Királyság nyugat-európai szigetország, amely 2020. január 31. óta hivatalosan nem tagja az Európai Uniónak.",
-      "kind": "wikipedia",
-      "title": "Egyesült Királyság",
-      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Kir%C3%A1lys%C3%A1g"
-     },
-     {
-      "text": "Az Európai Unió huszonhét európai ország gazdasági és politikai egyesülése.",
-      "kind": "wikipedia",
-      "title": "Európai Unió",
-      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
-     }
-    ],
-    "body": [
-     "A halászati lehetőségek becsült értéke meghaladja az 1,55 milliárd eurót. Az értékbecslés az uniós nagykereskedelmi árakon alapul."
-    ],
-    "check": {
-     "sentences": 6,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-18T18:22:05.604Z",
-    "basedOn": 1
-   }
-  },
-  {
    "id": "s-e50a62df78",
    "group": "world",
    "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-   "latest": "2026-12-20T11:14:22.000Z",
+   "latest": "2026-12-20T14:31:02.000Z",
    "firstSeen": "2026-12-20T06:08:08.298Z",
    "category": "Világ",
    "reports": [
@@ -1469,9 +1501,16 @@
     },
     {
      "outlet": "bbc",
-     "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+     "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-20T11:14:22.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "published": "2026-12-20T14:31:02.000Z",
+     "author": "Frances Mao"
     }
    ],
    "ai": {
@@ -1531,6 +1570,102 @@
     },
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-20T12:48:37.861Z",
+    "basedOn": 2
+   }
+  },
+  {
+   "id": "s-f7cf8a8404",
+   "group": "world",
+   "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+   "latest": "2026-12-20T16:23:27.000Z",
+   "firstSeen": "2026-12-20T12:48:07.858Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+     "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
+     "published": "2026-12-20T10:17:00.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T16:23:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-003e9599f6",
+   "group": "world",
+   "title": "US Vice President JD Vance booed and heckled during his speech",
+   "latest": "2026-12-20T15:29:13.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "US Vice President JD Vance booed and heckled during his speech",
+     "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+     "published": "2026-12-20T13:31:31.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Vance calls out hecklers as he's booed at conservative conference",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T15:29:13.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Kifütyülték JD Vance alelnököt a Turning Point USA konferenciáján",
+    "lede": "JD Vance amerikai alelnököt kifütyülték és bekiabálásokkal zavarták meg beszédét a Turning Point USA éves rendezvényén.",
+    "framing": "same",
+    "terms": [],
+    "background": [
+     {
+      "text": "A Turning Point USA egy amerikai nonprofit szervezet, amely a konzervatív politikát támogatja az oktatási intézményekben.",
+      "kind": "wikipedia",
+      "title": "Turning Point USA",
+      "url": "https://hu.wikipedia.org/wiki/Turning_Point_USA"
+     },
+     {
+      "text": "A szervezetet Charlie Kirk és Bill Montgomery alapította 2012-ben.",
+      "kind": "wikipedia",
+      "title": "Turning Point USA",
+      "url": "https://hu.wikipedia.org/wiki/Turning_Point_USA"
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "france24",
+      "title": "US Vice President JD Vance booed and heckled during his speech",
+      "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+      "sentences": [
+       "A politikus beszédében reagált a fiatal konzervatívok csalódottságára, a kritikusait pedig bírálta.",
+       "Emellett arra ösztönözte a republikánusokat, hogy lépjenek fel a nagyvállalati érdekek ellen.",
+       "A France 24 beszámolója szerint a alelnök bokarágóknak nevezte a bírálóit."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "Az eseményt AmericaFest néven rendezték meg.",
+       "A BBC cikkéből kiderül, hogy a konferenciát szervező Turning Point USA korábbi vezetője Charlie Kirk volt, akit 2025-ben lőttek le."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-20T17:42:58.466Z",
     "basedOn": 2
    }
   },
@@ -1670,6 +1805,353 @@
    }
   },
   {
+   "id": "s-5380302d00",
+   "group": "world",
+   "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+   "latest": "2026-12-20T17:23:26.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+     "published": "2026-12-20T17:23:26.000Z",
+     "author": "Keely Aouga"
+    }
+   ]
+  },
+  {
+   "id": "s-633d774ffe",
+   "group": "world",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "latest": "2026-12-20T17:12:28.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T17:12:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c6ad505648",
+   "group": "world",
+   "title": "Trump says US report on election fraud and foreign interference submitted",
+   "latest": "2026-12-20T16:10:12.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Trump says US report on election fraud and foreign interference submitted",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+     "published": "2026-12-20T16:10:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0f99f10128",
+   "group": "world",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "latest": "2026-12-20T15:59:49.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T15:59:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f8d580bd73",
+   "group": "world",
+   "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+   "latest": "2026-12-20T15:57:53.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+     "published": "2026-12-20T15:57:53.000Z",
+     "author": "Charlie Moloney"
+    }
+   ]
+  },
+  {
+   "id": "s-36fe437be7",
+   "group": "world",
+   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+   "latest": "2026-12-20T15:52:00.000Z",
+   "firstSeen": "2026-12-20T12:48:07.858Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+     "published": "2026-12-20T15:52:00.000Z",
+     "author": "Frances Mao"
+    }
+   ]
+  },
+  {
+   "id": "s-daffa6237b",
+   "group": "world",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "latest": "2026-12-20T15:50:30.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T15:50:30.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1f895af9b5",
+   "group": "world",
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "latest": "2026-12-20T15:37:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "published": "2026-12-20T15:37:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-474a4e9018",
+   "group": "world",
+   "title": "France holds teens on terror charges over suspected plot against hard-left",
+   "latest": "2026-12-20T15:35:27.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "France holds teens on terror charges over suspected plot against hard-left",
+     "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+     "published": "2026-12-20T15:35:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fc185133a6",
+   "group": "world",
+   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+   "latest": "2026-12-20T15:33:54.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+     "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+     "published": "2026-12-20T15:33:54.000Z",
+     "author": "Gwyn Topham"
+    }
+   ]
+  },
+  {
+   "id": "s-e5b1ccedca",
+   "group": "world",
+   "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+   "latest": "2026-12-20T15:33:41.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+     "published": "2026-12-20T15:33:41.000Z",
+     "author": "Ramon Antonio Vargas"
+    }
+   ]
+  },
+  {
+   "id": "s-9db0a3b13a",
+   "group": "world",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "latest": "2026-12-20T15:28:15.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "published": "2026-12-20T15:28:15.000Z",
+     "author": "Kate Connolly"
+    }
+   ]
+  },
+  {
+   "id": "s-0ec5defdc4",
+   "group": "world",
+   "title": "Tops and flops: Which AI predictions came true in 2026?",
+   "latest": "2026-12-20T14:58:21.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Tops and flops: Which AI predictions came true in 2026?",
+     "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+     "published": "2026-12-20T14:58:21.000Z",
+     "author": "Peter O'BRIEN"
+    }
+   ]
+  },
+  {
+   "id": "s-c587b96b8c",
+   "group": "world",
+   "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+   "latest": "2026-12-20T14:49:43.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+     "published": "2026-12-20T14:49:43.000Z",
+     "author": "Charlie Moloney"
+    }
+   ]
+  },
+  {
+   "id": "s-69d051e15a",
+   "group": "world",
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "latest": "2026-12-20T14:28:03.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+     "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+     "published": "2026-12-20T14:28:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-bc60099d7e",
+   "group": "world",
+   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "latest": "2026-12-20T14:09:17.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+     "published": "2026-12-20T14:09:17.000Z",
+     "author": "Melody Schreiber"
+    }
+   ]
+  },
+  {
+   "id": "s-a4b722c028",
+   "group": "world",
+   "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+   "latest": "2026-12-20T14:00:10.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+     "published": "2026-12-20T14:00:10.000Z",
+     "author": "Josh Bulter"
+    }
+   ]
+  },
+  {
+   "id": "s-58dc13e8be",
+   "group": "world",
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "latest": "2026-12-20T14:00:07.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+     "published": "2026-12-20T14:00:07.000Z",
+     "author": "Joe Marshall"
+    }
+   ]
+  },
+  {
+   "id": "s-72fb5afd0f",
+   "group": "world",
+   "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+   "latest": "2026-12-20T13:44:40.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+     "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+     "published": "2026-12-20T13:44:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e3caa5e962",
+   "group": "world",
+   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+   "latest": "2026-12-20T13:33:48.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+     "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+     "published": "2026-12-20T13:33:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-91de73637e",
+   "group": "world",
+   "title": "US Senate confirms more than 100 Trump's executive branch nominees",
+   "latest": "2026-12-20T13:28:53.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "US Senate confirms more than 100 Trump's executive branch nominees",
+     "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees",
+     "published": "2026-12-20T13:28:53.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-c321bbb59a",
    "group": "world",
    "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
@@ -1739,36 +2221,18 @@
    }
   },
   {
-   "id": "s-36fe437be7",
+   "id": "s-300b5b98c3",
    "group": "world",
-   "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-   "latest": "2026-12-20T12:18:54.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "latest": "2026-12-20T13:11:23.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "guardian",
-     "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-     "published": "2026-12-20T12:18:54.000Z",
-     "author": "Frances Mao"
-    }
-   ]
-  },
-  {
-   "id": "s-7ed095528a",
-   "group": "world",
-   "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
-   "latest": "2026-12-20T12:00:10.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
-     "published": "2026-12-20T12:00:10.000Z",
-     "author": "Steven Morris"
+     "outlet": "bbc",
+     "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+     "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T13:11:23.000Z"
     }
    ]
   },
@@ -1776,7 +2240,7 @@
    "id": "s-9e8a33bec0",
    "group": "world",
    "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-   "latest": "2026-12-20T12:00:10.000Z",
+   "latest": "2026-12-20T13:10:23.000Z",
    "firstSeen": "2026-12-20T12:48:07.858Z",
    "category": "Világ",
    "reports": [
@@ -1784,576 +2248,80 @@
      "outlet": "guardian",
      "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
      "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-     "published": "2026-12-20T12:00:10.000Z",
-     "author": "Jessica Glenza"
+     "published": "2026-12-20T13:10:23.000Z",
+     "author": "Ed Pilkington"
     }
    ]
   },
   {
-   "id": "s-aefe7a5cb7",
+   "id": "s-511dbee2c2",
    "group": "world",
-   "title": "Proposed changes to how personality disorders are classified could change treatment options",
-   "latest": "2026-12-20T12:00:09.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Proposed changes to how personality disorders are classified could change treatment options",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
-     "published": "2026-12-20T12:00:09.000Z",
-     "author": "Hannah Harris Green"
-    }
-   ]
-  },
-  {
-   "id": "s-c6f2289b90",
-   "group": "world",
-   "title": "Jordan executes three men over deadly church shooting",
-   "latest": "2026-12-20T11:32:25.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Jordan executes three men over deadly church shooting",
-     "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T11:32:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3f10748270",
-   "group": "world",
-   "title": "73,000 people rallied across France amid heavy police presence",
-   "latest": "2026-12-20T11:11:09.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "73,000 people rallied across France amid heavy police presence",
-     "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
-     "published": "2026-12-20T11:11:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-060af2479c",
-   "group": "world",
-   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "latest": "2026-12-20T03:07:36.000Z",
-   "firstSeen": "2026-12-20T00:48:22.590Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-19T13:01:23.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-     "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-     "published": "2026-12-20T03:07:36.000Z",
-     "author": "Australian Associated Press, Kat Wong"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Sydney ad otthont a 2027-es Earthshot-díj átadójának",
-    "lede": "Vilmos walesi herceg bejelentette, hogy Sydney rendezi meg a 2027-es Earthshot-díjat.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "Earthshot-díj",
-      "surface": "Earthshot-díjat",
-      "explanation": "Egy rangos környezetvédelmi elismerés, amelyet a bolygó megmentését célzó innovatív megoldások támogatására hoztak létre.",
-      "inContext": "Sydney lesz a házigazdája ennek a környezetvédelmi díjnak 2027-ben.",
-      "example": "A díjat évente adják át a legsikeresebb zöld kezdeményezéseknek."
-     }
-    ],
-    "background": [
-     {
-      "text": "Sydney Ausztrália legnagyobb városa és Új-Dél-Wales állam fővárosa, amely az ország délkeleti részén, a Tasman-tengernél található.",
-      "kind": "wikipedia",
-      "title": "Sydney",
-      "url": "https://hu.wikipedia.org/wiki/Sydney"
-     },
-     {
-      "text": "Kylie Minogue többszörös brit és Grammy-díjas ausztrál énekesnő, dalszerző és színésznő.",
-      "kind": "wikipedia",
-      "title": "Kylie Minogue",
-      "url": "https://hu.wikipedia.org/wiki/Kylie_Minogue"
-     },
-     {
-      "text": "Jacinda Ardern új-zélandi politikus, aki 2017 októberétől 2023 januárjáig töltötte be Új-Zéland miniszterelnöki tisztségét.",
-      "kind": "wikipedia",
-      "title": "Jacinda Ardern",
-      "url": "https://hu.wikipedia.org/wiki/Jacinda_Ardern"
-     }
-    ],
-    "body": [
-     "A környezetvédelmi elismerést a walesi herceg alapította. Vilmos herceg nyilatkozata szerint a térség a bolygónkat érintő számos kihívás frontvonalában van."
-    ],
-    "views": [
-     {
-      "outlet": "guardian",
-      "author": "Australian Associated Press",
-      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "sentences": [
-       "A Guardian beszámolója szerint Kylie Minogue, Jacinda Ardern és Robert Irwin is üdvözölte a bejelentést a globális környezetvédelmi vezető szerepért folytatott küzdelemben.",
-       "A cikk megjegyzi, hogy az esemény Ausztrália, Új-Zéland és a csendes-óceáni szigetek különleges ünnepe lesz."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-20T00:48:34.961Z",
-    "basedOn": 2
-   }
-  },
-  {
-   "id": "s-d95d09007e",
-   "group": "world",
-   "title": "No 10 tries to find source of briefing against king in House of Lords row",
-   "latest": "2026-12-20T11:07:07.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "No 10 tries to find source of briefing against king in House of Lords row",
-     "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
-     "published": "2026-12-20T11:07:07.000Z",
-     "author": "Rowena Mason"
-    }
-   ]
-  },
-  {
-   "id": "s-6e1a65d023",
-   "group": "world",
-   "title": "Paris seeks to revive bilateral relations with Tel Aviv",
-   "latest": "2026-12-20T11:04:12.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Paris seeks to revive bilateral relations with Tel Aviv",
-     "url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
-     "published": "2026-12-20T11:04:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ab4eff4243",
-   "group": "world",
-   "title": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
-   "latest": "2026-12-20T11:00:27.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
-     "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
-     "published": "2026-12-20T11:00:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7185e39197",
-   "group": "world",
-   "title": "Animal health regulator refused to visit salmon farms where 2.6m fish died",
-   "latest": "2026-12-20T11:00:04.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Animal health regulator refused to visit salmon farms where 2.6m fish died",
-     "url": "https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died",
-     "published": "2026-12-20T11:00:04.000Z",
-     "author": "Haroon Siddique"
-    }
-   ]
-  },
-  {
-   "id": "s-f9a7c1e66d",
-   "group": "world",
-   "title": "Health experts issue Christmas warning after early start to UK flu season",
-   "latest": "2026-12-20T11:00:03.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Health experts issue Christmas warning after early start to UK flu season",
-     "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
-     "published": "2026-12-20T11:00:03.000Z",
-     "author": "Nicola Davis"
-    }
-   ]
-  },
-  {
-   "id": "s-932b02cfee",
-   "group": "world",
-   "title": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
-   "latest": "2026-12-20T10:49:38.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
-     "url": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
-     "published": "2026-12-20T10:49:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5fe95365b0",
-   "group": "world",
-   "title": "Hezbollah supporters set for show of force in major Beirut rally",
-   "latest": "2026-12-20T10:35:48.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Hezbollah supporters set for show of force in major Beirut rally",
-     "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
-     "published": "2026-12-20T10:35:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c681c0252b",
-   "group": "world",
-   "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-   "latest": "2026-12-20T10:28:20.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-     "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-     "published": "2026-12-20T10:28:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f7cf8a8404",
-   "group": "world",
-   "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-   "latest": "2026-12-20T10:17:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-     "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-     "published": "2026-12-20T10:17:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-006ef8b641",
-   "group": "world",
-   "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-   "latest": "2026-12-20T10:14:56.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-     "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
-     "published": "2026-12-20T10:14:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0d6a26ffcc",
-   "group": "world",
-   "title": "French foreign minister Barrot visits Israel in bid to reset strained ties",
-   "latest": "2026-12-20T10:11:37.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "French foreign minister Barrot visits Israel in bid to reset strained ties",
-     "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
-     "published": "2026-12-20T10:11:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-baf2b5aee8",
-   "group": "world",
-   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-   "latest": "2026-12-20T10:10:31.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-     "published": "2026-12-20T10:10:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4c839b1315",
-   "group": "world",
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "latest": "2026-12-20T09:37:08.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Iran bans sale of GTA 6 over violence and nudity",
-     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T09:37:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-46059f3ab7",
-   "group": "world",
-   "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
-   "latest": "2026-12-20T09:35:40.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
-     "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
-     "published": "2026-12-20T09:35:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-63c25053ad",
-   "group": "world",
-   "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-   "latest": "2026-12-20T08:58:49.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-     "published": "2026-12-20T08:58:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c28143f9f3",
-   "group": "world",
-   "title": "Hezbollah stages largest ever anti-government protests as 150,000 supporters rally in Beirut",
-   "latest": "2026-12-20T08:30:52.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Hezbollah stages largest ever anti-government protests as 150,000 supporters rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-     "published": "2026-12-20T08:30:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-492336f45b",
-   "group": "world",
-   "title": "Russian drones turn Ukrainian city into kill zone",
-   "latest": "2026-12-20T08:11:49.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Russian drones turn Ukrainian city into kill zone",
-     "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-     "published": "2026-12-20T08:11:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a7e25b2563",
-   "group": "world",
-   "title": "Austrian aid group supports Romania's poorest children",
-   "latest": "2026-12-20T08:07:00.000Z",
-   "firstSeen": "2026-12-20T12:48:07.858Z",
+   "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+   "latest": "2026-12-20T12:52:00.000Z",
+   "firstSeen": "2026-12-20T17:42:12.535Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "dw",
-     "title": "Austrian aid group supports Romania's poorest children",
-     "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-20T08:07:00.000Z"
+     "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+     "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-20T12:52:00.000Z"
     }
    ]
-  },
-  {
-   "id": "s-bbe69c2f41",
-   "group": "world",
-   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-   "latest": "2026-12-19T22:46:48.000Z",
-   "firstSeen": "2026-12-19T21:38:31.625Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-     "published": "2026-12-19T20:17:34.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-     "published": "2026-12-19T22:46:48.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Tüntetések és összecsapások voltak Tel-Avivban az új kormány ellen",
-    "lede": "Több ezer tüntető gyűlt össze szombaton Tel-Avivban az új izraeli kormány ellen.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "miniszterelnök",
-      "surface": "miniszterelnök",
-      "explanation": "A kormány feje egy parlamenti rendszerben, aki irányítja az ország végrehajtó hatalmát.",
-      "inContext": "Gadi Eisenkot az új izraeli kormány élére lépett mint miniszterelnök.",
-      "example": "A miniszterelnök vezeti a miniszterek tanácsát."
-     },
-     {
-      "term": "tüntetés",
-      "surface": "tüntetés",
-      "explanation": "Emberek csoportos tiltakozása egy politikai döntés vagy esemény ellen a nyilvánosság előtt.",
-      "inContext": "A résztvevők az új izraeli kormány ellen vonultak utcára Tel-Avivban.",
-      "example": "A békés demonstrálók transzparensekkel vonulnak az utcákon."
-     }
-    ],
-    "background": [
-     {
-      "text": "Tel-Aviv-Jaffa Izrael második legnagyobb városa, amely a Földközi-tenger partján fekszik, és az ország gazdasági valamint kulturális központja.",
-      "kind": "wikipedia",
-      "title": "Tel-Aviv",
-      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
-     },
-     {
-      "text": "Gadi Ejzenkot izraeli tábornok és politikus, aki 2026 óta az ország miniszterelnöke.",
-      "kind": "wikipedia",
-      "title": "Gadi Ejzenkot",
-      "url": "https://hu.wikipedia.org/wiki/Gadi_Ejzenkot"
-     }
-    ],
-    "body": [
-     "Benjamin Netanjáhú volt miniszterelnök arra szólította fel a tömeget, hogy harcoljanak a kormány ellen az utcákon és mindenhol. A rendezvényen huszonkilenc rendőr megsebesült, és húsz zavargót letartóztattak a szombati összecsapásokban."
-    ],
-    "views": [
-     {
-      "outlet": "france24",
-      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-      "sentences": [
-       "A France 24 szerint ez volt a legnagyobb tüntetés azóta, hogy Gadi Eisenkot átvette a miniszterelnöki hivatalt ebben a hónapban.",
-       "A cikk beszámolója alapján a kormány óva intett az arab állampolgárokat célzó tiltakozási erőszaktól."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-      "sentences": [
-       "A The Guardian úgy írja, hogy a Netanjáhú-párti tüntetők köveket dobtak a rendőrökre és pirotechnikai eszközöket lőttek ki.",
-       "A lap jelentése szerint Gadi Eisenkot nyugalomra intett."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-20T00:48:46.191Z",
-    "basedOn": 2
-   }
   }
  ],
  "daily": {
   "v": 1,
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T12:48:07.858Z",
+  "generatedAt": "2026-12-20T17:42:12.535Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
    {
-    "text": "Új pályázatot írtak ki az önkormányzatok számára azbesztmentesítésre. A települések február 26-ig nyújthatják be támogatási igényüket.",
-    "storyId": "s-94d17a28ae",
-    "url": "https://telex.hu/belfold/2026/12/20/ismet-palyazhatnak-az-onkormanyzatok-azbesztmentesitesre"
-   },
-   {
-    "text": "Magyar Péter vasárnap Koszovóba és Szarajevóba látogat. A politikus békefenntartókkal találkozik a helyszínen.",
+    "text": "Magyar Péter miniszterelnök vasárnap Koszovóba és Bosznia-Hercegovinába látogatott. A kormányfő a békefenntartókat kereste fel.",
     "storyId": "s-e76e124567",
     "url": "https://hvg.hu/itthon/20261219_magyar-peter-koszovoba-es-szarajevoba-latogat-vasarnap"
    },
    {
-    "text": "Gádád Eisenkot izraeli miniszterelnök vasárnap kijelentette, hogy kormánya nem hátrál meg a tüntetések következtében. Ezt megelőzően ezrek vonultak utcára Tel-Avivban.",
+    "text": "A politikus a békefenntartókat méltatta a látogatás során. Kijelentette, hogy a misszióban részt vevők Magyarország biztonságát szolgálják.",
+    "storyId": "s-2ee49b5d3b",
+    "url": "https://index.hu/belfold/2026/12/20/magyar-peter-bekefenntartok-koszovo-biztonsag-szolgalat-ruszin-szendi-romulusz/"
+   },
+   {
+    "text": "Új pályázatot írtak ki az önkormányzatok számára azbesztmentesítésre. Február 26-ig nyújthatják be a támogatási igényt az érintett települések.",
+    "storyId": "s-94d17a28ae",
+    "url": "https://hvg.hu/itthon/20261220_ismet-palyazhatnak-az-onkormanyzatok-azbesztmentesitesre"
+   },
+   {
+    "text": "Gádád Eisenkot izraeli miniszterelnök kijelentette, hogy kormánya nem hátrál meg a tüntetések következtében. Ezt megelőzően ezrek vonultak utcára Tel-Avivban.",
     "storyId": "s-e50a62df78",
     "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests"
    },
    {
-    "text": "Románia elnöke Oroszországot tette felelőssé három kereskedelmi hajó elleni fekete-tengeri dróntámadásért. A támadások egy NATO-tagállam vizein történtek.",
+    "text": "JD Vance amerikai alelnököt kifütyülték a Turning Point USA rendezvényén. Beszédét bekiabálásokkal zavarták meg.",
+    "storyId": "s-003e9599f6",
+    "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech"
+   },
+   {
+    "text": "Románia elnöke Oroszországot tette felelőssé három kereskedelmi hajó elleni dróntámadásért a Fekete-tengeren. Az eset egy NATO-tagállam vizein történt.",
     "storyId": "s-19d5fb45d9",
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "text": "Legalább tizenkét ember vesztette életét az esőzések és áradások miatt Ecuadorban. A mentőalakulatok túlélők után kutatnak az érintett térségekben.",
+    "text": "Legalább tizenkét ember vesztette életét az esőzések és áradások miatt Ecuadorban. A katasztrófát az El Niño okozta.",
     "storyId": "s-1cb18d0a22",
     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
-   },
-   {
-    "text": "Jordániában elítélt bűnözök csoportján hajtanak végre kivégzést december 19-én az Európai Bizottság közlése szerint. Az elítéltek korábban terrorcselekményeket követtek el.",
-    "storyId": "s-0bdf40a2b2",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
-   },
-   {
-    "text": "Ausztráliában több szervezet, köztük a belügyminisztérium is kibertámadások áldozata lett. A támadássorozat a kiskereskedelmi szektort is elérte.",
-    "storyId": "s-c321bbb59a",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
    }
   ],
   "basedOn": [
-   "s-94d17a28ae",
    "s-e76e124567",
+   "s-2ee49b5d3b",
+   "s-94d17a28ae",
    "s-e50a62df78",
+   "s-003e9599f6",
    "s-19d5fb45d9",
    "s-1cb18d0a22",
-   "s-0bdf40a2b2",
-   "s-c321bbb59a",
-   "s-060af2479c"
+   "s-0bdf40a2b2"
   ],
   "check": {
    "items": 7,
