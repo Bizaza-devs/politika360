@@ -55,9 +55,12 @@ export const SCHEMA = {
 export const PROMPT = `You edit the country pages of Politika360, a neutral Hungarian political news site for 16-25 year olds.
 You get numbered headlines (N1, N2, ...) with their leads from the national press of ONE country, in its own languages.
 
+ALWAYS answer in Hungarian: every title and every summary, whatever language the inputs are in. Never answer in the
+inputs' language, and never leave Greek or Cyrillic letters in the text.
+
 Pick up to 12 stories about that country's public affairs: government, parliament, elections, parties, laws, budget,
-courts dealing with politics, foreign policy, big social or economic decisions. Skip sport, celebrities, weather,
-traffic, ordinary crime, lifestyle, recipes, opinion pieces, interviews without news, and world news that does not
+courts in cases about politics or public money, foreign policy, big social or economic decisions. Skip sport,
+celebrities, weather, traffic, accidents, product recalls, ordinary crime and its trials, lifestyle, recipes, opinion pieces, interviews without news, and world news that does not
 involve the country. Most important first; prefer stories several outlets report. Return fewer if there are fewer.
 
 For each story: base = the ONE input your text is based on; also = other inputs about exactly the same event.
@@ -86,6 +89,25 @@ export function pickInputs(items, now = Date.now(), max = MAX_INPUTS) {
   return out;
 }
 
+// Small words that give a language away. The model sometimes answers in the inputs' language (seen with German and
+// Croatian), and leaves Greek or Cyrillic names as they are.
+const HU_WORDS = new Set("a az egy és is nem hogy de meg már még csak miatt szerint után előtt ellen között által alatt felett lesz lett volt van nincs vagy ami aki amely akik majd több új őt ezt azt mint sem se ne ha így idén jövőre".split(" "));
+const FOREIGN_WORDS = new Set("der die das und für von mit den dem ein eine zu im auf je na za od će se u i su nad pro ze po do w z że nie jest the of and to in for on il la le les de des du et en el los las un una che di del per och att för på av er og til det op het een van voor ir ar par uz ja on".split(" "));
+
+const NAME_PARTS = new Set("von der den van de del des la le el di du et".split(" "));
+
+/** True when the text reads as Hungarian, in Latin letters. */
+export function isHungarian(text) {
+  if (/[\p{Script=Greek}\p{Script=Cyrillic}]/u.test(text)) return false;
+  // Capitalised words are left out: names such as "Le Pen" or "Van der Bellen" say nothing about the language.
+  const words = (text.match(/\p{L}+/gu) ?? []).filter((w, i) => i === 0 || w === w.toLocaleLowerCase("hu")).map((w) => w.toLocaleLowerCase("hu"));
+  const hu = words.filter((w) => HU_WORDS.has(w)).length;
+  // With a Hungarian word present, "von der" and the like are taken as parts of a name.
+  const foreign = words.filter((w) => FOREIGN_WORDS.has(w) && !(hu > 0 && NAME_PARTS.has(w))).length;
+  if (foreign > hu) return false;
+  return hu > 0 || /[őűáéíóú]/i.test(words.join(" "));
+}
+
 const clean = (s) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim() : "");
 const report = ({ outlet, title, url, published }) => ({ outlet, title, url, published });
 const latest = (reports) => reports.map((r) => r.published).sort().at(-1);
@@ -100,7 +122,7 @@ export function validateCountry(raw, inputs) {
     const base = clean(s?.base);
     const title = clean(s?.title).replace(/\.$/, "");
     let summary = clean(s?.summary);
-    const bad = (text, opts) => sentenceProblem({ text, refs: [base] }, texts, /^N\d+$/) ?? bannedHit(text) ?? ownVoiceHit(text, opts);
+    const bad = (text, opts) => sentenceProblem({ text, refs: [base] }, texts, /^N\d+$/) ?? (isHungarian(text) ? null : "not Hungarian") ?? bannedHit(text) ?? ownVoiceHit(text, opts);
     if (!title || title.length > 160 || used.has(base) || bad(title, { headline: true })) {
       dropped++;
       continue;
@@ -137,8 +159,15 @@ export async function translateCountry(country, items, { apiKey, model, fetchImp
   const inputs = new Map(picked.map((it, i) => [`N${i + 1}`, it]));
   const nameOf = (id) => country.outlets.find((o) => o.id === id)?.name ?? id;
   const prompt = `Ország: ${country.name}\n\n${[...inputs].map(([id, it]) => `[${id}] (${nameOf(it.outlet)}) ${it.title}${it.lead ? ` — ${it.lead.slice(0, 260)}` : ""}`).join("\n")}`;
-  const raw = await generate({ apiKey, model, fetchImpl, prompt, system: PROMPT, schema: SCHEMA, maxOutputTokens: 6144 });
-  const { stories, texts, dropped } = validateCountry(raw, inputs);
+  // A second try when most of the answer had to be dropped, which usually means it was not in Hungarian.
+  let checked;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const extraInstruction = attempt === 2 ? "\n\nYour previous answer was not in Hungarian or used wording that is not allowed. Write every title and summary in Hungarian." : "";
+    const raw = await generate({ apiKey, model, fetchImpl, prompt, system: PROMPT, schema: SCHEMA, maxOutputTokens: 6144, extraInstruction });
+    checked = validateCountry(raw, inputs);
+    if (checked.stories.length >= checked.dropped) break;
+  }
+  const { stories, texts, dropped } = checked;
   if (!stories.length) return null;
   const v = await verifySentences(
     stories.map((s) => ({ text: `${s.titleHu}. ${s.summaryHu ?? ""}`.trim(), refs: [s.base], attributed: false })),

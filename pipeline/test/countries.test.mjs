@@ -3,16 +3,17 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { COUNTRIES } from "../src/countries.mjs";
 import { decode } from "../src/feeds.mjs";
-import { dueCountries, mergeStories, pickInputs, translateCountry, validateCountry } from "../src/country-news.mjs";
+import { dueCountries, mergeStories, pickInputs, isHungarian, translateCountry, validateCountry } from "../src/country-news.mjs";
 
 const now = Date.parse("2026-12-23T12:00:00Z");
 const item = (outlet, title, h = 1, extra = {}) => ({ outlet, title, url: `https://${outlet}.example/${encodeURIComponent(title)}`, published: new Date(now - h * 3600e3).toISOString(), lead: "", ...extra });
 const quiet = () => {};
 
-test("every EU member except Hungary, plus the UK, has at least four national sources with unique ids", () => {
+test("every EU member except Hungary and 15 other European countries have 4 to 20 national sources with unique ids", () => {
   const eu = JSON.parse(readFileSync(new URL("../../content/eu-countries.json", import.meta.url))).countries.map((c) => c.code);
-  assert.deepEqual(COUNTRIES.map((c) => c.code).sort(), [...eu.filter((c) => c !== "HU"), "GB"].sort());
-  for (const c of COUNTRIES) assert.ok(c.outlets.length >= 4, `${c.code}: ${c.outlets.length}`);
+  const others = "GB CH NO IS RS UA BA ME MK AL XK MD TR BY RU".split(" ");
+  assert.deepEqual(COUNTRIES.map((c) => c.code).sort(), [...eu.filter((c) => c !== "HU"), ...others].sort());
+  for (const c of COUNTRIES) assert.ok(c.outlets.length >= 4 && c.outlets.length <= 20, `${c.code}: ${c.outlets.length}`);
   const ids = COUNTRIES.flatMap((c) => c.outlets.map((o) => o.id));
   assert.equal(new Set(ids).size, ids.length);
   for (const o of COUNTRIES.flatMap((c) => c.outlets)) assert.match(o.url, /^https:\/\//);
@@ -75,4 +76,19 @@ test("countries take turns: never translated first, then the longest waiting", (
   docs.set("BG", h(9)).set("IE", h(5));
   docs.delete("MT");
   assert.deepEqual(dueCountries(docs, { max: 5, minAgeMs: 3 * 3600e3, now }).map((c) => c.code), ["MT", "BG", "IE"]);
+});
+
+test("answers in another language or alphabet are refused, Hungarian ones with foreign names are not", () => {
+  for (const t of [
+    "Regierung beschließt dreißig Einbürgerungen im Interesse der Republik",
+    "Vlada razriješila dvojicu državnih tajnika. Vlada je na osobni zahtjev razriješila državne tajnike.",
+    "A Státní veterinární správa nařídila a hús kivonását, a je na za do od",
+    "A bíróság a Γρηγόρης Δημητριάδης őrizetbe vételéről döntött",
+  ]) assert.equal(isHungarian(t), false, t);
+  for (const t of [
+    "Rekordmennyiségű áramot importált Belgium",
+    "Pedro Rollánt választották újra a spanyol szenátus elnökévé",
+    "Marine Le Pen és Ursula von der Leyen egyeztetett",
+    "Visszavágta a 2027-es gazdasági növekedési előrejelzését a Litván Bank",
+  ]) assert.equal(isHungarian(t), true, t);
 });
