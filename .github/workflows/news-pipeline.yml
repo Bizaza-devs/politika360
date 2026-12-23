@@ -27,11 +27,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     permissions:
       contents: write # to commit data/articles.json
     outputs:
-      changed: ${{ steps.run.outputs.changed }}
+      changed: ${{ steps.run.outputs.changed == 'true' || steps.countries.outputs.changed == 'true' }}
     defaults:
       run:
         working-directory: pipeline
@@ -50,13 +50,22 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: node src/run.mjs ${{ inputs.no_ai && '--no-ai' || '' }}
-      - name: Commit data/articles.json and data/archive
-        if: steps.run.outputs.changed == 'true'
+      - id: countries
+        name: National news per country
+        continue-on-error: true # a problem here must not hold back the Hungarian news
+        timeout-minutes: 12
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: node src/country-news.mjs ${{ inputs.no_ai && '--no-ai' || '' }}
+      - name: Commit data/articles.json, data/archive and data/countries
+        if: steps.run.outputs.changed == 'true' || steps.countries.outputs.changed == 'true'
         working-directory: .
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/articles.json data/archive
+          if [ -d data/countries ]; then git add data/countries; fi
           git commit -m "data: update articles ($(date -u +%Y-%m-%dT%H:%MZ))"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"

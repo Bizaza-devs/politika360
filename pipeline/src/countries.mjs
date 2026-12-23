@@ -27,10 +27,8 @@ export const COUNTRIES = [
     ["lalibre", "La Libre", "https://www.lalibre.be", "https://www.lalibre.be/arc/outboundfeeds/rss/section/belgique/?outputType=xml"],
     ["demorgen", "De Morgen", "https://www.demorgen.be", "https://www.demorgen.be/politiek/rss.xml"],
     ["hln", "HLN", "https://www.hln.be", "https://www.hln.be/binnenland/rss.xml"],
-    ["standaard", "De Standaard", "https://www.standaard.be", "https://www.standaard.be/rss/section/1f2838d4-99ea-49f0-9102-138784c7ea7c"],
     ["7sur7", "7sur7", "https://www.7sur7.be", "https://www.7sur7.be/belgique/rss.xml"],
     ["dh", "La DH", "https://www.dhnet.be", "https://www.dhnet.be/arc/outboundfeeds/rss/section/actu/belgique/?outputType=xml"],
-    ["brusselstimes", "The Brussels Times", "https://www.brusselstimes.com", "https://www.brusselstimes.com/rss"],
   ]),
   C("BG", "Bulgária", "bg", [
     ["dnevnik", "Dnevnik", "https://www.dnevnik.bg", "https://www.dnevnik.bg/rssc/?rubrid=1657"],
@@ -38,11 +36,10 @@ export const COUNTRIES = [
     ["actualno", "Actualno", "https://www.actualno.com", "https://www.actualno.com/rss"],
     ["offnews", "OFFNews", "https://offnews.bg", "https://offnews.bg/rss/all"],
     ["24chasa", "24 Csasza", "https://www.24chasa.bg", "https://www.24chasa.bg/rss"],
-    ["sega", "Szega", "https://www.segabg.com", "https://www.segabg.com/rss.xml"],
     ["fakti", "Fakti.bg", "https://fakti.bg", "https://fakti.bg/feed"],
     ["dnes", "Dnes.bg", "https://www.dnes.bg", "https://www.dnes.bg/rss.php?today"],
-    ["trud", "Trud", "https://trud.bg", "https://trud.bg/feed/"],
-    ["bta", "BTA (hírügynökség)", "https://www.bta.bg", "https://www.bta.bg/bg/rss/free"],
+    ["bgonair", "Bulgaria ON AIR", "https://www.bgonair.bg", "https://www.bgonair.bg/rss"],
+    ["focus", "Focus", "https://www.focus-news.net", "https://www.focus-news.net/rss.php"],
   ]),
   C("CY", "Ciprus", "el/en", [
     ["cyprusmail", "Cyprus Mail", "https://cyprus-mail.com", "https://cyprus-mail.com/feed"],
@@ -51,9 +48,7 @@ export const COUNTRIES = [
     ["politis", "Politis", "https://politis.com.cy", "https://politis.com.cy/feed"],
     ["sigmalive", "SigmaLive", "https://www.sigmalive.com", "https://www.sigmalive.com/rss"],
     ["alpha", "Alpha News", "https://www.alphanews.live", "https://www.alphanews.live/feed/"],
-    ["reporter", "Reporter", "https://reporter.com.cy", "https://reporter.com.cy/rss"],
     ["dialogos", "Dialogos", "https://dialogos.com.cy", "https://dialogos.com.cy/feed/"],
-    ["offsite", "Offsite", "https://www.offsite.com.cy", "https://www.offsite.com.cy/rss.xml"],
   ]),
   C("CZ", "Csehország", "cs", [
     ["ct24", "ČT24 (köztévé)", "https://ct24.ceskatelevize.cz", "https://ct24.ceskatelevize.cz/rss/tema/hlavni-zpravy-84313"],
@@ -85,7 +80,6 @@ export const COUNTRIES = [
     ["altinget", "Altinget", "https://www.altinget.dk", "https://www.altinget.dk/rss.aspx"],
     ["cphpost", "The Copenhagen Post", "https://cphpost.dk", "https://cphpost.dk/feed/"],
     ["ekstrabladet", "Ekstra Bladet", "https://ekstrabladet.dk", "https://ekstrabladet.dk/rssfeed/all/"],
-    ["kd", "Kristeligt Dagblad", "https://www.kristeligt-dagblad.dk", "https://www.kristeligt-dagblad.dk/rss"],
     ["bt", "B.T.", "https://www.bt.dk", "https://www.bt.dk/bt/seneste/rss"],
   ]),
   C("EE", "Észtország", "et/en", [
@@ -94,9 +88,7 @@ export const COUNTRIES = [
     ["ohtuleht", "Õhtuleht", "https://www.ohtuleht.ee", "https://www.ohtuleht.ee/rss"],
     ["aripaev", "Äripäev", "https://www.aripaev.ee", "https://www.aripaev.ee/rss"],
     ["objektiiv", "Objektiiv", "https://objektiiv.ee", "https://objektiiv.ee/feed/"],
-    ["epl", "Eesti Päevaleht", "https://epl.delfi.ee", "https://feeds.delfi.ee/api/feeds/epl.rss"],
     ["uueduudised", "Uued Uudised", "https://uueduudised.ee", "https://uueduudised.ee/feed/"],
-    ["maaleht", "Maaleht", "https://maaleht.delfi.ee", "https://maaleht.delfi.ee/rss"],
   ]),
   C("ES", "Spanyolország", "es", [
     ["rtve", "RTVE (közmédia)", "https://www.rtve.es/noticias", "https://api2.rtve.es/rss/temas_noticias.xml"],
@@ -130,7 +122,6 @@ export const COUNTRIES = [
     ["lexpress", "L'Express", "https://www.lexpress.fr", "https://www.lexpress.fr/arc/outboundfeeds/rss/politique.xml"],
     ["lacroix", "La Croix", "https://www.la-croix.com", "https://www.la-croix.com/feeds/rss/politique.xml"],
     ["humanite", "L'Humanité", "https://www.humanite.fr", "https://www.humanite.fr/feed"],
-    ["lesechos", "Les Echos", "https://www.lesechos.fr", "https://services.lesechos.fr/rss/les-echos-politique.xml"],
   ]),
   C("GR", "Görögország", "el/en", [
     ["ert", "ERT (közmédia)", "https://www.ertnews.gr", "https://www.ertnews.gr/feed/"],
@@ -150,8 +141,6 @@ export const COUNTRIES = [
     ["24sata", "24sata", "https://www.24sata.hr", "https://www.24sata.hr/feeds/news.xml"],
     ["telegram", "Telegram.hr", "https://www.telegram.hr", "https://www.telegram.hr/feed/"],
     ["slobodna", "Slobodna Dalmacija", "https://slobodnadalmacija.hr", "https://slobodnadalmacija.hr/feed"],
-    ["hrt", "HRT (közmédia)", "https://vijesti.hrt.hr", "https://www.hrt.hr/rss"],
-    ["narod", "Narod.hr", "https://narod.hr", "https://narod.hr/feed"],
   ]),
   C("IE", "Írország", "en", [
     ["rte", "RTÉ (közmédia)", "https://www.rte.ie/news/", "https://www.rte.ie/feeds/rss/?index=/news/politics/"],
@@ -162,7 +151,6 @@ export const COUNTRIES = [
     ["examiner", "Irish Examiner", "https://www.irishexaminer.com", "https://www.irishexaminer.com/feed/35-top_news.xml"],
     ["breakingnews", "BreakingNews.ie", "https://www.breakingnews.ie", "https://feeds.breakingnews.ie/bnireland"],
     ["gript", "Gript", "https://gript.ie", "https://gript.ie/feed/"],
-    ["businesspost", "Business Post", "https://www.businesspost.ie", "https://www.businesspost.ie/feed/"],
   ]),
   C("IT", "Olaszország", "it", [
     ["ansa", "ANSA", "https://www.ansa.it", "https://www.ansa.it/sito/notizie/politica/politica_rss.xml"],
@@ -172,11 +160,10 @@ export const COUNTRIES = [
     ["ilpost", "Il Post", "https://www.ilpost.it", "https://www.ilpost.it/politica/feed/"],
     ["agi", "AGI", "https://www.agi.it", "https://www.agi.it/politica/rss"],
     ["fatto", "Il Fatto Quotidiano", "https://www.ilfattoquotidiano.it", "https://www.ilfattoquotidiano.it/feed/"],
-    ["ilgiornale", "il Giornale", "https://www.ilgiornale.it", "https://www.ilgiornale.it/rss.xml"],
     ["corriere", "Corriere della Sera", "https://www.corriere.it", "https://www.corriere.it/dynamic-feed/rss/section/Politica.xml"],
-    ["libero", "Libero", "https://www.liberoquotidiano.it", "https://www.liberoquotidiano.it/rss.xml"],
     ["open", "Open", "https://www.open.online", "https://www.open.online/feed/"],
     ["secolo", "Secolo d'Italia", "https://www.secoloditalia.it", "https://www.secoloditalia.it/feed/"],
+    ["tempo", "Il Tempo", "https://www.iltempo.it", "https://www.iltempo.it/rss.jsp?sezione=200"],
   ]),
   C("LT", "Litvánia", "lt", [
     ["lrt", "LRT (közmédia)", "https://www.lrt.lt", "https://www.lrt.lt/naujienos/lietuvoje?rss"],
@@ -184,10 +171,7 @@ export const COUNTRIES = [
     ["delfi", "Delfi", "https://www.delfi.lt", "https://www.delfi.lt/rss/feeds/lithuania.xml"],
     ["15min", "15min", "https://www.15min.lt", "https://www.15min.lt/rss/aktualu/lietuva"],
     ["vz", "Verslo žinios", "https://www.vz.lt", "https://www.vz.lt/rss"],
-    ["tv3", "TV3", "https://www.tv3.lt", "https://www.tv3.lt/rss"],
     ["bernardinai", "Bernardinai.lt", "https://www.bernardinai.lt", "https://www.bernardinai.lt/feed/"],
-    ["respublika", "Respublika", "https://www.respublika.lt", "https://www.respublika.lt/rss"],
-    ["lzinios", "Kauno diena", "https://kauno.diena.lt", "https://kauno.diena.lt/rss.xml"],
   ]),
   C("LU", "Luxemburg", "fr/de/en", [
     ["rtltoday", "RTL Today", "https://today.rtl.lu", "https://today.rtl.lu/rss/news"],
@@ -196,8 +180,6 @@ export const COUNTRIES = [
     ["luxtimes", "Luxembourg Times", "https://www.luxtimes.lu", "https://www.luxtimes.lu/rss"],
     ["wort", "Luxemburger Wort", "https://www.wort.lu", "https://www.wort.lu/rss"],
     ["virgule", "Virgule", "https://www.virgule.lu", "https://www.virgule.lu/rss"],
-    ["tageblatt", "Tageblatt", "https://www.tageblatt.lu", "https://www.tageblatt.lu/rss"],
-    ["delano", "Delano", "https://delano.lu", "https://delano.lu/rss"],
   ]),
   C("LV", "Lettország", "lv/en", [
     ["lsm", "LSM (közmédia)", "https://www.lsm.lv", "https://www.lsm.lv/rss/"],
@@ -213,10 +195,9 @@ export const COUNTRIES = [
     ["newsbook", "Newsbook", "https://newsbook.com.mt", "https://newsbook.com.mt/en/feed/"],
     ["shift", "The Shift", "https://theshiftnews.com", "https://theshiftnews.com/feed/"],
     ["lovin", "Lovin Malta", "https://lovinmalta.com", "https://lovinmalta.com/feed/"],
-    ["tvm", "TVM (közmédia)", "https://tvmnews.mt", "https://tvmnews.mt/feed/"],
-    ["one", "ONE News", "https://one.com.mt", "https://one.com.mt/feed/"],
-    ["net", "NET News", "https://netnews.com.mt", "https://netnews.com.mt/feed/"],
-    ["daily", "Malta Daily", "https://maltadaily.mt", "https://maltadaily.mt/feed/"],
+    ["cde", "CDE News", "https://cde.news", "https://cde.news/feed/"],
+    ["talk", "Talk.mt", "https://talk.mt", "https://talk.mt/feed/"],
+    ["gozo", "Gozo News", "https://gozo.news", "https://gozo.news/feed/"],
   ]),
   C("NL", "Hollandia", "nl", [
     ["nos", "NOS (közmédia)", "https://nos.nl", "https://feeds.nos.nl/nosnieuwspolitiek"],
@@ -234,12 +215,13 @@ export const COUNTRIES = [
     ["rp", "Rzeczpospolita", "https://www.rp.pl", "https://www.rp.pl/rss_main"],
     ["onet", "Onet", "https://wiadomosci.onet.pl", "https://wiadomosci.onet.pl/.feed"],
     ["notes", "Notes from Poland", "https://notesfrompoland.com", "https://notesfrompoland.com/feed/"],
-    ["wpolityce", "wPolityce", "https://wpolityce.pl", "https://wpolityce.pl/rss"],
     ["oko", "OKO.press", "https://oko.press", "https://oko.press/feed"],
-    ["gazeta", "Gazeta.pl", "https://wiadomosci.gazeta.pl", "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci_kraj.htm"],
     ["polsat", "Polsat News", "https://www.polsatnews.pl", "https://www.polsatnews.pl/rss/polska.xml"],
-    ["wprost", "Wprost", "https://www.wprost.pl", "https://www.wprost.pl/rss"],
-    ["tysol", "Tygodnik Solidarność", "https://www.tysol.pl", "https://www.tysol.pl/rss"],
+    ["republika", "TV Republika", "https://tvrepublika.pl", "https://tvrepublika.pl/rss"],
+    ["niezalezna", "Niezależna.pl", "https://niezalezna.pl", "https://niezalezna.pl/rss"],
+    ["wnet", "Radio Wnet", "https://wnet.fm", "https://wnet.fm/feed/"],
+    ["gosc", "Gość Niedzielny", "https://www.gosc.pl", "https://www.gosc.pl/rss"],
+    ["radiomaryja", "Radio Maryja", "https://www.radiomaryja.pl", "https://www.radiomaryja.pl/feed/"],
   ]),
   C("PT", "Portugália", "pt", [
     ["rtp", "RTP (közmédia)", "https://www.rtp.pt/noticias", "https://www.rtp.pt/noticias/rss/politica"],
@@ -249,9 +231,7 @@ export const COUNTRIES = [
     ["dn", "Diário de Notícias", "https://www.dn.pt", "https://www.dn.pt/stories.rss"],
     ["noticias", "Notícias ao Minuto", "https://www.noticiasaominuto.com", "https://www.noticiasaominuto.com/rss/politica"],
     ["portugalresident", "Portugal Resident", "https://www.portugalresident.com", "https://www.portugalresident.com/feed/"],
-    ["cm", "Correio da Manhã", "https://www.cmjornal.pt", "https://www.cmjornal.pt/rss"],
     ["eco", "ECO", "https://eco.sapo.pt", "https://eco.sapo.pt/feed/"],
-    ["rr", "Renascença", "https://rr.pt", "https://rr.pt/rss/politica"],
   ]),
   C("RO", "Románia", "ro/hu", [
     ["digi24", "Digi24", "https://www.digi24.ro", "https://www.digi24.ro/rss"],
@@ -265,7 +245,6 @@ export const COUNTRIES = [
     ["protv", "Știrile ProTV", "https://stirileprotv.ro", "https://stirileprotv.ro/rss"],
     ["antena3", "Antena 3 CNN", "https://www.antena3.ro", "https://www.antena3.ro/rss"],
     ["libertatea", "Libertatea", "https://www.libertatea.ro", "https://www.libertatea.ro/feed"],
-    ["rri", "Europa Liberă", "https://romania.europalibera.org", "https://romania.europalibera.org/api/"],
   ]),
   C("SE", "Svédország", "sv", [
     ["svt", "SVT (köztévé)", "https://www.svt.se/nyheter", "https://www.svt.se/nyheter/inrikes/rss.xml"],
@@ -300,7 +279,6 @@ export const COUNTRIES = [
     ["spectator", "The Slovak Spectator", "https://spectator.sme.sk", "https://spectator.sme.sk/rss-title"],
     ["standard", "Štandard", "https://standard.sk", "https://standard.sk/feed"],
     ["topky", "Topky", "https://www.topky.sk", "https://www.topky.sk/rss/10/Spravy_-_Domace.rss"],
-    ["parameter", "Paraméter (magyarul)", "https://parameter.sk", "https://parameter.sk/rss"],
   ]),
   // Not an EU member since 2020; included because its politics is closely tied to the EU and Ireland.
   C("GB", "Egyesült Királyság", "en", [
@@ -315,7 +293,6 @@ export const COUNTRIES = [
     ["mail", "Daily Mail", "https://www.dailymail.co.uk", "https://www.dailymail.co.uk/news/index.rss"],
     ["express", "Daily Express", "https://www.express.co.uk", "https://www.express.co.uk/posts/rss/139/politics"],
     ["newstatesman", "New Statesman", "https://www.newstatesman.com", "https://www.newstatesman.com/feed"],
-    ["spectator", "The Spectator", "https://www.spectator.co.uk", "https://www.spectator.co.uk/feed/"],
   ]),
 ];
 

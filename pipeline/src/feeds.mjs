@@ -106,7 +106,7 @@ export async function fetchOutlet(outlet, { timeoutMs = 15000, fetchImpl = fetch
   try {
     const res = await fetchImpl(outlet.url, {
       signal: ctrl.signal,
-      headers: { "user-agent": USER_AGENT, accept: "application/rss+xml, application/atom+xml, application/xml, text/xml" },
+      headers: { "user-agent": USER_AGENT, accept: "application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.1" },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return { ok: true, items: parseFeed(await res.text(), outlet.id) };
@@ -138,7 +138,7 @@ const POLITICS_RE = new RegExp(
 const OFF_TOPIC_PATH =
   /\/(sport|sports|foci|football|sztarvilag|sztar|eletmod|kultura|culture|lifeandstyle|lifestyle|tech|technology|tudomany|science|auto|gasztro|food|utazas|travel|horoszkop|film|music|books|fashion|games|tv-and-radio)\//i;
 
-const onTopicPath = (it) => !OFF_TOPIC_PATH.test(new URL(it.url).pathname);
+export const onTopicPath = (it) => !OFF_TOPIC_PATH.test(new URL(it.url).pathname);
 
 /** Hungarian outlets: keep political headlines only. */
 export const isPolitical = (it) => onTopicPath(it) && POLITICS_RE.test(`${it.title} ${it.lead}`);
