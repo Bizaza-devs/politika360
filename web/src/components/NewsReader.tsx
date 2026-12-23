@@ -25,6 +25,7 @@ import { Joey3D } from "./Joey3D";
 import { StoryCard } from "./StoryCard";
 import { StoryPage } from "./StoryPage";
 import Link from "next/link";
+import { CountryPicker } from "./countries/CountryPicker";
 import { StoryRow } from "./StoryRow";
 import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
 import { lookupWikipedia, type WikiSummary } from "@/lib/wiki";
@@ -62,12 +63,14 @@ type Props = {
   feed: Feed | null;
   /** Set on a story's own page (/hir/<id>/): shows that story in full instead of the front page. */
   storyId?: string;
+  /** For the "news from one country" menu on the front page. */
+  countries?: { name: string; slug: string }[];
 };
 
 /** About 200 words a minute, rounded, at least one. */
 const readMinutes = (ai: StoryAi) => Math.max(1, Math.round([ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length / 200));
 
-export function NewsReader({ news, explains, feed, storyId }: Props) {
+export function NewsReader({ news, explains, feed, storyId, countries = [] }: Props) {
   const [isNarrow, setIsNarrow] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 639px)");
@@ -557,6 +560,7 @@ export function NewsReader({ news, explains, feed, storyId }: Props) {
               {t} <span className={`ml-1 font-semibold tabular-nums ${tab === t ? "text-paper/70" : "text-ink-soft"}`}>{count(t)}</span>
             </button>
           ))}
+          {countries.length > 0 && <CountryPicker countries={countries} className="ml-2" />}
           {/* A quiet way into the EU map, right after the EU tab. */}
           <Link
             href="/eu/"

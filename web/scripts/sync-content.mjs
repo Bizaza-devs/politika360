@@ -32,6 +32,11 @@ if (existsSync(articles)) {
   console.warn(`sync-content: ${articles} not found; the live feed will be empty (run the pipeline: cd pipeline && npm run update)`);
 }
 
+// National news per country (../data/countries, see pipeline/src/country-news.mjs).
+const countries = resolve(process.env.COUNTRIES_DIR ?? join(here, "..", "..", "data", "countries"));
+if (existsSync(countries)) cpSync(countries, join(dest, "countries"), { recursive: true });
+else console.warn(`sync-content: ${countries} not found; the country pages have no news yet`);
+
 if (existsSync(archive)) {
   cpSync(archive, join(dest, "archive"), { recursive: true });
   console.log(`sync-content: copied the archive from ${archive}`);

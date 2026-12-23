@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const fixture = fileURLToPath(new URL("./fixtures/articles.json", import.meta.url));
 // A small archive: one written story no longer in the feed, one headline cluster, and one live story again.
 const fixtureArchive = fileURLToPath(new URL("./fixtures/archive", import.meta.url));
+const fixtureCountries = fileURLToPath(new URL("./fixtures/countries", import.meta.url));
 const run = (cmd, args, env = {}) => {
   const r = spawnSync(cmd, args, { stdio: "inherit", shell: process.platform === "win32", env: { ...process.env, ...env } });
   if (r.status !== 0) process.exit(r.status ?? 1);
@@ -23,7 +24,7 @@ if (!process.argv.includes("--no-build")) {
   const articles = real ? (realFile ?? fileURLToPath(new URL("../../data/articles.json", import.meta.url))) : fixture;
   run("npm", ["run", "build"], {
     ARTICLES_FILE: articles,
-    ...(real ? {} : { ARCHIVE_DIR: fixtureArchive }),
+    ...(real ? {} : { ARCHIVE_DIR: fixtureArchive, COUNTRIES_DIR: fixtureCountries }),
     NEXT_PUBLIC_EXPLAIN_API: "https://explain.test/explain",
   });
 }

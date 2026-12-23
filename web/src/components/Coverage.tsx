@@ -18,11 +18,13 @@ export function Coverage({ outlets, reported, failed = [], tone = "paper" }: Pro
   const down = new Set(failed);
   const n = outlets.filter((o) => set.has(o.id)).length;
   const label = `${n} forrás írt róla a ${outlets.length}-ból`;
+  // A long list (the international group) would be a wall of dots: show only the outlets that wrote about it.
+  const shown = outlets.length > 15 ? outlets.filter((o) => set.has(o.id)) : outlets;
   const night = tone === "night";
   return (
     <span className="inline-flex items-center gap-2" title={label}>
       <span className="inline-flex items-center gap-[3px]" role="img" aria-label={label}>
-        {outlets.map((o) => (
+        {shown.map((o) => (
           <span
             key={o.id}
             title={down.has(o.id) ? `${plain(o.name)}: nem elérhető most` : plain(o.name)}

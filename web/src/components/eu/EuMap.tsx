@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUpRight, X } from "lucide-react";
 import map from "./europe-map.json";
 import { Joey } from "../Joey";
+import { countryPath } from "@/lib/countrySlug";
 
 export type EuCountry = {
   code: string;
@@ -170,6 +171,13 @@ export function EuMap({ countries, verifiedAt }: Props) {
               <p className="mt-1 font-head text-[14px] text-ink-soft">
                 Uniós tag {selected.euMemberSince} óta{selected.euMemberSince === 1958 ? " (alapító)" : ""}
               </p>
+              <Link
+                href={countryPath(selected.name)}
+                data-country-news
+                className="mt-4 inline-flex items-center rounded-full bg-ink px-4 py-2 font-head text-[14px] font-bold text-paper hover:bg-ink/85"
+              >
+                Friss hírek innen: {selected.name}
+              </Link>
               <dl className="mt-4 divide-y divide-ink/10 border-y border-ink/10 font-head text-[14px]">
                 {[
                   ["Főváros", selected.capital],

@@ -10,7 +10,7 @@ export function Header({ date }: { date?: string }) {
           <Link href="/" aria-label="Politika360, a mai hírek">
             <Logo />
           </Link>
-          <p className="hidden font-text text-[16px] italic text-ink-soft xl:block">
+          <p className="hidden font-text text-[16px] italic text-ink-soft min-[1700px]:block">
             Nem mondjuk meg, kire szavazz. Megmutatjuk, miről szól.
           </p>
         </div>
@@ -21,6 +21,9 @@ export function Header({ date }: { date?: string }) {
             </Link>
             <Link href="/alapok/" className="hover:underline">
               Alapok
+            </Link>
+            <Link href="/orszagok/" className="hover:underline">
+              Országok
             </Link>
             <Link href="/eu/" className="hover:underline">
               EU-térkép
@@ -42,7 +45,7 @@ export function Header({ date }: { date?: string }) {
           <Link href="/politikusok/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] sm:hidden">
             Politikusok
           </Link>
-          {date && <p className="hidden font-head text-[13px] text-ink-soft first-letter:uppercase xl:block">{date}</p>}
+          {date && <p className="hidden font-head text-[13px] text-ink-soft first-letter:uppercase min-[1700px]:block">{date}</p>}
           <AccountButton />
         </div>
       </div>
@@ -53,6 +56,9 @@ export function Header({ date }: { date?: string }) {
         </Link>
         <Link href="/alapok/" className="shrink-0 hover:underline">
           Alapok
+        </Link>
+        <Link href="/orszagok/" className="shrink-0 hover:underline">
+          Országok
         </Link>
         <Link href="/eu/" className="shrink-0 hover:underline">
           EU-térkép

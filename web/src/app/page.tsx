@@ -2,6 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { NewsReader } from "@/components/NewsReader";
 import { Waitlist } from "@/components/Waitlist";
+import { COUNTRY_INFO } from "@/lib/countries";
 import { getExplains, getFeed, getNews } from "@/lib/news";
 
 const dateFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", month: "long", day: "numeric", timeZone: "Europe/Budapest" });
@@ -16,7 +17,7 @@ export default function Home() {
     <>
       <Header date={dateFmt.format(feed ? new Date(feed.generatedAt) : new Date())} />
       <main id="hirek" className="flex-1">
-        <NewsReader news={news} explains={explains} feed={feed} />
+        <NewsReader news={news} explains={explains} feed={feed} countries={COUNTRY_INFO.map(({ name, slug }) => ({ name, slug }))} />
 
         <section id="mi-ez" className="mt-16 border-t-2 border-ink">
           <div className="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-x-14">
