@@ -1,13 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Schibsted_Grotesk } from "next/font/google";
+// Self-hosted fonts: no request to Google, and the build needs no network.
+import "@fontsource-variable/schibsted-grotesk/wght.css";
+import "@fontsource-variable/newsreader/wght.css";
+import "@fontsource-variable/newsreader/wght-italic.css";
 import "./globals.css";
-
-const schibsted = Schibsted_Grotesk({ variable: "--font-schibsted", subsets: ["latin", "latin-ext"] });
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
-  subsets: ["latin", "latin-ext"],
-  style: ["normal", "italic"],
-});
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -30,7 +26,7 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="hu" className={`${schibsted.variable} ${newsreader.variable} h-full`}>
+    <html lang="hu" className="h-full">
       <body className="flex min-h-full flex-col">{children}</body>
     </html>
   );

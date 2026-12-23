@@ -10,8 +10,8 @@
   --color-marker-deep: #e3b800;
   --color-note: #fff8d6;
 
-  --font-head: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
-  --font-text: var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-head: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-text: "Newsreader Variable", ui-serif, Georgia, serif;
 }
 
 html {
