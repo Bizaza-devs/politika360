@@ -23,11 +23,11 @@ const prefs = (p: Partial<Prefs>): Prefs => ({ ...emptyPrefs(), ...p });
 
 describe("pickTop", () => {
   it("prefers Hungarian and EU stories; a world story only when clearly more covered", () => {
-    // The world story has more reports and is newer, but counts half: the Hungarian and EU ones lead.
+    // The world story has more reports and is newer, but counts a fifth: the Hungarian and EU ones lead.
     const top = pickTop([story("world4", { group: "world", reports: ["a", "b", "c", "d"], at: 1 }), story("hu3", { reports: ["a", "b", "c"], at: 2 }), story("eu3", { group: "eu", reports: ["a", "b", "c"], at: 3 })], REF);
     expect(top.map((s) => s.id)).toEqual(["hu3", "eu3", "world4"]);
-    const big = pickTop([story("hu3", { reports: ["a", "b", "c"] }), story("world8", { group: "world", reports: ["a", "b", "c", "d", "e", "f", "g", "h"] })], REF);
-    expect(big[0].id).toBe("world8");
+    const big = pickTop([story("hu3", { reports: ["a", "b", "c"] }), story("world20", { group: "world", reports: "abcdefghijklmnopqrst".split("") })], REF);
+    expect(big[0].id).toBe("world20");
   });
   it("puts the last day's stories first and falls back to a headline when nothing is written", () => {
     expect(pickTop([story("old", { reports: ["a", "b", "c", "d", "e"], at: 30 }), story("new")], REF).map((s) => s.id)).toEqual(["new", "old"]);
