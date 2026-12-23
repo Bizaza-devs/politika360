@@ -1,5 +1,5 @@
 {
-  "criterion": "Kik kerültek a listára (semleges szempontok, nem oldal szerint): a köztársasági elnök; az Országgyűlés elnöke; a miniszterelnök; a kormány minden minisztere; minden, az Országgyűlésben frakcióval rendelkező párt elnöke és frakcióvezetője; Budapest főpolgármestere; a magyar pártok európai parlamenti delegációinak vezetői (egy- és kétfős delegációnál a párt 2024-es listájáról elsőként bejutott képviselő); és az 1990 óta hivatalban volt összes miniszterelnök. A csoportokon belül ábécérendben, a korábbi miniszterelnökök hivatali idejük sorrendjében.",
+  "criterion": "Kik kerültek a listára (semleges szempontok, nem oldal szerint): a köztársasági elnök; az Országgyűlés elnöke; a miniszterelnök; a kormány minden minisztere; minden, az Országgyűlésben frakcióval rendelkező párt elnöke és frakcióvezetője; Budapest főpolgármestere; a magyar pártok európai parlamenti delegációinak vezetői (egy- és kétfős delegációnál a párt 2024-es listájáról elsőként bejutott képviselő); és az 1990 óta hivatalban volt összes miniszterelnök és köztársasági elnök. A csoportokon belül ábécérendben, a korábbi miniszterelnökök és köztársasági elnökök hivatali idejük sorrendjében.",
   "criterionSources": [
     {
       "title": "2026–2030 közötti magyar országgyűlési képviselők listája (tisztségviselők, frakcióvezetők)",
@@ -25,6 +25,11 @@
       "title": "Magyarország kormányfőinek listája",
       "url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_korm%C3%A1nyf%C5%91inek_list%C3%A1ja",
       "publisher": "Wikipédia"
+    },
+    {
+      "title": "Magyarország államfőinek listája",
+      "url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_%C3%A1llamf%C5%91inek_list%C3%A1ja",
+      "publisher": "Wikipédia"
     }
   ],
   "verifiedAt": "2026-12-24",
@@ -34,7 +39,8 @@
     "Pártok és frakciók",
     "Európai Parlament",
     "Budapest",
-    "Korábbi miniszterelnökök"
+    "Korábbi miniszterelnökök",
+    "Korábbi köztársasági elnökök"
   ],
   "people": [
     {
@@ -295,6 +301,55 @@
       "wiki": "Bajnai Gordon",
       "group": "Korábbi miniszterelnökök",
       "role": "miniszterelnök, 2009–2010"
+    },
+    {
+      "slug": "goncz-arpad",
+      "name": "Göncz Árpád",
+      "wiki": "Göncz Árpád",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 1990–2000"
+    },
+    {
+      "slug": "madl-ferenc",
+      "name": "Mádl Ferenc",
+      "wiki": "Mádl Ferenc",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2000–2005"
+    },
+    {
+      "slug": "solyom-laszlo",
+      "name": "Sólyom László",
+      "wiki": "Sólyom László (jogász)",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2005–2010"
+    },
+    {
+      "slug": "schmitt-pal",
+      "name": "Schmitt Pál",
+      "wiki": "Schmitt Pál",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2010–2012"
+    },
+    {
+      "slug": "ader-janos",
+      "name": "Áder János",
+      "wiki": "Áder János",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2012–2022"
+    },
+    {
+      "slug": "novak-katalin",
+      "name": "Novák Katalin",
+      "wiki": "Novák Katalin",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2022–2024"
+    },
+    {
+      "slug": "sulyok-tamas",
+      "name": "Sulyok Tamás",
+      "wiki": "Sulyok Tamás (jogász)",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2024–2026"
     }
   ]
 }

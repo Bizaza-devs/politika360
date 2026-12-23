@@ -28,7 +28,7 @@ test("the menu leads to the politicians' list", async ({ page }) => {
 test("list: grouped by office, searchable, every card opens a page", async ({ page }) => {
   const errors = watchErrors(page);
   await page.goto("politikusok/");
-  for (const g of ["Állami vezetők", "Kormány", "Pártok és frakciók", "Európai Parlament", "Budapest", "Korábbi miniszterelnökök"]) {
+  for (const g of ["Állami vezetők", "Kormány", "Pártok és frakciók", "Európai Parlament", "Budapest", "Korábbi miniszterelnökök", "Korábbi köztársasági elnökök"]) {
     await expect(page.getByRole("heading", { level: 2, name: g })).toBeVisible();
   }
   const cards = page.locator("[data-person]");
