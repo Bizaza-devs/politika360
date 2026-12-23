@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import type { FeedStory, Outlet, StoryAi } from "@/lib/types";
 import { Coverage } from "./Coverage";
 
@@ -37,9 +36,10 @@ export function StoryCard({ story, ai, outlets, failed, when }: Props) {
         <Coverage outlets={outlets.filter((o) => o.group === story.group)} reported={story.reports.map((r) => r.outlet)} failed={failed} />
         <Link
           href={href}
-          className="inline-flex items-center gap-1.5 rounded-full border-2 border-ink px-4 py-1.5 font-head text-[14px] font-bold hover:bg-marker"
+          aria-label={`Olvasd el: ${ai.headline}`}
+          className="font-head text-[14px] font-bold underline decoration-2 underline-offset-[4px] hover:bg-marker"
         >
-          Olvasd el <ArrowRight className="h-4 w-4" aria-hidden />
+          Olvasd el
         </Link>
       </div>
     </article>

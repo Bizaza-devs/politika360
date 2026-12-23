@@ -19,7 +19,7 @@ const fold = (s: string) =>
     .normalize("NFD")
     .replace(/\p{M}/gu, "");
 
-/** Searchable list of the politicians, grouped by office (never by "side"), alphabetical within a group. */
+/** Searchable list of the politicians, grouped by office (never by "side"), alphabetical within a group (former office holders by date). */
 export function PeopleList({ people, groups }: { people: PersonCard[]; groups: string[] }) {
   const [q, setQ] = useState("");
   const shown = useMemo(() => {
@@ -45,7 +45,9 @@ export function PeopleList({ people, groups }: { people: PersonCard[]; groups: s
       </p>
       {shown.length === 0 && <p className="mt-6 font-text text-[18px]">Nincs ilyen nevű vagy tisztségű politikus a listán.</p>}
       {groups.map((g) => {
-        const list = shown.filter((p) => p.group === g).sort((a, b) => a.name.localeCompare(b.name, "hu"));
+        // Former prime ministers stay in the order they held office (the order of the index file).
+        const list = shown.filter((p) => p.group === g);
+        if (!g.startsWith("Korábbi")) list.sort((a, b) => a.name.localeCompare(b.name, "hu"));
         if (!list.length) return null;
         return (
           <section key={g} aria-labelledby={`csoport-${fold(g).replace(/\W+/g, "-")}`} className="mt-10">

@@ -3,7 +3,7 @@
 // <site>/data/articles.json so anyone can reuse or check the data.
 // ARTICLES_FILE overrides the articles source (the e2e tests use a fixture); ARCHIVE_DIR does the same for the
 // news archive (../data/archive, see pipeline/src/archive.mjs), which is copied to src/content/archive.
-import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -43,3 +43,9 @@ if (existsSync(archive)) {
 } else {
   console.warn(`sync-content: ${archive} not found; only the stories of the last 48 hours get pages`);
 }
+
+// Every checked explanation in one file: story pages load it after they are shown instead of carrying all of them.
+mkdirSync(publicData, { recursive: true });
+const explainDir = join(dest, "explain");
+const explains = existsSync(explainDir) ? readdirSync(explainDir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(explainDir, f), "utf8"))) : [];
+writeFileSync(join(publicData, "explains.json"), JSON.stringify(Object.fromEntries(explains.map((e) => [e.id, e]))));

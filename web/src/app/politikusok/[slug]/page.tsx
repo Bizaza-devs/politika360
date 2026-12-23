@@ -111,7 +111,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
               </span>
             )}
             <div>
-              <p className="font-head text-[13px] font-bold uppercase tracking-[0.14em] text-ink-soft">{entry.group}</p>
+              <p className="font-head text-[13px] font-bold text-ink-soft">{entry.group}</p>
               <h1 className="mt-1 font-head text-[40px] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-[52px]">{person.name}</h1>
               <p className="mt-2 font-text text-[21px] leading-[1.4]">{entry.role}</p>
               {f && (

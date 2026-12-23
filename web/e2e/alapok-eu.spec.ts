@@ -27,7 +27,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.describe("Alapok", () => {
-  test("the overview lists all 12 topics, grouped Magyarország / EU, and opens one", async ({ page }) => {
+  test("the overview lists every topic, grouped Magyarország / EU, and opens one", async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto("./alapok/");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hogyan működik az állam és az EU?");
@@ -101,6 +101,7 @@ test.describe("Alapok", () => {
 
   test("a term with no matching topic shows no Alapok link", async ({ page }) => {
     await page.goto("./");
+    await page.locator('section[aria-labelledby="elmagyarazva"]').getByRole("button", { name: /^Mind mutatása/ }).click();
     await page.locator('[data-term="kata"]').first().click();
     await expect(note(page).getByRole("heading", { level: 3 })).toBeVisible();
     await expect(note(page).locator("[data-basics-link]")).toHaveCount(0);

@@ -28,12 +28,22 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 ## Logó
 - Három egyforma ív (három nézőpont) + a résben egy filcsárga pont tinta körvonallal (te, aki kijelölöd). `logo-mark.svg`.
 
-## v3: a főoldal szerkezete
-- **Hero** éjkék (`#0d1222`, finom szemcse, óriás körvonalas „360” a sarokban): a történet, amiről most a legtöbb lap írt, óriási Schibsted címmel, alatta a **lefedettség-sáv** (13 cella, a megíró lapok filcsárgán gyúlnak ki, betöltéskor animálva), számlálók, Joey.
-- **Hírszalag** a legfrissebb címekkel (egérrel megállítható).
-- **Friss hírek 13 lapból**: összevont történetek, kis lefedettség-csík, lapnevek a saját cikkükre linkelve.
-- **A hét hírei, elmagyarázva**: saját rövid hírek, minden fogalom kijelölhető.
-- A lapokat soha nem címkézzük politikailag; a lefedettség maga mutatja, ki írt róla.
+## v6: a főoldal szerkezete (2026-12-24)
+- **Megjelölt újságoldal:** a vezető hír óriási Schibsted címmel, a bevezetőjében ott helyben kiemelt fogalmakkal; alatta négy hír, mellette a „3 perc alatt a nap” hasáb. Egy történet csak egyszer szerepel.
+- Alatta két hasáb: kiírt hírek és a legújabb címek. A magyarázat jobb alul úszik be, telefonon alulról.
+- Nincs hírszalag, nincs éjkék hero, nincs „pirula” gomb minden kártyán: egy sötét gomb van, a vezető híré.
+- A lapokat soha nem címkézzük politikailag; a pontsor mutatja, ki írt róla. A hivatali idővonalon minden sáv egyforma színű.
+
+## Sötét mód
+| Név | Hex |
+|---|---|
+| Tinta (szöveg) | `#e8ebf3` |
+| Halvány tinta | `#a7afc2` |
+| Papír | `#111624` |
+| Köd | `#20283a` |
+| Jegyzet | `#2c2a1b` |
+
+A filc marad `#ffe14a`, és rajta mindig a sötét tinta (`#141a2e`) áll, sötét módban is.
 
 ## A jelölés kinézete
 - Előre jelölt, magyarázható kifejezés: halvány filcsárga aláhúzás (alsó 35%), kattintásra/érintésre teljes filc.

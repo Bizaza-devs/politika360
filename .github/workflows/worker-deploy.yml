@@ -1,0 +1,46 @@
+name: Deploy the Worker
+
+# Publishes worker/ to Cloudflare, so no computer with wrangler is needed. The Worker explains selections on demand and
+# its cron starts the news pipeline every 30 minutes.
+#
+# Needs one repository secret, CLOUDFLARE_API_TOKEN (Settings > Secrets and variables > Actions). Create it at
+# https://dash.cloudflare.com/profile/api-tokens with the "Edit Cloudflare Workers" template, for this account only.
+# If the token can see several accounts, also set the variable CLOUDFLARE_ACCOUNT_ID. Without the secret the job says
+# so and does nothing. The Worker's own secrets (GEMINI_API_KEY, GH_DISPATCH_TOKEN) stay as they are on Cloudflare.
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/worker-deploy.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: worker-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: worker
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm test
+      - name: Deploy
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN is not set, so the Worker was not deployed."
+            exit 0
+          fi
+          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || unset CLOUDFLARE_ACCOUNT_ID
+          npx --yes wrangler@4 deploy

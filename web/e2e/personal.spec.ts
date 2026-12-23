@@ -51,9 +51,9 @@ for (const viewport of [null, { width: 375, height: 812 }]) {
       await expect(outside).toHaveAttribute("target", "_blank");
     });
 
-    test("the landing's top three prefers Hungarian and EU stories over the less covered world story", async ({ page }) => {
+    test("the landing's top stories: Hungarian and EU ones before the less covered world story", async ({ page }) => {
       const ids = await hero(page).locator("ol > li [data-story]").evaluateAll((els) => els.map((e) => e.getAttribute("data-story")));
-      expect(ids).toHaveLength(3);
+      expect(ids).toHaveLength(5);
       expect(ids).not.toContain("s-6b959d29c9");
       expect(ids[0]).toBe("s-5325884def"); // six outlets
     });

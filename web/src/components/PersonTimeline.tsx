@@ -65,7 +65,7 @@ export function PersonTimeline({ periods }: { periods: TimelinePeriod[] }) {
                 aria-hidden="true"
                 className={`absolute top-1.5 -left-[9px] size-4 rounded-full border-2 border-ink transition-colors duration-500 sm:left-[193px] ${off ? "bg-paper" : "bg-marker"}`}
               />
-              <p className="font-head text-[13px] font-bold uppercase tracking-[0.12em] text-ink-soft">{span(p)}</p>
+              <p className="font-head text-[13px] font-bold text-ink-soft">{span(p)}</p>
               <h3 lang="hu" className="mt-1 hyphens-auto font-head text-[18px] font-extrabold leading-[1.2] tracking-[-0.01em] [overflow-wrap:anywhere]">
                 {p.title}
               </h3>
@@ -106,7 +106,7 @@ export function PersonTimeline({ periods }: { periods: TimelinePeriod[] }) {
               </ol>
               {p.stories.length > 0 && (
                 <div className="mt-4 rounded-xl bg-note px-4 py-3">
-                  <p className="font-head text-[12.5px] font-bold uppercase tracking-[0.12em]">Cikkek ebből az időszakból</p>
+                  <p className="font-head text-[12.5px] font-bold">Cikkek ebből az időszakból</p>
                   <ul className="mt-2 space-y-1.5">
                     {p.stories.map((s) => (
                       <li key={s.id} className="font-head text-[15px] leading-snug">

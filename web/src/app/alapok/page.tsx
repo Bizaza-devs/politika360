@@ -10,7 +10,7 @@ import type { TopicGroup } from "@/lib/topicLinks";
 
 export const metadata: Metadata = {
   title: "Alapok – így működik az állam és az EU | Politika360",
-  description: "12 rövid téma arról, hogyan működik Magyarország és az Európai Unió: Országgyűlés, választás, EU-intézmények, uniós pénzek. Hivatalos forrásokkal.",
+  description: "Rövid témák arról, hogyan működik Magyarország és az Európai Unió: Országgyűlés, választás, EU-intézmények, uniós pénzek. Hivatalos forrásokkal.",
 };
 
 const GROUPS: { group: TopicGroup; title: string; intro: string }[] = [
@@ -26,7 +26,6 @@ export default function Basics() {
       <Header />
       <main className="flex-1">
         <section className="mx-auto max-w-[1240px] px-5 pb-10 pt-12">
-          <p className="font-head text-[13px] font-bold uppercase tracking-[0.1em] text-ink-soft">Alapok</p>
           <h1 className="mt-2 max-w-[20ch] font-head text-[40px] font-extrabold leading-[1.04] tracking-[-0.03em] sm:text-[56px]">
             Hogyan működik az állam és az EU?
           </h1>
@@ -72,8 +71,8 @@ export default function Basics() {
                       >
                         <TopicIcon name={c.icon} className="h-6 w-6" />
                         <h3 className="mt-3 font-head text-[19px] font-bold leading-snug tracking-[-0.01em] group-hover:underline">{c.title}</h3>
-                        <p className="mt-2 line-clamp-4 flex-1 font-text text-[16px] leading-snug text-ink-soft">{c.summary30s}</p>
-                        <span className="mt-4 inline-flex items-center gap-1 font-head text-[13.5px] font-bold">
+                        <p className="mt-2 line-clamp-4 font-text text-[16px] leading-snug text-ink-soft">{c.summary30s}</p>
+                        <span className="mt-auto inline-flex items-center gap-1 pt-4 font-head text-[13.5px] font-bold">
                           Elolvasom <ArrowRight className="h-4 w-4" aria-hidden />
                         </span>
                       </Link>

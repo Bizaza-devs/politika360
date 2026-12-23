@@ -1,11 +1,12 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { ArrowDown, ArrowRight, Highlighter, Map as MapIcon } from "lucide-react";
+import { Highlighter, Map as MapIcon } from "lucide-react";
 import {
   aiExplains,
   aiTermId,
   exactExplain,
+  markAiTerms,
   markTerms,
   parseMarked,
   writeUp,
@@ -15,11 +16,9 @@ import {
   type FeedStory,
   type NewsItem,
   type Segment,
-  type StoryAi,
 } from "@/lib/types";
 import { ExplainNote, type LiveState, type NoteContext, type NoteState } from "./ExplainNote";
 import { Coverage } from "./Coverage";
-import { Ticker } from "./Ticker";
 import type { JoeyState } from "./Joey";
 import { Joey3D } from "./Joey3D";
 import { StoryCard } from "./StoryCard";
@@ -31,6 +30,9 @@ import { EXPLAIN_API, requestLive } from "@/lib/liveExplain";
 import { lookupWikipedia, type WikiSummary } from "@/lib/wiki";
 import { forYou, pickTop } from "@/lib/personalize";
 import { getPrefs, hasPrefs, PREFS_EVENT, emptyPrefs, type Prefs } from "@/lib/prefs";
+import { asset } from "@/lib/asset";
+import type { RelatedStory } from "@/lib/related";
+import { overlap, withoutRepeats } from "@/lib/slim";
 import { DailyBrief, dailyIsFresh } from "./DailyBrief";
 
 const tz = "Europe/Budapest";
@@ -41,9 +43,15 @@ const HL = "p360";
 const CATEGORIES: Category[] = ["Magyarország", "EU", "Világ"];
 const ROWS_STEP = 10; // raw headlines shown at a time
 const STORIES_STEP = 6; // written-out stories shown at a time
+const NEWS_STEP = 2; // hand-written items shown at a time
 const MAX_LOOKUP = 160; // longest selection looked up as a word or phrase (the Worker's own limit)
 
 type Tab = "Mind" | Category;
+
+const longDay = new Intl.DateTimeFormat("hu-HU", { weekday: "long", month: "long", day: "numeric", timeZone: tz });
+
+/** A lede that only repeats the headline is not worth showing twice. */
+const saysTheSame = (headline: string, lede: string) => lede.length < 140 && overlap(headline, lede) >= 0.8;
 
 /** "15:22" today, "tegnap 21:04", otherwise weekday + time – relative to the last data update. */
 function when(iso: string, ref: string) {
@@ -65,12 +73,23 @@ type Props = {
   storyId?: string;
   /** For the "news from one country" menu on the front page. */
   countries?: { name: string; slug: string }[];
+  /** On a story page: other stories on the same subject. */
+  related?: RelatedStory[];
 };
 
-/** About 200 words a minute, rounded, at least one. */
-const readMinutes = (ai: StoryAi) => Math.max(1, Math.round([ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length / 200));
-
-export function NewsReader({ news, explains, feed, storyId, countries = [] }: Props) {
+export function NewsReader({ news, explains: given, feed, storyId, countries = [], related = [] }: Props) {
+  // Story pages arrive with only the explanations they refer to; the rest are fetched once the page is shown.
+  const [loaded, setLoaded] = useState<Record<string, Explain> | null>(null);
+  useEffect(() => {
+    if (!storyId) return;
+    const ctrl = new AbortController();
+    fetch(asset("/data/explains.json"), { signal: ctrl.signal })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => j && setLoaded(j))
+      .catch(() => {}); // Offline: selections still go to Wikipedia and the live explainer.
+    return () => ctrl.abort();
+  }, [storyId]);
+  const explains = useMemo(() => (loaded ? { ...loaded, ...given } : given), [loaded, given]);
   const [isNarrow, setIsNarrow] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 639px)");
@@ -99,6 +118,7 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
   const [tab, setTab] = useState<Tab>("Mind");
   const [rowLimit, setRowLimit] = useState(ROWS_STEP);
   const [storyLimit, setStoryLimit] = useState(STORIES_STEP);
+  const [newsLimit, setNewsLimit] = useState(NEWS_STEP);
   const liveSeq = useRef(0);
   const rootRef = useRef<HTMLDivElement>(null);
   const noteRef = useRef<HTMLDivElement>(null);
@@ -109,7 +129,7 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
   const failed = useMemo(() => (feed?.failed ?? []).map((f) => f.id), [feed]);
   const outletName = useCallback((id: string) => outlets.find((o) => o.id === id)?.name ?? id, [outlets]);
   const plainName = useCallback((id: string) => outletName(id).replace(/­/g, ""), [outletName]);
-  const stories = useMemo(() => feed?.stories ?? [], [feed]);
+  const stories = useMemo(() => (storyId ? (feed?.stories ?? []) : withoutRepeats(feed?.stories ?? [])), [feed, storyId]);
   const page = storyId ? stories.find((s) => s.id === storyId) : undefined;
   const pageAi = page ? writeUp(page) : null;
   // The reader's preferences live in this browser (and their account): read after mount, so the static page and
@@ -130,16 +150,19 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
   const written = useMemo(() => stories.filter((s) => writeUp(s) && !mineIds.has(s.id)).sort(newestFirst), [stories, mineIds]);
   const headlines = useMemo(() => stories.filter((s) => !writeUp(s) && !mineIds.has(s.id)).sort(newestFirst), [stories, mineIds]);
   const inTab = (c: Category) => tab === "Mind" || c === tab;
-  const writtenInTab = written.filter((s) => inTab(writeUp(s)!.category));
+  // Today's top five: written-out stories from the last day, Hungarian and EU first (see pickTop).
+  const top = useMemo(() => pickTop(stories, ref, 5), [stories, ref]);
+  const topIds = useMemo(() => new Set(top.map((s) => s.id)), [top]);
+  // The lead stories are right above: the unfiltered list leaves them out (unless too few would remain), a chosen
+  // category shows everything in it.
+  const writtenInTab = written.filter((s) => (tab === "Mind" ? !topIds.has(s.id) || written.length - top.length < STORIES_STEP : writeUp(s)!.category === tab));
   const writtenShown = writtenInTab.slice(0, storyLimit);
   const rowsInTab = headlines.filter((s) => inTab(s.category));
   const rowsShown = rowsInTab.slice(0, rowLimit);
-  const newsShown = news.filter((n) => inTab(n.category));
+  const newsInTab = news.filter((n) => inTab(n.category));
+  const newsShown = newsInTab.slice(0, newsLimit);
   const count = (c: Tab) =>
     c === "Mind" ? stories.length + news.length : stories.filter((s) => (writeUp(s)?.category ?? s.category) === c).length + news.filter((n) => n.category === c).length;
-  // Today's top three: written-out stories from the last day, Hungarian and EU first (see pickTop).
-  const top = useMemo(() => pickTop(stories, ref), [stories, ref]);
-  const writtenCount = useMemo(() => stories.filter((s) => writeUp(s)).length, [stories]);
   const groupNames = (g: string) => outlets.filter((o) => o.group === g).map((o) => o.name.replace(/­/g, ""));
 
   // Checked explanations win over the pipeline's AI ones when both exist.
@@ -176,6 +199,17 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
     },
     [allExplains, show],
   );
+
+  // A link to a hand-written item (/#<slug>) opens the ones that are folded away.
+  useEffect(() => {
+    if (storyId || !news.some((n) => n.slug === window.location.hash.slice(1))) return;
+    const t = window.setTimeout(() => {
+      setNewsLimit(news.length);
+      // After the folded items are drawn, not in the same frame.
+      window.setTimeout(() => document.getElementById(window.location.hash.slice(1))?.scrollIntoView(), 120);
+    }, 0);
+    return () => window.clearTimeout(t);
+  }, [news, storyId]);
 
   // The account panel (Joey) can open a saved term.
   useEffect(() => {
@@ -349,7 +383,9 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
 
   const openNews = (slug: string) => {
     setSheetOpen(false);
+    if (storyId) return window.location.assign(asset(`/#${slug}`)); // the item is on the front page
     setTab("Mind");
+    setNewsLimit(news.length);
     requestAnimationFrame(() => document.getElementById(slug)?.scrollIntoView({ behavior: "smooth", block: "start" }));
   };
 
@@ -368,44 +404,26 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
     <div ref={rootRef}>
       {!pageAi && (
       <>
-      {/* TODAY'S HIGHLIGHTS: a front page built like a marked-up notebook. Today's top written stories,
-          numbered, each with the terms you can tap; Joey (3D) beside them reacts to what you do. */}
-      <section aria-label="Mai kiemelések" className="relative border-b-2 border-ink">
-        <div className="mx-auto grid max-w-[1240px] gap-x-12 px-5 pb-10 pt-6 sm:pt-8 lg:grid-cols-[minmax(0,1fr)_420px] lg:pb-14">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-ink pb-2.5 font-head text-[12.5px] lg:col-span-2">
-            <p className="font-bold uppercase tracking-[0.14em]">Napi kiemelés</p>
-            <p className="text-ink-soft">
-              Frissítve <time dateTime={ref}>{at(ref)}</time> · {groupNames("hu").length} magyar lap, {groupNames("eu").length} uniós intézmény,{" "}
-              {groupNames("world").length} nemzetközi lap · ma {writtenCount} hír kiírva, {Object.keys(aiMap).length} fogalom elmagyarázva
-            </p>
-          </div>
-
-          {/* Joey's corner: first on phones (next to his line), on the right on wide screens. */}
-          <div className="mt-6 flex items-center gap-4 lg:sticky lg:top-6 lg:order-2 lg:mt-8 lg:block lg:self-start">
-            <div className="relative w-[156px] shrink-0 sm:w-[200px] lg:mx-auto lg:w-full lg:max-w-[400px]">
-              <div className="absolute inset-x-[8%] bottom-[6%] top-[14%] rounded-full bg-mist" aria-hidden />
-              <Joey3D
-                state={heroMood}
-                fallbackSize={isNarrow ? 96 : 220}
-                label="Joey, a Politika360 kabalája"
-                className="aspect-square w-full"
-              />
+      {/* The front page as a marked-up sheet: the lead story with its terms highlighted in place, the next two under
+          it, and the whole day in a few lines beside it. */}
+      <div className="border-b-2 border-ink">
+        <div className="mx-auto grid max-w-[1240px] px-5 lg:grid-cols-[minmax(0,1fr)_372px] lg:gap-x-12">
+          <section aria-label="Mai kiemelések" className="min-w-0 pb-9 pt-6 lg:pb-12">
+            <div className="flex items-center justify-between gap-4 border-b-2 border-ink pb-4">
+              <div>
+                <h1 className="font-head text-[27px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">Ma ennyit érdemes tudni.</h1>
+                <p className="mt-1 font-head text-[13.5px] text-ink-soft">
+                  <span className="inline-block first-letter:uppercase">{longDay.format(new Date(ref))}</span>, frissítve <time dateTime={ref}>{timeFmt.format(new Date(ref))}</time>
+                </p>
+              </div>
+              <div className="flex items-center gap-3">
+                <p className="hidden max-w-[24ch] text-right font-text text-[16px] leading-snug md:block">
+                  Nem értesz valamit? <span className="hero-mark">Jelöld ki</span>, és elmagyarázom.
+                </p>
+                <Joey3D state={heroMood} fallbackSize={isNarrow ? 60 : 76} label="Joey, a Politika360 kabalája" className="joey-disc h-[72px] w-[72px] shrink-0 rounded-full bg-mist sm:h-[92px] sm:w-[92px]" />
+              </div>
             </div>
-            <p className="relative rounded-2xl border-2 border-ink bg-paper px-4 py-3 font-text text-[16px] leading-snug sm:text-[18px] lg:mx-auto lg:-mt-2 lg:max-w-[340px] lg:text-center">
-              Szia, Joey vagyok! Ha valamit nem értesz, <span className="hero-mark">jelöld ki</span>, és elmagyarázom.
-              <span className="mt-1.5 block font-head text-[12.5px] text-ink-soft">Vagy koppints egy kiemelt szóra a hírekben.</span>
-            </p>
-          </div>
-
-          <div className="min-w-0 lg:order-1">
-            <h1 className="mt-7 font-head text-[42px] font-extrabold leading-[0.95] tracking-[-0.045em] sm:text-[64px] lg:mt-10 lg:text-[76px]">
-              Ma ennyit <span className="hero-mark">érdemes tudni</span>.
-            </h1>
-            <p className="mt-4 max-w-[48ch] font-text text-[18px] leading-snug text-ink-soft sm:text-[21px]">
-              A nap legtöbbet tárgyalt politikai hírei, semlegesen kiírva, több lap alapján. Nem mondjuk meg, mit gondolj: megmutatjuk, miről szól.
-            </p>
-
-            <ol className="mt-7 border-t-2 border-ink">
+            <ol className="grid sm:grid-cols-2 sm:gap-x-10">
               {top.map((s, i) => {
                 const ai = writeUp(s);
                 const first = i === 0;
@@ -414,49 +432,41 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
                     key={s.id}
                     onMouseEnter={() => setHoverStory(true)}
                     onMouseLeave={() => setHoverStory(false)}
-                    className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 border-b-2 border-ink py-5 sm:gap-x-6"
+                    className={first ? "pb-8 pt-7 sm:col-span-2" : "border-t border-ink/25 pb-6 pt-5"}
                   >
-                    <span aria-hidden className={`font-head font-extrabold leading-[0.85] tracking-[-0.04em] tabular-nums ${first ? "text-[56px] sm:text-[84px]" : "text-[40px] sm:text-[56px]"}`}>
-                      {i + 1}
-                    </span>
                     <div className="min-w-0" data-story={s.id}>
-                      <h2 className={`font-head font-extrabold leading-[1.08] tracking-[-0.025em] ${first ? "text-[24px] sm:text-[34px]" : "text-[20px] sm:text-[24px]"}`}>
+                      <h2 className={`font-head font-extrabold ${first ? "text-[36px] leading-[1.02] tracking-[-0.04em] sm:text-[56px] lg:text-[64px]" : "text-[22px] leading-[1.14] tracking-[-0.025em] sm:text-[25px]"}`}>
                         {ai ? (
-                          <Link href={`/hir/${s.id}/`} className="underline decoration-transparent decoration-2 underline-offset-[5px] hover:decoration-ink">
+                          <Link href={`/hir/${s.id}/`} className="decoration-[3px] underline-offset-[6px] hover:underline">
                             {ai.headline}
                           </Link>
                         ) : (
                           renderSegs(markTerms(s.title, explains))
                         )}
                       </h2>
-                      {first && ai && <p className="mt-2.5 max-w-[60ch] font-text text-[17px] leading-[1.5] sm:text-[19px]">{ai.lede}</p>}
-                      <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-head text-[13px] text-ink-soft">
+                      {ai && !saysTheSame(ai.headline, ai.lede) && (
+                        <p className={`font-text ${first ? "mt-4 max-w-[58ch] text-[20px] leading-[1.45] sm:text-[23px]" : "mt-2 line-clamp-3 text-[17px] leading-[1.45]"}`}>
+                          {first ? renderSegs(markAiTerms(ai.lede, s.id, ai.terms, new Set())) : ai.lede}
+                        </p>
+                      )}
+                      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-head text-[13px] text-ink-soft">
                         <span className="font-semibold text-ink">{ai?.category ?? s.category}</span>
                         <span>{at(s.latest)}</span>
-                        {ai && <span>{readMinutes(ai)} perc olvasás</span>}
                         <Coverage outlets={outlets.filter((o) => o.group === s.group)} reported={s.reports.map((r) => r.outlet)} failed={failed} />
                       </div>
                       {ai && ai.terms.length > 0 && (
                         <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1.5 font-head text-[14px]">
                           <span className="text-ink-soft">Benne:</span>
-                          {ai.terms.slice(0, 3).map((t, n) => (
-                            <button
-                              key={t.term}
-                              type="button"
-                              className="term-mark font-semibold"
-                              onClick={(ev) => openTerm(aiTermId(s.id, n), ev.currentTarget)}
-                            >
+                          {ai.terms.slice(0, first ? 4 : 2).map((t, n) => (
+                            <button key={t.term} type="button" className="term-mark font-semibold" onClick={(ev) => openTerm(aiTermId(s.id, n), ev.currentTarget)}>
                               {t.term}
                             </button>
                           ))}
                         </p>
                       )}
                       {first && ai && (
-                        <Link
-                          href={`/hir/${s.id}/`}
-                          className="mt-4 inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-head text-[15px] font-bold text-paper hover:bg-ink/85"
-                        >
-                          Olvasd el, elmagyarázva <ArrowRight className="h-4 w-4" aria-hidden />
+                        <Link href={`/hir/${s.id}/`} className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-head text-[15px] font-bold text-paper hover:bg-ink/85">
+                          Olvasd el, elmagyarázva
                         </Link>
                       )}
                     </div>
@@ -464,18 +474,14 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
                 );
               })}
             </ol>
-            <a href={writtenCount ? "#kiirva" : "#friss"} className="mt-5 inline-flex items-center gap-2 font-head text-[15px] font-bold underline underline-offset-[4px] hover:bg-marker">
-              Az összes friss hír <ArrowDown className="h-4 w-4" aria-hidden />
-            </a>
-          </div>
+          </section>
+          {dailyIsFresh(feed?.daily, ref) && <DailyBrief daily={feed!.daily!} stories={stories} />}
         </div>
-      </section>
-
-      {dailyIsFresh(feed?.daily, ref) && <DailyBrief daily={feed!.daily!} stories={stories} />}
+      </div>
 
       {/* FOR YOU: stories matching the reader's outlets, authors, categories and topics; a prompt when none are set. */}
       <section aria-labelledby="neked" data-section="neked" className="border-b-2 border-ink">
-        <div className="mx-auto max-w-[1240px] px-5 py-8">
+        <div className={`mx-auto max-w-[1240px] px-5 ${mine.length ? "py-8" : "py-4"}`}>
           {mine.length > 0 ? (
             <>
               <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
@@ -536,10 +542,6 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
         </div>
       </section>
 
-      {headlines.length > 0 && (
-        <Ticker items={headlines.slice(0, 14).map((s) => ({ title: s.title, url: s.reports[0].url, outlet: plainName(s.reports[0].outlet) }))} />
-      )}
-
       {/* Category filter: applies to every list below. */}
       <nav aria-label="Rovatok" className="sticky top-0 z-30 border-b-2 border-ink bg-paper/95 backdrop-blur">
         <div className="mx-auto flex max-w-[1240px] gap-1 overflow-x-auto px-5 py-2.5">
@@ -552,6 +554,7 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
                 setTab(t);
                 setRowLimit(ROWS_STEP);
                 setStoryLimit(STORIES_STEP);
+                setNewsLimit(NEWS_STEP);
               }}
               className={`shrink-0 rounded-full px-4 py-1.5 font-head text-[14px] font-bold ${
                 tab === t ? "bg-ink text-paper" : "text-ink hover:bg-mist"
@@ -574,8 +577,8 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
       </>
       )}
 
-      <div className="mx-auto grid max-w-[1240px] gap-x-14 px-5 pt-10 lg:grid-cols-[minmax(0,1fr)_380px]">
-        <div className="min-w-0">
+      <div className={`mx-auto max-w-[1240px] px-5 pt-10 ${pageAi ? "grid gap-x-14 lg:grid-cols-[minmax(0,1fr)_380px]" : ""}`}>
+        <div className={pageAi ? "min-w-0" : "grid min-w-0 gap-x-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]"}>
           {page && pageAi ? (
             <StoryPage
               story={page}
@@ -589,6 +592,7 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
               onParagraph={(i) => showParagraph(page.id, i)}
               mood={heroMood}
               narrow={isNarrow}
+              related={related}
             />
           ) : (
           <>
@@ -596,20 +600,18 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
           {written.length > 0 && (
             <section aria-labelledby="kiirva" className="pb-12">
               <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                <h2 id="kiirva" className="scroll-mt-20 font-head text-[34px] font-extrabold tracking-[-0.03em]">
+                <h2 id="kiirva" className="scroll-mt-20 font-head text-[30px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">
                   Friss hírek, elmagyarázva
                 </h2>
                 <p className="font-head text-[13px] text-ink-soft">
-                  Frissítve <time dateTime={ref}>{at(ref)}</time>, félóránként
+                  Frissítve: <time dateTime={ref}>{at(ref)}</time>
                 </p>
               </div>
               <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
-                A legfrissebb elöl. Ezeket a híreket az AI több lap címei és bevezetői alapján írta meg, saját szavaival, és
-                minden mondatát összevetettük a forrásokkal. Hogy hogyan,{" "}
+                Az AI írta több lap alapján, és minden mondatot összevetettünk a forrásokkal.{" "}
                 <Link href="/hogyan-dolgozunk/" className="underline underline-offset-[3px] hover:bg-marker">
-                  itt olvashatod
+                  Hogyan dolgozunk
                 </Link>
-                .
               </p>
               {writtenShown.length === 0 ? (
                 <p className="mt-6 font-text text-[17px] italic text-ink-soft">Ebben a rovatban most nincs kiírt hír.</p>
@@ -633,30 +635,18 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
           )}
 
           {/* 2. LATEST: every other story as a headline row, newest first. */}
-          <section aria-labelledby="friss" className={`pb-14 ${written.length > 0 ? "border-t-2 border-ink pt-8" : ""}`}>
+          <section aria-labelledby="friss" className={`pb-14 ${written.length > 0 ? "border-t-2 border-ink pt-8 lg:border-t-0 lg:pt-0" : "lg:col-span-2"}`}>
             <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-              <h2 id="friss" className="scroll-mt-20 font-head text-[34px] font-extrabold tracking-[-0.03em]">
+              <h2 id="friss" className="scroll-mt-20 font-head text-[30px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">
                 {written.length > 0 ? "Legújabb címek" : "Friss hírek"}
               </h2>
               <p className="font-head text-[13px] text-ink-soft">
-                Frissítve <time dateTime={ref}>{at(ref)}</time>, félóránként
+                Frissítve: <time dateTime={ref}>{at(ref)}</time>
               </p>
             </div>
             <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
-              A legújabb elöl, ahogy a források megírták; ezeket még nem írtuk ki. Ha valamit nem értesz bennük, jelöld ki.
+              Ahogy a lapok megírták. Ha valamit nem értesz bennük, jelöld ki.
             </p>
-            <dl className="mt-4 grid max-w-[70ch] grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1 font-head text-[13px] leading-snug">
-              {[
-                ["hu", `Magyar lapok (${groupNames("hu").length})`],
-                ["eu", "Az EU intézményei"],
-                ["world", "Nemzetközi lapok"],
-              ].map(([g, label]) => (
-                <div key={g} className="contents">
-                  <dt className="font-semibold">{label}</dt>
-                  <dd className="text-ink-soft">{groupNames(g).join(", ")}</dd>
-                </div>
-              ))}
-            </dl>
             {failed.length > 0 && (
               <p className="mt-2 font-head text-[13px] text-ink-soft">
                 Most nem érhető el: {failed.map(plainName).join(", ")}. A szaggatott cella ezt jelöli.
@@ -689,20 +679,36 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
                 Továbbiak <span className="font-semibold text-ink-soft">({rowsInTab.length - rowLimit})</span>
               </button>
             )}
+            <details className="mt-6 border-t border-ink/12 pt-4 font-head text-[13px]">
+              <summary className="cursor-pointer font-semibold">Honnan jönnek a címek?</summary>
+              <dl className="mt-3 grid max-w-[70ch] grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1 font-head text-[13px] leading-snug">
+              {[
+                ["hu", `Magyar lapok (${groupNames("hu").length})`],
+                ["eu", "Az EU intézményei"],
+                ["world", "Nemzetközi lapok"],
+              ].map(([g, label]) => (
+                <div key={g} className="contents">
+                  <dt className="font-semibold">{label}</dt>
+                  <dd className="text-ink-soft">{groupNames(g).join(", ")}</dd>
+                </div>
+              ))}
+            </dl>
+            </details>
           </section>
 
           {/* 3. OUR OWN: short reports from official sources with every key term explained. */}
           {newsShown.length > 0 && (
-            <section aria-labelledby="elmagyarazva" className="border-t-2 border-ink pt-8">
-              <h2 id="elmagyarazva" className="scroll-mt-20 font-head text-[34px] font-extrabold tracking-[-0.03em]">
-                A hét hírei, ellenőrzött forrásból
+            <section aria-labelledby="elmagyarazva" className="border-t-2 border-ink pb-10 pt-8 lg:col-span-2">
+              <h2 id="elmagyarazva" className="scroll-mt-20 font-head text-[30px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">
+                Kézzel írt hírek, hivatalos forrásból
               </h2>
               <p className="mb-8 mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
-                Ezeket mi írtuk meg röviden, hivatalos forrásokból, és minden fontos fogalmat kézzel ellenőrzött magyarázattal
-                láttunk el.
+                Nem mai hírek: azokat az ügyeket írtuk meg bennük, amelyekre később is vissza lehet lapozni. Minden fontos
+                fogalomhoz kézzel ellenőrzött magyarázat tartozik.
               </p>
-              {newsShown.map((n, i) => (
-                <article key={n.slug} id={n.slug} data-news={n.slug} className={`scroll-mt-20 ${i === 0 ? "pb-12" : "border-t border-ink/12 py-12"}`}>
+              <div className="grid gap-x-14 lg:grid-cols-2">
+              {newsShown.map((n) => (
+                <article key={n.slug} id={n.slug} data-news={n.slug} className="scroll-mt-20 border-t border-ink/20 py-8">
                   <p className="font-head text-[13px] text-ink-soft">
                     <span className="font-semibold text-ink">{n.category}</span>
                     <span className="mx-2" aria-hidden>
@@ -710,7 +716,7 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
                     </span>
                     <time dateTime={n.date}>{dateFmt.format(new Date(`${n.date}T12:00:00Z`))}</time>
                   </p>
-                  <h3 className="mt-2 font-head text-[28px] font-extrabold leading-[1.1] tracking-[-0.025em] sm:text-[32px]">{n.headline}</h3>
+                  <h3 className="mt-2 font-head text-[25px] font-extrabold leading-[1.12] tracking-[-0.025em] sm:text-[28px]">{n.headline}</h3>
                   <p className="mt-4 font-text text-[20px] leading-[1.48]">{n.lede}</p>
                   <div className="mt-4 max-w-[64ch] space-y-4 font-text text-[18px] leading-[1.62]">
                     {n.body.map((p, j) => (
@@ -741,17 +747,25 @@ export function NewsReader({ news, explains, feed, storyId, countries = [] }: Pr
                   </p>
                 </article>
               ))}
+              </div>
+              {newsInTab.length > newsLimit && (
+                <button type="button" onClick={() => setNewsLimit(newsInTab.length)} className="rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker">
+                  Mind mutatása <span className="font-semibold text-ink-soft">({newsInTab.length - newsLimit})</span>
+                </button>
+              )}
             </section>
           )}
           </>
           )}
         </div>
 
-        {/* Desktop: sticky margin note. Mobile: bottom sheet. */}
+        {/* Story page: a sticky margin note. Front page: a card at the bottom right. Phones: a bottom sheet. */}
         <aside
           aria-label="Magyarázat"
-          className={`note-panel fixed inset-x-0 bottom-0 z-40 max-h-[78vh] lg:sticky lg:inset-auto lg:top-20 lg:z-auto lg:block lg:max-h-[calc(100vh-6rem)] lg:self-start ${
-            sheetOpen ? "translate-y-0" : "translate-y-full lg:translate-y-0"
+          className={`note-panel fixed inset-x-0 bottom-0 z-40 max-h-[78vh] ${
+            pageAi
+              ? `lg:sticky lg:inset-auto lg:top-20 lg:z-auto lg:block lg:max-h-[calc(100vh-6rem)] lg:self-start ${sheetOpen ? "translate-y-0" : "translate-y-full lg:translate-y-0"}`
+              : `note-float lg:left-auto lg:right-6 lg:bottom-6 lg:w-[400px] ${sheetOpen ? "translate-y-0" : "translate-y-[110%]"}`
           }`}
         >
           <div ref={noteRef} className="note-paper max-h-[78vh] overflow-y-auto lg:max-h-[calc(100vh-6rem)]">

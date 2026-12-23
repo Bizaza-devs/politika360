@@ -3,19 +3,18 @@ import { Footer } from "@/components/Footer";
 import { NewsReader } from "@/components/NewsReader";
 import { Waitlist } from "@/components/Waitlist";
 import { COUNTRY_INFO } from "@/lib/countries";
+import { frontFeed } from "@/lib/slim";
 import { getExplains, getFeed, getNews } from "@/lib/news";
-
-const dateFmt = new Intl.DateTimeFormat("hu-HU", { weekday: "long", month: "long", day: "numeric", timeZone: "Europe/Budapest" });
 
 export default function Home() {
   const news = getNews();
   const explains = getExplains();
-  const feed = getFeed();
+  const feed = frontFeed(getFeed());
   if (news.length === 0) throw new Error("No news in content/news – run `npm run sync` after the content is written.");
 
   return (
     <>
-      <Header date={dateFmt.format(feed ? new Date(feed.generatedAt) : new Date())} />
+      <Header />
       <main id="hirek" className="flex-1">
         <NewsReader news={news} explains={explains} feed={feed} countries={COUNTRY_INFO.map(({ name, slug }) => ({ name, slug }))} />
 
@@ -33,7 +32,7 @@ export default function Home() {
                 <div>
                   <h3 className="font-head text-[17px] font-bold">Amit csinálunk</h3>
                   <ul className="mt-3 space-y-2.5 font-text text-[17px] leading-snug">
-                    <li>Félóránként összegyűjtjük a címeket 13 magyar lapból, az uniós intézményektől és nemzetközi lapoktól, és egybevonjuk, ami ugyanarról szól.</li>
+                    <li>Naponta többször összegyűjtjük a címeket 13 magyar lapból, az uniós intézményektől és nemzetközi lapoktól, és egybevonjuk, ami ugyanarról szól.</li>
                     <li>A lapokra linkelünk, a cikkeiket nem másoljuk.</li>
                     <li>A legalább három lap által megírt híreket a Gemini AI semlegesen, saját szavaival kiírja, és elmagyarázza a fogalmakat. Ezt mindig jelöljük, és nem másol szöveget.</li>
                     <li>A saját rövid híreink hivatalos forrásra épülnek, a magyarázatok ellenőrzöttek.</li>
@@ -61,7 +60,7 @@ export default function Home() {
             <div id="varolista" className="self-start rounded-2xl border-2 border-ink p-6 shadow-[5px_5px_0_var(--color-ink)]">
               <h2 className="font-head text-[22px] font-extrabold tracking-[-0.02em]">Az app még készül</h2>
               <p className="mt-2 font-text text-[17px] leading-snug">
-                Hagyd itt az e-mail-címed, és szólunk, amikor telefonra is letölthető.
+                Így néz majd ki a várólista. Ez még csak minta: a címed nem megy el sehova, és nem is mentjük.
               </p>
               <div className="mt-5">
                 <Waitlist />

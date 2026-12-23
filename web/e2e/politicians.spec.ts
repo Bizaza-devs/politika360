@@ -28,7 +28,7 @@ test("the menu leads to the politicians' list", async ({ page }) => {
 test("list: grouped by office, searchable, every card opens a page", async ({ page }) => {
   const errors = watchErrors(page);
   await page.goto("politikusok/");
-  for (const g of ["Állami vezetők", "Kormány", "Pártok és frakciók", "Európai Parlament", "Budapest"]) {
+  for (const g of ["Állami vezetők", "Kormány", "Pártok és frakciók", "Európai Parlament", "Budapest", "Korábbi miniszterelnökök"]) {
     await expect(page.getByRole("heading", { level: 2, name: g })).toBeVisible();
   }
   const cards = page.locator("[data-person]");
@@ -109,4 +109,16 @@ test("today's stories still have their pages next to the archived ones", async (
   const r = await page.goto("hir/s-8736d9df1f/");
   expect(r?.status()).toBe(200);
   await expect(page.locator("h1")).toBeVisible();
+});
+
+test("the office chart lists prime ministers and presidents since 1990 and links to their pages", async ({ page }) => {
+  await page.goto("politikusok/");
+  const chart = page.locator("[data-offices]");
+  await expect(chart.locator("ul").nth(0).locator("li")).toHaveCount(9);
+  await expect(chart.locator("ul").nth(1).locator("li")).toHaveCount(8);
+  await chart.getByText("Pontos dátumok és források").click();
+  await expect(chart.locator("ol").first()).toContainText("Antall József 1990. május 23.");
+  await chart.getByRole("link", { name: /^Horn Gyula/ }).click();
+  await expect(page).toHaveURL(/\/politikusok\/horn-gyula\/$/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Horn Gyula");
 });

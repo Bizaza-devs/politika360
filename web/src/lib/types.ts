@@ -104,6 +104,8 @@ export interface StoryAi {
   model: string;
   generatedAt: string;
   basedOn: number;
+  /** Reading time, filled in when the body is left out of the front page's data (lib/slim.ts). */
+  minutes?: number;
 }
 
 export interface FeedStory {
@@ -156,6 +158,10 @@ export interface DailySummary {
   basedOn: string[];
   check?: { items: number; dropped: number; verified: boolean };
 }
+
+/** About 200 words a minute, rounded, at least one. */
+export const readMinutes = (ai: StoryAi) =>
+  ai.minutes ?? Math.max(1, Math.round([ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length / 200));
 
 /** The written-out version of a story, if the pipeline produced one in the current format. */
 export const writeUp = (s: FeedStory): StoryAi | null => (s.ai && s.ai.v >= 2 && Array.isArray(s.ai.body) ? s.ai : null);

@@ -37,7 +37,7 @@ export default function HowWeWork() {
 
           <h2 className={H2}>Honnan jönnek a hírek?</h2>
           <p className={P}>
-            Félóránként letöltjük a lapok nyilvános hírcsatornáit (RSS), és összevonjuk a címeket, amelyek ugyanarról szólnak. Csak a címet és a
+            Naponta többször letöltjük a lapok nyilvános hírcsatornáit (RSS), és összevonjuk a címeket, amelyek ugyanarról szólnak. Csak a címet és a
             rövid bevezetőt használjuk, a cikkek szövegét nem. Minden hírnél felsoroljuk, melyik lap írt róla, és a cikkükre linkelünk.
           </p>
           <ul className="mt-4 space-y-2 font-head text-[15px] leading-snug">

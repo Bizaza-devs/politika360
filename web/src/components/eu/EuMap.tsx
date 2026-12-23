@@ -83,12 +83,12 @@ export function EuMap({ countries, verifiedAt }: Props) {
             viewBox={`0 0 ${map.width} ${map.height}`}
             role="group"
             aria-label="Az Európai Unió 27 tagállama. Válassz egy országot."
-            className="h-auto w-full rounded-2xl border-[1.5px] border-ink bg-[#f6f8fb]"
+            className="h-auto w-full rounded-2xl border-[1.5px] border-ink bg-mist/40"
           >
             {shapes
               .filter((s) => !s.member)
               .map((s) => (
-                <path key={`n-${s.code}-${s.d.length}`} d={s.d} className="fill-[#dfe3ea] stroke-white [stroke-width:0.8]" aria-hidden />
+                <path key={`n-${s.code}-${s.d.length}`} d={s.d} className="fill-land stroke-paper [stroke-width:0.8]" aria-hidden />
               ))}
             {memberShapes.map((s) => {
               const c = byCode[s.code];
@@ -129,7 +129,7 @@ export function EuMap({ countries, verifiedAt }: Props) {
 
         {/* Every screen: the list (on phones it replaces the map). */}
         <nav aria-label="Tagállamok listája" className="md:mt-8">
-          <h2 className="font-head text-[13px] font-bold uppercase tracking-[0.1em] md:sr-only">A 27 tagállam</h2>
+          <h2 className="font-head text-[13px] font-bold md:sr-only">A 27 tagállam</h2>
           <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 md:mt-0 md:hidden">
             {sorted.map((c) => (
               <li key={c.code}>
@@ -219,7 +219,7 @@ export function EuMap({ countries, verifiedAt }: Props) {
                   <span className="md:hidden">Koppints lent egy tagállamra.</span> Megmutatom, ki vezeti, milyen a parlamentje,
                   és hány EP-képviselőt választ.
                 </p>
-                <p className="mt-3 font-head text-[12.5px] text-ink-soft">Az adatok ellenőrzésének napja: {dayFmt.format(new Date(`${verifiedAt}T12:00:00Z`))}.</p>
+                <p className="mt-3 font-head text-[12.5px] text-ink-soft">Az adatok ellenőrzésének napja: {dayFmt.format(new Date(`${verifiedAt}T12:00:00Z`))}</p>
               </div>
             </div>
           )}

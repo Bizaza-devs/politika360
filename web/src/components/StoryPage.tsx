@@ -4,12 +4,14 @@ import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, BookOpen, MessageCircleQuestion, Sparkles } from "lucide-react";
 import { topicsForTerms } from "@/lib/topicLinks";
-import { aiTermId, markAiTerms, type FeedStory, type Outlet, type Segment, type StoryAi } from "@/lib/types";
+import { aiTermId, markAiTerms, readMinutes, type FeedStory, type Outlet, type Segment, type StoryAi } from "@/lib/types";
 import { Coverage } from "./Coverage";
 import { Joey3D } from "./Joey3D";
 import type { JoeyState } from "./Joey";
 import { ReportError } from "./ReportError";
 import { linkNames } from "./PeopleText";
+import { StoryTools } from "./StoryTools";
+import type { RelatedStory } from "@/lib/related";
 
 type Props = {
   story: FeedStory;
@@ -24,11 +26,14 @@ type Props = {
   onParagraph: (i: number) => void;
   mood: JoeyState;
   narrow: boolean;
+  related: RelatedStory[];
 };
 
 const genFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Budapest" });
 
-const H = "font-head text-[13px] font-bold uppercase tracking-[0.1em]";
+const dayFmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", timeZone: "Europe/Budapest" });
+
+const H = "font-head text-[20px] font-extrabold tracking-[-0.015em]";
 
 /**
  * One written-out story on its own page (/hir/<id>/): headline, lede, "Amit tudunk" (the facts the outlets share,
@@ -36,18 +41,19 @@ const H = "font-head text-[13px] font-bold uppercase tracking-[0.1em]";
  * the separate "Háttér" section with where each sentence came from, "Miért fontos?", the terms, every source
  * with a link, and an error-report link.
  */
-export function StoryPage({ story, ai, outlets, failed, outletName, when, renderSegs, onOpenTerm, onParagraph, mood, narrow }: Props) {
+export function StoryPage({ story, ai, outlets, failed, outletName, when, renderSegs, onOpenTerm, onParagraph, mood, narrow, related }: Props) {
   const used = new Set<number>();
   const paras = ai.body.map((p) => markAiTerms(p, story.id, ai.terms, used));
   // Politicians' names link to their page, once per story, at the first mention (lede, then body, then the rest).
   const seenNames = new Set<string>();
   const withNames = (segs: Segment[]) =>
     segs.map((s, k) => (s.kind === "text" ? <Fragment key={k}>{linkNames(s.text, seenNames)}</Fragment> : <Fragment key={k}>{renderSegs([s])}</Fragment>));
-  const words = [ai.lede, ...ai.body].join(" ").split(/\s+/).filter(Boolean).length;
-  const minutes = Math.max(1, Math.round(words / 200));
+  const minutes = readMinutes(ai);
   const anchor = (i: number) => `${story.id}-r${i}`;
   const views = ai.views ?? [];
-  const split = ai.v >= 5; // v5+ separates shared facts from what single outlets write
+  // v5+ separates shared facts from what single outlets write. When the lede holds every shared fact, there is no body
+  // and so no "Amit tudunk" heading over nothing.
+  const split = ai.v >= 5 && ai.body.length > 0;
   const sections = {
     known: `${story.id}-amit-tudunk`,
     views: `${story.id}-ki-mit-ir`,
@@ -87,9 +93,11 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
         {linkNames(ai.lede, seenNames)}
       </p>
 
+      <StoryTools title={ai.headline} text={[ai.lede, ...ai.body].join("\n")} />
+
       {/* Joey beside the text: he is the one who explains what you select. */}
       <div className="mt-6 flex max-w-[64ch] items-center gap-3 rounded-2xl bg-mist/50 p-3 pr-5">
-        <Joey3D state={mood} fallbackSize={narrow ? 56 : 64} className="h-[72px] w-[72px] shrink-0" label="Joey, a Politika360 kabalája" />
+        <Joey3D state={mood} fallbackSize={narrow ? 56 : 64} className="joey-disc h-[72px] w-[72px] shrink-0 rounded-full" label="Joey, a Politika360 kabalája" />
         <p className="font-text text-[16px] leading-snug">
           Ha valamit nem értesz, <span className="hero-mark">jelöld ki</span>, és elmagyarázom. A kiemelt szavakra koppintva is.
         </p>
@@ -275,6 +283,26 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
           ))}
         </ul>
       </section>
+
+      {related.length > 0 && (
+        <nav aria-labelledby={`${story.id}-kapcsolodo`} data-related className="mt-10 max-w-[64ch] border-t-2 border-ink pt-5">
+          <h2 id={`${story.id}-kapcsolodo`} className={H}>
+            Kapcsolódó hírek
+          </h2>
+          <ul className="mt-2">
+            {related.map((r) => (
+              <li key={r.id} className="border-b border-ink/15 py-3 last:border-b-0">
+                <Link href={`/hir/${r.id}/`} className="font-head text-[18px] font-bold leading-snug decoration-2 underline-offset-[4px] hover:underline">
+                  {r.headline}
+                </Link>
+                <time dateTime={r.latest} className="mt-0.5 block font-head text-[13px] text-ink-soft">
+                  {dayFmt.format(new Date(r.latest))}
+                </time>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       <footer className="mt-8 max-w-[64ch] space-y-3 border-t border-ink/15 pt-4 font-head text-[13px] text-ink-soft">
         <p className="flex items-start gap-1.5 text-[12.5px] leading-snug">
