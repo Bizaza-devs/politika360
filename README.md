@@ -4,7 +4,7 @@
 
 **"We don't tell you who to vote for. We show you what it's about."**
 
-Politika360 is a Hungarian political news explainer for 16–25 year olds. Every 30 minutes it collects headlines from 13 Hungarian outlets across the political spectrum, the EU institutions' press releases and four international outlets, groups the ones about the same story, and shows who covered it. Stories covered by at least three outlets are **written out** by Gemini as a short, neutral news item in its own words, with the key terms highlighted and explained. Readers can **select any text** and get it explained in the context of that article: what it means there and why it matters. School project, 2026.
+Politika360 is a Hungarian political news explainer for 16–25 year olds. Every 30 minutes it collects headlines from 13 Hungarian outlets across the political spectrum, the EU institutions' press releases and 37 international outlets, groups the ones about the same story, and shows who covered it. Stories covered by at least three outlets are **written out** by Gemini as a short, neutral news item in its own words, with the key terms highlighted and explained. Readers can **select any text** and get it explained in the context of that article: what it means there and why it matters. School project, 2026.
 
 **Live site:** https://bizaza-devs.github.io/politika360/
 
@@ -13,10 +13,10 @@ The site's text is Hungarian; code, comments and docs are English.
 ## How it works
 
 ```
- 20 public RSS feeds ──► pipeline/ (GitHub Actions, every 30 min)
+ 53 public RSS feeds ──► pipeline/ (GitHub Actions, every 30 min)
  (13 Hungarian,            1. fetch feeds (one polite request per source)
   3 EU institutions,       2. keep the last 48 hours (Hungarian: political headlines only)
-  4 international)         3. group headlines about the same story, per source group
+  37 international)        3. group headlines about the same story, per source group
                            4. Gemini writes out stories with enough sources: headline, lede,
                               paragraphs whose length follows the sources, a separate
                               background section (Wikipedia + our explanations), why it
@@ -33,7 +33,7 @@ The site's text is Hungarian; code, comments and docs are English.
 
 | Path | What |
 |---|---|
-| `pipeline/` | The news pipeline (Node 22+, no framework). `src/outlets.mjs` lists the 20 sources in three groups, `src/feeds.mjs` fetches and filters, `src/cluster.mjs` groups stories, `src/gemini.mjs` writes the stories out, `src/run.mjs` ties it together |
+| `pipeline/` | The news pipeline (Node 22+, no framework). `src/outlets.mjs` lists the 53 sources in three groups, `src/feeds.mjs` fetches and filters, `src/cluster.mjs` groups stories, `src/gemini.mjs` writes the stories out, `src/run.mjs` ties it together |
 | `data/articles.json` | Pipeline output: stories, which outlets covered each one, and the AI text. Also published at `<site>/data/articles.json` |
 | `web/` | Next.js 16 + Tailwind 4 site, static export for GitHub Pages |
 | `web/e2e/` | Playwright interaction tests (every button and link) and a fixture data file |
@@ -80,7 +80,7 @@ If you prefer fewer commits, change the cron to hourly (`"7 * * * *"`) or daily 
 
 ## What the site shows
 
-1. **Napi kiemelés (today's highlights):** a dateline with when the page was updated and what it is built from, then "Ma ennyit érdemes tudni." with a highlighter stroke drawn over it once. Below it today's top three written stories, numbered: the written stories from the last 24 hours with the most sources, Hungarian and EU first (a world story counts half, so it leads only when clearly more covered; `pickTop` in `web/src/lib/personalize.ts`), the first with its lede and "Olvasd el, elmagyarázva", each with its category, time, reading time, coverage dots and its key terms as highlighted words you can tap to open their explanation.
+1. **Napi kiemelés (today's highlights):** a dateline with when the page was updated and what it is built from, then "Ma ennyit érdemes tudni." with a highlighter stroke drawn over it once. Below it today's top three written stories, numbered: the written stories from the last 24 hours with the most sources, Hungarian and EU first (a world story counts a fifth, because that group has many more outlets, so it leads only when clearly more covered; `pickTop` in `web/src/lib/personalize.ts`), the first with its lede and "Olvasd el, elmagyarázva", each with its category, time, reading time, coverage dots and its key terms as highlighted words you can tap to open their explanation.
    **Joey in 3D** sits beside the stories (above them on phones) with his one-line how-to. He is built with three.js from the same Avatar Lab character file as the 2D Joey (`web/src/joey.avatar.json`): each body part is a rounded primitive (capsule body, cylinder cap, clip, feet) with toon shading and an ink outline, so he matches the 2D figure from every side. He breathes, looks toward the pointer, wiggles while an answer loads and hops when an explanation opens. three.js (about 540 KB) is only downloaded for the 3D version: on wide screens after the page loads, on phones only when Joey scrolls into view or is tapped, with data saver on only when tapped. With reduced motion or without WebGL the 2D Joey stays.
    **3 perc alatt a nap**, right under the landing: 5-7 one- or two-sentence items about the day's top stories, each linking to the story (or, if it is not written out, to the outlet), with the date and "kb. 3 perc". Written by the pipeline (`pipeline/src/daily.mjs`) under the same rules as the stories: every item cites one story, numbers must appear in it, the banned and loaded word lists apply, long runs copied from a headline are dropped, and the verification call removes items the story does not support. It is written once a day (the first run after midnight, Budapest time) and again when at least two of the top five stories change (at most every two hours); otherwise the previous one is kept. Stored as `daily` in `data/articles.json`; hidden when older than two days.
    **Neked:** stories matching the reader's outlets, authors, categories and topics ("Mi érdekel?" in the Fiókom panel), most matches first, then the newest, with the reason ("Mert érdekel: Telex, EU"). Shown once: they are left out of the lists below. Without preferences it is a one-line prompt. Preferences work without an account (this browser only).
@@ -98,7 +98,7 @@ Who covered a story is shown as a quiet row of dots, one per outlet in its group
 
 7. **Politikusok** (`/politikusok/`, in the menu): a quick wiki of about 20 Hungarian politicians, searchable and grouped by office (never by "side"). Each person has a page (`/politikusok/<slug>/`) with a photo (Wikimedia Commons, with author and licence), base facts from Wikidata, and a **timeline read top to bottom**: each period has its years and a short neutral title beside it (above it on phones), 2-4 sentences in our own words with footnotes, its sources, and "Cikkek ebből az időszakból", our archived stories from that time. Periods slide in one by one as you scroll (not with reduced motion). At the end: "Legutóbbi cikkek róla". A politician's name in a story (lede, body, "Ki mit ír", "Háttér") links to their page once per story, and a Wikipedia person card in the explanation note links there too. See "Politicians" below.
 
-Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 2 outlets cover them.
+Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 3 outlets cover them.
 
 ### Explanations in context
 
@@ -137,6 +137,17 @@ How it works: Supabase Auth is email-based, so the site maps a username to a syn
 If sign-up says the login address domain is not accepted (Supabase rejects some reserved domains), set a domain you own instead, **before anyone signs up** (changing it later locks existing accounts out): `gh variable set AUTH_EMAIL_DOMAIN --body "users.<your-domain>"`, then redeploy.
 
 Privacy: preferred outlets can say something about a reader's views, so they are stored only in the browser unless the reader signs in, and then only in their own row; "Mindet törlöm" clears them. Deleting a user in Authentication → Users deletes all their rows.
+
+## News per country
+
+`/orszagok/` lists 42 European countries (the 27 EU members and 15 others), and each has its own page (`/orszagok/<slug>/`) with what its own press is reporting, in Hungarian. The front page has a country menu next to the category tabs, and the EU map's panel links to the country's news.
+
+- **Sources:** `pipeline/src/countries.mjs`, about 550 outlets, at most 20 per country, public broadcasters and agencies first. Only feeds that answer the pipeline are listed. Sites that refuse automated requests (HTTP 403) are left out, not worked around, so some countries have fewer (Montenegro and Belarus: 4). Russian outlets under EU broadcasting sanctions are not included. Outlets are never labelled politically; state news agencies have it in their name.
+- **`pipeline/src/country-news.mjs`** runs after the main pipeline in the same job, up to 20 countries per run (`MAX_COUNTRIES_PER_RUN`), the longest waiting first and each at most every 3 hours. It takes the last 36 hours' headlines, outlets in turn, and Gemini picks up to 12 political stories, groups the ones about the same event, and writes a Hungarian headline and at most two sentences. Result: `data/countries/<CODE>.json`; a story stays for three days.
+- **Checks:** every story rests on one named headline and lead; every number must be in it; the same banned and loaded word lists apply as for the Hungarian news; text that is not Hungarian, or still has Greek or Cyrillic letters, is refused; then the verification call drops what the source does not support. If that call fails, nothing new is published for the country.
+- The page always shows each outlet's **original headline** as the link to its article. Before a country's first translation the original headlines are shown, and the page says so.
+- **Hungary's** page uses the main feed (`data/articles.json`).
+- **`feed-check.yml`** tests every feed weekly and whenever the list changes, from GitHub Actions, where the pipeline runs. On a push it also prints a preview of the country pages without publishing anything. Locally: `cd pipeline && node scripts/check-country-feeds.mjs`.
 
 ## News archive
 

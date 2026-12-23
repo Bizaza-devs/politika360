@@ -27,7 +27,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     permissions:
       contents: write # to commit data/articles.json
     outputs:
@@ -53,7 +53,7 @@ jobs:
       - id: countries
         name: National news per country
         continue-on-error: true # a problem here must not hold back the Hungarian news
-        timeout-minutes: 12
+        timeout-minutes: 15
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
