@@ -12,10 +12,14 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: feed-check-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: pipeline
@@ -28,17 +32,12 @@ jobs:
           cache-dependency-path: pipeline/package-lock.json
       - run: npm ci
       - run: node scripts/check-country-feeds.mjs
-      # Builds every country page from scratch, without publishing anything: the result is an artifact to look at.
+      # Builds every country page from scratch, without publishing anything: the log shows the first stories.
       - name: Preview the country pages
         if: always() && github.event_name != 'schedule'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          MAX_COUNTRIES_PER_RUN: 27
+          MAX_COUNTRIES_PER_RUN: 60
           COUNTRIES_DIR: ${{ runner.temp }}/countries
-        run: node src/country-news.mjs
-      - uses: actions/upload-artifact@v4
-        if: always() && github.event_name != 'schedule'
-        with:
-          name: country-preview
-          path: ${{ runner.temp }}/countries
+        run: node src/country-news.mjs --print

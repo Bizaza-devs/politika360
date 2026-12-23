@@ -1,7 +1,7 @@
 // National news, per country (see countries.mjs): fetch every national feed -> pick, group and translate the political
 // headlines with Gemini -> data/countries/<CODE>.json. Runs after the main pipeline (run.mjs) in the same job.
 //
-// Usage:  node src/country-news.mjs [--no-ai] [--only BG,IE]
+// Usage:  node src/country-news.mjs [--no-ai] [--only BG,IE] [--print]
 // Env:    GEMINI_API_KEY, GEMINI_MODEL     as in run.mjs; without a key a country keeps its earlier translations, and
 //                                          a country that has none yet shows the original headlines
 //         MAX_COUNTRIES_PER_RUN (14)       countries translated per run, the longest waiting first
@@ -24,7 +24,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const HOUR = 3600e3;
 const WINDOW_MS = 36 * HOUR; // headlines offered to the model
 const KEEP_MS = 72 * HOUR; // how long a translated story stays on the page
-export const MAX_INPUTS = 48;
+export const MAX_INPUTS = 72;
 export const MAX_STORIES = 24;
 const num = (v, d) => (Number.isFinite(Number(v)) && v !== "" && v != null ? Number(v) : d);
 
@@ -193,6 +193,7 @@ async function main() {
 
   let written = 0;
   let ai = Boolean(apiKey);
+  let busy = 0;
   for (const c of due) {
     const rows = c.outlets.map((o) => ({ o, r: results.get(o.id) }));
     const failed = rows.filter(({ r }) => !r.ok || !r.items.length).map(({ o }) => o.id);
@@ -206,9 +207,12 @@ async function main() {
     if (ai) {
       try {
         fresh = await translateCountry(c, items, { apiKey, model, now });
+        busy = 0;
       } catch (e) {
         console.log(`  ${c.code}: ${e.message.slice(0, 160)}`);
-        if (e instanceof FatalGeminiError || e instanceof BusyGeminiError) ai = false; // stop asking for this run
+        // A bad key ends AI for this run; a busy model only after three countries in a row.
+        busy = e instanceof BusyGeminiError ? busy + 1 : 0;
+        if (e instanceof FatalGeminiError || busy >= 3) ai = false;
       }
       await new Promise((r) => setTimeout(r, num(process.env.AI_DELAY_MS, 3000)));
     }
@@ -233,6 +237,9 @@ async function main() {
     written++;
   }
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `changed=${written > 0}\n`);
+  if (process.argv.includes("--print"))
+    for (const c of due.filter((x) => existsSync(file(x.code))))
+      for (const st of JSON.parse(readFileSync(file(c.code), "utf8")).stories.filter((x) => x.titleHu).slice(0, 6)) console.log(`SHOW ${c.code} | ${st.topic} | ${st.titleHu} | ${st.summaryHu ?? ""} || ${st.reports[0].title} (${st.reports.length})`);
   console.log(`countries: ${due.length} due, ${outlets.length} feeds fetched, ${written} pages updated`);
 }
 
