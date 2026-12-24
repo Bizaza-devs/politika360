@@ -1,8 +1,8 @@
 {
   "slug": "boross-peter",
   "name": "Boross Péter",
-  "qid": null,
-  "description": "(1928–) magyar jogász, politikus, volt miniszterelnök",
+  "qid": "Q706277",
+  "description": "(1928) magyar politikus, miniszterelnök",
   "wikipedia": "https://hu.wikipedia.org/wiki/Boross_P%C3%A9ter",
   "facts": {
     "born": "1928-08-27",
@@ -10,45 +10,58 @@
     "parties": [
       {
         "name": "Magyar Demokrata Fórum",
-        "since": "1992",
-        "until": "2010"
+        "since": null,
+        "until": null
       }
     ],
     "positions": [
       {
         "title": "magyarországi parlamenti képviselő",
-        "since": "2006",
+        "since": "2006-05-16",
         "until": "2009-01-31"
       },
       {
+        "title": "magyarországi parlamenti képviselő",
+        "since": "1994-06-28",
+        "until": "1998-06-17"
+      },
+      {
         "title": "Magyarország miniszterelnöke",
-        "since": "1993-12-21",
+        "since": "1993-12-12",
         "until": "1994-07-15"
       },
       {
-        "title": "belügyminiszter",
-        "since": "1990-12-21",
+        "title": "a polgári titkosszolgálatokat felügyelő tárca nélküli miniszter",
+        "since": "1992-02-29",
+        "until": "1992-06-18"
+      },
+      {
+        "title": "Magyarország belügyminisztere",
+        "since": "1990-12-22",
         "until": "1993-12-21"
       },
       {
-        "title": "tárca nélküli miniszter",
-        "since": "1990-07-23",
+        "title": "a polgári titkosszolgálatokat felügyelő tárca nélküli miniszter",
+        "since": "1990-07-19",
         "until": "1990-12-21"
-      },
-      {
-        "title": "magyarországi parlamenti képviselő",
-        "since": "1994",
-        "until": "1998"
       }
     ],
     "source": {
-      "publisher": "Wikipédia",
-      "title": "Boross Péter",
-      "url": "https://hu.wikipedia.org/wiki/Boross_P%C3%A9ter"
+      "publisher": "Wikidata",
+      "title": "Boross Péter (Q706277)",
+      "url": "https://www.wikidata.org/wiki/Q706277"
     },
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-24"
   },
-  "photo": null,
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/P%C3%A9ter_Boross_2014.JPG/500px-P%C3%A9ter_Boross_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 480,
+    "height": 720,
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A9ter_Boross_2014.JPG",
+    "author": "Tibor Végh",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
   "timeline": [
     {
       "from": "1951",

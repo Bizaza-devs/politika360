@@ -2,12 +2,18 @@
   "slug": "sulyok-tamas",
   "name": "Sulyok Tamás",
   "qid": "Q28599854",
-  "description": "(1956–) magyar jogász, az Alkotmánybíróság korábbi elnöke, Magyarország köztársasági elnöke (2024–2026)",
+  "description": "(1956) magyar jogász, alkotmánybíró, köztársasági elnök (2024–2026)",
   "wikipedia": "https://hu.wikipedia.org/wiki/Sulyok_Tam%C3%A1s_(jog%C3%A1sz)",
   "facts": {
     "born": "1956-03-24",
     "birthPlace": "Kiskunfélegyháza",
-    "parties": [],
+    "parties": [
+      {
+        "name": "független politikus",
+        "since": null,
+        "until": null
+      }
+    ],
     "positions": [
       {
         "title": "Magyarország köztársasági elnöke",
@@ -15,34 +21,32 @@
         "until": "2026-07-19"
       },
       {
-        "title": "az Alkotmánybíróság elnöke",
-        "since": "2016-11-22",
+        "title": "Magyarország Alkotmánybíróságának bírája",
+        "since": "2014-09-27",
         "until": "2024-03-04"
       },
       {
-        "title": "az Alkotmánybíróság elnökhelyettese",
-        "since": "2015-04-01",
-        "until": "2016-11-22"
-      },
-      {
-        "title": "alkotmánybíró",
-        "since": "2014",
-        "until": "2024"
-      },
-      {
-        "title": "Ausztria tiszteletbeli konzulja Szegeden",
+        "title": "tiszteletbeli konzul",
         "since": "2000",
         "until": "2014"
       }
     ],
     "source": {
-      "publisher": "Wikipédia",
-      "title": "Sulyok Tamás (jogász)",
-      "url": "https://hu.wikipedia.org/wiki/Sulyok_Tam%C3%A1s_(jog%C3%A1sz)"
+      "publisher": "Wikidata",
+      "title": "Sulyok Tamás (Q28599854)",
+      "url": "https://www.wikidata.org/wiki/Q28599854"
     },
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-24"
   },
-  "photo": null,
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sulyok_Tam%C3%A1s_hivatalos_portr%C3%A9ja_%28cropped%29.jpg/500px-Sulyok_Tam%C3%A1s_hivatalos_portr%C3%A9ja_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 480,
+    "height": 600,
+    "page": "https://commons.wikimedia.org/wiki/File:Sulyok_Tam%C3%A1s_hivatalos_portr%C3%A9ja_(cropped).jpg",
+    "author": "Sándor Palota",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "timeline": [
     {
       "from": "1980",

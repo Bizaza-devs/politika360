@@ -1,8 +1,8 @@
 {
   "slug": "medgyessy-peter",
   "name": "Medgyessy Péter",
-  "qid": null,
-  "description": "(1942–) magyar közgazdász, volt miniszterelnök",
+  "qid": "Q156487",
+  "description": "(1942) magyar közgazdász, politikus, üzletember, országgyűlési képviselő, miniszterelnök",
   "wikipedia": "https://hu.wikipedia.org/wiki/Medgyessy_P%C3%A9ter",
   "facts": {
     "born": "1942-10-19",
@@ -10,16 +10,11 @@
     "parties": [
       {
         "name": "Magyar Szocialista Munkáspárt",
-        "since": "1965",
-        "until": "1989"
+        "since": null,
+        "until": null
       }
     ],
     "positions": [
-      {
-        "title": "utazó nagykövet",
-        "since": "2004",
-        "until": "2008-05-31"
-      },
       {
         "title": "Magyarország miniszterelnöke",
         "since": "2002-05-27",
@@ -27,33 +22,41 @@
       },
       {
         "title": "magyarországi parlamenti képviselő",
-        "since": "2002",
-        "until": "2006"
+        "since": "2002-05-15",
+        "until": "2006-05-15"
       },
       {
-        "title": "pénzügyminiszter",
+        "title": "Magyarország pénzügyminisztere",
         "since": "1996-03-01",
-        "until": "1998-07-08"
+        "until": "1998-07-07"
       },
       {
-        "title": "a Minisztertanács elnökhelyettese",
-        "since": "1987-12-16",
-        "until": "1990-05-23"
+        "title": "az MSZMP KB tagja",
+        "since": "1987-06-23",
+        "until": "1989-10-07"
       },
       {
-        "title": "pénzügyminiszter",
-        "since": "1986-12-30",
-        "until": "1987-12-16"
+        "title": "Magyarország pénzügyminisztere",
+        "since": "1987-01-01",
+        "until": "1987-12-15"
       }
     ],
     "source": {
-      "publisher": "Wikipédia",
-      "title": "Medgyessy Péter",
-      "url": "https://hu.wikipedia.org/wiki/Medgyessy_P%C3%A9ter"
+      "publisher": "Wikidata",
+      "title": "Medgyessy Péter (Q156487)",
+      "url": "https://www.wikidata.org/wiki/Q156487"
     },
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-24"
   },
-  "photo": null,
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Medgyessy_in_August_2014_%28cropped%29.JPG/500px-Medgyessy_in_August_2014_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 480,
+    "height": 743,
+    "page": "https://commons.wikimedia.org/wiki/File:Medgyessy_in_August_2014_(cropped).JPG",
+    "author": "Tibor Végh",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
   "timeline": [
     {
       "from": "1966",

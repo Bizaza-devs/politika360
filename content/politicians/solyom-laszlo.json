@@ -2,7 +2,7 @@
   "slug": "solyom-laszlo",
   "name": "Sólyom László",
   "qid": "Q152335",
-  "description": "(1942–2023) magyar jogtudós, az Alkotmánybíróság első elnöke, Magyarország köztársasági elnöke (2005–2010)",
+  "description": "(1942–2023) magyar jogtudós, egyetemi tanár, MTA-tag, a Magyar Köztársaság korábbi elnöke",
   "wikipedia": "https://hu.wikipedia.org/wiki/S%C3%B3lyom_L%C3%A1szl%C3%B3_(jog%C3%A1sz)",
   "facts": {
     "born": "1942-01-03",
@@ -12,6 +12,11 @@
         "name": "Magyar Demokrata Fórum",
         "since": "1987",
         "until": "1989"
+      },
+      {
+        "name": "független politikus",
+        "since": "1989",
+        "until": null
       }
     ],
     "positions": [
@@ -21,29 +26,37 @@
         "until": "2010-08-05"
       },
       {
-        "title": "az Alkotmánybíróság elnöke",
+        "title": "egyetemi tanár",
+        "since": "2002-07-01",
+        "until": "2023-10-08"
+      },
+      {
+        "title": "Magyarország Alkotmánybíróságának elnöke",
         "since": "1990-07-30",
         "until": "1998-11-23"
       },
       {
-        "title": "alkotmánybíró",
-        "since": "1989",
-        "until": "1998"
-      },
-      {
-        "title": "egyetemi tanár",
-        "since": "1983",
-        "until": null
+        "title": "Magyarország Alkotmánybíróságának bírája",
+        "since": "1989-10-23",
+        "until": "1998-10-23"
       }
     ],
     "source": {
-      "publisher": "Wikipédia",
-      "title": "Sólyom László (jogász)",
-      "url": "https://hu.wikipedia.org/wiki/S%C3%B3lyom_L%C3%A1szl%C3%B3_(jog%C3%A1sz)"
+      "publisher": "Wikidata",
+      "title": "Sólyom László (Q152335)",
+      "url": "https://www.wikidata.org/wiki/Q152335"
     },
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-24"
   },
-  "photo": null,
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/L%C3%A1szl%C3%B3_S%C3%B3lyom.jpg/500px-L%C3%A1szl%C3%B3_S%C3%B3lyom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 480,
+    "height": 723,
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%A1szl%C3%B3_S%C3%B3lyom.jpg",
+    "author": "Bálint Gilicze/Gilicze Bálint",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
   "timeline": [
     {
       "from": "1965",
