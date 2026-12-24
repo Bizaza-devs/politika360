@@ -538,7 +538,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Retry timing for 429/5xx answers ("high demand"); tests shorten it. */
 export const backoff = { baseMs: 2000 };
 
-/** Errors that make every further call pointless (bad key, unknown model): the run stops using AI. */
+/** Errors that make every further call pointless (bad key, unknown model, the day's quota is used up): the run stops using AI. */
 export class FatalGeminiError extends Error {}
 
 /** The model kept answering 429/5xx ("high demand") after the retries: skip this story, try it again next run. */
@@ -596,6 +596,8 @@ export async function generate({
     if (res.status === 401 || res.status === 403 || res.status === 404 || /API[_ ]KEY/i.test(detail)) {
       throw new FatalGeminiError(`Gemini HTTP ${res.status}: ${detail}`);
     }
+    // Waiting seconds does not bring back a daily quota, and every retry would only hold the run up.
+    if (res.status === 429 && /PerDay/.test(quota)) throw new FatalGeminiError(`Gemini HTTP 429, the daily quota is used up: ${detail}`);
     if (retryable && attempt >= maxAttempts) throw new BusyGeminiError(`Gemini HTTP ${res.status}: ${detail}`);
     if (!retryable) throw new Error(`Gemini HTTP ${res.status}: ${detail}`);
     const retryAfter = Number(res.headers.get("retry-after"));

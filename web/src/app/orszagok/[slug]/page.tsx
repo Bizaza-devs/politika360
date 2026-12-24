@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/shell/Hero";
 import { CountryPortrait } from "@/components/map/CountryPortrait";
+import { DemoNote } from "@/components/region/DemoNote";
 import { Footer } from "@/components/Footer";
 import { CountryPicker } from "@/components/countries/CountryPicker";
 import { CountryStories } from "@/components/countries/CountryStories";
@@ -52,6 +53,7 @@ export default async function CountryPage({ params }: Props) {
             {hungarian ? "Miről írnak most a magyar lapok." : "Miről ír most az ország saját sajtója."} Frissítve: {fmt.format(new Date(doc.translatedAt ?? doc.generatedAt))}.
           </p>
         )}
+        {!hungarian && <DemoNote className="mt-5 max-w-[62ch]" />}
           </div>
           <CountryPortrait code={c.code} className="mx-auto -mb-10 -mt-4 w-[280px] lg:-mb-20 lg:mt-0 lg:w-[380px]" />
         </div>

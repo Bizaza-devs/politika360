@@ -6,6 +6,7 @@ import { asset } from "@/lib/asset";
 import { googleTranslateUrl, onTranslateProxy } from "@/lib/region";
 import { translatePage, type Dictionary } from "@/lib/translateDom";
 import { useRegion } from "@/lib/useRegion";
+import { DemoTag } from "./DemoNote";
 import { REGION_COUNTRIES } from "./countryList";
 
 /**
@@ -42,7 +43,7 @@ export function Translator() {
   if (lang === "hu" || bar?.lang !== lang) return null;
   return (
     <p lang={lang} data-translate-bar className="border-b border-line bg-mist px-5 py-2 text-center font-head text-[14px]">
-      {bar.text}{" "}
+      <DemoTag /> {bar.text}{" "}
       <a
         key={path}
         href="https://translate.google.com/"
