@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T00:46:42.524Z",
+ "generatedAt": "2026-12-24T04:05:11.415Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -328,93 +328,25 @@
    "error": "HTTP 403"
   },
   {
-   "id": "klubradio",
-   "error": "HTTP 403"
+   "id": "magyarhirlap",
+   "error": "This operation was aborted"
   }
  ],
  "stories": [
   {
-   "id": "s-0641bb5b67",
-   "group": "hu",
-   "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
-   "latest": "2026-12-23T21:24:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
-     "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
-     "published": "2026-12-23T20:12:00.000Z"
-    },
-    {
-     "outlet": "444",
-     "title": "Akár 400 autót is gyárthattak engedély nélkül a szegedi BYD-gyárban",
-     "url": "https://444.hu/2026/12/23/akar-400-autot-is-gyarthattak-engedely-nelkul-a-szegedi-byd-gyarbaj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-23T20:34:30.000Z",
-     "author": "Mohos Máté"
-    },
-    {
-     "outlet": "portfolio",
-     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
-     "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
-     "published": "2026-12-23T21:24:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
-    "lede": "A Csongrád-Csanád Megyei Kormányhivatal tájékoztatása szerint a szegedi BYD-gyárnak nincsenek meg a szükséges engedélyei a termeléshez.",
-    "framing": "same",
-    "terms": [],
-    "background": [
-     {
-      "text": "Az RTL Híradó az RTL saját gyártású hírműsora, amelyet a nap különböző időpontjaiban sugároznak.",
-      "kind": "wikipedia",
-      "title": "RTL Híradó",
-      "url": "https://hu.wikipedia.org/wiki/RTL_H%C3%ADrad%C3%B3"
-     }
-    ],
-    "body": [
-     "A hatóság megerősítette, hogy a létesítmény nem rendelkezik próbaüzemre vagy egyéb gyártási tevékenységre vonatkozó hatósági engedéllyel. A félkész gyár területén látványos munka zajlik, és a helyszínen autókat tesztelhetnek, illetve gyárthattak."
-    ],
-    "views": [
-     {
-      "outlet": "index",
-      "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
-      "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
-      "sentences": [
-       "Az Index arról számol be, hogy a gyárban akár több száz autót is tesztelhetnek."
-      ]
-     },
-     {
-      "outlet": "portfolio",
-      "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
-      "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
-      "sentences": [
-       "A Portfolio beszámolója szerint a kormányhivatal az RTL Híradónak adott tájékoztatást az ügyben."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T00:46:54.923Z",
-    "basedOn": 3
-   }
-  },
-  {
    "id": "s-09f5023065",
    "group": "hu",
-   "title": "Baka András aláírta a GVH vezetőinek leváltását lehetővé tevő törvényt",
+   "title": "Aláírta Baka a GVH-elnök elmozdítását lehetővé tévő törvényt",
    "latest": "2026-12-23T20:57:53.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
    "category": "Magyarország",
    "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Aláírta Baka a GVH-elnök elmozdítását lehetővé tévő törvényt",
+     "url": "http://www.klubradio.hu/hirek/alairta-baka-a-gvh-elnok-elmozditasat-lehetove-tevo-torvenyt-166678",
+     "published": "2026-12-23T19:08:00.000Z"
+    },
     {
      "outlet": "index",
      "title": "Baka András aláírta a GVH vezetőinek leváltását lehetővé tevő törvényt",
@@ -517,18 +449,11 @@
   {
    "id": "s-cbfa98a4ea",
    "group": "hu",
-   "title": "Magyar Péter: Egy év után kell számvetést tartani a kormány munkájáról",
-   "latest": "2026-12-23T20:20:00.000Z",
+   "title": "Magyar Péter egy év után értékelné a kormánya munkáját",
+   "latest": "2026-12-23T21:54:00.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
    "category": "Magyarország",
    "reports": [
-    {
-     "outlet": "24hu",
-     "title": "Magyar Péter: Egy év után kell számvetést tartani a kormány munkájáról",
-     "url": "https://24.hu/belfold/2026/12/23/magyar-peter-kormany-szamvetes/",
-     "published": "2026-12-23T18:25:30.000Z",
-     "author": "Kerner Zsolt"
-    },
     {
      "outlet": "origo",
      "title": "Magyar Péter egy év után értékelné a kormánya munkáját",
@@ -541,6 +466,12 @@
      "url": "https://index.hu/belfold/2026/12/23/magyar-peter-kontroll-interju-evertekelo/",
      "published": "2026-12-23T20:20:00.000Z",
      "author": "Fehér András"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Magyar Péter: Egy év után érdemes számvetést készíteni a kormány munkájáról",
+     "url": "http://www.klubradio.hu/hirek/magyar-peter-egy-ev-utan-erdemes-szamvetest-kesziteni-a-kormany-munkajarol-166682",
+     "published": "2026-12-23T21:54:00.000Z"
     }
    ],
    "ai": {
@@ -586,6 +517,80 @@
     },
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-23T20:35:54.080Z",
+    "basedOn": 3
+   }
+  },
+  {
+   "id": "s-0641bb5b67",
+   "group": "hu",
+   "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
+   "latest": "2026-12-23T21:24:00.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
+     "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
+     "published": "2026-12-23T20:12:00.000Z"
+    },
+    {
+     "outlet": "444",
+     "title": "Akár 400 autót is gyárthattak engedély nélkül a szegedi BYD-gyárban",
+     "url": "https://444.hu/2026/12/23/akar-400-autot-is-gyarthattak-engedely-nelkul-a-szegedi-byd-gyarbaj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-23T20:34:30.000Z",
+     "author": "Mohos Máté"
+    },
+    {
+     "outlet": "portfolio",
+     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+     "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
+     "published": "2026-12-23T21:24:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+    "lede": "A Csongrád-Csanád Megyei Kormányhivatal tájékoztatása szerint a szegedi BYD-gyárnak nincsenek meg a szükséges engedélyei a termeléshez.",
+    "framing": "same",
+    "terms": [],
+    "background": [
+     {
+      "text": "Az RTL Híradó az RTL saját gyártású hírműsora, amelyet a nap különböző időpontjaiban sugároznak.",
+      "kind": "wikipedia",
+      "title": "RTL Híradó",
+      "url": "https://hu.wikipedia.org/wiki/RTL_H%C3%ADrad%C3%B3"
+     }
+    ],
+    "body": [
+     "A hatóság megerősítette, hogy a létesítmény nem rendelkezik próbaüzemre vagy egyéb gyártási tevékenységre vonatkozó hatósági engedéllyel. A félkész gyár területén látványos munka zajlik, és a helyszínen autókat tesztelhetnek, illetve gyárthattak."
+    ],
+    "views": [
+     {
+      "outlet": "index",
+      "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
+      "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
+      "sentences": [
+       "Az Index arról számol be, hogy a gyárban akár több száz autót is tesztelhetnek."
+      ]
+     },
+     {
+      "outlet": "portfolio",
+      "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+      "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
+      "sentences": [
+       "A Portfolio beszámolója szerint a kormányhivatal az RTL Híradónak adott tájékoztatást az ügyben."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T00:46:54.923Z",
     "basedOn": 3
    }
   },
@@ -685,6 +690,45 @@
     "generatedAt": "2026-12-23T20:35:46.940Z",
     "basedOn": 4
    }
+  },
+  {
+   "id": "s-6b204e9eca",
+   "group": "hu",
+   "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
+   "latest": "2026-12-23T20:03:00.000Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
+     "url": "https://index.hu/belfold/2026/12/23/karacsony-gergely-egypartrendszer-parlament-fidesz-tisza-part-rendszervaltas/",
+     "published": "2026-12-23T17:45:00.000Z",
+     "author": "Fehér András"
+    },
+    {
+     "outlet": "klubradio",
+     "title": "Karácsony szerint demokratikus egypártrendszer van, a Fidesz összeomlott",
+     "url": "http://www.klubradio.hu/hirek/karacsony-szerint-demokratikus-egypartrendszer-van-a-fidesz-osszeomlott-166679",
+     "published": "2026-12-23T20:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-959bd87fc9",
+   "group": "hu",
+   "title": "Kipipált tiszás engedelmesség: így teljesültek a nyáron jelzett brüsszeli elvárások",
+   "latest": "2026-12-24T04:01:13.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Kipipált tiszás engedelmesség: így teljesültek a nyáron jelzett brüsszeli elvárások",
+     "url": "https://magyarnemzet.hu/poszt-trauma/2026/12/tisza-kormany-brusszel-magyar-peter-eu-brusszel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T04:01:13.000Z"
+    }
+   ]
   },
   {
    "id": "s-e307d30bcb",
@@ -787,16 +831,16 @@
   {
    "id": "s-c7530dfe4d",
    "group": "hu",
-   "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
+   "title": "Németh Balázs szerint Magyar Péter retteg",
    "latest": "2026-12-23T19:07:05.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
+   "category": "Világ",
    "reports": [
     {
-     "outlet": "magyarnemzet",
-     "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-gyarbezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-23T18:45:47.000Z"
+     "outlet": "klubradio",
+     "title": "Németh Balázs szerint Magyar Péter retteg",
+     "url": "http://www.klubradio.hu/hirek/nemeth-balazs-szerint-magyar-peter-retteg-166650",
+     "published": "2026-12-22T16:22:00.000Z"
     },
     {
      "outlet": "origo",
@@ -807,24 +851,24 @@
    ]
   },
   {
-   "id": "s-4cfa062da4",
+   "id": "s-28d291f531",
    "group": "hu",
-   "title": "Magyar Péter: Sokkal tragikusabb állapotot örököltünk",
-   "latest": "2026-12-23T18:31:06.000Z",
+   "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
+   "latest": "2026-12-23T18:01:00.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "magyarhirlap",
-     "title": "Magyar Péter: Sokkal tragikusabb állapotot örököltünk",
-     "url": "https://magyarhirlap.hu/belfold/20261223-magyar-peter-sokkal-tragikusabb-allapotot-orokoltunk",
-     "published": "2026-12-23T17:49:00.000Z"
+     "outlet": "portfolio",
+     "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
+     "url": "https://www.portfolio.hu/gazdasag/20261223/bejelentette-vitezy-david-meg-iden-12-milliard-forintot-kap-budapest-885501",
+     "published": "2026-12-23T17:01:00.000Z"
     },
     {
-     "outlet": "hvg",
-     "title": "Magyar Péter: Tudtuk, hogy rossz állapotban van az ország, de a tényleges helyzet sokkal tragikusabb volt",
-     "url": "https://hvg.hu/itthon/20261223_magyar-peter-evertekelo-interju-kontroll-keri-laszlo",
-     "published": "2026-12-23T18:31:06.000Z"
+     "outlet": "klubradio",
+     "title": "Vitézy: Budapest még idén megkapja a 12 milliárd forint állami támogatást a közösségi közlekedésre",
+     "url": "http://www.klubradio.hu/hirek/vitezy-budapest-meg-iden-megkapja-a-12-milliard-forint-allami-tamogatast-a-kozossegi-kozlekedesre-166677",
+     "published": "2026-12-23T18:01:00.000Z"
     }
    ]
   },
@@ -848,38 +892,6 @@
      "title": "A lónak a... – üzente Hadházy Ákos Vitézy Dávidnak és Magyar Péternek",
      "url": "https://magyarnemzet.hu/belfold/2026/12/hadhazy-akos-vitezy-david-magyar-peter-swietelsky?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-23T17:57:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9b208a6721",
-   "group": "hu",
-   "title": "Dél-koreai diákok ezrei tüntettek a főbíró elleni eljárás miatt",
-   "latest": "2026-12-24T00:16:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Dél-koreai diákok ezrei tüntettek a főbíró elleni eljárás miatt",
-     "url": "https://magyarhirlap.hu/kulfold/20261224-del-koreai-diakok-ezrei-tuntettek-a-fobiro-elleni-eljaras-miatt",
-     "published": "2026-12-24T00:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d9e5c3561a",
-   "group": "hu",
-   "title": "Kína új ritkaföldfém-korlátozással válaszolhat az USA-nak",
-   "latest": "2026-12-24T00:01:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Kína új ritkaföldfém-korlátozással válaszolhat az USA-nak",
-     "url": "https://magyarhirlap.hu/kulfold/20261224-kina-uj-ritkafoldfem-exportkorlatozas-usa-chip-torveny",
-     "published": "2026-12-24T00:01:00.000Z"
     }
    ]
   },
@@ -916,40 +928,18 @@
    ]
   },
   {
-   "id": "s-a36cdc1afe",
+   "id": "s-a6d7ca0c2c",
    "group": "hu",
-   "title": "Dörzsölhetik a markukat az osztrákok? Megérkezett Magyarországra tízmilliárd eurónyi eddig visszatartott uniós pénz",
-   "latest": "2026-12-23T14:49:00.000Z",
-   "firstSeen": "2026-12-23T14:50:31.180Z",
-   "category": "EU",
+   "title": "Balázs Péter: A 9 milliárd eurót nagyon a végén csípte el a Tisza-kormány",
+   "latest": "2026-12-23T22:45:00.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "magyarnemzet",
-     "title": "Dörzsölhetik a markukat az osztrákok? Megérkezett Magyarországra tízmilliárd eurónyi eddig visszatartott uniós pénz",
-     "url": "https://magyarnemzet.hu/gazdasag/2026/12/dorzsolhetik-a-markukat-az-osztrakok-megerkezett-tizmilliard-euro-unios-penz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-23T13:55:50.000Z"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Magyarország számlájára megérkeztek az uniós források",
-     "url": "https://magyarhirlap.hu/belfold/20261223-magyarorszag-szamlajara-megerkeztek-az-unios-forrasok",
-     "published": "2026-12-23T14:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9bb6b47b08",
-   "group": "hu",
-   "title": "Litvánia megtiltja a fehérorosz és az orosz állampolgároknak, hogy ingatlant vegyenek stratégiai fontosságú területeknél",
-   "latest": "2026-12-23T21:42:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Litvánia megtiltja a fehérorosz és az orosz állampolgároknak, hogy ingatlant vegyenek stratégiai fontosságú területeknél",
-     "url": "https://magyarhirlap.hu/kulfold/20261223-litvania-megtiltja-a-feherorosz-es-az-orosz-allampolgaroknak-hogy-ingatlant-vegyenek-strategiai-fontossagu-teruleteknel",
-     "published": "2026-12-23T21:42:00.000Z"
+     "outlet": "klubradio",
+     "title": "Balázs Péter: A 9 milliárd eurót nagyon a végén csípte el a Tisza-kormány",
+     "url": "http://www.klubradio.hu/adasok/balazs-peter-a-9-milliard-eurot-nagyon-a-vegen-csipte-el-a-tisza-kormany-166681",
+     "published": "2026-12-23T22:45:00.000Z"
     }
    ]
   },
@@ -1116,6 +1106,51 @@
    ]
   },
   {
+   "id": "s-861b3a5601",
+   "group": "hu",
+   "title": "Soproni: Terézvárosban nincs helyük a Wolt ételszállító robotjainak",
+   "latest": "2026-12-23T11:36:41.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Soproni: Terézvárosban nincs helyük a Wolt ételszállító robotjainak",
+     "url": "http://www.klubradio.hu/hirek/soproni-terezvarosban-nincs-helyuk-a-wolt-etelszallito-robotjainak-166667",
+     "published": "2026-12-23T10:37:00.000Z"
+    },
+    {
+     "outlet": "hvg",
+     "title": "Soproni Tamás nem engedi be Terézvárosba a Wolt robotfutárjait",
+     "url": "https://hvg.hu/itthon/20261223_soproni-tamas-terezvaros-wolt-robotfutar",
+     "published": "2026-12-23T11:36:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ce37494950",
+   "group": "hu",
+   "title": "Ma 3700 milliárd forint érkezik Magyarország számlájára az Európai Uniótól – jelentette Magyar Péter",
+   "latest": "2026-12-23T11:32:43.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Ma 3700 milliárd forint érkezik Magyarország számlájára az Európai Uniótól – jelentette Magyar Péter",
+     "url": "http://www.klubradio.hu/hirek/ma-3700-milliard-forint-erkezik-magyarorszag-szamlajara-az-europai-uniotol-jelentette-magyar-peter-166666",
+     "published": "2026-12-23T09:35:00.000Z"
+    },
+    {
+     "outlet": "444",
+     "title": "Az Európai Bizottság 9 milliárd eurót folyósított Magyarországnak",
+     "url": "https://444.hu/2026/12/23/az-europai-bizottsag-9-milliard-eurot-folyositott-magyarorszagnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-23T11:32:43.000Z",
+     "author": "Inkei Bence"
+    }
+   ]
+  },
+  {
    "id": "s-16045fd84d",
    "group": "hu",
    "title": "Lesújtó vélemények érkeztek a tiszás képviselők vizsgálóbizottsági szerepléséről egy friss felmérés alapján",
@@ -1144,22 +1179,6 @@
      "title": "Flaszter 439. – Április 12 – nem ilyen parlamentet akartunk?",
      "url": "https://hang.hu/flaszter/flaszter-439-aprilis-12-nem-ilyen-parlamentet-akartunk-194896",
      "published": "2026-12-23T19:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0a1f7042ff",
-   "group": "hu",
-   "title": "Több tucat palesztin evakuálását jelentette be a Gázai övezetből a francia külügyminiszter",
-   "latest": "2026-12-23T19:14:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Több tucat palesztin evakuálását jelentette be a Gázai övezetből a francia külügyminiszter",
-     "url": "https://magyarhirlap.hu/kulfold/20261223-tobb-tucat-palesztin-evakualasat-jelentette-be-a-gazai-ovezetbol-a-francia-kulugyminiszter",
-     "published": "2026-12-23T19:14:00.000Z"
     }
    ]
   },
@@ -1197,22 +1216,6 @@
    ]
   },
   {
-   "id": "s-2d60b3a306",
-   "group": "hu",
-   "title": "Kapitány István a miskolci koraszülöttosztályon járt",
-   "latest": "2026-12-23T18:51:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Kapitány István a miskolci koraszülöttosztályon járt",
-     "url": "https://magyarhirlap.hu/belfold/20261223-kapitany-istvan-a-miskolci-koraszulottosztalyon-jart",
-     "published": "2026-12-23T18:51:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-7eb028be67",
    "group": "hu",
    "title": "Élesen bírálja Kátai-Németh Vilmost a mozgáskorlátozottak érdekvédelmi szövetsége",
@@ -1226,6 +1229,22 @@
      "url": "https://index.hu/belfold/2026/12/23/meosz-mozgaskorlatozottak-katai-nemeth-vilmos/",
      "published": "2026-12-23T18:47:00.000Z",
      "author": "Balogh Gábor"
+    }
+   ]
+  },
+  {
+   "id": "s-c7530dfe4d",
+   "group": "hu",
+   "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
+   "latest": "2026-12-23T18:45:47.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-gyarbezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-23T18:45:47.000Z"
     }
    ]
   },
@@ -1258,6 +1277,22 @@
      "title": "AfD: előre hozott választásokra is felkészül a jobboldal, nem tartják kizártnak a szövetségi kormány bukását",
      "url": "https://magyarnemzet.hu/kulfold/2026/12/afd-elorehozott-valasztasokra-is-felkeszul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-23T18:32:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4cfa062da4",
+   "group": "hu",
+   "title": "Magyar Péter: Tudtuk, hogy rossz állapotban van az ország, de a tényleges helyzet sokkal tragikusabb volt",
+   "latest": "2026-12-23T18:31:06.000Z",
+   "firstSeen": "2026-12-23T20:35:35.368Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Magyar Péter: Tudtuk, hogy rossz állapotban van az ország, de a tényleges helyzet sokkal tragikusabb volt",
+     "url": "https://hvg.hu/itthon/20261223_magyar-peter-evertekelo-interju-kontroll-keri-laszlo",
+     "published": "2026-12-23T18:31:06.000Z"
     }
    ]
   },
@@ -1307,23 +1342,6 @@
      "title": "Kötöttfogás 428. – Női bakancsot vizionált a Fidesz Magyar Péter lábára",
      "url": "https://hang.hu/kotottfogas/kotottfogas-428-noi-bakancsot-vizionalt-a-fidesz-magyar-peter-labara-194895",
      "published": "2026-12-23T18:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6b204e9eca",
-   "group": "hu",
-   "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
-   "latest": "2026-12-23T17:45:00.000Z",
-   "firstSeen": "2026-12-24T00:46:42.524Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
-     "url": "https://index.hu/belfold/2026/12/23/karacsony-gergely-egypartrendszer-parlament-fidesz-tisza-part-rendszervaltas/",
-     "published": "2026-12-23T17:45:00.000Z",
-     "author": "Fehér András"
     }
    ]
   },
@@ -1440,54 +1458,6 @@
    ]
   },
   {
-   "id": "s-184ce58d0c",
-   "group": "hu",
-   "title": "Elítélt bűnözőt nevezett ki a szász-anhalti igazságügyi miniszter",
-   "latest": "2026-12-23T17:07:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Elítélt bűnözőt nevezett ki a szász-anhalti igazságügyi miniszter",
-     "url": "https://magyarhirlap.hu/kulfold/20261223-elitelt-bunozot-nevezett-ki-a-szasz-anhalti-igazsagugyi-miniszter",
-     "published": "2026-12-23T17:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-28d291f531",
-   "group": "hu",
-   "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
-   "latest": "2026-12-23T17:01:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
-     "url": "https://www.portfolio.hu/gazdasag/20261223/bejelentette-vitezy-david-meg-iden-12-milliard-forintot-kap-budapest-885501",
-     "published": "2026-12-23T17:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f08de6d381",
-   "group": "hu",
-   "title": "Háromszáz méternél is hosszabb levelet küldtek szlovén gyerekek a lappföldi Mikulásnak",
-   "latest": "2026-12-23T16:59:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Háromszáz méternél is hosszabb levelet küldtek szlovén gyerekek a lappföldi Mikulásnak",
-     "url": "https://magyarhirlap.hu/kulfold/20261223-haromszaz-meternel-is-hosszabb-levelet-kuldtek-szloven-gyerekek-a-lappfoldi-mikulasnak",
-     "published": "2026-12-23T16:59:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-ee94526888",
    "group": "hu",
    "title": "A kommentelők nagy többsége kudarcnak látja a vizsgálóbizottságokat, és elégedetlen a tiszás képviselőkkel",
@@ -1518,22 +1488,6 @@
      "url": "https://444.hu/2026/12/23/karacsony-karacsonykor-egy-regi-karacsonyon-elmelkedik-amikor-a-gyorskocsi-utcaban-elmelkedett-az-aranyos-valasztasi-rendszerrol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
      "published": "2026-12-23T16:29:05.000Z",
      "author": "Mohos Máté"
-    }
-   ]
-  },
-  {
-   "id": "s-d7ffa0f1de",
-   "group": "hu",
-   "title": "Meleg ételt és teát osztottak a rászorulóknak országszerte",
-   "latest": "2026-12-23T16:14:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Meleg ételt és teát osztottak a rászorulóknak országszerte",
-     "url": "https://magyarhirlap.hu/kronika/20261223-meleg-etelt-es-teat-osztottak-a-raszoruloknak-orszagszerte",
-     "published": "2026-12-23T16:14:00.000Z"
     }
    ]
   },
@@ -1680,6 +1634,70 @@
      "title": "Merzet is kritizálta, és a többi párt AfD-hez való viszonyát is a volt német szövetségi elnök",
      "url": "https://magyarnemzet.hu/kulfold/2026/12/afd-gauck-merz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-23T15:32:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0c0ca29a91",
+   "group": "hu",
+   "title": "Závecz Tibor: Nagyon messze vagyunk attól, hogy a Fidesz ismét kormányzóképes erő legyen",
+   "latest": "2026-12-23T15:28:39.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Závecz Tibor: Nagyon messze vagyunk attól, hogy a Fidesz ismét kormányzóképes erő legyen",
+     "url": "https://hvg.hu/itthon/20261223_zavecz-tibor-interju-belpolitika-fidesz-tisza",
+     "published": "2026-12-23T15:28:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b943c2de64",
+   "group": "hu",
+   "title": "Partikaszinó és korlátlan italfogyasztás is volt tavaly az Igazságügyi Minisztérium 89 milliós karácsonyi buliján",
+   "latest": "2026-12-23T15:28:00.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Partikaszinó és korlátlan italfogyasztás is volt tavaly az Igazságügyi Minisztérium 89 milliós karácsonyi buliján",
+     "url": "http://www.klubradio.hu/hirek/partikaszino-es-korlatlan-italfogyasztas-is-volt-tavaly-az-igazsagugyi-miniszterium-89-millios-karacsonyi-bulijan-166674",
+     "published": "2026-12-23T15:28:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-317022e4eb",
+   "group": "hu",
+   "title": "Újabb uniós szigorítás jöhet: Brüsszelnek Grúziával és Szerbiával is komoly problémája van – köze van az oroszokhoz is",
+   "latest": "2026-12-23T15:15:29.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Újabb uniós szigorítás jöhet: Brüsszelnek Grúziával és Szerbiával is komoly problémája van – köze van az oroszokhoz is",
+     "url": "https://www.vg.hu/kozelet/2026/12/vizum-mentesseg-eu-gruzia-szerbia-oroszok-migracio?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-23T15:15:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-cd3f8794a3",
+   "group": "hu",
+   "title": "A világháború óta nem történt ilyen az északi NATO-országban: betörtek a finn légtérbe - Éles tűzparancsot kaptak a vadászgépek",
+   "latest": "2026-12-23T15:08:00.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "A világháború óta nem történt ilyen az északi NATO-országban: betörtek a finn légtérbe - Éles tűzparancsot kaptak a vadászgépek",
+     "url": "https://www.portfolio.hu/global/20261223/a-vilaghaboru-ota-nem-tortent-ilyen-az-eszaki-nato-orszagban-betortek-a-finn-legterbe-eles-tuzparancsot-kaptak-a-vadaszgepek-885485",
+     "published": "2026-12-23T15:08:00.000Z"
     }
    ]
   },
@@ -2070,7 +2088,7 @@
    "id": "s-45bb2463fa",
    "group": "world",
    "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-   "latest": "2026-12-24T00:29:21.000Z",
+   "latest": "2026-12-24T01:21:04.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
@@ -2115,7 +2133,7 @@
     },
     {
      "outlet": "scmp",
-     "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+     "title": "Russian barrage kills at least 20 in Ukraine before Christmas ceasefire",
      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
      "published": "2026-12-23T16:34:26.000Z"
     },
@@ -2168,7 +2186,7 @@
      "outlet": "cbs",
      "title": "Russian missiles slam Ukraine before Christmas ceasefire",
      "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-     "published": "2026-12-24T00:29:21.000Z"
+     "published": "2026-12-24T01:21:04.000Z"
     }
    ],
    "ai": {
@@ -2232,7 +2250,7 @@
    "id": "s-8945cd791f",
    "group": "world",
    "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-   "latest": "2026-12-23T23:10:45.000Z",
+   "latest": "2026-12-24T02:24:32.000Z",
    "firstSeen": "2026-12-23T14:50:31.180Z",
    "category": "Világ",
    "reports": [
@@ -2295,13 +2313,6 @@
      "published": "2026-12-23T15:26:37.000Z"
     },
     {
-     "outlet": "nyt",
-     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-     "published": "2026-12-23T19:17:55.000Z",
-     "author": "Aaron Boxerman"
-    },
-    {
      "outlet": "axios",
      "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
      "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
@@ -2309,16 +2320,17 @@
      "author": "Barak Ravid"
     },
     {
-     "outlet": "hindu",
-     "title": "U.K., Israel committed to 'more constructive' relations",
-     "url": "https://www.thehindu.com/news/international/uk-israel-committed-to-more-constructive-relations/article71850519.ece",
-     "published": "2026-12-23T22:53:36.000Z"
+     "outlet": "japantimes",
+     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+     "published": "2026-12-24T01:15:00.000Z"
     },
     {
-     "outlet": "lemonde",
-     "title": "UK and Israel pledge to forge 'more constructive' ties",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/uk-and-israel-pledge-to-forge-more-constructive-ties_6811543_4.html",
-     "published": "2026-12-23T23:10:45.000Z"
+     "outlet": "nyt",
+     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+     "published": "2026-12-24T02:24:32.000Z",
+     "author": "Aaron Boxerman"
     }
    ],
    "ai": {
@@ -2379,7 +2391,7 @@
    "id": "s-49c7479c96",
    "group": "world",
    "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-   "latest": "2026-12-23T23:54:02.000Z",
+   "latest": "2026-12-24T02:10:17.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
@@ -2405,12 +2417,6 @@
      "author": "Akash Sriram, Anhata Rooprai"
     },
     {
-     "outlet": "lemonde",
-     "title": "SpaceX confirms limiting Starlink, Starshield in Ukraine",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/spacex-confirms-limiting-starlink-starshield-in-ukraine_6811477_4.html",
-     "published": "2026-12-23T21:48:58.000Z"
-    },
-    {
      "outlet": "thehill",
      "title": "SpaceX responsible for Ukraine Starlink restrictions",
      "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
@@ -2419,149 +2425,216 @@
     },
     {
      "outlet": "scmp",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
      "published": "2026-12-23T23:35:30.000Z"
-    },
-    {
-     "outlet": "ft",
-     "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-     "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-     "published": "2026-12-23T23:40:38.000Z"
     },
     {
      "outlet": "bbc",
      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-23T23:54:02.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+     "published": "2026-12-24T01:50:06.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "published": "2026-12-24T02:10:17.000Z"
     }
    ]
   },
   {
-   "id": "s-b5800fcf23",
+   "id": "s-8fcbcb1431",
    "group": "world",
-   "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-   "latest": "2026-12-23T20:25:24.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
+   "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "latest": "2026-12-24T01:31:00.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "france24",
-     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-     "published": "2026-12-23T08:10:13.000Z"
+     "outlet": "bloomberg",
+     "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+     "published": "2026-12-23T21:00:31.000Z",
+     "author": "Yash Roy, Alicia Diaz, Jeff Mason"
     },
     {
-     "outlet": "haaretz",
-     "title": "Hezbollah blocks roads across Lebanon in expanding anti-government protests",
-     "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/hezbollah-blocks-roads-across-lebanon-in-expanding-anti-government-protests/000001a2-a22c-d126-abef-f7ee139b0000",
-     "published": "2026-12-23T10:35:54.000Z",
-     "author": "Maysan Madi"
+     "outlet": "nbc",
+     "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+     "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+     "published": "2026-12-23T21:03:54.000Z",
+     "author": "Steve Kopack"
+    },
+    {
+     "outlet": "scmp",
+     "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+     "published": "2026-12-23T21:47:01.000Z",
+     "author": "Nayan Seth, Mark Magnier"
+    },
+    {
+     "outlet": "guardian",
+     "title": "US and China agree to extend trade truce for another six months",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+     "published": "2026-12-23T22:48:12.000Z",
+     "author": "Léonie Chao-Fong"
     },
     {
      "outlet": "ft",
-     "title": "Hizbollah blocks roads in Beirut as protests intensify",
-     "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
-     "published": "2026-12-23T12:06:04.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-     "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
-     "published": "2026-12-23T13:38:24.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Beirut’s Christmas tree goes up in flames during protests",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
-     "published": "2026-12-23T16:45:00.000Z",
-     "author": "Mohamad El Chamaa, Suzan Haidamous"
+     "title": "US and China agree 6-month extension to trade truce",
+     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+     "published": "2026-12-23T23:07:50.000Z"
     },
     {
      "outlet": "bbc",
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T16:56:28.000Z"
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T00:39:29.000Z"
     },
     {
-     "outlet": "nyt",
-     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-     "published": "2026-12-23T20:25:24.000Z",
-     "author": "Abdi Latif Dahir, Hwaida Saad"
+     "outlet": "france24",
+     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+     "published": "2026-12-24T00:54:09.000Z"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "U.S. and China agree to extend trade truce by another six months",
+     "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
+     "published": "2026-12-24T01:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-af5ddbcad4",
+   "group": "world",
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+   "latest": "2026-12-24T03:13:06.000Z",
+   "firstSeen": "2026-12-23T07:06:18.703Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "abcnews",
+     "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+     "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
+     "published": "2026-12-22T14:40:56.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+     "published": "2026-12-22T16:49:21.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+     "published": "2026-12-22T17:59:16.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Russia strikes Ukraine ahead of truce",
+     "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+     "published": "2026-12-23T09:22:55.000Z"
+    },
+    {
+     "outlet": "ft",
+     "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+     "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+     "published": "2026-12-23T14:37:33.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+     "published": "2026-12-23T20:45:07.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Ukraine-Russia war latest: Christmas ceasefire begins after ‘six waves of Russian missile attacks’",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+     "published": "2026-12-24T03:13:06.000Z",
+     "author": "Namita Singh, James C. Reynolds, Harriette Boucher, Alisha Rahaman Sarkar"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Útlezárások és tüntetések voltak Bejrútban",
-    "lede": "A Hezbollah támogatói szerdán útvonalakat zártak le Bejrútban és tüntetéseket szerveztek a kormány ellen.",
+    "headline": "Orosz légicsapások érték Ukrajnát a karácsonyi tűzszünet előtt",
+    "lede": "Oroszország rakéta- és dróntámadásokat hajtott végre Ukrajnában szerdán, a tervezett karácsonyi tűzszünet előtt.",
     "framing": "same",
     "terms": [
      {
-      "term": "Hezbollah",
-      "surface": "Hezbollah",
-      "explanation": "Libanoni síita iszlamista politikai és katonai szervezet, amelynek saját fegyveres szárnya is van.",
-      "inContext": "A Hezbollah lefegyverzésére irányuló kormányzati lépések váltották ki a tömeges tiltakozásokat és az útlezárásokat Bejrútban.",
-      "example": "A szervezet politikai párkként is jelen van a libanoni parlamentben."
-     }
-    ],
-    "background": [
-     {
-      "text": "Bejrút a Libanoni Köztársaság fővárosa és legnagyobb városa, amely saját nemzetközi repülőtérrel rendelkezik.",
-      "kind": "wikipedia",
-      "title": "Bejrút",
-      "url": "https://hu.wikipedia.org/wiki/Bejr%C3%BAt"
-     },
-     {
-      "text": "A Hezbollah egy libanoni székhelyű, síita iszlamista politikai és katonai szervezet.",
-      "kind": "wikipedia",
-      "title": "Hezbollah",
-      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A harcokban részt vevő felek ideiglenes megállapodása a harci cselekmények szüneteltetéséről.",
+      "inContext": "A támadások órákkal a bejelentett karácsonyi tűzszünet előtt történtek.",
+      "example": "A felek a karácsonyi ünnepek idejére hirdettek tűzszünetet."
      }
     ],
     "body": [
-     "A demonstrációk középpontjában a szervezet lefegyverzésére irányuló kormányzati törekvések állnak. Az útlezárások akadályozzák a főváros nemzetközi repülőterének megközelítését is."
+     "A csapások elérték Kijevet és Zaporizzsját is az elmúlt huszonnégy órában. A támadások következtében polgári személyek vesztették életüket és sérültek meg. Kijevben áramkimaradások léptek fel a becsapódások miatt."
     ],
     "views": [
      {
       "outlet": "france24",
-      "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-      "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+      "title": "Russia strikes Ukraine ahead of truce",
+      "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
       "sentences": [
-       "A France 24 az állami hírügynökségre hivatkozva arról számolt be, hogy a lezárások a repülőtérre vezető főútvonalat is érintették."
+       "A France 24 szerint Ukrajna saját gyártású ballisztikus rakétával mért csapást egy orosz katonai célpontra."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC jelentése alapján a zaporizzsjai áldozatok között egy édesanya és két lánya is szerepel, és a halálos áldozatok száma legalább tizennégy."
       ]
      }
     ],
     "check": {
-     "sentences": 6,
-     "dropped": 0,
+     "sentences": 7,
+     "dropped": 1,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T20:36:10.033Z",
-    "basedOn": 2
+    "generatedAt": "2026-12-23T14:51:36.349Z",
+    "basedOn": 3
    }
   },
   {
    "id": "s-6f12dabcd5",
    "group": "world",
-   "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+   "title": "Who is Catherine Pollard, the UN’s interim chief?",
    "latest": "2026-12-23T21:43:40.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "mercopress",
-     "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-     "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "published": "2026-12-22T02:24:00.000Z"
+     "outlet": "hindu",
+     "title": "Who is Catherine Pollard, the UN’s interim chief?",
+     "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+     "published": "2026-12-22T06:55:33.000Z"
     },
     {
-     "outlet": "hindu",
-     "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
-     "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
-     "published": "2026-12-22T04:02:19.000Z"
+     "outlet": "elpais",
+     "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+     "published": "2026-12-22T08:37:15.000Z",
+     "author": "Luis Doncel"
+    },
+    {
+     "outlet": "africanews",
+     "title": "Security Council picks top official Pollard as interim UN chief",
+     "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+     "published": "2026-12-22T15:29:37.000Z"
     },
     {
      "outlet": "unnews",
@@ -2652,94 +2725,101 @@
    }
   },
   {
-   "id": "s-af5ddbcad4",
+   "id": "s-b5800fcf23",
    "group": "world",
-   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-   "latest": "2026-12-23T20:45:07.000Z",
-   "firstSeen": "2026-12-23T07:06:18.703Z",
+   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+   "latest": "2026-12-23T16:56:28.000Z",
+   "firstSeen": "2026-12-23T20:35:35.368Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "abcnews",
-     "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-     "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
-     "published": "2026-12-22T14:40:56.000Z"
+     "outlet": "dw",
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T17:11:00.000Z"
     },
     {
-     "outlet": "hindu",
-     "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
-     "published": "2026-12-22T16:49:21.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
-     "published": "2026-12-22T17:59:16.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Russia strikes Ukraine ahead of truce",
-     "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-     "published": "2026-12-23T09:22:55.000Z"
+     "outlet": "euronewsen",
+     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+     "published": "2026-12-23T10:48:33.000Z"
     },
     {
      "outlet": "ft",
-     "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-     "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-     "published": "2026-12-23T14:37:33.000Z"
+     "title": "Hizbollah blocks roads in Beirut as protests intensify",
+     "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
+     "published": "2026-12-23T12:06:04.000Z"
     },
     {
-     "outlet": "aljazeera",
-     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-     "published": "2026-12-23T20:45:07.000Z"
+     "outlet": "abcnews",
+     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+     "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
+     "published": "2026-12-23T13:38:24.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Beirut’s Christmas tree goes up in flames during protests",
+     "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+     "published": "2026-12-23T16:45:00.000Z",
+     "author": "Mohamad El Chamaa, Suzan Haidamous"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:56:28.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Orosz légicsapások érték Ukrajnát a karácsonyi tűzszünet előtt",
-    "lede": "Oroszország rakéta- és dróntámadásokat hajtott végre Ukrajnában szerdán, a tervezett karácsonyi tűzszünet előtt.",
+    "headline": "Útlezárások és tüntetések voltak Bejrútban",
+    "lede": "A Hezbollah támogatói szerdán útvonalakat zártak le Bejrútban és tüntetéseket szerveztek a kormány ellen.",
     "framing": "same",
     "terms": [
      {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "A harcokban részt vevő felek ideiglenes megállapodása a harci cselekmények szüneteltetéséről.",
-      "inContext": "A támadások órákkal a bejelentett karácsonyi tűzszünet előtt történtek.",
-      "example": "A felek a karácsonyi ünnepek idejére hirdettek tűzszünetet."
+      "term": "Hezbollah",
+      "surface": "Hezbollah",
+      "explanation": "Libanoni síita iszlamista politikai és katonai szervezet, amelynek saját fegyveres szárnya is van.",
+      "inContext": "A Hezbollah lefegyverzésére irányuló kormányzati lépések váltották ki a tömeges tiltakozásokat és az útlezárásokat Bejrútban.",
+      "example": "A szervezet politikai párkként is jelen van a libanoni parlamentben."
+     }
+    ],
+    "background": [
+     {
+      "text": "Bejrút a Libanoni Köztársaság fővárosa és legnagyobb városa, amely saját nemzetközi repülőtérrel rendelkezik.",
+      "kind": "wikipedia",
+      "title": "Bejrút",
+      "url": "https://hu.wikipedia.org/wiki/Bejr%C3%BAt"
+     },
+     {
+      "text": "A Hezbollah egy libanoni székhelyű, síita iszlamista politikai és katonai szervezet.",
+      "kind": "wikipedia",
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
      }
     ],
     "body": [
-     "A csapások elérték Kijevet és Zaporizzsját is az elmúlt huszonnégy órában. A támadások következtében polgári személyek vesztették életüket és sérültek meg. Kijevben áramkimaradások léptek fel a becsapódások miatt."
+     "A demonstrációk középpontjában a szervezet lefegyverzésére irányuló kormányzati törekvések állnak. Az útlezárások akadályozzák a főváros nemzetközi repülőterének megközelítését is."
     ],
     "views": [
      {
       "outlet": "france24",
-      "title": "Russia strikes Ukraine ahead of truce",
-      "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+      "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+      "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
       "sentences": [
-       "A France 24 szerint Ukrajna saját gyártású ballisztikus rakétával mért csapást egy orosz katonai célpontra."
-      ]
-     },
-     {
-      "outlet": "bbc",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC jelentése alapján a zaporizzsjai áldozatok között egy édesanya és két lánya is szerepel, és a halálos áldozatok száma legalább tizennégy."
+       "A France 24 az állami hírügynökségre hivatkozva arról számolt be, hogy a lezárások a repülőtérre vezető főútvonalat is érintették."
       ]
      }
     ],
     "check": {
-     "sentences": 7,
-     "dropped": 1,
+     "sentences": 6,
+     "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T14:51:36.349Z",
-    "basedOn": 3
+    "generatedAt": "2026-12-23T20:36:10.033Z",
+    "basedOn": 2
    }
   },
   {
@@ -2792,46 +2872,284 @@
    ]
   },
   {
-   "id": "s-8fcbcb1431",
+   "id": "s-abffb7adbe",
    "group": "world",
-   "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "latest": "2026-12-23T23:07:50.000Z",
+   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+   "latest": "2026-12-23T22:38:37.000Z",
+   "firstSeen": "2026-12-23T07:06:18.703Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "dw",
+     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T04:01:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+     "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+     "published": "2026-12-23T09:32:32.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Clint Eastwood: From Hollywood to politics",
+     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+     "published": "2026-12-23T09:36:50.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:02:19.000Z"
+    },
+    {
+     "outlet": "abcau",
+     "title": "The hit movies featuring Clint Eastwood to remember him by",
+     "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
+     "published": "2026-12-23T22:38:37.000Z",
+     "author": "Fergus Gregg, Eden Regan"
+    }
+   ]
+  },
+  {
+   "id": "s-c10ee79142",
+   "group": "world",
+   "title": "Trump to sign 5-year farm bill that expands ethanol in gasoline and delays SNAP changes",
+   "latest": "2026-12-24T03:43:41.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "independent",
+     "title": "Trump to sign 5-year farm bill that expands ethanol in gasoline and delays SNAP changes",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-farm-bill-e15-snap-changes-b3107739.html",
+     "published": "2026-12-23T16:59:20.000Z",
+     "author": "Will Weissert"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Trump signs farm bill into law",
+     "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
+     "published": "2026-12-23T23:09:19.000Z",
+     "author": "Rachel Frazin"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+     "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+     "published": "2026-12-24T00:25:29.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Trump signs $1.4 trillion farm bill into law",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+     "published": "2026-12-24T03:43:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d2e9752394",
+   "group": "world",
+   "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+   "latest": "2026-12-24T02:39:00.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "fox",
+     "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+     "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+     "published": "2026-12-22T21:35:53.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+     "published": "2026-12-23T14:13:34.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+     "url": "https://www.independent.co.uk/news/world/americas/europe-ukraine-moscow-gru-maria-zakharova-b3107885.html",
+     "published": "2026-12-23T22:33:31.000Z",
+     "author": "Aamer Madhani"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/",
+     "published": "2026-12-24T02:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-055e2966c2",
+   "group": "world",
+   "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
+   "latest": "2026-12-24T02:14:36.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "lemonde",
+     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
+     "published": "2026-12-23T22:28:53.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+     "published": "2026-12-23T23:36:16.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Catherine Pollard sworn in as UN interim chief",
+     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+     "published": "2026-12-23T23:49:02.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+     "published": "2026-12-24T02:14:36.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Catherine Pollardot választották az ENSZ ideiglenes vezetőjévé",
+    "lede": "Szerdán az ENSZ közgyűlése hivatalosan megerősítette Catherine Pollard guyanai diplomata kinevezését az ideiglenes főtitkári tisztségre.",
+    "framing": "same",
+    "why": "A globális szervezet átmeneti időszakon megy keresztül, amíg a Biztonsági Tanács tagjai megállapodásra jutnak az új vezető személyéről.",
+    "terms": [
+     {
+      "term": "Biztonsági Tanács",
+      "surface": "Biztonsági Tanács",
+      "explanation": "Az ENSZ egyik legfontosabb szerve, amely a nemzetközi béke és biztonság fenntartásáért felel.",
+      "inContext": "A Biztonsági Tanács feladata lett volna az új főtitkár kiválasztása, de a tagok nem tudtak megegyezni.",
+      "example": "Olyan döntéseket hoz, amelyek kötelezőek lehetnek a tagállamok számára."
+     },
+     {
+      "term": "Közgyűlés",
+      "surface": "közgyűlése",
+      "explanation": "Az ENSZ fő vitató és döntéshozó szerve, amelyben minden tagállam képviselteti magát.",
+      "inContext": "Az ENSZ közgyűlése hagyta jóvá egyhangúlag az ideiglenes vezető kinevezését.",
+      "example": "Itt vitatják meg a világot érintő legfontosabb kérdéseket."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Egyesült Nemzetek Szervezete az államok közti együttműködést a világbéke érdekében elősegíteni hivatott nemzetközi szervezet.",
+      "kind": "wikipedia",
+      "title": "Egyesült Nemzetek Szervezete",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+     },
+     {
+      "text": "A szervezet a nemzetközi jog és biztonság, a gazdasági fejlődés, a szociális ügyek és az emberi jogok terén tevékenykedik.",
+      "kind": "wikipedia",
+      "title": "Egyesült Nemzetek Szervezete",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+     }
+    ],
+    "body": [
+     "A Biztonsági Tanács nem tudott megállapodni a következő vezető személyéről, ezért vált szükségessé az ügyvezető irányítás. A döntést egyhangúlag hozta meg a közgyűlés szerdán. Catherine Pollard január 1-jén veszi át a feladatokat."
+    ],
+    "views": [
+     {
+      "outlet": "hindu",
+      "title": "Catherine Pollard sworn in as UN interim chief",
+      "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+      "sentences": [
+       "A cikk beszámolója szerint a testület július óta folytat bonyolult kiválasztási folyamatot António Guterres portugál tisztségviselő helyére, akinek a megbízatása december 31-én jár le."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+      "sentences": [
+       "Az írás részletezi, hogy a megbízatás ideiglenes jelleggel január 1-jétől február 28-ig tart, mivel a szervezet nem tudott rendes ötéves mandátumra új főtitkárt választani."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T04:07:38.982Z",
+    "basedOn": 4
+   }
+  },
+  {
+   "id": "s-8d5c627a8f",
+   "group": "world",
+   "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+   "latest": "2026-12-24T02:00:38.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "scmp",
+     "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+     "published": "2026-12-23T19:34:49.000Z"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "Bangladesh ex-PM Hasina to return home by land on Saturday",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html",
+     "published": "2026-12-23T20:50:55.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:00:48.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+     "published": "2026-12-24T02:00:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3149102e2c",
+   "group": "world",
+   "title": "Why the US-China Trade Truce Was Extended by Six Months",
+   "latest": "2026-12-24T01:50:10.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "bloomberg",
-     "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
-     "published": "2026-12-23T21:00:31.000Z",
-     "author": "Yash Roy, Alicia Diaz, Jeff Mason"
+     "title": "Why the US-China Trade Truce Was Extended by Six Months",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+     "published": "2026-12-23T21:48:56.000Z"
     },
     {
-     "outlet": "nbc",
-     "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-     "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
-     "published": "2026-12-23T21:03:54.000Z",
-     "author": "Steve Kopack"
+     "outlet": "aljazeera",
+     "title": "US and China extend trade truce by 6 months, Trump administration says",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "published": "2026-12-24T00:30:20.000Z"
     },
     {
-     "outlet": "scmp",
-     "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
-     "published": "2026-12-23T21:47:01.000Z",
-     "author": "Nayan Seth, Mark Magnier"
+     "outlet": "hindu",
+     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+     "published": "2026-12-24T01:39:37.000Z"
     },
     {
-     "outlet": "guardian",
-     "title": "US and China agree to extend trade truce for another six months",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-     "published": "2026-12-23T22:48:12.000Z",
-     "author": "Léonie Chao-Fong"
-    },
-    {
-     "outlet": "ft",
-     "title": "US and China agree 6-month extension to trade truce",
-     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-     "published": "2026-12-23T23:07:50.000Z"
+     "outlet": "abcau",
+     "title": "US says trade truce with China extended, but Beijing is silent",
+     "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+     "published": "2026-12-24T01:50:10.000Z",
+     "author": "Jason Fang"
     }
    ]
   },
@@ -2873,37 +3191,120 @@
    ]
   },
   {
-   "id": "s-208d657efd",
+   "id": "s-62261359f4",
    "group": "world",
-   "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-   "latest": "2026-12-23T20:29:35.000Z",
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "latest": "2026-12-24T03:11:00.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "fox",
-     "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-     "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-     "published": "2026-12-23T00:56:50.000Z"
+     "outlet": "aljazeera",
+     "title": "Is Trump planning to invade Cuba? What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+     "published": "2026-12-23T21:33:27.000Z"
+    },
+    {
+     "outlet": "bloomberg",
+     "title": "Should Trump Invade, Cuba’s Limited Military Could Still Resist",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/should-trump-invade-cuba-s-limited-military-could-still-resist",
+     "published": "2026-12-23T21:50:13.000Z",
+     "author": "Jim Wyss"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Cuba’s limited military still likely to resist in the event of a U.S. invasion",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/",
+     "published": "2026-12-24T03:11:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5f095bfc36",
+   "group": "world",
+   "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+   "latest": "2026-12-24T03:10:30.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronewsen",
+     "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+     "url": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
+     "published": "2026-12-23T17:45:38.000Z"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
+     "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+     "published": "2026-12-24T00:55:56.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
+     "url": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
+     "published": "2026-12-24T03:10:30.000Z",
+     "author": "Caroline Lin"
+    }
+   ]
+  },
+  {
+   "id": "s-7bdf5a942e",
+   "group": "world",
+   "title": "Trump seems checked out on Israel. That's good and bad news for Eisenkot",
+   "latest": "2026-12-24T02:56:22.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "haaretz",
+     "title": "Trump seems checked out on Israel. That's good and bad news for Eisenkot",
+     "url": "https://www.haaretz.com/us-news/2026-12-23/ty-article/.highlight/trump-seems-checked-out-on-israel-thats-good-and-bad-news-for-eisenkot/000001a2-a0d9-dcd0-adbf-bcdd38670000",
+     "published": "2026-12-23T03:23:55.000Z",
+     "author": "Arno Rosenfeld"
     },
     {
      "outlet": "independent",
-     "title": "Nvidia chips found in Iranian drone that attacked US soldiers, report says",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html",
-     "published": "2026-12-23T01:06:14.000Z",
-     "author": "Jasmine Fernández"
+     "title": "Eisenkot warned Trump that end of US aid to Israel would create a ‘serious problem’ after first meeting",
+     "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-trump-meeting-us-aid-israel-problem-b3107735.html",
+     "published": "2026-12-23T16:32:05.000Z",
+     "author": "Alex Croft"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Trump calls the Fed the ‘Biggest Problem'",
+     "url": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
+     "published": "2026-12-24T02:56:22.000Z",
+     "author": "Suryatapa Chakraborty"
+    }
+   ]
+  },
+  {
+   "id": "s-bc8b3e3b0f",
+   "group": "world",
+   "title": "Latest news bulletin | December 22nd, 2026 – Evening",
+   "latest": "2026-12-24T01:54:25.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronewsen",
+     "title": "Latest news bulletin | December 22nd, 2026 – Evening",
+     "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening",
+     "published": "2026-12-22T17:00:26.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "12/22: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/122226-cbs-evening-news/",
+     "published": "2026-12-22T23:30:00.000Z"
     },
     {
      "outlet": "haaretz",
-     "title": "Iran reportedly used Nvidia chips to attack U.S. targets",
-     "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/iran-reportedly-used-nvidia-chips-to-attack-u-s-targets/000001a2-a2fa-da91-afeb-eaffc6b50000",
-     "published": "2026-12-23T13:49:55.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Is Iran’s influence in the Middle East waning?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-     "published": "2026-12-23T20:29:35.000Z"
+     "title": "Daily Cartoon, December 24, 2026",
+     "url": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-24/ty-article-opinion/daily-cartoon-december-24-2026/000001a2-a5bf-da91-afeb-edbf58c60000",
+     "published": "2026-12-24T01:54:25.000Z",
+     "author": "La Familia"
     }
    ]
   },
@@ -2988,119 +3389,63 @@
    ]
   },
   {
-   "id": "s-e61c792cf3",
+   "id": "s-573c0f1e2d",
    "group": "world",
-   "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-   "latest": "2026-12-23T01:14:00.000Z",
-   "firstSeen": "2026-12-22T14:33:31.637Z",
+   "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US",
+   "latest": "2026-12-24T01:12:41.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "hindu",
-     "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-     "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-     "published": "2026-12-22T06:13:44.000Z"
+     "outlet": "africanews",
+     "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US",
+     "url": "http://www.africanews.com/2026/12/23/advocates-file-lawsuit-against-trump-plan-to-deport-somali-refugees-from-us/",
+     "published": "2026-12-23T13:20:18.000Z",
+     "author": "Rédaction Africanews"
     },
     {
-     "outlet": "euronewsen",
-     "title": "New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump",
-     "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-     "published": "2026-12-22T06:54:30.000Z"
+     "outlet": "guardian",
+     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+     "published": "2026-12-23T20:55:41.000Z",
+     "author": "Auzzy Byrdsell"
     },
     {
-     "outlet": "axios",
-     "title": "Trump to size up Eisenkot and his staying power at their first meeting",
-     "url": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
-     "published": "2026-12-22T17:55:52.000Z",
-     "author": "Barak Ravid"
-    },
-    {
-     "outlet": "haaretz",
-     "title": "Trump welcomes Israel's new PM Eisenkot for their first meeting",
-     "url": "https://www.haaretz.com/us-news/2026-12-22/ty-article/.premium/eisenkot-to-meet-trump-with-iran-gaza-and-u-s-aid-on-the-table/000001a2-9f73-da91-afeb-ffff04bc0000",
-     "published": "2026-12-22T20:53:04.000Z",
-     "author": "Liza Rozovsky"
-    },
-    {
-     "outlet": "bbc",
-     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T22:17:03.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Eisenkot holds first face-to-face meeting with Trump",
-     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-     "published": "2026-12-23T01:14:00.000Z"
+     "outlet": "aljazeera",
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+     "published": "2026-12-24T01:12:41.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Gadi Eisenkot izraeli miniszterelnök találkozott Donald Trumppal",
-    "lede": "Gadi Eisenkot izraeli miniszterelnök és Donald Trump amerikai elnök megbeszélést tartott Floridában.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "miniszterelnök",
-      "surface": "miniszterelnök",
-      "explanation": "A kormány feje egy parlamenti rendszerű országban, aki a végrehajtó hatalmat irányítja.",
-      "inContext": "Gadi Eisenkot tölti be ezt a tisztséget Izraelben.",
-      "example": "A kormányfő javasolja a miniszterek kinevezését."
-     },
-     {
-      "term": "elnök",
-      "surface": "elnök",
-      "explanation": "Államfő vagy egy szervezet vezetője, akit gyakran választás útján bíznak meg a feladattal.",
-      "inContext": "Donald Trump az Amerikai Egyesült Államok elnöke.",
-      "example": "Az elnök aláírja a törvényeket."
-     }
-    ],
-    "background": [
-     {
-      "text": "Donald Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Egyesült Államok elnöke.",
-      "kind": "wikipedia",
-      "title": "Donald Trump",
-      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
-     },
-     {
-      "text": "Florida az Amerikai Egyesült Államok egyik délkeleti állama.",
-      "kind": "wikipedia",
-      "title": "Florida",
-      "url": "https://hu.wikipedia.org/wiki/Florida"
-     }
-    ],
-    "body": [
-     "Az izraeli vezető Floridába utazott a találkozóra. A megbeszélésen kiemelt témaként szerepelt Irán. Donald Trump újságíróknak nyilatkozott a zárt körű egyeztetést követően."
-    ],
-    "views": [
-     {
-      "outlet": "bbc",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC arról számol be, hogy a látogatás megalapozhatja a két vezető kapcsolatát."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Cecilia Nowell, Lucy Campbell, Léonie Chao-Fong, Tom Ambrose",
-      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "sentences": [
-       "A cikk úgy írja, hogy Donald Trump nem tervez azonnali lépéseket Irán ügyében."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 0,
-     "verified": true
+   ]
+  },
+  {
+   "id": "s-d89f3866a9",
+   "group": "world",
+   "title": "Finland airforce opens fire on suspected drone entering airspace",
+   "latest": "2026-12-24T01:02:00.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "independent",
+     "title": "Finland airforce opens fire on suspected drone entering airspace",
+     "url": "https://www.independent.co.uk/news/world/europe/finland-drone-air-force-shooting-b3107619.html",
+     "published": "2026-12-23T12:50:13.000Z",
+     "author": "Maira Butt"
     },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T00:42:46.438Z",
-    "basedOn": 2
-   }
+    {
+     "outlet": "abcnews",
+     "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+     "url": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+     "published": "2026-12-23T13:54:54.000Z"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Finland shoots down suspect drone or missile in its airspace",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
+     "published": "2026-12-24T01:02:00.000Z"
+    }
+   ]
   },
   {
    "id": "s-f832080bea",
@@ -3190,94 +3535,38 @@
    }
   },
   {
-   "id": "s-c10ee79142",
+   "id": "s-4adf9907b7",
    "group": "world",
-   "title": "Trump to sign 5-year farm bill that expands ethanol in gasoline and delays SNAP changes",
-   "latest": "2026-12-24T00:25:29.000Z",
+   "title": "France Brings Forward Presidential Election to April 11, 25",
+   "latest": "2026-12-23T15:47:57.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "independent",
-     "title": "Trump to sign 5-year farm bill that expands ethanol in gasoline and delays SNAP changes",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-farm-bill-e15-snap-changes-b3107739.html",
-     "published": "2026-12-23T16:59:20.000Z",
-     "author": "Will Weissert"
+     "outlet": "bloomberg",
+     "title": "France Brings Forward Presidential Election to April 11, 25",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/france-brings-forward-presidential-election-to-april-11-and-25",
+     "published": "2026-12-23T15:19:32.000Z",
+     "author": "Ania Nussbaum, Max Ramsay"
     },
     {
-     "outlet": "thehill",
-     "title": "Trump signs farm bill into law",
-     "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
-     "published": "2026-12-23T23:09:19.000Z",
-     "author": "Rachel Frazin"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-     "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
-     "published": "2026-12-24T00:25:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-abffb7adbe",
-   "group": "world",
-   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-   "latest": "2026-12-23T16:02:19.000Z",
-   "firstSeen": "2026-12-23T07:06:18.703Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "dw",
-     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-23T04:01:00.000Z"
+     "outlet": "lemonde",
+     "title": "France's 2027 presidential election brought forward by a week to April 11 and 25",
+     "url": "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html",
+     "published": "2026-12-23T15:23:29.000Z"
     },
     {
      "outlet": "france24",
-     "title": "Clint Eastwood dies at 96",
-     "url": "https://www.france24.com/en/clint-eastwood-dies-at-96",
-     "published": "2026-12-23T09:18:26.000Z"
+     "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
+     "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+     "published": "2026-12-23T15:26:18.000Z"
     },
     {
-     "outlet": "hindu",
-     "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
-     "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
-     "published": "2026-12-23T09:32:32.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T16:02:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-055e2966c2",
-   "group": "world",
-   "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
-   "latest": "2026-12-23T23:49:02.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "lemonde",
-     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
-     "published": "2026-12-23T22:28:53.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-     "published": "2026-12-23T23:36:16.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Catherine Pollard sworn in as UN interim chief",
-     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-     "published": "2026-12-23T23:49:02.000Z"
+     "outlet": "euractiv",
+     "title": "France presidential election brought forward to 11 and 25 April",
+     "url": "https://www.rapporteur.com/news/france-presidential-election-brought-forward-to-11-and-25-april/",
+     "published": "2026-12-23T15:47:57.000Z",
+     "author": "Alice Tidey"
     }
    ]
   },
@@ -3311,59 +3600,30 @@
    ]
   },
   {
-   "id": "s-8d5c627a8f",
+   "id": "s-7b94d5708a",
    "group": "world",
-   "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-   "latest": "2026-12-23T23:00:48.000Z",
+   "title": "Brazil police say they foiled attack plot before Lula’s swearing-in",
+   "latest": "2026-12-23T22:28:46.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "scmp",
-     "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
-     "published": "2026-12-23T19:34:49.000Z"
+     "title": "Brazil police say they foiled attack plot before Lula’s swearing-in",
+     "url": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing",
+     "published": "2026-12-23T16:53:15.000Z"
     },
     {
-     "outlet": "lemonde",
-     "title": "Bangladesh ex-PM Hasina to return home by land on Saturday",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html",
-     "published": "2026-12-23T20:50:55.000Z"
+     "outlet": "abcnews",
+     "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+     "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
+     "published": "2026-12-23T18:13:21.000Z"
     },
     {
-     "outlet": "bbc",
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T23:00:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d2e9752394",
-   "group": "world",
-   "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
-   "latest": "2026-12-23T22:33:31.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
-     "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
-     "published": "2026-12-22T21:35:53.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
-     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
-     "published": "2026-12-23T14:13:34.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
-     "url": "https://www.independent.co.uk/news/world/americas/europe-ukraine-moscow-gru-maria-zakharova-b3107885.html",
-     "published": "2026-12-23T22:33:31.000Z",
-     "author": "Aamer Madhani"
+     "outlet": "ft",
+     "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
+     "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
+     "published": "2026-12-23T22:28:46.000Z"
     }
    ]
   },
@@ -3401,6 +3661,35 @@
      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
      "published": "2026-12-23T14:22:17.000Z",
      "author": "Joanna Partridge"
+    }
+   ]
+  },
+  {
+   "id": "s-e82da6096f",
+   "group": "world",
+   "title": "Finnish fighter jet shoots down unmanned object that crossed border",
+   "latest": "2026-12-23T20:48:48.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "scmp",
+     "title": "Finnish fighter jet shoots down unmanned object that crossed border",
+     "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
+     "published": "2026-12-23T14:47:34.000Z"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "Finnish fighter jet shoots down unidentified object that crossed from Russia",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/finnish-fighter-jet-shoots-down-unidentified-object-that-crossed-from-russia_6811312_4.html",
+     "published": "2026-12-23T19:16:07.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+     "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+     "published": "2026-12-23T20:48:48.000Z",
+     "author": "Olena Goncharova"
     }
    ]
   },
@@ -3471,6 +3760,34 @@
    ]
   },
   {
+   "id": "s-208d657efd",
+   "group": "world",
+   "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+   "latest": "2026-12-23T20:29:35.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "fox",
+     "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+     "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+     "published": "2026-12-23T00:56:50.000Z"
+    },
+    {
+     "outlet": "haaretz",
+     "title": "Iran reportedly used Nvidia chips to attack U.S. targets",
+     "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/iran-reportedly-used-nvidia-chips-to-attack-u-s-targets/000001a2-a2fa-da91-afeb-eaffc6b50000",
+     "published": "2026-12-23T13:49:55.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Is Iran’s influence in the Middle East waning?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+     "published": "2026-12-23T20:29:35.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-b67e36fc2f",
    "group": "world",
    "title": "Clint Eastwood, Hollywood star and director, dies at 96",
@@ -3506,6 +3823,28 @@
    ]
   },
   {
+   "id": "s-b925e92bfd",
+   "group": "world",
+   "title": "Death toll from landslide in southern Peru climbs to 34",
+   "latest": "2026-12-24T03:38:18.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Death toll from landslide in southern Peru climbs to 34",
+     "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+     "published": "2026-12-23T13:23:41.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T03:38:18.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-1b925fcbaf",
    "group": "world",
    "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
@@ -3536,360 +3875,203 @@
    ]
   },
   {
-   "id": "s-adf78f4af6",
+   "id": "s-08214c19fd",
    "group": "world",
-   "title": "EU moves to restore ties with Israel, anticipating new policies under Eisenkot",
-   "latest": "2026-12-23T19:22:15.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
+   "latest": "2026-12-24T03:16:30.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "haaretz",
-     "title": "EU moves to restore ties with Israel, anticipating new policies under Eisenkot",
-     "url": "https://www.haaretz.com/world-news/europe/2026-12-23/ty-article/.premium/eu-moves-to-restore-ties-with-israel-anticipating-new-policies-under-eisenkot/000001a2-a25c-df37-aff6-bbfe1d510000",
-     "published": "2026-12-23T10:43:38.000Z",
-     "author": "Jonathan Lis"
+     "outlet": "bloomberg",
+     "title": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/malaysia-king-blocks-umno-ministers-from-quitting-anwar-s-cabinet",
+     "published": "2026-12-24T02:41:15.000Z",
+     "author": "Ram Anand, Danial Azhar, Kok Leong Chan"
     },
     {
-     "outlet": "ft",
-     "title": "Brussels moves to ‘reset’ ties with Israel",
-     "url": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
-     "published": "2026-12-23T13:18:56.000Z"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "EU and Israel set roadmap to reset ties under new Israeli government",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/eu-and-israel-set-roadmap-to-reset-ties-under-new-israeli-government_6811345_4.html",
-     "published": "2026-12-23T19:22:15.000Z"
+     "outlet": "scmp",
+     "title": "Malaysia’s king orders resigned Umno ministers to stay in Anwar’s government",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
+     "published": "2026-12-24T03:16:30.000Z",
+     "author": "Iman Muttaqin Yusof"
     }
    ]
   },
   {
-   "id": "s-fd2d4fd523",
+   "id": "s-d8a9d66313",
    "group": "world",
-   "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-   "latest": "2026-12-23T23:53:23.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
+   "latest": "2026-12-24T01:38:07.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "france24",
-     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-     "published": "2026-12-23T23:38:15.000Z"
-    },
     {
      "outlet": "independent",
-     "title": "Ukraine-Russia war latest: Christmas ceasefire begins after ‘six waves of Russian missile attacks’",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
-     "published": "2026-12-23T23:53:23.000Z",
-     "author": "Namita Singh, James C. Reynolds, Harriette Boucher"
-    }
-   ]
-  },
-  {
-   "id": "s-4adf9907b7",
-   "group": "world",
-   "title": "France Brings Forward Presidential Election to April 11, 25",
-   "latest": "2026-12-23T15:47:57.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bloomberg",
-     "title": "France Brings Forward Presidential Election to April 11, 25",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-23/france-brings-forward-presidential-election-to-april-11-and-25",
-     "published": "2026-12-23T15:19:32.000Z",
-     "author": "Ania Nussbaum, Max Ramsay"
-    },
-    {
-     "outlet": "france24",
-     "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-     "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-     "published": "2026-12-23T15:26:18.000Z"
-    },
-    {
-     "outlet": "euractiv",
-     "title": "France presidential election brought forward to 11 and 25 April",
-     "url": "https://www.rapporteur.com/news/france-presidential-election-brought-forward-to-11-and-25-april/",
-     "published": "2026-12-23T15:47:57.000Z",
-     "author": "Alice Tidey"
-    }
-   ]
-  },
-  {
-   "id": "s-71285dbc6b",
-   "group": "world",
-   "title": "Democrats draw a line at the Red Cross",
-   "latest": "2026-12-23T23:35:18.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "axios",
-     "title": "Democrats draw a line at the Red Cross",
-     "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
-     "published": "2026-12-23T10:10:05.000Z",
-     "author": "Hans Nichols"
-    },
-    {
-     "outlet": "thehill",
-     "title": "Moskowitz says Trump 'trying to draw' Democrats into early impeachment to unite GOP",
-     "url": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
-     "published": "2026-12-23T23:35:18.000Z",
-     "author": "Suryatapa Chakraborty"
-    }
-   ]
-  },
-  {
-   "id": "s-7151eaed43",
-   "group": "world",
-   "title": "Two UN peacekeepers killed in South Sudan road crash",
-   "latest": "2026-12-23T23:13:54.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "africanews",
-     "title": "Two UN peacekeepers killed in South Sudan road crash",
-     "url": "http://www.africanews.com/2026/12/23/two-un-peacekeepers-killed-in-south-sudan-road-crash/",
-     "published": "2026-12-23T11:10:36.000Z"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Man killed in Christmas Eve crash on major Darwin road",
-     "url": "https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224",
-     "published": "2026-12-23T23:13:54.000Z",
-     "author": "Gemma Ferguson"
-    }
-   ]
-  },
-  {
-   "id": "s-1e0db3ba68",
-   "group": "world",
-   "title": "Trump says Israel will no longer need US military aid after 2028",
-   "latest": "2026-12-23T23:06:56.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Trump says Israel will no longer need US military aid after 2028",
-     "url": "https://www.euronews.com/2026/12/23/trump-says-israel-will-no-longer-need-us-military-aid-after-2028",
-     "published": "2026-12-23T10:12:39.000Z"
-    },
-    {
-     "outlet": "haaretz",
-     "title": "Explained: How U.S. military aid to Israel works, and who can end it",
-     "url": "https://www.haaretz.com/us-news/2026-12-24/ty-article-magazine/.premium/explained-how-u-s-military-aid-to-israel-works-and-who-can-end-it/000001a2-a4a5-dba8-a5f6-adffb6cf0000",
-     "published": "2026-12-23T23:06:56.000Z",
-     "author": "Arno Rosenfeld"
-    }
-   ]
-  },
-  {
-   "id": "s-1be0420bdc",
-   "group": "world",
-   "title": "Trump bets old laws can contain new AI threats",
-   "latest": "2026-12-23T22:56:08.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "axios",
-     "title": "Trump bets old laws can contain new AI threats",
-     "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-     "published": "2026-12-22T17:12:23.000Z",
-     "author": "Andrew Pantazi"
-    },
-    {
-     "outlet": "foreignpolicy",
-     "title": "Trump’s Cryptic Cuba Threats",
-     "url": "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/",
-     "published": "2026-12-23T22:56:08.000Z",
-     "author": "John Haltiwanger"
-    }
-   ]
-  },
-  {
-   "id": "s-6c45830d41",
-   "group": "world",
-   "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
-   "latest": "2026-12-23T22:54:48.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
-     "url": "https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home",
-     "published": "2026-12-23T22:40:38.000Z"
-    },
-    {
-     "outlet": "africanews",
-     "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
-     "url": "http://www.africanews.com/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home/",
-     "published": "2026-12-23T22:54:48.000Z",
-     "author": "Alexis Caraco"
-    }
-   ]
-  },
-  {
-   "id": "s-7b94d5708a",
-   "group": "world",
-   "title": "Brazil Police Probe Violence Plans Around Lula Inauguration",
-   "latest": "2026-12-23T22:28:46.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bloomberg",
-     "title": "Brazil Police Probe Violence Plans Around Lula Inauguration",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-probe-plans-for-violence-around-lula-inauguration",
-     "published": "2026-12-23T13:25:35.000Z",
-     "author": "Augusta Saraiva, Beatriz Reis"
-    },
-    {
-     "outlet": "ft",
-     "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
-     "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
-     "published": "2026-12-23T22:28:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f8fad41f26",
-   "group": "world",
-   "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-   "latest": "2026-12-23T22:23:35.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-     "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
-     "published": "2026-12-23T22:23:27.000Z"
-    },
-    {
-     "outlet": "africanews",
-     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-     "url": "http://www.africanews.com/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack/",
-     "published": "2026-12-23T22:23:35.000Z",
-     "author": "Alexis Caraco"
-    }
-   ]
-  },
-  {
-   "id": "s-3149102e2c",
-   "group": "world",
-   "title": "Why the US-China Trade Truce Was Extended by Six Months",
-   "latest": "2026-12-23T22:04:31.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bloomberg",
-     "title": "Why the US-China Trade Truce Was Extended by Six Months",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
-     "published": "2026-12-23T21:48:56.000Z"
+     "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3107534.html",
+     "published": "2026-12-23T10:56:04.000Z",
+     "author": "James C. Reynolds"
     },
     {
      "outlet": "hindu",
-     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
-     "published": "2026-12-23T22:04:31.000Z"
+     "title": "Ukraine truce starts after day of massive Russian attacks",
+     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+     "published": "2026-12-24T01:38:07.000Z"
     }
    ]
   },
   {
-   "id": "s-210bf4cbd5",
+   "id": "s-e61c792cf3",
    "group": "world",
-   "title": "Nigeria court upholds bar on opposition presidential hopeful Atiku Abubakar",
-   "latest": "2026-12-23T22:00:56.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "latest": "2026-12-23T01:14:00.000Z",
+   "firstSeen": "2026-12-22T14:33:31.637Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "africanews",
-     "title": "Nigeria court upholds bar on opposition presidential hopeful Atiku Abubakar",
-     "url": "http://www.africanews.com/2026/12/23/nigeria-court-upholds-bar-on-opposition-presidential-hopeful-atiku-abubakar/",
-     "published": "2026-12-23T20:08:43.000Z",
-     "author": "Rédaction Africanews"
+     "outlet": "hindu",
+     "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+     "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+     "published": "2026-12-22T06:13:44.000Z"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump",
+     "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+     "published": "2026-12-22T06:54:30.000Z"
+    },
+    {
+     "outlet": "axios",
+     "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+     "url": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+     "published": "2026-12-22T17:55:52.000Z",
+     "author": "Barak Ravid"
+    },
+    {
+     "outlet": "haaretz",
+     "title": "Trump welcomes Israel's new PM Eisenkot for their first meeting",
+     "url": "https://www.haaretz.com/us-news/2026-12-22/ty-article/.premium/eisenkot-to-meet-trump-with-iran-gaza-and-u-s-aid-on-the-table/000001a2-9f73-da91-afeb-ffff04bc0000",
+     "published": "2026-12-22T20:53:04.000Z",
+     "author": "Liza Rozovsky"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Eisenkot holds first face-to-face meeting with Trump",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+     "published": "2026-12-23T01:14:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Gadi Eisenkot izraeli miniszterelnök találkozott Donald Trumppal",
+    "lede": "Gadi Eisenkot izraeli miniszterelnök és Donald Trump amerikai elnök megbeszélést tartott Floridában.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnök",
+      "explanation": "A kormány feje egy parlamenti rendszerű országban, aki a végrehajtó hatalmat irányítja.",
+      "inContext": "Gadi Eisenkot tölti be ezt a tisztséget Izraelben.",
+      "example": "A kormányfő javasolja a miniszterek kinevezését."
+     },
+     {
+      "term": "elnök",
+      "surface": "elnök",
+      "explanation": "Államfő vagy egy szervezet vezetője, akit gyakran választás útján bíznak meg a feladattal.",
+      "inContext": "Donald Trump az Amerikai Egyesült Államok elnöke.",
+      "example": "Az elnök aláírja a törvényeket."
+     }
+    ],
+    "background": [
+     {
+      "text": "Donald Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Egyesült Államok elnöke.",
+      "kind": "wikipedia",
+      "title": "Donald Trump",
+      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
+     },
+     {
+      "text": "Florida az Amerikai Egyesült Államok egyik délkeleti állama.",
+      "kind": "wikipedia",
+      "title": "Florida",
+      "url": "https://hu.wikipedia.org/wiki/Florida"
+     }
+    ],
+    "body": [
+     "Az izraeli vezető Floridába utazott a találkozóra. A megbeszélésen kiemelt témaként szerepelt Irán. Donald Trump újságíróknak nyilatkozott a zárt körű egyeztetést követően."
+    ],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC arról számol be, hogy a látogatás megalapozhatja a két vezető kapcsolatát."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Cecilia Nowell, Lucy Campbell, Léonie Chao-Fong, Tom Ambrose",
+      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "sentences": [
+       "A cikk úgy írja, hogy Donald Trump nem tervez azonnali lépéseket Irán ügyében."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-23T00:42:46.438Z",
+    "basedOn": 2
+   }
+  },
+  {
+   "id": "s-4befd7d8a9",
+   "group": "world",
+   "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "latest": "2026-12-24T01:04:15.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "cbs",
+     "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+     "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+     "published": "2026-12-23T11:00:00.000Z"
     },
     {
      "outlet": "ft",
-     "title": "Nigerian judges uphold ruling that voids opposition leader’s presidential bid",
-     "url": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
-     "published": "2026-12-23T22:00:56.000Z"
+     "title": "Is this the end for Nvidia in China?",
+     "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+     "published": "2026-12-24T01:04:15.000Z"
     }
    ]
   },
   {
-   "id": "s-25ddfece71",
+   "id": "s-56452f4bab",
    "group": "world",
-   "title": "Trump's Options on the Curbing Chips to China Bill",
-   "latest": "2026-12-23T22:00:15.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "Three people killed after warehouse under construction in Texas collapses",
+   "latest": "2026-12-24T00:12:49.000Z",
+   "firstSeen": "2026-12-24T04:05:11.415Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "bloomberg",
-     "title": "Trump's Options on the Curbing Chips to China Bill",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-s-options-on-the-curbing-chips-bill-video",
-     "published": "2026-12-23T20:34:03.000Z"
+     "outlet": "guardian",
+     "title": "Three people killed after warehouse under construction in Texas collapses",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+     "published": "2026-12-23T23:56:22.000Z"
     },
     {
-     "outlet": "thehill",
-     "title": "Live updates: Trump courts farmers as he signs farm bill; US, China extend trade deal",
-     "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
-     "published": "2026-12-23T22:00:15.000Z",
-     "author": "The Hill Staff"
-    }
-   ]
-  },
-  {
-   "id": "s-fb3f12de3b",
-   "group": "world",
-   "title": "Inside Trump's $25m deal to buy American Red Cross building",
-   "latest": "2026-12-23T21:54:24.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Inside Trump's $25m deal to buy American Red Cross building",
-     "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T23:17:10.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-     "published": "2026-12-23T21:54:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-62261359f4",
-   "group": "world",
-   "title": "Is Trump planning to invade Cuba? What we know",
-   "latest": "2026-12-23T21:50:13.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "aljazeera",
-     "title": "Is Trump planning to invade Cuba? What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-     "published": "2026-12-23T21:33:27.000Z"
-    },
-    {
-     "outlet": "bloomberg",
-     "title": "Should Trump Invade, Cuba’s Limited Military Could Still Resist",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-23/should-trump-invade-cuba-s-limited-military-could-still-resist",
-     "published": "2026-12-23T21:50:13.000Z",
-     "author": "Jim Wyss"
+     "outlet": "abcau",
+     "title": "WA road toll reaches 200 after three people killed in one day",
+     "url": "https://www.abc.net.au/news/2026-12-24/wa-road-toll-hits-200-for-first-time-in-almost-two-decades/107533518",
+     "published": "2026-12-24T00:12:49.000Z",
+     "author": "Will Corbett, Andrew Chounding"
     }
    ]
   }
