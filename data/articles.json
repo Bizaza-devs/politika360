@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T07:19:41.759Z",
+ "generatedAt": "2026-12-24T08:09:00.226Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -328,7 +328,7 @@
    "id": "s-0090f71171",
    "group": "hu",
    "title": "Tragédia a Bajcsy-Zsilinszky Kórházban - Közleményt adott ki a minisztérium, megszólalt Hegedűs Zsolt is",
-   "latest": "2026-12-24T06:18:47.000Z",
+   "latest": "2026-12-24T07:28:15.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Magyarország",
    "reports": [
@@ -356,6 +356,12 @@
      "url": "https://444.hu/2026/12/24/hegedus-vizsgalat-indult-a-bajcsy-zsilinszky-korhazban-tortent-tragikus-halaleset-ugyeben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
      "published": "2026-12-24T06:18:47.000Z",
      "author": "Benics Márk"
+    },
+    {
+     "outlet": "origo",
+     "title": "Bajcsy-Zsilinszky Kórházban történt tragédia: megszólalt az egészségügyi miniszter",
+     "url": "https://www.origo.hu/itthon/2026/12/bajcsy-zsilinszky-korhaz-edesanya-meghalt-vizsgalat",
+     "published": "2026-12-24T07:28:15.000Z"
     }
    ],
    "ai": {
@@ -431,6 +437,90 @@
     },
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-24T07:20:11.244Z",
+    "basedOn": 4
+   }
+  },
+  {
+   "id": "s-b2c5230328",
+   "group": "hu",
+   "title": "Megjelent a rendelet: januártól így emelkednek a nyugdíjak",
+   "latest": "2026-12-24T07:38:00.000Z",
+   "firstSeen": "2026-12-24T07:19:41.759Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "24hu",
+     "title": "Megjelent a rendelet: januártól így emelkednek a nyugdíjak",
+     "url": "https://24.hu/belfold/2026/12/24/nyugdij-nyugdijemeles-3-szazalek-rendelet/",
+     "published": "2026-12-24T05:43:56.000Z"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Megjelent a januári nyugdíjemelésről szóló kormányrendelet",
+     "url": "https://magyarhirlap.hu/belfold/20261224-megjelent-a-januari-nyugdijemelesrol-szolo-kormanyrendelet",
+     "published": "2026-12-24T06:03:00.000Z"
+    },
+    {
+     "outlet": "hvg",
+     "title": "Megjelent a rendelet a nyugdíjemelésről",
+     "url": "https://hvg.hu/itthon/20261224_megjelent-a-rendelet-a-nyugdijemelesrol",
+     "published": "2026-12-24T07:20:50.000Z",
+     "author": "Domány András"
+    },
+    {
+     "outlet": "index",
+     "title": "Megjelent a rendelet, így emelkednek a nyugdíjak januártól",
+     "url": "https://index.hu/belfold/2026/12/24/magyar-kozlony-januar-nyugdijemeles-harom-szazalek/",
+     "published": "2026-12-24T07:38:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Megjelent a kormányrendelet a januári nyugdíjemelésről",
+    "lede": "Szerdán este a Magyar Közlönyben megjelent a januári nyugdíjemelésről szóló kormányrendelet.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "kormányrendelet",
+      "surface": "kormányrendelet",
+      "explanation": "A kormány által kiadott olyan jogszabály, amelyet nem az országgyűlés alkot meg, de minden állampolgárra kötelező érvényű.",
+      "inContext": "Szerdán este jelent meg a januári nyugdíjemelésről szóló kormányrendelet.",
+      "example": "Amikor a kormány korlátozásokról vagy támogatásokról dönt gyorsan, azt gyakran rendeletben hirdeti ki."
+     },
+     {
+      "term": "Magyar Közlöny",
+      "surface": "Magyar Közlöny",
+      "explanation": "Magyarország hivatalos lapja, amelyben a törvényeket és a rendeleteket hivatalosan közzéteszik.",
+      "inContext": "Szerdán este jelent meg a Magyar Közlönyben a januári nyugdíjemelésről szóló kormányrendelet.",
+      "example": "Az új jogszabályok csak azután léphetnek hatályba, hogy azok a Magyar Közlönyben megjelennek."
+     },
+     {
+      "term": "rokkantsági járadék",
+      "surface": "rokkantsági járadék",
+      "explanation": "Olyan rendszeres pénzbeli ellátás, amelyet megváltozott munkaképességű személyek számára folyósítanak.",
+      "inContext": "A rokkantsági járadék havi összege január elsejétől hatvanezer-nyolcszázharmincöt forint lesz.",
+      "example": "A súlyos egészségkárosodást szenvedett emberek havonta kapják ezt az összeget a megélhetésük segítésére."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Magyar Közlöny Magyarország hivatalos lapja, amely jogszabályokat és egyéb jogi dokumentumokat közöl.",
+      "kind": "wikipedia",
+      "title": "Magyar Közlöny",
+      "url": "https://hu.wikipedia.org/wiki/Magyar_K%C3%B6zl%C3%B6ny"
+     }
+    ],
+    "body": [
+     "A jogszabály január elsején lép életbe. A juttatások három százalékkal növekednek. A rendelkezés minden nyugdíjtípusra kiterjed. A rokkantsági járadék havi összege szintén január elsejétől hatvanezer-nyolcszázharmincöt forint lesz."
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 3,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:09:16.900Z",
     "basedOn": 4
    }
   },
@@ -516,52 +606,24 @@
    }
   },
   {
-   "id": "s-28d291f531",
+   "id": "s-f4bad06e7d",
    "group": "hu",
-   "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
-   "latest": "2026-12-24T04:29:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
-     "url": "https://www.portfolio.hu/gazdasag/20261223/bejelentette-vitezy-david-meg-iden-12-milliard-forintot-kap-budapest-885501",
-     "published": "2026-12-23T17:01:00.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Vitézy: Budapest még idén megkapja a 12 milliárd forint állami támogatást a közösségi közlekedésre",
-     "url": "http://www.klubradio.hu/hirek/vitezy-budapest-meg-iden-megkapja-a-12-milliard-forint-allami-tamogatast-a-kozossegi-kozlekedesre-166677",
-     "published": "2026-12-23T18:01:00.000Z"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Budapest megkapja a 12 milliárdos közlekedési támogatást +VIDEÓ",
-     "url": "https://magyarhirlap.hu/belfold/20261224-budapest-megkapja-a-12-milliardos-kozlekedesi-tamogatast",
-     "published": "2026-12-24T04:29:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b2c5230328",
-   "group": "hu",
-   "title": "Megjelent a rendelet: januártól így emelkednek a nyugdíjak",
-   "latest": "2026-12-24T06:03:00.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
+   "title": "Orbán Viktor bejelentette a Fidesz átalakítását",
+   "latest": "2026-12-24T07:31:02.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "24hu",
-     "title": "Megjelent a rendelet: januártól így emelkednek a nyugdíjak",
-     "url": "https://24.hu/belfold/2026/12/24/nyugdij-nyugdijemeles-3-szazalek-rendelet/",
-     "published": "2026-12-24T05:43:56.000Z"
+     "title": "Orbán Viktor bejelentette a Fidesz átalakítását",
+     "url": "https://24.hu/belfold/2026/12/24/orban-viktor-fidesz-atalakitas-partvezetes-breaking/",
+     "published": "2026-12-24T07:25:00.000Z"
     },
     {
-     "outlet": "magyarhirlap",
-     "title": "Megjelent a januári nyugdíjemelésről szóló kormányrendelet",
-     "url": "https://magyarhirlap.hu/belfold/20261224-megjelent-a-januari-nyugdijemelesrol-szolo-kormanyrendelet",
-     "published": "2026-12-24T06:03:00.000Z"
+     "outlet": "vg",
+     "title": "Orbán Viktor rendkívüli karácsonyi üzenetet küldött a magyaroknak: elárulta, hogy áll valójában a Fidesz a Tiszával szemben, ők a párt új csúcsvezetői – \"Lázár mellettem\"",
+     "url": "https://www.vg.hu/kozelet/2026/12/orban-viktor-rendkivuli-karacsonyi-uzenet-fidesz-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T07:31:02.000Z"
     }
    ]
   },
@@ -640,6 +702,61 @@
    }
   },
   {
+   "id": "s-28d291f531",
+   "group": "hu",
+   "title": "Vitézy: Budapest még idén megkapja a 12 milliárd forint állami támogatást a közösségi közlekedésre",
+   "latest": "2026-12-24T04:29:00.000Z",
+   "firstSeen": "2026-12-23T20:35:35.368Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "Vitézy: Budapest még idén megkapja a 12 milliárd forint állami támogatást a közösségi közlekedésre",
+     "url": "http://www.klubradio.hu/hirek/vitezy-budapest-meg-iden-megkapja-a-12-milliard-forint-allami-tamogatast-a-kozossegi-kozlekedesre-166677",
+     "published": "2026-12-23T18:01:00.000Z"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Budapest megkapja a 12 milliárdos közlekedési támogatást +VIDEÓ",
+     "url": "https://magyarhirlap.hu/belfold/20261224-budapest-megkapja-a-12-milliardos-kozlekedesi-tamogatast",
+     "published": "2026-12-24T04:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a906f47964",
+   "group": "hu",
+   "title": "Durván visszavágta a kormány a Magyarországra érkező vendégmunkások jövő évi keretét",
+   "latest": "2026-12-24T08:01:39.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Durván visszavágta a kormány a Magyarországra érkező vendégmunkások jövő évi keretét",
+     "url": "https://hvg.hu/itthon/20261224_kulfoldi-dolgozo-vendegmunkas-letszam-keret-csokkentes-rendelet",
+     "published": "2026-12-24T08:01:39.000Z",
+     "author": "Domány András"
+    }
+   ]
+  },
+  {
+   "id": "s-daf8e1a1cd",
+   "group": "hu",
+   "title": "Orbán értékelése: a Mi Hazánkkal együtt zárkóznak fel a Tiszára, és emberfeletti fordulatra vár",
+   "latest": "2026-12-24T08:01:35.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Orbán értékelése: a Mi Hazánkkal együtt zárkóznak fel a Tiszára, és emberfeletti fordulatra vár",
+     "url": "https://hvg.hu/itthon/20261224_orban-ertekelese-a-mi-hazankkal-egyutt-zarkoznak-fel-a-tiszara-es-emberfeletti-fordulatra-var",
+     "published": "2026-12-24T08:01:35.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-af1e06e80b",
    "group": "hu",
    "title": "Kína akár teljesen leállíthatja a ritkaföldfémek exportját az új amerikai csipkorlátozások miatt",
@@ -663,6 +780,169 @@
    ]
   },
   {
+   "id": "s-b37948edf1",
+   "group": "hu",
+   "title": "Megalakult az Országgyűlés és az új kormány – Ez történt májusban",
+   "latest": "2026-12-24T08:00:00.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "origo",
+     "title": "Megalakult az Országgyűlés és az új kormány – Ez történt májusban",
+     "url": "https://www.origo.hu/belpol/2026/12/majus-megalakul-orszaggyules-kormany",
+     "published": "2026-12-24T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7c5b712e28",
+   "group": "hu",
+   "title": "Ritka fejlesztéspolitikai lehetőséget bukhatunk el, ha nem lép időben a kormány az új uniós ciklus kapcsán",
+   "latest": "2026-12-24T08:00:00.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Ritka fejlesztéspolitikai lehetőséget bukhatunk el, ha nem lép időben a kormány az új uniós ciklus kapcsán",
+     "url": "https://www.portfolio.hu/krtk/20261224/ritka-fejlesztespolitikai-lehetoseget-bukhatunk-el-ha-nem-lep-idoben-a-kormany-az-uj-unios-ciklus-kapcsan-884995",
+     "published": "2026-12-24T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4db6ac99e7",
+   "group": "hu",
+   "title": "Orbán Viktor év végi helyzetértékelése: politikai földrengéstől a Fidesz újjászervezéséig",
+   "latest": "2026-12-24T07:56:16.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "origo",
+     "title": "Orbán Viktor év végi helyzetértékelése: politikai földrengéstől a Fidesz újjászervezéséig",
+     "url": "https://www.origo.hu/belpol/2026/12/orban-viktor-fidesz-ujjaszervezes-tisza-politika",
+     "published": "2026-12-24T07:56:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2a8c83a3d8",
+   "group": "hu",
+   "title": "Orbán Viktor karácsonyi gondolatai: Ezt nem lehet megúszni, előbb-utóbb szembesülni kell a valósággal",
+   "latest": "2026-12-24T07:53:14.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Orbán Viktor karácsonyi gondolatai: Ezt nem lehet megúszni, előbb-utóbb szembesülni kell a valósággal",
+     "url": "https://telex.hu/belfold/2026/12/24/orban-viktor-evertekelo-atalakitasok-hazugsagok-eroviszonyok-szenteste",
+     "published": "2026-12-24T07:53:14.000Z",
+     "author": "Szántó-Nagy Bálint"
+    }
+   ]
+  },
+  {
+   "id": "s-63069c173e",
+   "group": "hu",
+   "title": "Kijött a rendelet az Országos Gyermekvédelmi Támogató Központ megalakításáról",
+   "latest": "2026-12-24T07:51:13.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Kijött a rendelet az Országos Gyermekvédelmi Támogató Központ megalakításáról",
+     "url": "https://hvg.hu/itthon/20261224_rendelet-orszagos-gyermekvedelmi-tamogato-kozpont-megalakitasa",
+     "published": "2026-12-24T07:51:13.000Z",
+     "author": "Domány András"
+    }
+   ]
+  },
+  {
+   "id": "s-ff955e525c",
+   "group": "hu",
+   "title": "Orbán Viktor üzent – a Fidesz áttekinthető és hadra fogható 2027-re",
+   "latest": "2026-12-24T07:47:20.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Orbán Viktor üzent – a Fidesz áttekinthető és hadra fogható 2027-re",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/orban-viktor-uzent-a-fidesz-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T07:47:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6a47f7840a",
+   "group": "hu",
+   "title": "Hegedűs Zsolt reagált arra, hogy meghalt egy 47 éves nő a Bajcsy-Zsilinszky Kórház sürgősségi osztályának várójában",
+   "latest": "2026-12-24T07:41:26.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Hegedűs Zsolt reagált arra, hogy meghalt egy 47 éves nő a Bajcsy-Zsilinszky Kórház sürgősségi osztályának várójában",
+     "url": "https://telex.hu/belfold/2026/12/24/hegedus-zsolt-es-az-egeszsegugyi-miniszterium-reagalt-a-bajcsy-zsilinszky-korhazban-tortent-halalesetre",
+     "published": "2026-12-24T07:41:26.000Z",
+     "author": "Vida Benjámin"
+    }
+   ]
+  },
+  {
+   "id": "s-5201a73189",
+   "group": "hu",
+   "title": "Tisza-kormány: beömlött az uniós pénz, külföldről kapott kritikát a magyar kormány",
+   "latest": "2026-12-24T07:31:00.000Z",
+   "firstSeen": "2026-12-24T07:19:41.759Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Tisza-kormány: beömlött az uniós pénz, külföldről kapott kritikát a magyar kormány",
+     "url": "https://www.portfolio.hu/gazdasag/20261224/tisza-kormany-beomlott-az-unios-penz-kulfoldrol-kapott-kritikat-a-magyar-kormany-885531",
+     "published": "2026-12-24T07:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-44ac03b0b1",
+   "group": "hu",
+   "title": "\"Az azbeszt lefedésre nincs megfelelő technológia, kiporzással jár\"",
+   "latest": "2026-12-24T07:30:00.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "klubradio",
+     "title": "\"Az azbeszt lefedésre nincs megfelelő technológia, kiporzással jár\"",
+     "url": "http://www.klubradio.hu/adasok/az-azbeszt-lefedesre-nincs-megfelelo-technologia-kiporzassal-jar-166670",
+     "published": "2026-12-24T07:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-73a5393092",
+   "group": "hu",
+   "title": "Intő jel Magyarországnak: Bulgária alighogy bevezette az eurót, máris súlyos pénzbírságra számíthat Brüsszeltől – ez áll a háttérben",
+   "latest": "2026-12-24T07:20:26.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Intő jel Magyarországnak: Bulgária alighogy bevezette az eurót, máris súlyos pénzbírságra számíthat Brüsszeltől – ez áll a háttérben",
+     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/bulgaria-euro-bevezetes-penzbirsag-brusszel-eu-hiany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T07:20:26.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-d6a6270b5d",
    "group": "hu",
    "title": "Újraindulhat a nyomozás Rogán Antal volt kabinetfőnökének irodaházas ügyében",
@@ -674,22 +954,6 @@
      "outlet": "index",
      "title": "Újraindulhat a nyomozás Rogán Antal volt kabinetfőnökének irodaházas ügyében",
      "url": "https://index.hu/belfold/2026/12/24/nagy-adam-rogan-antal-hutlen-kezeles-nyomozas/",
-     "published": "2026-12-24T07:17:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5201a73189",
-   "group": "hu",
-   "title": "Tisza-kormány: beömlött az uniós pénz, külföldről kapott kritikát a magyar kormány",
-   "latest": "2026-12-24T07:17:00.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Tisza-kormány: beömlött az uniós pénz, külföldről kapott kritikát a magyar kormány",
-     "url": "https://www.portfolio.hu/gazdasag/20261224/tisza-kormany-beomlott-az-unios-penz-kulfoldrol-kapott-kritikat-a-magyar-kormany-885531",
      "published": "2026-12-24T07:17:00.000Z"
     }
    ]
@@ -1359,16 +1623,16 @@
   {
    "id": "s-c7530dfe4d",
    "group": "hu",
-   "title": "Németh Balázs szerint Magyar Péter retteg",
+   "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
    "latest": "2026-12-23T19:07:05.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Világ",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "klubradio",
-     "title": "Németh Balázs szerint Magyar Péter retteg",
-     "url": "http://www.klubradio.hu/hirek/nemeth-balazs-szerint-magyar-peter-retteg-166650",
-     "published": "2026-12-22T16:22:00.000Z"
+     "outlet": "magyarnemzet",
+     "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-gyarbezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-23T18:45:47.000Z"
     },
     {
      "outlet": "origo",
@@ -1614,209 +1878,6 @@
      "title": "A SpaceX szerint az ukránok tiltott katonai célokra vetették be a Starlinket",
      "url": "https://www.portfolio.hu/global/20261223/a-spacex-szerint-az-ukranok-tiltott-katonai-celokra-vetettek-be-a-starlinket-885517",
      "published": "2026-12-23T20:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-73ef193abd",
-   "group": "hu",
-   "title": "Ruff Bálint: Orbán a kormányüléseken is kinevette azokat, akik az akkugyárak vízigénye miatt aggódtak",
-   "latest": "2026-12-23T20:14:16.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Ruff Bálint: Orbán a kormányüléseken is kinevette azokat, akik az akkugyárak vízigénye miatt aggódtak",
-     "url": "https://telex.hu/belfold/2026/12/23/ruff-balint-fokuszcsoport-nagy-adam-interju-megbocsatas-fideszes-mediumok-orban-viktor",
-     "published": "2026-12-23T20:14:16.000Z",
-     "author": "Angel Marianna"
-    }
-   ]
-  },
-  {
-   "id": "s-11eb99de8e",
-   "group": "hu",
-   "title": "Előkarácsonyi ajándék: uniós ezermilliárdok kifizetéséről döntöttek Magyarországnak",
-   "latest": "2026-12-23T11:44:00.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Előkarácsonyi ajándék: uniós ezermilliárdok kifizetéséről döntöttek Magyarországnak",
-     "url": "https://telex.hu/gazdasag/2026/12/23/eu-europai-bizottsag-helyreallitasi-alap-kifizetes",
-     "published": "2026-12-23T11:02:49.000Z",
-     "author": "Márton Balázs"
-    },
-    {
-     "outlet": "hang",
-     "title": "Ezermilliárdok érkeztek Magyarországra az uniós helyreállítási alapból",
-     "url": "https://hang.hu/belfold/ezermilliardok-erkeztek-magyarorszagra-az-unios-helyreallitasi-alapbol-194891",
-     "published": "2026-12-23T11:44:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-039759a3ac",
-   "group": "hu",
-   "title": "Feketén-fehéren leírták, miért vonul ki az amerikai óriásgyár Magyarországról: \"A megemelt adókkal van a baj\" – Németh Balázs bennfentes levelet tett közzé",
-   "latest": "2026-12-23T19:43:34.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Feketén-fehéren leírták, miért vonul ki az amerikai óriásgyár Magyarországról: \"A megemelt adókkal van a baj\" – Németh Balázs bennfentes levelet tett közzé",
-     "url": "https://www.vg.hu/cegvilag/2026/12/coopervision-gyal-adoemeles-gyarbezaras-kivonulas-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-23T19:43:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-da67480171",
-   "group": "hu",
-   "title": "Az ENSZ-ben kapott munkát Pálinkás Szilveszter",
-   "latest": "2026-12-23T19:43:00.000Z",
-   "firstSeen": "2026-12-24T00:46:42.524Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Az ENSZ-ben kapott munkát Pálinkás Szilveszter",
-     "url": "https://index.hu/belfold/2026/12/23/palinkas-szilveszter-uj-munka-ensz-allando-magyar-kepviselet/",
-     "published": "2026-12-23T19:43:00.000Z",
-     "author": "Lendvai András"
-    }
-   ]
-  },
-  {
-   "id": "s-8280e835a1",
-   "group": "hu",
-   "title": "Kanada bekérette az orosz nagykövetet a kijevi kanadai diplomáciai épületet ért találat után",
-   "latest": "2026-12-23T19:39:45.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronews",
-     "title": "Kanada bekérette az orosz nagykövetet a kijevi kanadai diplomáciai épületet ért találat után",
-     "url": "https://hu.euronews.com/2026/12/23/kanada-bekerette-az-orosz-nagykovetet-a-kijevi-kanadai-diplomaciai-epuletet-ert-talalat-ut",
-     "published": "2026-12-23T19:39:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-16045fd84d",
-   "group": "hu",
-   "title": "Lesújtó vélemények érkeztek a tiszás képviselők vizsgálóbizottsági szerepléséről egy friss felmérés alapján",
-   "latest": "2026-12-23T19:25:36.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "origo",
-     "title": "Lesújtó vélemények érkeztek a tiszás képviselők vizsgálóbizottsági szerepléséről egy friss felmérés alapján",
-     "url": "https://www.origo.hu/belpol/2026/12/vizsgalobizottsag-tisza-felmeres-negativ-eredmeny",
-     "published": "2026-12-23T19:25:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-be2cebeece",
-   "group": "hu",
-   "title": "Flaszter 439. – Április 12 – nem ilyen parlamentet akartunk?",
-   "latest": "2026-12-23T19:15:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hang",
-     "title": "Flaszter 439. – Április 12 – nem ilyen parlamentet akartunk?",
-     "url": "https://hang.hu/flaszter/flaszter-439-aprilis-12-nem-ilyen-parlamentet-akartunk-194896",
-     "published": "2026-12-23T19:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0a1f7042ff",
-   "group": "hu",
-   "title": "Több tucat palesztin evakuálását jelentette be a Gázai övezetből a francia külügyminiszter",
-   "latest": "2026-12-23T19:14:00.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Több tucat palesztin evakuálását jelentette be a Gázai övezetből a francia külügyminiszter",
-     "url": "https://magyarhirlap.hu/kulfold/20261223-tobb-tucat-palesztin-evakualasat-jelentette-be-a-gazai-ovezetbol-a-francia-kulugyminiszter",
-     "published": "2026-12-23T19:14:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-00e05dc509",
-   "group": "hu",
-   "title": "Ezen még a Tisza is meglepődhetett: káosz az uniós pénzek körül, nem annyit utaltak Ursula von der Leyenék, mint Magyar Péter várta – az utolsó pillanatban tűnt el majdnem egymilliárd euró",
-   "latest": "2026-12-23T19:09:06.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Ezen még a Tisza is meglepődhetett: káosz az uniós pénzek körül, nem annyit utaltak Ursula von der Leyenék, mint Magyar Péter várta – az utolsó pillanatban tűnt el majdnem egymilliárd euró",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/unios-penzek-kaosz-rrf-forrasok-tisza-kormany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-23T19:09:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-92e5665807",
-   "group": "hu",
-   "title": "„Ez a te műsorod, nem az enyém” – így interjúztatják Magyar Pétert Magyar Péter testvérének stúdiójában",
-   "latest": "2026-12-23T19:07:58.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "444",
-     "title": "„Ez a te műsorod, nem az enyém” – így interjúztatják Magyar Pétert Magyar Péter testvérének stúdiójában",
-     "url": "https://444.hu/2026/12/23/ez-a-te-musorod-nem-az-enyem-igy-interjuztatjak-magyar-petert-magyar-peter-testverenek-studiojaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-23T19:07:58.000Z",
-     "author": "Mohos Máté"
-    }
-   ]
-  },
-  {
-   "id": "s-8613c512f8",
-   "group": "hu",
-   "title": "Magyar Péter: Lehet, hogy én is vágyom titkon a normális, hétköznapi életre",
-   "latest": "2026-12-23T18:53:52.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Magyar Péter: Lehet, hogy én is vágyom titkon a normális, hétköznapi életre",
-     "url": "https://telex.hu/belfold/2026/12/23/magyar-peter-keri-laszlo-interju-hetkoznapi-elet-kontroll",
-     "published": "2026-12-23T18:53:52.000Z",
-     "author": "Dévai László"
-    }
-   ]
-  },
-  {
-   "id": "s-2d60b3a306",
-   "group": "hu",
-   "title": "Kapitány István a miskolci koraszülöttosztályon járt",
-   "latest": "2026-12-23T18:51:00.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Kapitány István a miskolci koraszülöttosztályon járt",
-     "url": "https://magyarhirlap.hu/belfold/20261223-kapitany-istvan-a-miskolci-koraszulottosztalyon-jart",
-     "published": "2026-12-23T18:51:00.000Z"
     }
    ]
   },
@@ -2207,7 +2268,7 @@
    "id": "s-d8a9d66313",
    "group": "world",
    "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
-   "latest": "2026-12-24T07:09:37.000Z",
+   "latest": "2026-12-24T07:48:00.000Z",
    "firstSeen": "2026-12-24T04:05:11.415Z",
    "category": "Világ",
    "reports": [
@@ -2311,9 +2372,96 @@
      "outlet": "bbc",
      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T07:09:37.000Z"
+     "published": "2026-12-24T07:48:00.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz légitámadások előzték meg a karácsonyi tűzszünetet Ukrajnában",
+    "lede": "Orosz rakéta- és dróntámadások érték Ukrajna területeit, halálos áldozatokat követelve, órákkal a karácsonyi tűzszünet kezdete előtt.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A hadviselő felek által kötött ideiglenes megállapodás a harcok szüneteltetéséről.",
+      "inContext": "Szerda éjszaka lépett életbe a kétnapos karácsonyi tűzszünet Oroszország és Ukrajna között.",
+      "example": "A felek a karácsonyi ünnepek idejére ideiglenes fegyvernyugvásban állapodtak meg."
+     },
+     {
+      "term": "humanitárius jog",
+      "surface": "nemzetközi humanitárius jog",
+      "explanation": "A fegyveres konfliktusok idején alkalmazandó szabályok összessége, amelyek védik a harcokban részt nem vevő személyeket.",
+      "inContext": "A Vöröskereszt a kijevi irodáját ért támadás után követelte a nemzetközi humanitárius jog betartását.",
+      "example": "A nemzetközi szabályok tiltják a polgári infrastruktúra szándékos bombázását háború idején."
+     }
+    ],
+    "body": [
+     "Oroszország rakétákkal és drónokkal támadta Ukrajna fővárosát, Kijevet, valamint más nagyobb városokat szerdán. A csapások következtében legalább tizenheten meghaltak az országban. Orosz drón találta el a Vöröskereszt kijevi irodáját is, ami tüzet okozott.",
+     "Szerda éjszaka életbe lépett a kétnapos karácsonyi tűzszünet Oroszország és Ukrajna között."
+    ],
+    "views": [
+     {
+      "outlet": "independent",
+      "author": "James C. Reynolds",
+      "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
+      "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3107534.html",
+      "sentences": [
+       "The Independent cikkéből kiderül, hogy Kijev korábban cinikus csapdának minősítette egy korábbi orosz tűzszüneti javaslatot."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Russian barrage kills at least 20 in Ukraine before Christmas ceasefire",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint a Vöröskereszt a kijevi irodájukat ért dróntámadás után a nemzetközi humanitárius jog betartását követelte."
+      ]
+     },
+     {
+      "outlet": "axios",
+      "author": "Barak Ravid",
+      "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+      "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+      "sentences": [
+       "A cikk szerint Volodimir Zelenszkij ukrán elnök egy interjúban elmondta, hogy keddi telefonbeszélgetésük során figyelmeztette Donald Trumpot a készülő orosz támadásra, és közbeavatkozást sürgetett."
+      ]
+     },
+     {
+      "outlet": "lemonde",
+      "title": "Ukraine truce begins after day of massive Russian attacks",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/ukraine-truce-begins-after-day-of-massive-russian-attacks_6811576_4.html",
+      "sentences": [
+       "A fegyvernyugvás a tervek szerint a pénteki nap végéig tart."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "sentences": [
+       "Mindkét fél azonnali válaszlépéssel fenyegetőzött arra az esetre, ha a tűzszünetet megszegik."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera jelentése szerint Donald Trump a béke felé vezető lépésnek nevezte a tűzszünetet, és felszólította a feleket kötelezettségeik teljes tiszteletben tartására."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 13,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:09:28.038Z",
+    "basedOn": 16
+   }
   },
   {
    "id": "s-8945cd791f",
@@ -2361,13 +2509,6 @@
      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
      "published": "2026-12-23T05:03:50.000Z",
      "author": "Liza Rozovsky"
-    },
-    {
-     "outlet": "independent",
-     "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
-     "published": "2026-12-23T07:32:33.000Z",
-     "author": "Alex Lang, Maroosha Muzaffar"
     },
     {
      "outlet": "france24",
@@ -2457,6 +2598,136 @@
    }
   },
   {
+   "id": "s-49c7479c96",
+   "group": "world",
+   "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+   "latest": "2026-12-24T04:45:37.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "kyivindependent",
+     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+     "published": "2026-12-23T18:32:43.000Z",
+     "author": "Olena Goncharova"
+    },
+    {
+     "outlet": "washpost",
+     "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
+     "url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
+     "published": "2026-12-23T19:51:02.000Z",
+     "author": "Faiz Siddiqui"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "SpaceX confirms limiting Starlink, Starshield in Ukraine",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/spacex-confirms-limiting-starlink-starshield-in-ukraine_6811477_4.html",
+     "published": "2026-12-23T21:48:58.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "SpaceX responsible for Ukraine Starlink restrictions",
+     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+     "published": "2026-12-23T22:49:15.000Z",
+     "author": "Ellen Mitchell"
+    },
+    {
+     "outlet": "scmp",
+     "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
+     "published": "2026-12-23T23:35:30.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:54:02.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+     "published": "2026-12-24T01:50:06.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "published": "2026-12-24T02:10:17.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+     "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+     "published": "2026-12-24T04:45:37.000Z",
+     "author": "Akash Sriram, Anhata Rooprai"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "A SpaceX elismerte a Starlink korlátozását Ukrajnában",
+    "lede": "A SpaceX szerdán közzétett közleményében elismerte, hogy korlátozta a Starlink műholdas internetelérést Ukrajnában.",
+    "framing": "same",
+    "why": "Az intézkedések befolyásolták az ukrajnai katonai műveleteket és a kommunikációs hálózat elérését.",
+    "terms": [
+     {
+      "term": "Starlink",
+      "surface": "Starlink",
+      "explanation": "Műholdas alapú internet-hozzáférési hálózat.",
+      "inContext": "A SpaceX által biztosított műholdas internetes szolgáltatás, amelyet Ukrajnában használnak.",
+      "example": "Olyan helyeken is biztosít internetet, ahol a hagyományos hálózatok nem érhetők el."
+     }
+    ],
+    "background": [
+     {
+      "text": "A SpaceX egy amerikai űrkutatási vállalat, amelynek központja a kaliforniai Hawthorne-ban található.",
+      "kind": "wikipedia",
+      "title": "SpaceX",
+      "url": "https://hu.wikipedia.org/wiki/SpaceX"
+     },
+     {
+      "text": "A céget 2002-ben alapította Elon Musk.",
+      "kind": "wikipedia",
+      "title": "SpaceX",
+      "url": "https://hu.wikipedia.org/wiki/SpaceX"
+     }
+    ],
+    "body": [
+     "A vállalat indoklása szerint a döntést az engedély nélküli drónhasználat miatt hozták meg. A cég közlése alapján a hálózatot olyan drónműveletekre használták, amelyek nem szerepeltek a megállapodásban. Az ukrán tisztviselők nyilatkozatai szerint a korlátozások hátráltatták a katonai műveleteket.",
+     "A cég rögzítette, hogy az amerikai kormánnyal kötött szerződéseket katonai célokra gondosan meghatározott esetekben alkalmazzák."
+    ],
+    "views": [
+     {
+      "outlet": "kyivindependent",
+      "author": "Olena Goncharova",
+      "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+      "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+      "sentences": [
+       "A vállalat közölte, hogy az ukrán ellenőrzés alatt álló területeken feloldotta a korlátozásokat a civilek védelme érdekében."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera beszámolója szerint Kijev azt állítja, hogy soha nem kaptak értesítést a szolgáltatás helytelen használatáról."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:09:36.300Z",
+    "basedOn": 9
+   }
+  },
+  {
    "id": "s-8fcbcb1431",
    "group": "world",
    "title": "US and China Agree to Extend Trade Truce by Another Six Months",
@@ -2516,69 +2787,230 @@
      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
      "published": "2026-12-24T05:28:15.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hat hónappal meghosszabbították az Egyesült Államok és Kína kereskedelmi egyezményét",
+    "lede": "Az Egyesült Államok és Kína szerdán bejelentette, hogy fél évvel meghosszabbítja a kereskedelmi egyezményét.",
+    "framing": "same",
+    "why": "A megállapodás révén mindkét gazdaság elkerüli a vámok további emelkedését a következő hat hónapban.",
+    "terms": [
+     {
+      "term": "vám",
+      "surface": "vámok",
+      "explanation": "Határokon átáruzó termékekre kivetett adó, amely drágíthatja az import termékeket.",
+      "inContext": "A felek a kereskedelmi viták rendezéséig elkerülik a vámok további emelését.",
+      "example": "Amikor külföldről rendelünk egy terméket, gyakran vámot kell fizetni érte a határon."
+     },
+     {
+      "term": "exportkorlátozás",
+      "surface": "exportkorlátozás",
+      "explanation": "Olyan állami intézkedés, amely bizonyos termékek vagy technológiák külföldre történő eladását szabályozza vagy tiltja.",
+      "inContext": "A kongresszusi exportkorlátozások újbóli bevezetése veszélyeztetheti a kereskedelmi békét.",
+      "example": "Egy ország megtilthatja a fejlett számítógépes csipek kiszerelését más államokba."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Amerikai Egyesült Államok független szövetségi köztársaság, amely ötven tagállamot és egy szövetségi kerületet foglal magában Észak-Amerikában.",
+      "kind": "wikipedia",
+      "title": "Amerikai Egyesült Államok",
+      "url": "https://hu.wikipedia.org/wiki/Amerikai_Egyes%C3%BClt_%C3%81llamok"
+     },
+     {
+      "text": "Hszi Csin-ping a Kínai Népköztársaság elnöke és a Kínai Kommunista Párt főtitkára.",
+      "kind": "wikipedia",
+      "title": "Hszi Csin-ping",
+      "url": "https://hu.wikipedia.org/wiki/Hszi_Csin-ping"
+     }
+    ],
+    "body": [
+     "A felek eközben továbbra is vitás kérdésekről tárgyalnak."
+    ],
+    "views": [
+     {
+      "outlet": "bloomberg",
+      "author": "Yash Roy, Alicia Diaz, Jeff Mason",
+      "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+      "sentences": [
+       "A Bloomberg cikke szerint a tárgyalásokat nehezítheti az Nvidia vállalattal kapcsolatos helyzet és a kongresszusi exportkorlátozási javaslat."
+      ]
+     },
+     {
+      "outlet": "nbc",
+      "author": "Steve Kopack",
+      "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+      "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+      "sentences": [
+       "Az NBC News beszámolója alapján Scott Bessent amerikai pénzügyminiszter szerdán jelentette be a megállapodást."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "author": "Nayan Seth, Mark Magnier",
+      "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+      "sentences": [
+       "A South China Morning Post úgy írja, hogy Donald Trump amerikai elnök közlése szerint a döntést megelőzte a Hszi Csin-ping kínai vezetővel folytatott találkozója Miamiban."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Léonie Chao-Fong",
+      "title": "US and China agree to extend trade truce for another six months",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+      "sentences": [
+       "A The Guardian jelentése említi, hogy a Busan-egyezmény alacsonyan tartja a vámokat és enyhíti az exportkorlátozásokat."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC híradása szerint a döntés azután született, hogy Trump szigorúbb amerikai chipkorlátozásokat fontolgat, amit Peking kritizált."
+      ]
+     },
+     {
+      "outlet": "ft",
+      "title": "US and China agree 6-month extension to trade truce",
+      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "sentences": [
+       "A Financial Times megjegyzi, hogy a megállapodás értelmében a Busan-egyezmény hatálya júliusig tolódik ki."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 12,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:09:46.427Z",
+    "basedOn": 8
+   }
   },
   {
-   "id": "s-49c7479c96",
+   "id": "s-6f12dabcd5",
    "group": "world",
-   "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-   "latest": "2026-12-24T04:45:37.000Z",
+   "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+   "latest": "2026-12-24T02:14:36.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "kyivindependent",
-     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-     "published": "2026-12-23T18:32:43.000Z",
-     "author": "Olena Goncharova"
+     "outlet": "elpais",
+     "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+     "published": "2026-12-22T08:37:15.000Z",
+     "author": "Luis Doncel"
     },
     {
-     "outlet": "washpost",
-     "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
-     "published": "2026-12-23T19:51:02.000Z",
-     "author": "Faiz Siddiqui"
+     "outlet": "unnews",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+     "published": "2026-12-23T12:00:00.000Z"
     },
     {
-     "outlet": "thehill",
-     "title": "SpaceX responsible for Ukraine Starlink restrictions",
-     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-     "published": "2026-12-23T22:49:15.000Z",
-     "author": "Ellen Mitchell"
+     "outlet": "france24",
+     "title": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+     "published": "2026-12-23T21:05:23.000Z"
     },
     {
-     "outlet": "scmp",
-     "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-     "published": "2026-12-23T23:35:30.000Z"
+     "outlet": "euronewsen",
+     "title": "UN appoints Catherine Pollard as interim secretary-general",
+     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+     "published": "2026-12-23T21:43:40.000Z"
     },
     {
-     "outlet": "bbc",
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T23:54:02.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-     "published": "2026-12-24T01:50:06.000Z"
+     "outlet": "lemonde",
+     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
+     "published": "2026-12-23T22:28:53.000Z"
     },
     {
      "outlet": "aljazeera",
-     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "published": "2026-12-24T02:10:17.000Z"
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+     "published": "2026-12-23T23:36:16.000Z"
     },
     {
-     "outlet": "independent",
-     "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-     "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
-     "published": "2026-12-24T04:45:37.000Z",
-     "author": "Akash Sriram, Anhata Rooprai"
+     "outlet": "hindu",
+     "title": "Catherine Pollard sworn in as UN interim chief",
+     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+     "published": "2026-12-23T23:49:02.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+     "published": "2026-12-24T02:14:36.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Catherine Pollard lett az ENSZ ideiglenes vezetője",
+    "lede": "Az ENSZ-közgyűlés jóváhagyta Catherine Pollard ideiglenes főtitkári kinevezését.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "főtitkár",
+      "surface": "főtitkári",
+      "explanation": "Egy nemzetközi szervezet vagy intézmény legmagasabb rangú adminisztratív vezetője, aki irányítja a mindennapi munkát.",
+      "inContext": "Catherine Pollard az ENSZ ideiglenes főtitkáraként vezeti a világszervezetet két hónapon keresztül.",
+      "example": "A NATO vagy az ENSZ élén is főtitkár áll."
+     },
+     {
+      "term": "közgyűlés",
+      "surface": "közgyűlés",
+      "explanation": "Valamennyi tagállam részvételével működő döntéshozó fórum egy nemzetközi szervezetben.",
+      "inContext": "Az ENSZ-közgyűlés hagyta jóvá a guyanai diplomata kinevezését.",
+      "example": "Az ENSZ-közgyűlés évente ülésezik, ahol minden tagállamnak egy szavazata van."
+     }
+    ],
+    "body": [
+     "António Guterres mandátuma december 31-én jár le. Catherine Pollard két hónapig, január 1. és február 28. között irányítja a szervezetet. Ő az első nő, aki az ENSZ élére került."
+    ],
+    "views": [
+     {
+      "outlet": "mercopress",
+      "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+      "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "sentences": [
+       "A MercoPress szerint a Biztonsági Tanács javasolta a guyanai diplomatát a tisztségre."
+      ]
+     },
+     {
+      "outlet": "bloomberg",
+      "author": "Magdalena Del Valle",
+      "title": "UN General Assembly Appoints Interim Chief as Guterres Departs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/un-general-assembly-appoints-interim-chief-as-guterres-departs",
+      "sentences": [
+       "Magdalena Del Valle cikkéből kiderül, hogy a döntésre az új vezető keresése során kialakult patthelyzet miatt volt szükség."
+      ]
+     },
+     {
+      "outlet": "euronewsen",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "sentences": [
+       "Az Euronews megjegyzi, hogy legutóbb 1961-ben fordult elő, hogy a tagállamok nem tudtak megegyezni az új főtitkárról Dag Hammarskjold halála után."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T00:48:36.869Z",
+    "basedOn": 6
+   }
   },
   {
    "id": "s-b9c60a2441",
@@ -2608,12 +3040,6 @@
      "author": "Rebecca Bailey"
     },
     {
-     "outlet": "japantimes",
-     "title": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
-     "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
-     "published": "2026-12-23T11:25:00.000Z"
-    },
-    {
      "outlet": "nyt",
      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
      "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
@@ -2634,7 +3060,99 @@
      "published": "2026-12-24T05:20:48.000Z",
      "author": "Maroosha Muzaffar"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Brit és amerikai felhívás Jimmy Lai szabadon bocsátására kórházba kerülése miatt",
+    "lede": "Nagy-Britannia és az Egyesült Államok is Jimmy Lai börtönből való szabadon bocsátását követeli azután, hogy hírek érkeztek a Hongkongban raboskodó aktivista kórházba szállításáról.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "nemzetbiztonsági törvény",
+      "surface": "nemzetbiztonsági törvény",
+      "explanation": "Olyan jogszabály, amely az állam védelmét és a belső rend fenntartását szolgálja, gyakran szigorú korlátozásokkal.",
+      "inContext": "Jimmy Lai ezen törvény alapján kapta meg a húszéves börtönbüntetését.",
+      "example": "Egy ilyen törvény alapján büntethetik azokat, akiket az állam veszélyesnek ítél a rendre."
+     },
+     {
+      "term": "médiatulajdonos",
+      "surface": "médiatulajdonos",
+      "explanation": "Olyan személy, aki sajtótermékeket, televíziókat vagy újságkiadókat birtokol.",
+      "inContext": "Jimmy Lai korábban az Apple Daily újságot alapító médiatulajdonosként tevékenykedett.",
+      "example": "A médiatulajdonos felelős a kiadója által közölt hírekért és a lap irányvonaláért."
+     }
+    ],
+    "background": [
+     {
+      "text": "Hongkong a Kínai Népköztársaság két különleges közigazgatási területének egyike.",
+      "kind": "wikipedia",
+      "title": "Hongkong",
+      "url": "https://hu.wikipedia.org/wiki/Hongkong"
+     },
+     {
+      "text": "A terület egy 263 szigetből álló városállam a Dél-kínai-tenger határolta térségben.",
+      "kind": "wikipedia",
+      "title": "Hongkong",
+      "url": "https://hu.wikipedia.org/wiki/Hongkong"
+     },
+     {
+      "text": "A Financial Times egy 1888-ban alapított, gazdasággal és pénzüggyel foglalkozó brit napilap, amelynek székhelye Londonban van.",
+      "kind": "wikipedia",
+      "title": "Financial Times",
+      "url": "https://hu.wikipedia.org/wiki/Financial_Times"
+     }
+    ],
+    "body": [
+     "Jimmy Lai 79 éves, és egy húszéves börtönbüntetést tölt Hongkongban. A férfi egykori médiatulajdonos és demokráciapárti aktivista, aki brit állampolgár is. A családja és a támogatói korábban is többször figyelmeztettek az egészségi állapotának romlására. A börtönbüntetését a Peking által bevezetett nemzetbiztonsági törvény alapján szabták ki rá."
+    ],
+    "views": [
+     {
+      "outlet": "sky",
+      "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+      "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+      "sentences": [
+       "A Sky News a Financial Times értesüléseire hivatkozva számolt be arról, hogy a rabot kórházba vitték."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Rebecca Bailey",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "sentences": [
+       "A The Guardian cikke szerint Rebecca Bailey írásában aktivisták és konzervatív politikusok sürgették a brit kormány cselekvését.",
+       "A lap hozzáteszi, hogy a megalapított Apple Daily újság egykori vezetője két hete ünnepelte hetvenkilencedik születésnapját a börtönben."
+      ]
+     },
+     {
+      "outlet": "washpost",
+      "author": "Cate Cadell",
+      "title": "U.S., Britain call for Jimmy Lai’s release amid his hospitalization",
+      "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/",
+      "sentences": [
+       "A The Washington Post Cate Cadell által jegyzett írása arról számol be, hogy a család figyelmeztetése alapján az elítélt akár életét is veszítheti a börtönben."
+      ]
+     },
+     {
+      "outlet": "independent",
+      "author": "Maroosha Muzaffar",
+      "title": "US urges Hong Kong to release jailed activist Jimmy Lai on humanitarian grounds",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/hong-kong-jimmy-lai-us-state-department-latest-update-b3107931.html",
+      "sentences": [
+       "A The Independent Maroosha Muzaffar által írt cikke szerint az amerikai felszólalás humanitárius okokra hivatkozva történt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 13,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:10:07.204Z",
+    "basedOn": 6
+   }
   },
   {
    "id": "s-8d5c627a8f",
@@ -2674,7 +3192,88 @@
      "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
      "published": "2026-12-24T04:37:13.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hazatér Bangladesbe Sheikh Hasina volt miniszterelnök",
+    "lede": "Szombaton hazatér Indiából Bangladesbe a halálra ítélt volt miniszterelnök, Sheikh Hasina.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnök",
+      "explanation": "A kormány vezetője, aki irányítja a kabinet munkáját és a végrehajtó hatalmat.",
+      "inContext": "Sheikh Hasina Banglades korábbi miniszterelnöke volt.",
+      "example": "A kormányfő törvényjavaslatokat terjeszt a parlament elé."
+     },
+     {
+      "term": "száműzetés",
+      "surface": "száműzetésben",
+      "explanation": "Olyan kényszerű vagy önkéntes helyzet, amikor valaki nem töltheti az idejét a saját hazájában.",
+      "inContext": "Sheikh Hasina száműzetésben élt Indiában, mielőtt bejelentette a visszatérését.",
+      "example": "A politikus évekig külföldön élt a hazájában kiadott elfogatóparancs miatt."
+     },
+     {
+      "term": "halálra ítélt",
+      "surface": "halálra ítélt",
+      "explanation": "Olyan személy, akire a bíróság kiszabta a legsúlyosabb büntetést, azaz a halálbüntetést.",
+      "inContext": "A volt miniszterelnök távollétében halálos ítélet született ellene.",
+      "example": "A bíróság utolsó fokon is helybenhagyta a legsúlyosabb büntetést."
+     }
+    ],
+    "background": [
+     {
+      "text": "India hivatalos neve Indiai Köztársaság, amely Dél-Ázsiában helyezkedik el.",
+      "kind": "wikipedia",
+      "title": "India",
+      "url": "https://hu.wikipedia.org/wiki/India"
+     },
+     {
+      "text": "Az ország keleten határos Bangladesstől.",
+      "kind": "wikipedia",
+      "title": "India",
+      "url": "https://hu.wikipedia.org/wiki/India"
+     }
+    ],
+    "body": [
+     "Sheikh Hasina szárazföldön, a Benapole-Petrapole határátkelőn keresztül lépi át a határt. A politikailag száműzetésben élő egykori kormányfő hazatérési terveiről a politikai segédje számolt be szerdán. A volt miniszterelnököt korábban távollétében ítélték halálra az emberiség elleni bűncselekmények miatt."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint Abu Obaidha Arin arról is beszélt, hogy legkevesebb húszmillió ember várja majd a határon."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC cikke arra hívja fel a figyelmet, hogy a bejelentett visszatérés megosztja az országot."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+      "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+      "sentences": [
+       "A The Hindu írása megjegyzi, hogy a politikus a december 26-i éjszakára időzíti a megérkezését, és arra kérte a támogatóit, hogy gyűljenek össze a határnál."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:10:24.097Z",
+    "basedOn": 5
+   }
   },
   {
    "id": "s-7c4168fe64",
@@ -2708,7 +3307,83 @@
      "url": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece",
      "published": "2026-12-24T06:50:51.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Szingapúrban lelőtt a rendőrség egy buszsofőrt az autópályás üldözés után",
+    "lede": "Szingapúrban szerdán halálosan megsebesített a rendőrség egy buszsofőrt egy kétórás autós üldözés után, miután a jármű több más kocsival is ütközött.",
+    "framing": "same",
+    "why": "Az eset húsznál több ember sérülését és negyvenöt jármű rongálódását okozta.",
+    "terms": [
+     {
+      "term": "városállam",
+      "surface": "városállam",
+      "explanation": "Olyan önálló szuverén ország, amely egyetlen városból és annak közvetlen környezetéből áll.",
+      "inContext": "Szingapúrt a sajtó városállamként említi, ahol ritkán történnek hasonló rendőri intézkedések.",
+      "example": "Vatikán vagy Monaco szintén ebbe a kategóriába tartozik."
+     }
+    ],
+    "background": [
+     {
+      "text": "Szingapúr egy független ország és törpeállam Ázsia délkeleti részén.",
+      "kind": "wikipedia",
+      "title": "Szingapúr",
+      "url": "https://hu.wikipedia.org/wiki/Szingap%C3%BAr"
+     },
+     {
+      "text": "A Bukit Timah hegy Szingapúr legmagasabb pontja, amely a legnagyobb sziget földrajzi középpontjához közel fekszik.",
+      "kind": "wikipedia",
+      "title": "Bukit Timah",
+      "url": "https://hu.wikipedia.org/wiki/Bukit_Timah"
+     }
+    ],
+    "body": [
+     "A negyvenéves, indiai állampolgárságú sofőr nem állt meg a rendőri figyelmeztetésekre. A férfi buszával több járművet is összetört az autópályákon. A hatóságok közlése szerint az incidens során huszonegy ember sérült meg. A rendőrségi tájékoztatás alapján a sofőr kórházba szállítását követően vesztette életét lőtt sebesülései miatt."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "Bus driver in Singapore expressway chase dies after being shot by police",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379172/bus-singapore-stopped-after-police-chase-shots-fired-incident",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint az üldözés során a buszt veszélyesen vezették az autópályákon, a sofőr pedig Bukit Timah közeléből haladt a repülőtér irányába."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC úgy tudja, hogy negyvenöt jármű rongálódott meg, a huszonegy sérült pedig nem életveszélyes sérüléseket szenvedett."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "sentences": [
+       "A The Guardian cikke szerint a sofőr a munkáltatója üres buszával hajtott végre ámokfutást, és a rendőrség megállapítása szerint a férfi mentális betegséggel küzdött, valamint megváltozott tudatállapot jeleit mutatta egy olyan városállamban, amelyet a közbiztonságáról ismernek."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "Indian national shot dead by police after two-hour bus chase, 21 injured",
+      "url": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece",
+      "sentences": [
+       "A The Hindu írása rögzíti, hogy a rendőrség előzetes vizsgálatai alapján állapította meg a mentális problémákat."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 12,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:10:34.737Z",
+    "basedOn": 4
+   }
   },
   {
    "id": "s-45bb2463fa",
@@ -2807,7 +3482,7 @@
    "group": "world",
    "title": "Why the US-China Trade Truce Was Extended by Six Months",
    "latest": "2026-12-24T06:33:05.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
    "category": "Világ",
    "reports": [
     {
@@ -2835,7 +3510,77 @@
      "published": "2026-12-24T06:33:05.000Z",
      "author": "The Associated Press"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hat hónappal meghosszabbították az amerikai-kínai kereskedelmi fegyverszünetet",
+    "lede": "Az Egyesült Államok és Kína megegyezett a kereskedelmi fegyverszünet fél évvel történő meghosszabbításáról.",
+    "framing": "same",
+    "why": "A megállapodás megakadályozza a vámok emelkedését, és alacsonyan tartja a tarifákat a két gazdaság között.",
+    "terms": [
+     {
+      "term": "Tarifa",
+      "surface": "tarifák",
+      "explanation": "A termékek behozatalára vagy kivitelére kivetett állami adó, vagyis vám.",
+      "inContext": "Az Egyesült Államok és Kína a tarifák jelenlegi szinten tartásáról állapodott meg.",
+      "example": "Amikor egy ország vámot vet ki egy külföldi autóra, az drágábbá válik a hazai piacon."
+     },
+     {
+      "term": "Ritkaföldfém",
+      "surface": "ritkaföldfémek",
+      "explanation": "Olyan elemek csoportja, amelyek nélkülözhetetlenek a modern elektronikai eszközök és akkumulátorok gyártásához.",
+      "inContext": "A felek megállapodtak a ritkaföldfémekre vonatkozó exportkorlátozások enyhítéséről.",
+      "example": "Okostelefonok és elektromos autók akkumulátorai is tartalmaznak ilyen anyagokat."
+     }
+    ],
+    "body": [
+     "A tarifák a jelenlegi szinten maradnak július 10-ig. A lépéssel a két ország elkerülte az újabb vámháborús eszkalációt."
+    ],
+    "views": [
+     {
+      "outlet": "bloomberg",
+      "title": "Why the US-China Trade Truce Was Extended by Six Months",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+      "sentences": [
+       "A Bloomberg cikkében Jeff Moon volt amerikai kereskedelmi tisztségviselő arra hívja fel a figyelmet, hogy a megállapodás súlyos politikai gondot okozhat az amerikai elnöknek."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "US and China extend trade truce by six months, freezing tariffs until July",
+      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+      "sentences": [
+       "Donald Trump amerikai elnök szerdán jelentette be a megállapodást."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "U.S., China agree to extend their trade truce for 6 months until July",
+      "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+      "sentences": [
+       "A The Hindu megjegyzi, hogy a fegyverszünet 2027 júliusáig tart, és azt Trump 2025 elején indított vámháborúja előzte meg a kínai importvámok emelésével."
+      ]
+     },
+     {
+      "outlet": "npr",
+      "author": "The Associated Press",
+      "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "sentences": [
+       "Az NPR beszámolója szerint a felek az alacsony vámszintek fenntartása mellett az exportkorlátozások ennyítéséről is megállapodtak, ami érinti a kínai ritkaföldfémeket is."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:10:46.072Z",
+    "basedOn": 4
+   }
   },
   {
    "id": "s-b925e92bfd",
@@ -2869,7 +3614,74 @@
      "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
      "published": "2026-12-24T05:46:50.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hatvanegyre emelkedett a perui földcsuszamlás halálos áldozatainak száma",
+    "lede": "Hatvanegy halálos áldozatot követelt egy földcsuszamlás Peruban, miután sár és sziklák öntöttek el egy utat a délkeleti térségben.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "El Niño",
+      "surface": "El Niño",
+      "explanation": "A csendes-óceáni felszíni vizek időszakos, jelentős felmelegedése, amely világszerte komoly időjárási változásokat és rendkívüli esőzéseket okozhat.",
+      "inContext": "A perui katasztrófa hátterében az ehhez a jelenséghez kapcsolódó esőzések állnak.",
+      "example": "Amikor az El Niño aktív fázisban van, bizonyos térségekben a szokásosnál sokkal több csapadék esik, ami áradásokat idéz elő."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az El Niño a csendes-óceáni trópusi felszíni vizek időszakos felmelegedése, amely globális szinten módosítja az időjárási mintákat.",
+      "kind": "wikipedia",
+      "title": "El Niño",
+      "url": "https://hu.wikipedia.org/wiki/El_Ni%C3%B1o"
+     },
+     {
+      "text": "Peru Dél-Amerika harmadik legnagyobb országa, amelynek nyugati határát a Csendes-óceán képezi.",
+      "kind": "wikipedia",
+      "title": "Peru",
+      "url": "https://hu.wikipedia.org/wiki/Peru"
+     }
+    ],
+    "body": [
+     "A katasztrófa szerdán történt, és az El Niño időjárási jelenséghez kapcsolódó esőzések váltották ki. A polgári védelem jelentése szerint a halottak mellett hatvan embert tartanak számon eltűntként. A hegyoldalról lezúduló sár és törmelék lakóházakat semmisített meg, valamint járműveket temetett maga alá."
+    ],
+    "views": [
+     {
+      "outlet": "hindu",
+      "title": "Death toll from landslide in southern Peru climbs to 34",
+      "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+      "sentences": [
+       "A The Hindu beszámolója szerint a földcsuszamlás egy kétszáz méteres szakaszon érintette az Interoceanic Highwayt, és elzárta a közlekedést Puno, valamint Madre de Dios régió között."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC híradása arról számol be, hogy a mentési munkálatok jelenleg is folytatódnak a helyszínen."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+      "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+      "sentences": [
+       "A South China Morning Post közlése szerint az eltűnt személyek rokonai is részt vesznek a kutatásban, akik csákányokkal segítik a munkálatokat."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:11:21.926Z",
+    "basedOn": 4
+   }
   },
   {
    "id": "s-d89f3866a9",
@@ -2904,7 +3716,60 @@
      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
      "published": "2026-12-24T03:46:57.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Finn vadászgépek lőttek le egy gyanús repülő tárgyat a légtérben",
+    "lede": "A finn légierő vadászgépei lelőttek egy feltételezett drónt vagy rakétát Finnország légterében.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "légtér",
+      "surface": "légterében",
+      "explanation": "Egy ország felségterülete feletti levegőréteg, amely az állam fennhatósága alá tartozik.",
+      "inContext": "A gyanús repülő tárgy ezen a területen mozgott, amikor a vadászgépek lekésték.",
+      "example": "A polgári repülőgépek is engedéllyel közlekednek az adott ország légterében."
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "independent",
+      "author": "Maira Butt",
+      "title": "Finland airforce opens fire on suspected drone entering airspace",
+      "url": "https://www.independent.co.uk/news/world/europe/finland-drone-air-force-shooting-b3107619.html",
+      "sentences": [
+       "A célpontot a határ mentén követték a vadászgépek, mielőtt az esemény történt."
+      ]
+     },
+     {
+      "outlet": "japantimes",
+      "title": "Finland shoots down suspect drone or missile in its airspace",
+      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
+      "sentences": [
+       "A The Japan Times cikkében említik, hogy ez rendkívül szokatlan eset az országban.",
+       "A lap szerint az 1944–1945-ös lappföldi háború óta nem hajtottak végre hasonló elfogást."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "sentences": [
+       "A hatóságok vizsgálatot indítottak a feltételezett területi sérülés miatt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:11:29.554Z",
+    "basedOn": 4
+   }
   },
   {
    "id": "s-c10ee79142",
@@ -3083,107 +3948,6 @@
    ]
   },
   {
-   "id": "s-055e2966c2",
-   "group": "world",
-   "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
-   "latest": "2026-12-24T02:14:36.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "lemonde",
-     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
-     "published": "2026-12-23T22:28:53.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-     "published": "2026-12-23T23:36:16.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Catherine Pollard sworn in as UN interim chief",
-     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-     "published": "2026-12-23T23:49:02.000Z"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-     "published": "2026-12-24T02:14:36.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Catherine Pollardot választották az ENSZ ideiglenes vezetőjévé",
-    "lede": "Szerdán az ENSZ közgyűlése hivatalosan megerősítette Catherine Pollard guyanai diplomata kinevezését az ideiglenes főtitkári tisztségre.",
-    "framing": "same",
-    "why": "A globális szervezet átmeneti időszakon megy keresztül, amíg a Biztonsági Tanács tagjai megállapodásra jutnak az új vezető személyéről.",
-    "terms": [
-     {
-      "term": "Biztonsági Tanács",
-      "surface": "Biztonsági Tanács",
-      "explanation": "Az ENSZ egyik legfontosabb szerve, amely a nemzetközi béke és biztonság fenntartásáért felel.",
-      "inContext": "A Biztonsági Tanács feladata lett volna az új főtitkár kiválasztása, de a tagok nem tudtak megegyezni.",
-      "example": "Olyan döntéseket hoz, amelyek kötelezőek lehetnek a tagállamok számára."
-     },
-     {
-      "term": "Közgyűlés",
-      "surface": "közgyűlése",
-      "explanation": "Az ENSZ fő vitató és döntéshozó szerve, amelyben minden tagállam képviselteti magát.",
-      "inContext": "Az ENSZ közgyűlése hagyta jóvá egyhangúlag az ideiglenes vezető kinevezését.",
-      "example": "Itt vitatják meg a világot érintő legfontosabb kérdéseket."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Egyesült Nemzetek Szervezete az államok közti együttműködést a világbéke érdekében elősegíteni hivatott nemzetközi szervezet.",
-      "kind": "wikipedia",
-      "title": "Egyesült Nemzetek Szervezete",
-      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
-     },
-     {
-      "text": "A szervezet a nemzetközi jog és biztonság, a gazdasági fejlődés, a szociális ügyek és az emberi jogok terén tevékenykedik.",
-      "kind": "wikipedia",
-      "title": "Egyesült Nemzetek Szervezete",
-      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
-     }
-    ],
-    "body": [
-     "A Biztonsági Tanács nem tudott megállapodni a következő vezető személyéről, ezért vált szükségessé az ügyvezető irányítás. A döntést egyhangúlag hozta meg a közgyűlés szerdán. Catherine Pollard január 1-jén veszi át a feladatokat."
-    ],
-    "views": [
-     {
-      "outlet": "hindu",
-      "title": "Catherine Pollard sworn in as UN interim chief",
-      "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-      "sentences": [
-       "A cikk beszámolója szerint a testület július óta folytat bonyolult kiválasztási folyamatot António Guterres portugál tisztségviselő helyére, akinek a megbízatása december 31-én jár le."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-      "sentences": [
-       "Az írás részletezi, hogy a megbízatás ideiglenes jelleggel január 1-jétől február 28-ig tart, mivel a szervezet nem tudott rendes ötéves mandátumra új főtitkárt választani."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T04:07:38.982Z",
-    "basedOn": 4
-   }
-  },
-  {
    "id": "s-b5800fcf23",
    "group": "world",
    "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
@@ -3353,6 +4117,36 @@
    ]
   },
   {
+   "id": "s-08214c19fd",
+   "group": "world",
+   "title": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
+   "latest": "2026-12-24T07:13:41.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bloomberg",
+     "title": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/malaysia-king-blocks-umno-ministers-from-quitting-anwar-s-cabinet",
+     "published": "2026-12-24T02:41:15.000Z",
+     "author": "Ram Anand, Danial Azhar, Kok Leong Chan"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Malaysia’s king orders resigned Umno ministers to stay in Anwar’s government",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
+     "published": "2026-12-24T03:16:30.000Z",
+     "author": "Iman Muttaqin Yusof"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+     "published": "2026-12-24T07:13:41.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-e7b30f7b57",
    "group": "world",
    "title": "Latest news bulletin | December 22nd, 2026 – Midday",
@@ -3380,102 +4174,6 @@
      "published": "2026-12-24T07:01:18.000Z"
     }
    ]
-  },
-  {
-   "id": "s-6f12dabcd5",
-   "group": "world",
-   "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-   "latest": "2026-12-23T21:43:40.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "elpais",
-     "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-     "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-     "published": "2026-12-22T08:37:15.000Z",
-     "author": "Luis Doncel"
-    },
-    {
-     "outlet": "unnews",
-     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-     "published": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-     "published": "2026-12-23T21:05:23.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "UN appoints Catherine Pollard as interim secretary-general",
-     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-     "published": "2026-12-23T21:43:40.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Catherine Pollard lett az ENSZ ideiglenes vezetője",
-    "lede": "Az ENSZ-közgyűlés jóváhagyta Catherine Pollard ideiglenes főtitkári kinevezését.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "főtitkár",
-      "surface": "főtitkári",
-      "explanation": "Egy nemzetközi szervezet vagy intézmény legmagasabb rangú adminisztratív vezetője, aki irányítja a mindennapi munkát.",
-      "inContext": "Catherine Pollard az ENSZ ideiglenes főtitkáraként vezeti a világszervezetet két hónapon keresztül.",
-      "example": "A NATO vagy az ENSZ élén is főtitkár áll."
-     },
-     {
-      "term": "közgyűlés",
-      "surface": "közgyűlés",
-      "explanation": "Valamennyi tagállam részvételével működő döntéshozó fórum egy nemzetközi szervezetben.",
-      "inContext": "Az ENSZ-közgyűlés hagyta jóvá a guyanai diplomata kinevezését.",
-      "example": "Az ENSZ-közgyűlés évente ülésezik, ahol minden tagállamnak egy szavazata van."
-     }
-    ],
-    "body": [
-     "António Guterres mandátuma december 31-én jár le. Catherine Pollard két hónapig, január 1. és február 28. között irányítja a szervezetet. Ő az első nő, aki az ENSZ élére került."
-    ],
-    "views": [
-     {
-      "outlet": "mercopress",
-      "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-      "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "sentences": [
-       "A MercoPress szerint a Biztonsági Tanács javasolta a guyanai diplomatát a tisztségre."
-      ]
-     },
-     {
-      "outlet": "bloomberg",
-      "author": "Magdalena Del Valle",
-      "title": "UN General Assembly Appoints Interim Chief as Guterres Departs",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/un-general-assembly-appoints-interim-chief-as-guterres-departs",
-      "sentences": [
-       "Magdalena Del Valle cikkéből kiderül, hogy a döntésre az új vezető keresése során kialakult patthelyzet miatt volt szükség."
-      ]
-     },
-     {
-      "outlet": "euronewsen",
-      "title": "UN appoints Catherine Pollard as interim secretary-general",
-      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-      "sentences": [
-       "Az Euronews megjegyzi, hogy legutóbb 1961-ben fordult elő, hogy a tagállamok nem tudtak megegyezni az új főtitkárról Dag Hammarskjold halála után."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T00:48:36.869Z",
-    "basedOn": 6
-   }
   },
   {
    "id": "s-5f095bfc36",
@@ -3565,49 +4263,6 @@
    ]
   },
   {
-   "id": "s-726174f405",
-   "group": "world",
-   "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
-   "latest": "2026-12-23T09:42:02.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
-     "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
-     "published": "2026-12-22T11:00:22.000Z"
-    },
-    {
-     "outlet": "foreignpolicy",
-     "title": "Eisenkot Heads to Mar-a-Lago",
-     "url": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
-     "published": "2026-12-22T20:52:59.000Z",
-     "author": "Maxine Davey"
-    },
-    {
-     "outlet": "haaretz",
-     "title": "For Eisenkot, meeting with Trump is the easy part",
-     "url": "https://www.haaretz.com/opinion/2026-12-23/ty-article-opinion/.premium/for-eisenkot-meeting-with-trump-is-the-easy-part/000001a2-9f98-da8c-a9e3-dffe1a900000",
-     "published": "2026-12-22T22:35:03.000Z",
-     "author": "David Rothkopf"
-    },
-    {
-     "outlet": "npr",
-     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-     "published": "2026-12-23T09:41:29.000Z",
-     "author": "Leila Fadel"
-    },
-    {
-     "outlet": "france24",
-     "title": "Trump and Eisenkot meet at Mar-a-Lago",
-     "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
-     "published": "2026-12-23T09:42:02.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-573c0f1e2d",
    "group": "world",
    "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US",
@@ -3634,6 +4289,28 @@
      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
      "published": "2026-12-24T01:12:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f47908bf6c",
+   "group": "world",
+   "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+   "latest": "2026-12-24T07:25:22.000Z",
+   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "abcnews",
+     "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+     "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
+     "published": "2026-12-23T13:46:17.000Z"
+    },
+    {
+     "outlet": "allafrica",
+     "title": "South Africa: Lightning Leaves Six Dead in Limpopo",
+     "url": "https://allafrica.com/stories/202612240135.html",
+     "published": "2026-12-24T07:25:22.000Z"
     }
    ]
   },
@@ -4023,56 +4700,56 @@
  ],
  "daily": {
   "v": 1,
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T20:35:35.368Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T08:09:00.226Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
    {
-    "text": "Magyar Péter május óta tartó felszólalásainak időtartama megközelíti Orbán Viktor négy év alatt összegyűjtött beszédidejét. Orbán Viktor több mint negyvenkét és fél órát beszélt.",
-    "storyId": "s-b9665953c3",
-    "url": "https://index.hu/belfold/2026/12/23/orszaggyules-parlament-magyar-peter-felszolalas-kapviselo-tisza-fidesz-kdnp-mi-hazank-orban-viktor/"
+    "text": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt haláleset miatt.",
+    "storyId": "s-0090f71171",
+    "url": "https://www.portfolio.hu/gazdasag/20261223/tragedia-a-bajcsy-zsilinszky-korhazban-kozlemenyt-adott-ki-a-miniszterium-megszolalt-hegedus-zsolt-is-885529"
    },
    {
-    "text": "Orbán Viktor miniszterelnök kijelentette, hogy egy év eltelte után érdemes számvetést készíteni a kormány munkájáról. Hozzátette, hogy ekkor kell levonni a tanulságokat.",
+    "text": "Megjelent a kormányrendelet a januári nyugdíjemelésről. A juttatások három százalékkal növekednek január elsejétől.",
+    "storyId": "s-b2c5230328",
+    "url": "https://24.hu/belfold/2026/12/24/nyugdij-nyugdijemeles-3-szazalek-rendelet/"
+   },
+   {
+    "text": "A Csongrád-Csanád Megyei Kormányhivatal tájékoztatása szerint a szegedi BYD-gyárnak nincsenek meg a szükséges engedélyei a termeléshez.",
+    "storyId": "s-0641bb5b67",
+    "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/"
+   },
+   {
+    "text": "Orosz rakéta- és dróntámadások érték Ukrajna területeit szerdán, legalább tizenhét halálos áldozatot követelve a tűzszünet előtt.",
+    "storyId": "s-d8a9d66313",
+    "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3107534.html"
+   },
+   {
+    "text": "A miniszterelnök kijelentette, hogy egy év eltelte után érdemes számvetést készíteni a kormány munkájáról.",
     "storyId": "s-cbfa98a4ea",
-    "url": "https://24.hu/belfold/2026/12/23/magyar-peter-kormany-szamvetes/"
+    "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-kormany-munkajanak-ertekelese"
    },
    {
-    "text": "Gulyás Gergely nyilatkozott a Magyar Péterrel való lehetséges találkozásról és a jövőbeli terveiről. Beszélt továbbá a Varga Judithoz és az Orbán Viktorhoz fűződő viszonyáról is.",
-    "storyId": "s-854421dc56",
-    "url": "https://24.hu/belfold/2026/12/23/gulyas-gergely-magyar-peter-kave-orban-viktor-barat-breaking/"
+    "text": "Magyar Péter május óta eltelt parlamenti felszólalásainak időtartama megközelíti Orbán Viktor négy év alatt gyűjtött beszédidejét.",
+    "storyId": "s-b9665953c3",
+    "url": "https://hvg.hu/itthon/20261223_magyar-peter-nyolc-honap-alatt-3-5-szer-annyi-ideig-beszelt-a-parlamentben-mint-orban-negy-ev-alatt"
    },
    {
-    "text": "Soproni Tamás terézvárosi polgármester nem engedélyezte a Wolt ételszállító robotjainak megjelenését a kerületben. A polgármester elutasította a cég megkeresését.",
-    "storyId": "s-861b3a5601",
-    "url": "http://www.klubradio.hu/hirek/soproni-terezvarosban-nincs-helyuk-a-wolt-etelszallito-robotjainak-166667"
-   },
-   {
-    "text": "Uniós források érkezéséről számoltak be a hírforrások Magyarországon.",
-    "storyId": "s-ce37494950",
-    "url": "http://www.klubradio.hu/hirek/ma-3700-milliard-forint-erkezik-magyarorszag-szamlajara-az-europai-uniotol-jelentette-magyar-peter-166666"
-   },
-   {
-    "text": "Oroszország rakéta- és dróntámadásokat hajtott végre Ukrajnában szerdán, a tervezett karácsonyi tűzszünet előtt. A csapások elérték Kijevet és Zaporizzsját is.",
-    "storyId": "s-af5ddbcad4",
-    "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce"
-   },
-   {
-    "text": "Gadi Eisenkot izraeli miniszterelnök és Donald Trump amerikai elnök megbeszélést tartott Floridában. A találkozó kiemelt témája Irán volt.",
-    "storyId": "s-e61c792cf3",
-    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    "text": "Esett az olaj ára Donald Trump Iránnal kapcsolatos nyilatkozata után, amelyben kijelentette, hogy nincsenek azonnali tervek katonai akciókra.",
+    "storyId": "s-8945cd791f",
+    "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
    }
   ],
   "basedOn": [
-   "s-b9665953c3",
+   "s-0090f71171",
+   "s-b2c5230328",
+   "s-0641bb5b67",
+   "s-d8a9d66313",
    "s-cbfa98a4ea",
-   "s-854421dc56",
-   "s-861b3a5601",
-   "s-ce37494950",
-   "s-af5ddbcad4",
-   "s-e61c792cf3",
-   "s-b5800fcf23"
+   "s-b9665953c3",
+   "s-8945cd791f",
+   "s-854421dc56"
   ],
   "check": {
    "items": 7,

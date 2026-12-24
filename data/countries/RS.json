@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "RS",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:11:36.077Z",
+ "translatedAt": "2026-12-24T08:11:36.077Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "rs-n1",
@@ -67,187 +69,66 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-2235f3e373",
-   "latest": "2026-12-24T04:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-telegraf",
-     "title": "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv",
-     "url": "https://www.telegraf.rs/vesti/srbija/4457203-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv",
-     "published": "2026-12-24T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2a69e43ac1",
-   "latest": "2026-12-24T03:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-telegraf",
-     "title": "Izložba \"Milan Rakić: pesnik u diplomatskom fraku\" otvorena u Narodnoj biblioteci Srbije",
-     "url": "https://www.telegraf.rs/pop-i-kultura/film-tv/4457032-izlozba-milan-rakic-pesnik-u-diplomatskom-fraku-otvorena-u-narodnoj-biblioteci-srbije",
-     "published": "2026-12-24T03:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-68bf799bdf",
-   "latest": "2026-12-24T01:06:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-politika",
-     "title": "Гутереш светским лидерима: Изаберите мир!",
-     "url": "https://www.politika.rs/scc/clanak/814101/guteres-svetskim-liderima-izaberite-mir",
-     "published": "2026-12-24T01:06:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cea03cb929",
-   "latest": "2026-12-24T00:40:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-politika",
-     "title": "Скуп војни излет на Кубу",
-     "url": "https://www.politika.rs/scc/clanak/814100/skup-vojni-izlet-na-kubu",
-     "published": "2026-12-24T00:40:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-00c82a57b7",
-   "latest": "2026-12-23T23:23:06.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novars",
-     "title": "U Srbiji pre podne sunčano, u ostatku dana oblačno, temperatura do 11 stepeni",
-     "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-pre-podne-suncano-u-ostatku-dana-oblacno-temperatura-do-11-stepeni/",
-     "published": "2026-12-23T23:23:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1bc9bf3927",
-   "latest": "2026-12-23T23:06:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novosti",
-     "title": "U TOKU SPECIJALNI KOLEGIJUM: Informer TV ponovo na malim ekranima",
-     "url": "https://www.novosti.rs/vesti/politika/1683675/toku-specijalni-kolegijum-informer-ponovo-malim-ekranima",
-     "published": "2026-12-23T23:06:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ca160eaa95",
-   "latest": "2026-12-23T22:57:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-n1",
-     "title": "Moda u vreme rata: Poljski trgovci jačaju pozicije u Ukrajini",
-     "url": "https://n1info.rs/biznis/moda-poljska-odeca-rat-ukrajina/",
-     "published": "2026-12-23T22:57:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d6ee22bcfe",
-   "latest": "2026-12-23T22:54:42.000Z",
-   "reports": [
-    {
-     "outlet": "rs-danas",
-     "title": "Njujork tajms: SAD intenziviraju pripreme za moguće vojne i tajne operacije na Kubi",
-     "url": "https://www.danas.rs/svet/njujork-tajms-sad-intenziviraju-pripreme-za-moguce-vojne-i-tajne-operacije-na-kubi/",
-     "published": "2026-12-23T22:54:42.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d2d6d80aed",
-   "latest": "2026-12-23T22:54:11.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novars",
-     "title": "RIK menja pravila za glasanje van biračkog mesta: Uvode se preciznije procedure zbog mogućih zloupotreba",
-     "url": "https://nova.rs/vesti/politika/rik-menja-pravila-za-glasanje-van-birackog-mesta-uvode-se-preciznije-procedure-zbog-mogucih-zloupotreba/",
-     "published": "2026-12-23T22:54:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-126dd6931f",
-   "latest": "2026-12-23T22:15:06.000Z",
-   "reports": [
-    {
-     "outlet": "rs-vreme",
-     "title": "Aleksandar Šapić pušten da se brani sa slobode, tužilaštvo tražilo pritvor",
-     "url": "https://vreme.com/vesti/sud-odbio-predlog-za-pritvor-aleksandru-sapicu/",
-     "published": "2026-12-23T22:15:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-64955b1741",
-   "latest": "2026-12-23T21:57:39.000Z",
-   "reports": [
-    {
-     "outlet": "rs-blic",
-     "title": "\"Republika Srpska ostaje posvećena jačanju odnosa i saradnje sa Srbijom\", Igor Dodik čestitao mandataru za sastav nove Vlade Srbije Dejanu Šoškiću",
-     "url": "https://www.blic.rs/vesti/politika/igor-dodik-cestitao-mandataru-za-sastav-nove-vlade-srbije-dejanu-soskicu/7p8ry45",
-     "published": "2026-12-23T21:57:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-798f4f1c9a",
-   "latest": "2026-12-23T21:25:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novosti",
-     "title": "ŠAPIĆ PUŠTEN NA SLOBODU!",
-     "url": "https://www.novosti.rs/vesti/politika/1683655/sapic-pusten-slobodu",
-     "published": "2026-12-23T21:25:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-34ea99d960",
-   "latest": "2026-12-23T20:18:06.000Z",
-   "reports": [
-    {
-     "outlet": "rs-kurir",
-     "title": "ŠTA NAS ČEKA OD ŠOŠKIĆEVE VLADE? Stabilan dinar, bez zamrzavanja cena, Razvojna banka i javni ugovori - Evo detaljnog plana za privredu i finansije",
-     "url": "https://www.kurir.rs/vesti/politika/10200701/sta-predvidja-ekonomski-program-studentske-liste-i-dejana-soskica",
-     "published": "2026-12-23T20:18:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ae6958dc97",
-   "latest": "2026-12-23T19:29:30.000Z",
+   "id": "s-fa4a77927b",
+   "titleHu": "Változások a közszférában dolgozók munkaszerződéseiben",
+   "summaryHu": "A közszférában határozott idejű szerződéssel foglalkoztatottak határozatlan idejű státuszt kapnak Mario Reljanović bejelentése szerint.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:10:56.000Z",
    "reports": [
     {
      "outlet": "rs-szabadmagyarszo",
-     "title": "Saičić: A letartóztatások nem bosszút jelentenek",
-     "url": "https://szmsz.press/2026/12/23/saicic-a-letartoztatasok-nem-bosszut-jelentenek/",
-     "published": "2026-12-23T19:29:30.000Z"
+     "title": "Nem kap minden közszférában dolgozó határozatlan idejű munkaszerződést",
+     "url": "https://szmsz.press/2026/12/24/nem-kap-minden-kozszferaban-dolgozo-hatarozatlan-ideju-munkaszerzodest/",
+     "published": "2026-12-24T08:10:56.000Z"
     }
    ]
   },
   {
-   "id": "s-7747e3a970",
-   "latest": "2026-12-23T18:07:45.000Z",
+   "id": "s-52c1a58919",
+   "titleHu": "Dejan Šoškić a szerb kormány mandátumumlátogatója",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T08:07:47.000Z",
    "reports": [
     {
+     "outlet": "rs-kurir",
+     "title": "ČUPIĆ ZVANIČNO PREDLOŽIO MANDATARA! Dejan Šoškić kandidat za predsednika nove Vlade Srbije: \"Iza njega su stali Studentski pokret i lista!\"",
+     "url": "https://www.kurir.rs/vesti/politika/10200934/dejan-soskic-mandatar-za-sastav-nove-vlade-srbije-saopstio-aleksandar-cupic",
+     "published": "2026-12-23T18:37:50.000Z"
+    },
+    {
      "outlet": "rs-pannonrtv",
-     "title": "XIV. Leó szenteste a Szent Péter-bazilikában mutat be misét, 25-én pedig beszédet mond a bazilika erkélyéről",
-     "url": "https://pannonrtv.com/rovatok/tarsadalom/xiv-leo-szenteste-szent-peter-bazilikaban-mutat-be-miset-25-en-pedig-beszedet",
-     "published": "2026-12-23T18:07:45.000Z"
+     "title": "Dejan Šoškićot javasolta a szerb kormány élére Aleksandar Čupić",
+     "url": "https://pannonrtv.com/rovatok/politika/dejan-soskicot-javasolta-szerb-kormany-elere-aleksandar-cupic",
+     "published": "2026-12-24T08:07:47.000Z"
+    },
+    {
+     "outlet": "rs-blic",
+     "title": "Šoškić ima rok do Sretenja! Sprema se veliki rez za Vladu Srbije, ključno pitanje - ko će u Nemanjinu 11",
+     "url": "https://www.blic.rs/vesti/politika/soskic-ima-rok-do-sretenja-sprema-se-veliki-rez-za-vladu-srbije/qf3ww6y",
+     "published": "2026-12-24T05:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-abe75ae840",
+   "titleHu": "Utmutatót fogadott el a RIK a városon kívüli szavazásról",
+   "summaryHu": "A Köztársasági Választási Bizottság határozatot hozott a szavazóhelyiségen kívüli szavazás lebonyolításának szabályairól.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T20:19:00.000Z",
+   "reports": [
+    {
+     "outlet": "rs-novosti",
+     "title": "RIK: Usvojeno uputstvo za glasanje van biračkih mesta",
+     "url": "https://www.novosti.rs/vesti/politika/1683641/rik-usvojeno-uputstvo-glasanje-van-birackih-mesta",
+     "published": "2026-12-23T20:19:00.000Z"
     }
    ]
   },
   {
    "id": "s-a233b81b8f",
+   "titleHu": "Hat jelölt pályázott a REM igazgatói posztjára",
+   "summaryHu": "Hat pályázat érkezett a Regulatorno telo za elektronske medije igazgatói posztjára, de egy jelölt visszalépett.",
+   "topic": "Belpolitika",
    "latest": "2026-12-23T15:39:25.000Z",
    "reports": [
     {

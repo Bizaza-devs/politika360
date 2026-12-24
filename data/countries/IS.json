@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "IS",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:11:36.077Z",
+ "translatedAt": "2026-12-24T08:11:36.077Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "is-ruv",
@@ -47,139 +49,46 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-239ebb9dbb",
-   "latest": "2026-12-24T02:22:57.000Z",
+   "id": "s-cf76675297",
+   "titleHu": "Viharos szél és nehéz útviszonyok várhatók Izlandon",
+   "summaryHu": "A meteorológiai hivatal tájékoztatása szerint a távol-déli területeken viharos szél, a hegyi utakon pedig hó várható.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Severe Gales and Difficult Driving Forecast for Christmas Eve in Iceland",
+     "url": "https://www.icelandreview.com/news/iceland-christmas-eve-severe-gales-driving-december-24-2026/",
+     "published": "2026-12-24T07:00:00.000Z"
+    },
+    {
+     "outlet": "is-morgunbladid",
+     "title": "Útlit fyrir rauð jól víðast hvar",
+     "url": "https://www.mbl.is/frettir/innlent/2026/12/24/utlit_fyrir_raud_jol_vidast_hvar/",
+     "published": "2026-12-24T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ad21b710bc",
+   "titleHu": "Hatalmas hullám okozott károkat Vík í Mýrdalban",
+   "summaryHu": "Egy óriási hullám csapott partra a településen, és nagy károkat okozott az izlandi közútkezelő berendezéseiben és telephelyén.",
+   "topic": "Társadalom",
+   "latest": "2026-12-23T23:02:58.000Z",
    "reports": [
     {
      "outlet": "is-ruv",
-     "title": "SpaceX viðurkennir að hafa hægt á Starlink-tengingu Úkraínu",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-24-spacex-vidurkennir-ad-hafa-haegt-a-starlink-tengingu-ukrainu-496861/",
-     "published": "2026-12-24T02:22:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f9361230b6",
-   "latest": "2026-12-24T00:50:05.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Kastaði þriggja mánaða tvíburum af þriðju hæð",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-24-kastadi-thriggja-manada-tviburum-af-thridju-haed-496860/",
-     "published": "2026-12-24T00:50:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b462e29c50",
-   "latest": "2026-12-24T00:14:22.000Z",
-   "reports": [
-    {
-     "outlet": "is-reykjavikgrapevine",
-     "title": "Kertasníkir, Candle Stealer, Yule Lad 13, Is Here (Also Merry Christmas)",
-     "url": "https://grapevine.is/news/2026/12/24/kertasnikir-candle-stealer-yule-lad-13-is-here-also-merry-christmas/",
-     "published": "2026-12-24T00:14:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-681f7333b3",
-   "latest": "2026-12-23T23:55:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Íslendingar minnast Eastwood: „Klassi, hógværð og mennska“",
-     "url": "https://www.mbl.is/frettir/innlent/2026/12/23/islendingar_minnast_eastwood_klassi_hogvaerd_og_men/",
-     "published": "2026-12-23T23:55:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-21611a083d",
-   "latest": "2026-12-23T23:45:29.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Vonskuveður í Bandaríkjunum setur jólahald í uppnám",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-23-vonskuvedur-i-bandarikjunum-setur-jolahald-i-uppnam-496856/",
-     "published": "2026-12-23T23:45:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ac87d8218e",
-   "latest": "2026-12-23T23:34:40.000Z",
-   "reports": [
-    {
-     "outlet": "is-visir",
-     "title": "Hálf­dán vann rúmar sex milljónir hjá Mr. Beast",
-     "url": "https://www.visir.is/g/20262982095d/halfdan-vann-rumar-sex-milljonir-hja-mr.-beast",
-     "published": "2026-12-23T23:34:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d48e64a42c",
-   "latest": "2026-12-23T23:16:46.000Z",
-   "reports": [
-    {
-     "outlet": "is-visir",
-     "title": "Læknar sár suma daga en býr til sár aðra daga",
-     "url": "https://www.visir.is/g/20262981507d/laeknar-sar-suma-daga-en-byr-til-sar-adra-daga",
-     "published": "2026-12-23T23:16:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a826112913",
-   "latest": "2026-12-23T23:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Mósaík-meistaraverk í fyrsta háskóla heims",
-     "url": "https://www.mbl.is/frettir/innlent/2026/12/23/mosaik_meistaraverk_i_fyrsta_haskola_heims/",
-     "published": "2026-12-23T23:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fed1e4b66a",
-   "latest": "2026-12-23T22:55:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Vill losna við niðurganginn",
-     "url": "https://www.mbl.is/frettir/innlent/2026/12/23/vill_losna_vid_nidurganginn/",
-     "published": "2026-12-23T22:55:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b20abfc461",
-   "latest": "2026-12-23T22:30:01.000Z",
-   "reports": [
-    {
-     "outlet": "is-dv",
-     "title": "Umdeildur siður flugfarþega varð til þess að upp úr sauð – Snúa þurfti vélinni við",
-     "url": "https://www.dv.is/frettir/2026/12/23/umdeildur-sidur-flugfarthega-vard-til-thess-ad-upp-ur-saud-snua-thurfti-velinni-vid",
-     "published": "2026-12-23T22:30:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a4bd098ccd",
-   "latest": "2026-12-23T22:00:01.000Z",
-   "reports": [
-    {
-     "outlet": "is-dv",
-     "title": "Telja þetta verstu borg Bretlands: „Hafa áhyggjur af börnum sínum þegar þau ganga heim úr skólanum eða moskunni“",
-     "url": "https://www.dv.is/pressan/2026/12/23/telja-thetta-verstu-borg-bretlands-hafa-ahyggjur-af-bornum-sinum-thegar-thau-ganga-heim-ur-skolanum-eda-moskunni",
-     "published": "2026-12-23T22:00:01.000Z"
+     "title": "„Það er eins og ein alda hafi komið hér og rústað öllu“",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-23-thad-er-eins-og-ein-alda-hafi-komid-her-og-rustad-ollu-496855/",
+     "published": "2026-12-23T23:02:58.000Z"
     }
    ]
   },
   {
    "id": "s-aa1b013416",
+   "titleHu": "Kétszáznyolcmillió koronás támogatás a kertészeti üvegházak hatékonyságának növelésére",
+   "summaryHu": "Huszonhárom kertészeti projekt részesül támogatásban az áramfogyasztás és a működési költségek csökkentése érdekében.",
+   "topic": "Gazdaság",
    "latest": "2026-12-23T19:00:26.000Z",
    "reports": [
     {
@@ -192,6 +101,9 @@
   },
   {
    "id": "s-435eff09ad",
+   "titleHu": "Szigorítja az izlandi külügyminisztérium az orosz állampolgárok vízumszabályait",
+   "summaryHu": "Január elsejétől kizárólag a schengeni térség többi részével összhangban lévő, alapvető utazásokhoz adnak ki vízumot.",
+   "topic": "Külpolitika",
    "latest": "2026-12-23T17:00:46.000Z",
    "reports": [
     {
@@ -203,9 +115,33 @@
    ]
   },
   {
-   "id": "s-bbb7e2ad2d",
-   "latest": "2026-12-23T13:38:00.000Z",
+   "id": "s-349c15f405",
+   "titleHu": "Elfogadták az izlandi légitársaság pilótáinak új kollektív szerződését",
+   "summaryHu": "Hosszú tárgyalássorozat után, a december tizenegyedikai megállapodást követően szavazták meg a megállapodást a szakszervezet tagjai.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T15:00:02.000Z",
    "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Icelandair Pilots Ratify New Agreement Through 2028",
+     "url": "https://www.icelandreview.com/news/icelandair-pilots-ratify-agreement-december-2026/",
+     "published": "2026-12-23T15:00:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-04c0c34ca8",
+   "titleHu": "Korlátozzák a kanyaró elleni oltásokat az izlandi készletfogyás miatt",
+   "summaryHu": "Az egészségügyi hatóságok az exponált személyeket, az egészségügyi dolgozókat és bizonyos gyerekeket részesítik előnyben, amíg a vakcinakészlet korlátozott marad.",
+   "topic": "Társadalom",
+   "latest": "2026-12-23T14:00:32.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Measles Vaccinations Limited in Iceland Amid Supply Shortages",
+     "url": "https://www.icelandreview.com/news/iceland-measles-vaccine-priority-supply-december-2026/",
+     "published": "2026-12-23T14:00:32.000Z"
+    },
     {
      "outlet": "is-heimildin",
      "title": "Svona smitast mislingar",
@@ -215,26 +151,31 @@
    ]
   },
   {
-   "id": "s-06fff09591",
-   "latest": "2026-12-23T11:00:00.000Z",
+   "id": "s-33243aaf76",
+   "titleHu": "Jóváhagyta a parlament az Arany Kör természeti és infrastrukturális díját",
+   "summaryHu": "A törvényhozás elfogadta a természetvédelmi és infrastrukturális díjról szóló törvényjavaslatot, amelynek díjszabása egy újabb halasztás után kétezerhuszonhét november elsején lép hatályba.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T10:00:16.000Z",
    "reports": [
     {
-     "outlet": "is-heimildin",
-     "title": "Lífeyrissjóðir fjárfesti í ríkisfyrirtækjum á markaði",
-     "url": "https://heimildin.is/836nk/lifeyrissjodir-fjarfesti-i-rikisfyrirtaekjum-a-markadi/?utm_medium=rss",
-     "published": "2026-12-23T11:00:00.000Z"
+     "outlet": "is-icelandreview",
+     "title": "Iceland’s Parliament Approves Golden Circle Nature Pass",
+     "url": "https://www.icelandreview.com/news/iceland-golden-circle-nature-pass-approved-december-2026/",
+     "published": "2026-12-23T10:00:16.000Z"
     }
    ]
   },
   {
-   "id": "s-44f68c093f",
-   "latest": "2026-12-23T00:18:29.000Z",
+   "id": "s-133c9cc222",
+   "titleHu": "Ötvenkét százalékra csökkent az infláció decemberben Izlandon",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T07:00:00.000Z",
    "reports": [
     {
-     "outlet": "is-reykjavikgrapevine",
-     "title": "Ketkrókur (Meat Hook), Yule Lad 12, Arrives",
-     "url": "https://grapevine.is/icelandic-culture/history-language/2026/12/23/ketkrokur-meat-hook-yule-lad-12-arrives/",
-     "published": "2026-12-23T00:18:29.000Z"
+     "outlet": "is-icelandreview",
+     "title": "Inflation in Iceland Falls to 5.2% in December",
+     "url": "https://www.icelandreview.com/news/iceland-inflation-december-2026/",
+     "published": "2026-12-23T07:00:00.000Z"
     }
    ]
   }

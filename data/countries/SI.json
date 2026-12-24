@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "SI",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:11:36.077Z",
+ "translatedAt": "2026-12-24T08:11:36.077Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "si-rtv",
@@ -77,194 +79,101 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-a25da0fe5d",
-   "latest": "2026-12-24T04:05:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-n1",
-     "title": "36 let po izidu božične klasike so igralci posneli posebno voščilo za oboževalce",
-     "url": "https://n1info.si/magazin/36-let-po-izidu-bozicne-klasike-so-igralci-posneli-posebno-voscilo-za-obozevalce/",
-     "published": "2026-12-24T04:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1b6e142df8",
-   "latest": "2026-12-24T04:03:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-n1",
-     "title": "Vesna Pisarović po 20 letih sprejela veliko odločitev: \"Ne zdržim več\"",
-     "url": "https://n1info.si/magazin/vesna-pisarovic-po-20-letih-sprejela-veliko-odlocitev-ne-zdrzim-vec/",
-     "published": "2026-12-24T04:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-da80d051fe",
-   "latest": "2026-12-24T04:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-vecer",
-     "title": "(ANALIZA) Politična blokada civilne družbe: Eden najbolj rigoroznih in ustavno spornih ukrepov Janševe koalicije",
-     "url": "https://vecer.com/slovenija/analiza-politicna-blokada-civilne-druzbe-jansa-koalicija-ustavna-presoja-10503755",
-     "published": "2026-12-24T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-51c56b97b3",
-   "latest": "2026-12-24T04:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-slovenskenovice",
-     "title": "Martin Golob: Človek je z marketingom iz božiča naredil zelo dobičkonosen posel",
-     "url": "https://slovenskenovice.delo.si/novice/slovenija/martin-golob-clovek-je-z-marketingom-iz-bozica-naredil-zelo-dobickonosen-posel",
-     "published": "2026-12-24T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4735cda6df",
-   "latest": "2026-12-24T04:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-vecer",
-     "title": "Slodnjak zaradi sostorilstva pri umoru pred četrto sodnico: Obramba zahteva, naj najprej najdejo strelca",
-     "url": "https://vecer.com/kronika/umor-mostje-andrej-kirbis-sojenje-kristijan-slodnjak-ptuj-10503729",
-     "published": "2026-12-24T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bc84bf3ff6",
-   "latest": "2026-12-24T03:57:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-siol",
-     "title": "Luka Dončić začel spektakularno, nato se je prebudil Denver #vŽivo",
-     "url": "https://siol.net/sportal/kosarka/liga-nba-23-december-709408",
-     "published": "2026-12-24T03:57:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e0e1145ee6",
-   "latest": "2026-12-24T03:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-delo",
-     "title": "Božič pod kupolo svetega Petra",
-     "url": "https://www.delo.si/magazin/zanimivosti/bozic-pod-kupolo-svetega-petra",
-     "published": "2026-12-24T03:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-16601e464d",
-   "latest": "2026-12-23T23:42:53.000Z",
-   "reports": [
-    {
-     "outlet": "si-nova24",
-     "title": "Peterle: Slovenski “skupaj” je mogoč",
-     "url": "https://nova24tv.si/peterle-slovenski-skupaj-je-mogoc/",
-     "published": "2026-12-23T23:42:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f4cb0721c1",
-   "latest": "2026-12-23T23:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-dnevnik",
-     "title": "Tretji božič brez elektrike, v barakah in prikolicah: tako živijo družine v naselju Roje",
-     "url": "https://www.dnevnik.si/novice/ljubljana/tretji-bozic-brez-elektrike-v-barakah-in-prikolicah-tako-zivijo-druzine-v-naselju-roje-2849267/",
-     "published": "2026-12-23T23:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7caf3f7118",
-   "latest": "2026-12-23T22:09:58.000Z",
-   "reports": [
-    {
-     "outlet": "si-24ur",
-     "title": "Pirc Musarjeva: Grem po nov mandat",
-     "url": "https://www.24ur.com/novice/slovenija/pirc-musarjeva-bo-ponovno-kandidirala-za-predsednico.html",
-     "published": "2026-12-23T22:09:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-999c3c667f",
-   "latest": "2026-12-23T21:37:53.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "Ksenija Horvat: V svet pošiljamo podobo Slovenije. Tudi ta bo zaradi krčenja programa drugačna.",
-     "url": "https://www.rtvslo.si/slovenija/ksenija-horvat-v-svet-posiljamo-podobo-slovenije-tudi-ta-bo-zaradi-krcenja-programa-drugacna/804233",
-     "published": "2026-12-23T21:37:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5de7b7563d",
-   "latest": "2026-12-23T21:07:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-zurnal",
-     "title": "Peterle opozoril na dve Sloveniji: \"Razdeljen narod propade\"",
-     "url": "https://www.zurnal24.si/slovenija/peterle-opozoril-na-dve-sloveniji-razdeljen-narod-propade-470402",
-     "published": "2026-12-23T21:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2212b204ef",
-   "latest": "2026-12-23T20:51:18.000Z",
-   "reports": [
-    {
-     "outlet": "si-domovina",
-     "title": "Štirideset let plamena, ki iz Betlehema potuje po svetu",
-     "url": "https://www.domovina.je/stirideset-let-plamena-ki-iz-betlehema-potuje-po-svetu",
-     "published": "2026-12-23T20:51:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e276564603",
-   "latest": "2026-12-23T17:00:18.000Z",
+   "id": "s-9497153fc0",
+   "titleHu": "Lakossági pénzeket tartott vissza egy lakáskezelő cég",
+   "summaryHu": "A Primus Projekt nem utalta tovább a befizetett számlák összegét a szolgáltatóknak, miközben a vállalkozás tulajdonosai egy bazinnal rendelkező farmot építettek.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T07:57:00.000Z",
    "reports": [
     {
      "outlet": "si-necenzurirano",
-     "title": "Ostrc nad šefico onkologije: ker mu je nasprotovala, zahteva njen odstop",
-     "url": "https://necenzurirano.si/clanek/novice/onkoloski-institut-direktor-odstop-zlata-stiblar-kisic-tadej-ostrc-minister-1950039",
-     "published": "2026-12-23T17:00:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a1ec9bbe68",
-   "latest": "2026-12-23T15:59:45.000Z",
-   "reports": [
+     "title": "Upravnik stanovanj ni plačeval računov, lastnika pa zgradila ranč z bazenom",
+     "url": "https://necenzurirano.si/clanek/preiskave/primus-projekt-upravnik-stanovanja-dolg-poloznice-voka-energetika-strubelj-1949763",
+     "published": "2026-12-23T04:55:54.000Z"
+    },
     {
-     "outlet": "si-demokracija",
-     "title": "V novi Demokraciji preberite: Kdo je spravil RTVS na kolena; Lažna »civilna družba«; Božični sejmi za betonskimi pregradami; Intervjuja: Peter Štumpf in Miroslav Pačnik",
-     "url": "https://demokracija.si/fokus/v-novi-demokraciji-preberite-kdo-je-spravil-rtvs-na-kolena-lazna-civilna-druzba-bozicni-sejmi-za-betonskimi-pregradami-intervjuja-peter-stumpf-in-miroslav-pacnik/",
-     "published": "2026-12-23T15:59:45.000Z"
+     "outlet": "si-delo",
+     "title": "Položnice ste plačali, upravnik pa denarja ni nakazal dobaviteljem",
+     "url": "https://www.delo.si/novice/slovenija/poloznice-ste-placali-upravnik-pa-denarja-ni-nakazal-dobaviteljem",
+     "published": "2026-12-24T07:57:00.000Z"
+    },
+    {
+     "outlet": "si-slovenskenovice",
+     "title": "Živite v bloku in redno plačujete položnice? Kljub temu vas lahko doleti neprijetno presenečenje",
+     "url": "https://slovenskenovice.delo.si/novice/slovenija/r-zivite-v-bloku-in-redno-placujete-poloznice-kljub-temu-vas-lahko-doleti-neprijetno-presenecenje",
+     "published": "2026-12-24T07:53:00.000Z"
     }
    ]
   },
   {
-   "id": "s-9292d2a5f0",
-   "latest": "2026-12-23T12:51:36.000Z",
+   "id": "s-2f459421bc",
+   "titleHu": "Műsorcsökkentést jelentett be a Szlovén Televízió igazgatója",
+   "summaryHu": "Ksenija Horvat közlése szerint a költségvetési források elvonása miatt nem lesznek minőségi műsorbeli többletek, és egyes műsorokat megszüntetnek.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:43:00.000Z",
    "reports": [
     {
      "outlet": "si-portalplus",
-     "title": "“Bojim se, da bomo v prihodnjem letu videli vsaj še tri referendume”",
-     "url": "https://www.plusportal.si/2026/12/23/bojim-se-da-bomo-v-prihodnjem-letu-videli-vsaj-se-tri-referendume/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bojim-se-da-bomo-v-prihodnjem-letu-videli-vsaj-se-tri-referendume",
-     "published": "2026-12-23T12:51:36.000Z"
+     "title": "“Ne bomo tako dobri pravzaprav v nobenem programu, ne v kulturno-umetniškem, ne v razvedrilnem, ne v informativnem programu, ukinili bomo nekatere oddaje, nekatere oddaje drastično skrajšali, torej nobenih tistih presežkov, vsega tistega, kar z variabilnimi sredstvi, dodatnimi, lahko naredimo, ne bo”",
+     "url": "https://www.plusportal.si/2026/12/24/ne-bomo-tako-dobri-pravzaprav-v-nobenem-programu-ne-v-kulturno-umetniskem-ne-v-razvedrilnem-ne-v-informativnem-programu-ukinili-bomo-nekatere-oddaje-nekatere-oddaje-drasticno-skrajsali-torej-n/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ne-bomo-tako-dobri-pravzaprav-v-nobenem-programu-ne-v-kulturno-umetniskem-ne-v-razvedrilnem-ne-v-informativnem-programu-ukinili-bomo-nekatere-oddaje-nekatere-oddaje-drasticno-skrajsali-torej-n",
+     "published": "2026-12-24T07:14:37.000Z"
+    },
+    {
+     "outlet": "si-rtv",
+     "title": "RTV Slovenija nasprotuje izločitvi Oddajnikov in zvez",
+     "url": "https://www.rtvslo.si/slovenija/rtv-slovenija-nasprotuje-izlocitvi-oddajnikov-in-zvez/804247",
+     "published": "2026-12-24T07:19:44.000Z"
+    },
+    {
+     "outlet": "si-delo",
+     "title": "Kdo so znani obrazi, ki zapuščajo RTV Slovenija?",
+     "url": "https://www.delo.si/novice/slovenija/stevilni-znani-obrazi-zapuscajo-rtv-ukinjene-oddaje-manj-sportnih-prenosov",
+     "published": "2026-12-24T07:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-54ddb8f684",
+   "titleHu": "Nataša Pirc Musar az orosz barátnőjéről beszélt",
+   "summaryHu": "A köztársasági elnök arról nyilatkozott, hogy a hírszerzéstől kapott tájékoztatás szerint minden rendben van Viktorija Krivoluckajával.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:35:00.000Z",
+   "reports": [
+    {
+     "outlet": "si-siol",
+     "title": "Pirc Musarjeva o ruski prijateljici Viktoriji Krivolucki: Od Sove sem dobila obvestilo, da je vse v redu",
+     "url": "https://siol.net/novice/slovenija/pirc-musarjeva-o-ruski-prijateljici-viktoriji-krivolucki-od-sove-sem-dobila-obvestilo-da-je-vse-v-redu-709447",
+     "published": "2026-12-24T07:35:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0227b9e6b2",
+   "titleHu": "Szlovén cégek is kísérleteznek a szén-dioxid megkötésével",
+   "summaryHu": "A technológia hozzájárulhat az ipari ágazatok dekarbonizációjához.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T05:19:51.000Z",
+   "reports": [
+    {
+     "outlet": "si-rtv",
+     "title": "Tudi slovenska podjetja poskušajo zajeti ogljikov dioksid iz okolice dimnikov",
+     "url": "https://www.rtvslo.si/slovenija/tudi-slovenska-podjetja-poskusajo-zajeti-ogljikov-dioksid-iz-okolice-dimnikov/804189",
+     "published": "2026-12-24T05:19:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8419c88b87",
+   "titleHu": "A parlament jogászai szerint sérti az alkotmányt a rendőrségi törvény",
+   "summaryHu": "A belügyminisztérium által előkészített tervezet három helyen is ellentétes az alaptörvénnyel.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T11:00:45.000Z",
+   "reports": [
+    {
+     "outlet": "si-necenzurirano",
+     "title": "Pravniki DZ raztrgali Matozovo novelo o policiji: krši več členov ustave",
+     "url": "https://necenzurirano.si/clanek/novice/franci-matoz-zakon-policija-ustava-dz-franc-kangler-preiskave-varovalke-1949937",
+     "published": "2026-12-23T11:00:45.000Z"
     }
    ]
   }

@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:11:36.077Z",
+ "translatedAt": "2026-12-24T08:11:36.077Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "pt-rtp",
@@ -82,115 +84,67 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-3d767d6265",
-   "latest": "2026-12-24T03:14:09.000Z",
-   "reports": [
-    {
-     "outlet": "pt-dn",
-     "title": "A Figura do Dia. A magia de Luís de Matos aproximou-me de Jesus",
-     "url": "https://www.dn.pt/opiniao-dn/a-figura-do-dia-a-magia-de-lus-de-matos-aproximou-me-de-jesus",
-     "published": "2026-12-24T03:14:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e3d74998ab",
-   "latest": "2026-12-24T03:13:27.000Z",
-   "reports": [
-    {
-     "outlet": "pt-observador",
-     "title": "3h. CGD: canais eletrónicos vão estar disponíveis em breve",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2534/",
-     "published": "2026-12-24T03:13:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c68bc7d381",
-   "latest": "2026-12-24T01:19:30.000Z",
-   "reports": [
-    {
-     "outlet": "pt-dn",
-     "title": "Atenção à Finlândia",
-     "url": "https://www.dn.pt/opiniao-dn/ateno-finlndia",
-     "published": "2026-12-24T01:19:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5f0ca8b121",
-   "latest": "2026-12-24T00:56:21.000Z",
-   "reports": [
-    {
-     "outlet": "pt-jornaleconomico",
-     "title": "Rússia e Ucrânia iniciam cessar-fogo de Natal mediado pelos EUA",
-     "url": "https://jornaleconomico.sapo.pt/noticias/russia-e-ucrania-iniciam-cessar-fogo-de-natal-mediado-pelos-eua/",
-     "published": "2026-12-24T00:56:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-69962c7d88",
-   "latest": "2026-12-24T00:20:00.000Z",
+   "id": "s-8cfc039b04",
+   "titleHu": "Új aranyvízumot vezet be Portugália a bevándorlók integrációjának támogatására",
+   "summaryHu": "A minimális befektetés 250 ezer euró lesz, ami portugáliai tartózkodási engedélyt garantál.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T08:01:00.000Z",
    "reports": [
     {
      "outlet": "pt-publico",
-     "title": "O pouco que cabe no sapatinho dos políticos",
-     "url": "https://www.publico.pt/2026/12/24/opiniao/opiniao/cabe-sapatinho-politicos-2199317",
-     "published": "2026-12-24T00:20:00.000Z"
+     "title": "Portugal vai criar novo Visto Gold, agora para apoiar a integração de imigrantes",
+     "url": "https://www.publico.pt/2026/12/24/publico-brasil/noticia/portugal-vai-criar-novo-visto-gold-apoiar-integracao-imigrantes-2199321",
+     "published": "2026-12-24T08:01:00.000Z"
     }
    ]
   },
   {
-   "id": "s-9249759c60",
-   "latest": "2026-12-24T00:13:25.000Z",
+   "id": "s-d904d51f1c",
+   "titleHu": "A köztársasági elnök kihirdette a 2027-es állami költségvetést",
+   "summaryHu": "Az elnök az Alkotmánybírósághoz fordult a szöveg három normájának utólagos ellenőrzése érdekében.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:32:58.000Z",
    "reports": [
     {
-     "outlet": "pt-expresso",
-     "title": "Nesta véspera de Natal, a Força Aérea troca o trenó por uma parelha de F-16",
-     "url": "https://expresso.pt/sociedade/2026-12-24-nesta-vespera-de-natal-a-forca-aerea-troca-o-treno-por-uma-parelha-de-f-16-98e02513",
-     "published": "2026-12-24T00:13:25.000Z"
+     "outlet": "pt-rtp",
+     "title": "Seguro promulga Orçamento 2027. Partidos reagiram à decisão do presidente",
+     "url": "https://www.rtp.pt/noticias/economia/seguro-promulga-orcamento-2027-partidos-reagiram-a-decisao-do-presidente_e1787478",
+     "published": "2026-12-23T19:26:45.000Z"
+    },
+    {
+     "outlet": "pt-noticias",
+     "title": "Seguro colocou 3 normas do OE2027 no \"sapatinho\" do TC: Quais e porquê?",
+     "url": "https://www.noticiasaominuto.com/politica/3104628/seguro-envia-3-normas-do-oe-ao-tc-quais-porque-fiscalizacao-sucessiva#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+     "published": "2026-12-24T07:32:58.000Z"
+    },
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "Da “estabilidade” à “incerteza”: partidos reagem à promulgação do Orçamento",
+     "url": "https://www.publico.pt/2026/12/23/politica/noticia/estabilidade-incerteza-partidos-reagem-promulgacao-oe-2199313",
+     "published": "2026-12-23T17:30:44.000Z"
     }
    ]
   },
   {
-   "id": "s-c3aa5160db",
-   "latest": "2026-12-23T23:41:07.000Z",
+   "id": "s-064564dda4",
+   "titleHu": "A Caixa Geral de Depositos alkalmazásai hamarosan újra elérhetők lesznek",
+   "summaryHu": "A bank biztosítja, hogy az ügyfelek vagyona és számlái nem sérültek a kibertámadás során.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T07:28:38.000Z",
    "reports": [
     {
-     "outlet": "pt-cnnportugal",
-     "title": "A Europa perante o desafio de reforçar a segurança após novos ataques na Ucrânia",
-     "url": "https://cnnportugal.iol.pt/videos/a-europa-perante-o-desafio-de-reforcar-a-seguranca-apos-novos-ataques-na-ucrania/6b2c56ad0cf2c0fc744badcf",
-     "published": "2026-12-23T23:41:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0812b1d87f",
-   "latest": "2026-12-23T23:28:00.000Z",
-   "reports": [
-    {
-     "outlet": "pt-zap",
-     "title": "Encontrado em Portugal punhal romano com 1800 anos (foi um assim que matou Júlio César)",
-     "url": "https://zap.aeiou.pt/encontrado-portugal-punhal-romano-julio-cesar-782247",
-     "published": "2026-12-23T23:28:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-50e011a900",
-   "latest": "2026-12-23T22:40:11.000Z",
-   "reports": [
-    {
-     "outlet": "pt-visao",
-     "title": "Já não há filmes de Natal! Lá vão outra vez buscar o Kevin?",
-     "url": "https://visao.pt/opiniao/ponto-de-vista/2026-12-23-ja-nao-ha-filmes-de-natal-la-vao-outra-vez-buscar-o-kevin/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ja-nao-ha-filmes-de-natal-la-vao-outra-vez-buscar-o-kevin",
-     "published": "2026-12-23T22:40:11.000Z"
+     "outlet": "pt-eco",
+     "title": "CGD diz que app e homebanking voltam \"brevemente\"",
+     "url": "https://eco.sapo.pt/2026/12/24/cgd-diz-que-app-e-homebanking-vao-estar-brevemente-disponiveis/",
+     "published": "2026-12-24T07:28:38.000Z"
     }
    ]
   },
   {
    "id": "s-475b1ae416",
+   "titleHu": "Szülészeti sürgősségi problémák várhatók karácsonykor",
+   "summaryHu": "A legkritikusabb helyzet a lisszaboni és a Tajo-völgyi régiónál, valamint a középső belső területeken alakult ki.",
+   "topic": "Társadalom",
    "latest": "2026-12-23T22:33:48.000Z",
    "reports": [
     {
@@ -202,74 +156,47 @@
    ]
   },
   {
-   "id": "s-89995bb25d",
-   "latest": "2026-12-23T21:46:49.000Z",
-   "reports": [
-    {
-     "outlet": "pt-portugalresident",
-     "title": "LOOK UP to the sky tomorrow: Portugal’s F-16s are overflying communities to wish everyone a very Happy Christmas!",
-     "url": "https://www.portugalresident.com/look-up-to-the-sky-tomorrow-portugals-f-16s-are-overflying-communities-to-wish-everyone-a-very-happy-christmas/",
-     "published": "2026-12-23T21:46:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dfe8b3ec03",
-   "latest": "2026-12-23T21:37:59.000Z",
+   "id": "s-916f046d18",
+   "titleHu": "Sztrájkolnak a Portugal Duty Free dolgozói",
+   "summaryHu": "A 48 órás munkabeszüntetés érinti a nemzeti repülőtereket és a montijói raktárat.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T20:43:25.000Z",
    "reports": [
     {
      "outlet": "pt-negocios",
-     "title": "EUA e China acordam prolongar por seis meses tr�gua na guerra comercial",
-     "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-e-china-acordam-prolongar-por-seis-meses-tregua-na-guerra-comercial",
-     "published": "2026-12-23T21:37:59.000Z"
+     "title": "Greve no Duty Free com ades�o at� 65%. STHAA vai avan�ar com queixa na ACT",
+     "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/greve-no-duty-free-com-adesao-ate-65-sthaa-vai-avancar-com-queixa-na-act",
+     "published": "2026-12-23T20:43:25.000Z"
     }
    ]
   },
   {
-   "id": "s-65167da2f7",
-   "latest": "2026-12-23T20:57:52.000Z",
-   "reports": [
-    {
-     "outlet": "pt-noticias",
-     "title": "Pureza critica Seguro por validar opções políticas do Governo no OE2027",
-     "url": "https://www.noticiasaominuto.com/politica/3104593/oe2027-be-critica-promulgacao-e-diz-que-seguro-deu-guarida-a-guerra-constitucional#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2026-12-23T20:57:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fe59855dbc",
-   "latest": "2026-12-23T20:49:13.000Z",
-   "reports": [
-    {
-     "outlet": "pt-eco",
-     "title": "ONU. Assembleia Geral aprova sucessora interina de Guterres",
-     "url": "https://eco.sapo.pt/2026/12/23/assembleia-geral-da-onu-aprova-sucessora-interina-de-antonio-guterres/",
-     "published": "2026-12-23T20:49:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-289752698f",
-   "latest": "2026-12-23T20:33:00.000Z",
-   "reports": [
-    {
-     "outlet": "pt-theportugalnews",
-     "title": "Portugal receives final €4.7 billion EU recovery payment",
-     "url": "https://www.theportugalnews.com/news/2026-12-23/portugal-receives-final-47-billion-eu-recovery-payment/1135770",
-     "published": "2026-12-23T20:33:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9132f05701",
-   "latest": "2026-12-23T17:30:44.000Z",
+   "id": "s-bc74464769",
+   "titleHu": "Távozik tisztségéből Braga önkormányzatának kommunikációs igazgatója",
+   "summaryHu": "Pedro Guilherme a köztársasági elnököt sértegető kijelentéseket tett.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T15:39:49.000Z",
    "reports": [
     {
      "outlet": "pt-publicopolitika",
-     "title": "Da “estabilidade” à “incerteza”: partidos reagem à promulgação do Orçamento",
-     "url": "https://www.publico.pt/2026/12/23/politica/noticia/estabilidade-incerteza-partidos-reagem-promulgacao-oe-2199313",
-     "published": "2026-12-23T17:30:44.000Z"
+     "title": "Director de comunicação da Câmara de Braga deixa funções após insultos a Seguro",
+     "url": "https://www.publico.pt/2026/12/23/politica/noticia/director-comunicacao-camara-braga-deixa-funcoes-apos-insultos-presidente-2199314",
+     "published": "2026-12-23T15:39:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e6dc409079",
+   "titleHu": "Az ERC bírálja a bikaviadalok sugárzási kötelezettségét az RTP-n",
+   "summaryHu": "A szabályozó hatóság szerint az előírás korlátozza a közszolgáltató műsorvezetésének függetlenségét.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T14:13:58.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "ERC diz que imposição de touradas na RTP condiciona independência e liberdade de programação",
+     "url": "https://www.publico.pt/2026/12/23/politica/noticia/erc-imposicao-touradas-rtp-condiciona-independencia-liberdade-programacao-2199304",
+     "published": "2026-12-23T14:13:58.000Z"
     }
    ]
   }
