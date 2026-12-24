@@ -7,9 +7,9 @@ const lower = (s: string) => s.toLocaleLowerCase("hu");
 
 /**
  * Coverage score shared with the pipeline's daily summary (pipeline/src/daily.mjs): outlets that reported the story,
- * world stories counting half, so a world story makes the top only when it is clearly more covered.
+ * world stories counting a fifth (that group has many more outlets), so a world story makes the top only when it is clearly more covered.
  */
-export const topScore = (s: FeedStory) => s.reports.length * (s.group === "world" ? 0.5 : 1);
+export const topScore = (s: FeedStory) => s.reports.length * (s.group === "world" ? 0.2 : 1);
 
 /**
  * The landing's top stories: written-out stories, those from the last 24 hours first, then by coverage (Hungarian

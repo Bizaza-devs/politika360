@@ -1,0 +1,43 @@
+name: Feed check
+
+# Tests every national news feed (pipeline/src/countries.mjs) from where the pipeline runs: when the list changes,
+# and weekly, because outlets move or close their feeds.
+on:
+  push:
+    paths: ["pipeline/src/countries.mjs", "pipeline/src/country-news.mjs", ".github/workflows/feed-check.yml"]
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: feed-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: pipeline/package-lock.json
+      - run: npm ci
+      - run: node scripts/check-country-feeds.mjs
+      # Builds every country page from scratch, without publishing anything: the log shows the first stories.
+      - name: Preview the country pages
+        if: always() && github.event_name != 'schedule'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          MAX_COUNTRIES_PER_RUN: 60
+          COUNTRIES_DIR: ${{ runner.temp }}/countries
+        run: node src/country-news.mjs --print

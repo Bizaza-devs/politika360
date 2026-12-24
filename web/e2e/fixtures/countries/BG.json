@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "code": "BG",
+ "generatedAt": "2026-12-03T09:00:00.000Z",
+ "translatedAt": "2026-12-03T09:00:00.000Z",
+ "model": "test-model",
+ "outlets": [
+  {
+   "id": "bg-dnevnik",
+   "name": "Dnevnik",
+   "url": "https://example.org/bg-dnevnik"
+  },
+  {
+   "id": "bg-novinite",
+   "name": "Novinite",
+   "url": "https://example.org/bg-novinite"
+  },
+  {
+   "id": "bg-fakti",
+   "name": "Fakti.bg",
+   "url": "https://example.org/bg-fakti"
+  }
+ ],
+ "failed": [
+  "bg-fakti"
+ ],
+ "stories": [
+  {
+   "id": "c-1",
+   "titleHu": "Benyújtották a költségvetést Szófiában",
+   "summaryHu": "A kormány a parlament elé vitte a javaslatot.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-03T08:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Правителството внесе бюджета",
+     "url": "https://example.org/bg-dnevnik/1",
+     "published": "2026-12-03T08:00:00.000Z"
+    },
+    {
+     "outlet": "bg-novinite",
+     "title": "Government submits budget",
+     "url": "https://example.org/bg-novinite/1",
+     "published": "2026-12-03T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "c-2",
+   "titleHu": "Új külügyminisztert jelöltek",
+   "topic": "Külpolitika",
+   "latest": "2026-12-03T07:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "New foreign minister nominated",
+     "url": "https://example.org/bg-novinite/2",
+     "published": "2026-12-03T08:00:00.000Z"
+    }
+   ]
+  }
+ ]
+}

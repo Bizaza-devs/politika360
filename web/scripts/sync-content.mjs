@@ -3,7 +3,7 @@
 // <site>/data/articles.json so anyone can reuse or check the data.
 // ARTICLES_FILE overrides the articles source (the e2e tests use a fixture); ARCHIVE_DIR does the same for the
 // news archive (../data/archive, see pipeline/src/archive.mjs), which is copied to src/content/archive.
-import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -32,9 +32,20 @@ if (existsSync(articles)) {
   console.warn(`sync-content: ${articles} not found; the live feed will be empty (run the pipeline: cd pipeline && npm run update)`);
 }
 
+// National news per country (../data/countries, see pipeline/src/country-news.mjs).
+const countries = resolve(process.env.COUNTRIES_DIR ?? join(here, "..", "..", "data", "countries"));
+if (existsSync(countries)) cpSync(countries, join(dest, "countries"), { recursive: true });
+else console.warn(`sync-content: ${countries} not found; the country pages have no news yet`);
+
 if (existsSync(archive)) {
   cpSync(archive, join(dest, "archive"), { recursive: true });
   console.log(`sync-content: copied the archive from ${archive}`);
 } else {
   console.warn(`sync-content: ${archive} not found; only the stories of the last 48 hours get pages`);
 }
+
+// Every checked explanation in one file: story pages load it after they are shown instead of carrying all of them.
+mkdirSync(publicData, { recursive: true });
+const explainDir = join(dest, "explain");
+const explains = existsSync(explainDir) ? readdirSync(explainDir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(explainDir, f), "utf8"))) : [];
+writeFileSync(join(publicData, "explains.json"), JSON.stringify(Object.fromEntries(explains.map((e) => [e.id, e]))));

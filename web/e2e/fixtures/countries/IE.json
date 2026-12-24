@@ -1,0 +1,34 @@
+{
+ "version": 1,
+ "code": "IE",
+ "generatedAt": "2026-12-03T09:00:00.000Z",
+ "outlets": [
+  {
+   "id": "ie-rtenews",
+   "name": "RTÉ News",
+   "url": "https://example.org/ie-rtenews"
+  },
+  {
+   "id": "ie-gript",
+   "name": "Gript",
+   "url": "https://example.org/ie-gript"
+  }
+ ],
+ "failed": [
+  "ie-gript"
+ ],
+ "stories": [
+  {
+   "id": "c-3",
+   "latest": "2026-12-03T08:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-rtenews",
+     "title": "Dáil debates budget",
+     "url": "https://example.org/ie-rtenews/3",
+     "published": "2026-12-03T08:00:00.000Z"
+    }
+   ]
+  }
+ ]
+}

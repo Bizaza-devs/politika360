@@ -123,6 +123,11 @@ async function mockWiki(page: Page, pages: Record<"hu" | "en", WikiPage[]> = { h
   return queries;
 }
 
+/** The front page shows two hand-written items; this unfolds the rest. */
+async function openAllNews(page: Page) {
+  await page.locator('section[aria-labelledby="elmagyarazva"]').getByRole("button", { name: /^Mind mutatása/ }).click();
+}
+
 /** Selects the first occurrence of `word` in a text node inside `scope`, then fires pointerup. */
 async function selectWord(page: Page, scope: string, word: string) {
   const handle = page.locator(scope, { hasText: word }).first();
@@ -192,7 +197,7 @@ test.describe("pages load cleanly", () => {
     const links = await page.$$eval('a[href^="http"]', (as) =>
       as.map((a) => ({ href: a.getAttribute("href")!, target: a.getAttribute("target"), rel: a.getAttribute("rel") })),
     );
-    expect(links.length).toBeGreaterThan(20);
+    expect(links.length).toBeGreaterThan(15);
     for (const l of links) {
       expect(() => new URL(l.href)).not.toThrow();
       if (!l.href.includes("github.com")) {
@@ -217,12 +222,16 @@ test.describe("navigation", () => {
     test.skip(isMobile, "the header nav is hidden on small screens; the footer covers it");
     await page.goto("./");
     const nav = page.getByRole("navigation", { name: "Fő navigáció" });
-    await nav.getByRole("link", { name: "Mi ez?" }).click();
-    await expect(page).toHaveURL(/#mi-ez$/);
-    await expect(page.locator("#mi-ez")).toBeInViewport();
     await nav.getByRole("link", { name: "Hírek" }).click();
     await expect(page.locator("#friss")).toBeInViewport();
-    await nav.getByRole("link", { name: "Iskoláknak" }).click();
+    await nav.getByRole("link", { name: "Politikusok" }).click();
+    await expect(page).toHaveURL(/\/politikusok\/$/);
+    await page.goto("./");
+    const footer = page.getByRole("contentinfo");
+    await footer.getByRole("link", { name: "Mi ez?" }).click();
+    await expect(page).toHaveURL(/#mi-ez$/);
+    await expect(page.locator("#mi-ez")).toBeInViewport();
+    await footer.getByRole("link", { name: "Iskoláknak" }).click();
     await expect(page).toHaveURL(/\/iskolaknak\/$/);
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Aktuális politika");
     await page.getByRole("link", { name: "Politika360, a mai hírek" }).click();
@@ -281,6 +290,7 @@ test.describe("explanations", () => {
 
   test("selecting a known term explains it", async ({ page }) => {
     await page.goto("./");
+    await openAllNews(page);
     await selectText(page, '[data-term="kata"]');
     const btn = page.getByRole("button", { name: "Magyarázd el" });
     await expect(btn).toBeVisible();
@@ -342,7 +352,7 @@ test.describe("written-out stories (pipeline output)", () => {
     await expect(card.getByRole("img", { name: /forrás írt róla/ })).toBeVisible();
     await expect(card.locator("[data-para]")).toHaveCount(0);
     await expect(card.getByText("Miért fontos?")).toHaveCount(0);
-    const read = card.getByRole("link", { name: "Olvasd el" });
+    const read = card.getByRole("link", { name: /^Olvasd el/ });
     await read.click();
     await expect(page).toHaveURL(/\/hir\/s-[0-9a-f]+\/$/);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
@@ -496,7 +506,7 @@ test.describe("landing: today's highlights and Joey", () => {
     await page.goto("./");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ma ennyit érdemes tudni.");
     const items = hero(page).locator("ol > li");
-    await expect(items).toHaveCount(3);
+    await expect(items).toHaveCount(5);
     await items.first().locator("button.term-mark").first().click();
     await expect(note(page).getByText("Ebben a hírben:", { exact: true })).toBeVisible();
   });
@@ -536,6 +546,7 @@ test.describe("sections and sources", () => {
   test("EU and international sources are listed, with the language noted", async ({ page }) => {
     await page.goto("./");
     const friss = page.locator('section[aria-labelledby="friss"]');
+    await friss.getByText("Honnan jönnek a címek?").click();
     await expect(friss.locator("dt", { hasText: "Az EU intézményei" }).locator("xpath=following-sibling::dd[1]")).toContainText("Európai Parlament");
     await expect(friss.locator("dt", { hasText: "Nemzetközi lapok" }).locator("xpath=following-sibling::dd[1]")).toContainText("BBC");
     await page.getByRole("navigation", { name: "Rovatok" }).getByRole("button", { name: /^Világ/ }).click();
@@ -571,7 +582,7 @@ test.describe("sections and sources", () => {
   test("both lists show when the data was last updated", async ({ page }) => {
     await page.goto("./");
     for (const id of ["kiirva", "friss"]) {
-      await expect(page.locator(`section[aria-labelledby="${id}"]`).getByText(/^Frissítve .+, félóránként$/)).toBeVisible();
+      await expect(page.locator(`section[aria-labelledby="${id}"]`).getByText(/^Frissítve: .+$/)).toBeVisible();
     }
   });
 });
@@ -635,6 +646,7 @@ test.describe("live explanations (explain Worker, mocked)", () => {
   test("pre-written explanations come first: no Worker call for a known term", async ({ page }) => {
     const bodies = await mockWorker(page, { body: {} });
     await page.goto("./");
+    await openAllNews(page);
     await selectText(page, '[data-term="kata"]');
     await page.getByRole("button", { name: "Magyarázd el" }).click();
     await expect(note(page).getByText("Forrás:")).toBeVisible();
@@ -751,6 +763,7 @@ test.describe("Wikipedia lookups", () => {
 
   test("the question box is a clearly marked demo that sends nothing", async ({ page }) => {
     await page.goto("./");
+    await openAllNews(page);
     await page.locator('[data-term="kata"]').first().click();
     const panel = note(page);
     await expect(panel.getByText("Hamarosan")).toBeVisible();
@@ -760,7 +773,7 @@ test.describe("Wikipedia lookups", () => {
     const origin = new URL(page.url()).origin;
     page.on("request", (r) => {
       const url = r.url();
-      const ownPrefetch = r.method() === "GET" && url.startsWith(origin) && !/kata|Mennyi/i.test(decodeURIComponent(url));
+      const ownPrefetch = ["GET", "HEAD"].includes(r.method()) && url.startsWith(origin) && !/kata|Mennyi/i.test(decodeURIComponent(url));
       if (!ownPrefetch) requests.push(`${r.method()} ${url}`);
     });
     await panel.getByLabel("Kérdezz erről…").fill("Mennyi a kata?");
@@ -775,6 +788,7 @@ test.describe("account and saving", () => {
     await page.goto("./");
     await page.evaluate(() => localStorage.clear());
     await page.reload();
+    await openAllNews(page);
     const term = page.locator('[data-term="kata"]').first();
     await term.scrollIntoViewIfNeeded();
     await term.click();
@@ -848,6 +862,7 @@ test.describe("mobile bottom sheet", () => {
     await page.goto("./");
     const panel = note(page);
     await expect(panel).not.toBeInViewport();
+    await openAllNews(page);
     const term = page.locator('[data-term="kata"]').first();
     await term.scrollIntoViewIfNeeded();
     await term.click();

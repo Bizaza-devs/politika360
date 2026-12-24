@@ -1,5 +1,5 @@
 {
-  "criterion": "Kik kerültek a listára (semleges szempontok, nem oldal szerint): a köztársasági elnök; az Országgyűlés elnöke; a miniszterelnök; minden, az Országgyűlésben frakcióval rendelkező párt elnöke és frakcióvezetője; Budapest főpolgármestere; a magyar pártok európai parlamenti delegációinak vezetői (egy- és kétfős delegációnál a párt 2024-es listájáról elsőként bejutott képviselő); és az a nyolc miniszter, akit az archivált híreink a legtöbbször említettek (a frissítő szkript minden futáskor kiírja a számokat, ez alapján igazítjuk a listát). A csoportokon belül ábécérendben.",
+  "criterion": "Kik kerültek a listára (semleges szempontok, nem oldal szerint): a köztársasági elnök; az Országgyűlés elnöke; a miniszterelnök; a kormány minden minisztere; minden, az Országgyűlésben frakcióval rendelkező párt elnöke és frakcióvezetője; Budapest főpolgármestere; a magyar pártok európai parlamenti delegációinak vezetői (egy- és kétfős delegációnál a párt 2024-es listájáról elsőként bejutott képviselő); és az 1990 óta hivatalban volt összes miniszterelnök és köztársasági elnök. A csoportokon belül ábécérendben, a korábbi miniszterelnökök és köztársasági elnökök hivatali idejük sorrendjében.",
   "criterionSources": [
     {
       "title": "2026–2030 közötti magyar országgyűlési képviselők listája (tisztségviselők, frakcióvezetők)",
@@ -20,15 +20,27 @@
       "title": "Magyar európai parlamenti képviselők listája (2024–2029)",
       "url": "https://hu.wikipedia.org/wiki/Magyar_eur%C3%B3pai_parlamenti_k%C3%A9pvisel%C5%91k_list%C3%A1ja_(2024%E2%80%932029)",
       "publisher": "Wikipédia"
+    },
+    {
+      "title": "Magyarország kormányfőinek listája",
+      "url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_korm%C3%A1nyf%C5%91inek_list%C3%A1ja",
+      "publisher": "Wikipédia"
+    },
+    {
+      "title": "Magyarország államfőinek listája",
+      "url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g_%C3%A1llamf%C5%91inek_list%C3%A1ja",
+      "publisher": "Wikipédia"
     }
   ],
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-24",
   "groups": [
     "Állami vezetők",
     "Kormány",
     "Pártok és frakciók",
     "Európai Parlament",
-    "Budapest"
+    "Budapest",
+    "Korábbi miniszterelnökök",
+    "Korábbi köztársasági elnökök"
   ],
   "people": [
     {
@@ -191,6 +203,153 @@
       "wiki": "Karácsony Gergely (politikus)",
       "group": "Budapest",
       "role": "Budapest főpolgármestere"
+    },
+    {
+      "slug": "bona-szabolcs",
+      "name": "Bóna Szabolcs",
+      "wiki": "Bóna Szabolcs",
+      "group": "Kormány",
+      "role": "agrár- és élelmiszergazdaságért felelős miniszter"
+    },
+    {
+      "slug": "gajdos-laszlo",
+      "name": "Gajdos László",
+      "wiki": "Gajdos László",
+      "group": "Kormány",
+      "role": "élő környezetért felelős miniszter"
+    },
+    {
+      "slug": "gorog-marta",
+      "name": "Görög Márta",
+      "wiki": "Görög Márta",
+      "group": "Kormány",
+      "role": "igazságügyi miniszter"
+    },
+    {
+      "slug": "katai-nemeth-vilmos",
+      "name": "Kátai-Németh Vilmos",
+      "wiki": "Kátai-Németh Vilmos",
+      "group": "Kormány",
+      "role": "szociális és családügyi miniszter"
+    },
+    {
+      "slug": "lorincz-viktoria",
+      "name": "Lőrincz Viktória",
+      "wiki": "Lőrincz Viktória",
+      "group": "Kormány",
+      "role": "vidék- és településfejlesztési miniszter"
+    },
+    {
+      "slug": "posfai-gabor",
+      "name": "Pósfai Gábor",
+      "wiki": "Pósfai Gábor",
+      "group": "Kormány",
+      "role": "belügyminiszter"
+    },
+    {
+      "slug": "tanacs-zoltan",
+      "name": "Tanács Zoltán",
+      "wiki": "Tanács Zoltán",
+      "group": "Kormány",
+      "role": "tudományos és technológiai miniszter"
+    },
+    {
+      "slug": "tarr-zoltan",
+      "name": "Tarr Zoltán",
+      "wiki": "Tarr Zoltán",
+      "group": "Kormány",
+      "role": "társadalmi kapcsolatokért és kultúráért felelős miniszter"
+    },
+    {
+      "slug": "antall-jozsef",
+      "name": "Antall József",
+      "wiki": "Antall József (miniszterelnök)",
+      "group": "Korábbi miniszterelnökök",
+      "role": "miniszterelnök, 1990–1993"
+    },
+    {
+      "slug": "boross-peter",
+      "name": "Boross Péter",
+      "wiki": "Boross Péter",
+      "group": "Korábbi miniszterelnökök",
+      "role": "miniszterelnök, 1993–1994"
+    },
+    {
+      "slug": "horn-gyula",
+      "name": "Horn Gyula",
+      "wiki": "Horn Gyula",
+      "group": "Korábbi miniszterelnökök",
+      "role": "miniszterelnök, 1994–1998"
+    },
+    {
+      "slug": "medgyessy-peter",
+      "name": "Medgyessy Péter",
+      "wiki": "Medgyessy Péter",
+      "group": "Korábbi miniszterelnökök",
+      "role": "miniszterelnök, 2002–2004"
+    },
+    {
+      "slug": "gyurcsany-ferenc",
+      "name": "Gyurcsány Ferenc",
+      "wiki": "Gyurcsány Ferenc",
+      "group": "Korábbi miniszterelnökök",
+      "role": "miniszterelnök, 2004–2009"
+    },
+    {
+      "slug": "bajnai-gordon",
+      "name": "Bajnai Gordon",
+      "wiki": "Bajnai Gordon",
+      "group": "Korábbi miniszterelnökök",
+      "role": "miniszterelnök, 2009–2010"
+    },
+    {
+      "slug": "goncz-arpad",
+      "name": "Göncz Árpád",
+      "wiki": "Göncz Árpád",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 1990–2000"
+    },
+    {
+      "slug": "madl-ferenc",
+      "name": "Mádl Ferenc",
+      "wiki": "Mádl Ferenc",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2000–2005"
+    },
+    {
+      "slug": "solyom-laszlo",
+      "name": "Sólyom László",
+      "wiki": "Sólyom László (jogász)",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2005–2010"
+    },
+    {
+      "slug": "schmitt-pal",
+      "name": "Schmitt Pál",
+      "wiki": "Schmitt Pál",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2010–2012"
+    },
+    {
+      "slug": "ader-janos",
+      "name": "Áder János",
+      "wiki": "Áder János",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2012–2022"
+    },
+    {
+      "slug": "novak-katalin",
+      "name": "Novák Katalin",
+      "wiki": "Novák Katalin",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2022–2024"
+    },
+    {
+      "slug": "sulyok-tamas",
+      "name": "Sulyok Tamás",
+      "wiki": "Sulyok Tamás (jogász)",
+      "group": "Korábbi köztársasági elnökök",
+      "role": "köztársasági elnök, 2024–2026"
     }
   ]
 }

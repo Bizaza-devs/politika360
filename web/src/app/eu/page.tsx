@@ -19,7 +19,6 @@ export default function EuMapPage() {
       <Header />
       <main className="flex-1">
         <section className="mx-auto max-w-[1240px] px-5 pb-8 pt-12">
-          <p className="font-head text-[13px] font-bold uppercase tracking-[0.1em] text-ink-soft">EU-térkép</p>
           <h1 className="mt-2 max-w-[22ch] font-head text-[40px] font-extrabold leading-[1.04] tracking-[-0.03em] sm:text-[56px]">
             Az Európai Unió 27 tagállama
           </h1>

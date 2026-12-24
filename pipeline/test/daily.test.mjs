@@ -44,17 +44,17 @@ test("pickDailyStories prefers covered Hungarian and EU stories; a world story l
   const picked = pickDailyStories(
     [
       story("hu4", { reports: 4 }),
-      story("world4", { group: "world", reports: 4 }), // counts as 2
+      story("world4", { group: "world", reports: 4 }), // counts as 0.8
       story("eu1", { group: "eu", reports: 1 }), // an official release counts alone
       story("hu1", { reports: 1, written: false }), // a single outlet's headline is left out
-      story("world12", { group: "world", reports: 12 }), // clearly more covered: counts as 6
+      story("world25", { group: "world", reports: 25 }), // clearly more covered: counts as 5
       story("old", { reports: 9, at: 30 }),
       story("hu3", { reports: 3, written: false }),
     ],
     NOW,
   );
   const ids = picked.map((s) => s.id);
-  assert.deepEqual(ids.slice(0, 2), ["world12", "hu4"]);
+  assert.deepEqual(ids.slice(0, 2), ["world25", "hu4"]);
   assert.ok(ids.indexOf("hu4") < ids.indexOf("world4"));
   assert.ok(!ids.includes("hu1"));
   assert.ok(!ids.includes("old")); // five recent stories are enough

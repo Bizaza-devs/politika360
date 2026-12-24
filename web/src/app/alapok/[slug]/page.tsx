@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return { title, description: t.summary30s, openGraph: { title, description: t.summary30s, type: "article" } };
 }
 
-const H = "font-head text-[13px] font-bold uppercase tracking-[0.1em]";
+const H = "font-head text-[16px] font-extrabold";
 const dayFmt = new Intl.DateTimeFormat("hu-HU", { year: "numeric", month: "long", day: "numeric", timeZone: "Europe/Budapest" });
 const day = (iso: string) => dayFmt.format(new Date(`${iso}T12:00:00Z`));
 

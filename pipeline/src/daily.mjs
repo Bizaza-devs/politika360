@@ -62,10 +62,10 @@ const written = (s) => (s.ai && s.ai.v >= 2 && Array.isArray(s.ai.body) ? s.ai :
 
 /**
  * Coverage score shared with the landing page: how many outlets reported a story, with world stories counting
- * half, so a world story leads only when it is clearly more covered than the Hungarian and EU ones. A written-out
+ * a fifth (that group has many more outlets), so a world story leads only when it is clearly more covered than the Hungarian and EU ones. A written-out
  * story gets a bonus: it has checked text to summarise.
  */
-export const dailyScore = (s) => s.reports.length * (s.group === "world" ? 0.5 : 1) + (written(s) ? 2 : 0);
+export const dailyScore = (s) => s.reports.length * (s.group === "world" ? 0.2 : 1) + (written(s) ? 2 : 0);
 
 /**
  * The stories for today's summary: from the last 24 hours (48 if that leaves fewer than MIN_ITEMS), written out or

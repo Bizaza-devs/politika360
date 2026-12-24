@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PeopleList, type PersonCard } from "@/components/PeopleList";
+import { OfficeTimeline } from "@/components/OfficeTimeline";
 import { getPeopleIndex, getPerson, storiesAbout } from "@/lib/politicians";
 import { huDate } from "@/lib/people";
 
@@ -56,6 +57,7 @@ export default function PoliticiansPage() {
               </p>
             </details>
           )}
+          <OfficeTimeline />
           <PeopleList people={people} groups={index?.groups ?? []} />
         </div>
       </main>

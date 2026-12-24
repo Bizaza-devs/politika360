@@ -80,7 +80,7 @@ test("real data: written stories first, newest first, few at a time, explanation
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/real-headline-explained-${info.project.name}.png` });
 
   // A written story opens on its own page; a highlighted term from the real AI text opens its explanation.
-  await written.first().getByRole("link", { name: "Olvasd el" }).click();
+  await written.first().getByRole("link", { name: /^Olvasd el/ }).click();
   await expect(page).toHaveURL(/\/hir\/s-[0-9a-f]+\/$/);
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   if (SHOTS) {

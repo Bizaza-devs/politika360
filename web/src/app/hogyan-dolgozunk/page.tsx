@@ -37,7 +37,7 @@ export default function HowWeWork() {
 
           <h2 className={H2}>Honnan jönnek a hírek?</h2>
           <p className={P}>
-            Félóránként letöltjük a lapok nyilvános hírcsatornáit (RSS), és összevonjuk a címeket, amelyek ugyanarról szólnak. Csak a címet és a
+            Naponta többször letöltjük a lapok nyilvános hírcsatornáit (RSS), és összevonjuk a címeket, amelyek ugyanarról szólnak. Csak a címet és a
             rövid bevezetőt használjuk, a cikkek szövegét nem. Minden hírnél felsoroljuk, melyik lap írt róla, és a cikkükre linkelünk.
           </p>
           <ul className="mt-4 space-y-2 font-head text-[15px] leading-snug">
@@ -54,6 +54,13 @@ export default function HowWeWork() {
           <p className={P}>
             A lapokat nem címkézzük és nem rangsoroljuk. A pontsor egy hír mellett azt mutatja, hány lap írt róla. Ha egy lap hírcsatornája épp nem
             érhető el, a pontja halvány és szaggatott: ez nem azt jelenti, hogy nem írt a hírről.
+          </p>
+
+          <p className={P}>
+            Az <Link href="/orszagok/" className="underline underline-offset-[3px] hover:bg-marker">országoldalakon</Link> Európa többi országának
+            saját lapjait figyeljük, országonként legfeljebb húszat. Ezeknek a címét az AI magyarra fordítja, és legfeljebb két mondatban összefoglalja, amit a lap
+            bevezetője közöl. Egy második ellenőrzés kiveszi, amit a forrás nem támaszt alá. Az eredeti címet mindig odaírjuk, a cikkre linkelve.
+            Vannak lapok, amelyek nem engedik be a gépi letöltést: ezeket nem kerüljük meg, így egy-egy országból hiányozhat fontos lap. Néhány országban a sajtó egy része állami irányítás alatt áll; az állami hírügynökségeknél ezt a névnél jelezzük.
           </p>
 
           <h2 className={H2}>Mire használjuk az AI-t?</h2>

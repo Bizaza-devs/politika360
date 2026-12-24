@@ -4,7 +4,7 @@
 
 **"We don't tell you who to vote for. We show you what it's about."**
 
-Politika360 is a Hungarian political news explainer for 16–25 year olds. Every 30 minutes it collects headlines from 13 Hungarian outlets across the political spectrum, the EU institutions' press releases and four international outlets, groups the ones about the same story, and shows who covered it. Stories covered by at least three outlets are **written out** by Gemini as a short, neutral news item in its own words, with the key terms highlighted and explained. Readers can **select any text** and get it explained in the context of that article: what it means there and why it matters. School project, 2026.
+Politika360 is a Hungarian political news explainer for 16–25 year olds. Every 30 minutes it collects headlines from 13 Hungarian outlets across the political spectrum, the EU institutions' press releases and 37 international outlets, groups the ones about the same story, and shows who covered it. Stories covered by at least three outlets are **written out** by Gemini as a short, neutral news item in its own words, with the key terms highlighted and explained. Readers can **select any text** and get it explained in the context of that article: what it means there and why it matters. School project, 2026.
 
 **Live site:** https://bizaza-devs.github.io/politika360/
 
@@ -13,10 +13,10 @@ The site's text is Hungarian; code, comments and docs are English.
 ## How it works
 
 ```
- 20 public RSS feeds ──► pipeline/ (GitHub Actions, every 30 min)
+ 53 public RSS feeds ──► pipeline/ (GitHub Actions, every 30 min)
  (13 Hungarian,            1. fetch feeds (one polite request per source)
   3 EU institutions,       2. keep the last 48 hours (Hungarian: political headlines only)
-  4 international)         3. group headlines about the same story, per source group
+  37 international)        3. group headlines about the same story, per source group
                            4. Gemini writes out stories with enough sources: headline, lede,
                               paragraphs whose length follows the sources, a separate
                               background section (Wikipedia + our explanations), why it
@@ -33,7 +33,7 @@ The site's text is Hungarian; code, comments and docs are English.
 
 | Path | What |
 |---|---|
-| `pipeline/` | The news pipeline (Node 22+, no framework). `src/outlets.mjs` lists the 20 sources in three groups, `src/feeds.mjs` fetches and filters, `src/cluster.mjs` groups stories, `src/gemini.mjs` writes the stories out, `src/run.mjs` ties it together |
+| `pipeline/` | The news pipeline (Node 22+, no framework). `src/outlets.mjs` lists the 53 sources in three groups, `src/feeds.mjs` fetches and filters, `src/cluster.mjs` groups stories, `src/gemini.mjs` writes the stories out, `src/run.mjs` ties it together |
 | `data/articles.json` | Pipeline output: stories, which outlets covered each one, and the AI text. Also published at `<site>/data/articles.json` |
 | `web/` | Next.js 16 + Tailwind 4 site, static export for GitHub Pages |
 | `web/e2e/` | Playwright interaction tests (every button and link) and a fixture data file |
@@ -80,25 +80,24 @@ If you prefer fewer commits, change the cron to hourly (`"7 * * * *"`) or daily 
 
 ## What the site shows
 
-1. **Napi kiemelés (today's highlights):** a dateline with when the page was updated and what it is built from, then "Ma ennyit érdemes tudni." with a highlighter stroke drawn over it once. Below it today's top three written stories, numbered: the written stories from the last 24 hours with the most sources, Hungarian and EU first (a world story counts half, so it leads only when clearly more covered; `pickTop` in `web/src/lib/personalize.ts`), the first with its lede and "Olvasd el, elmagyarázva", each with its category, time, reading time, coverage dots and its key terms as highlighted words you can tap to open their explanation.
-   **Joey in 3D** sits beside the stories (above them on phones) with his one-line how-to. He is built with three.js from the same Avatar Lab character file as the 2D Joey (`web/src/joey.avatar.json`): each body part is a rounded primitive (capsule body, cylinder cap, clip, feet) with toon shading and an ink outline, so he matches the 2D figure from every side. He breathes, looks toward the pointer, wiggles while an answer loads and hops when an explanation opens. three.js (about 540 KB) is only downloaded for the 3D version: on wide screens after the page loads, on phones only when Joey scrolls into view or is tapped, with data saver on only when tapped. With reduced motion or without WebGL the 2D Joey stays.
-   **3 perc alatt a nap**, right under the landing: 5-7 one- or two-sentence items about the day's top stories, each linking to the story (or, if it is not written out, to the outlet), with the date and "kb. 3 perc". Written by the pipeline (`pipeline/src/daily.mjs`) under the same rules as the stories: every item cites one story, numbers must appear in it, the banned and loaded word lists apply, long runs copied from a headline are dropped, and the verification call removes items the story does not support. It is written once a day (the first run after midnight, Budapest time) and again when at least two of the top five stories change (at most every two hours); otherwise the previous one is kept. Stored as `daily` in `data/articles.json`; hidden when older than two days.
-   **Neked:** stories matching the reader's outlets, authors, categories and topics ("Mi érdekel?" in the Fiókom panel), most matches first, then the newest, with the reason ("Mert érdekel: Telex, EU"). Shown once: they are left out of the lists below. Without preferences it is a one-line prompt. Preferences work without an account (this browser only).
-2. **Category tabs** (Mind / Magyarország / EU / Világ) that filter every list.
-3. **Friss hírek, elmagyarázva:** the main content. Written-out stories, newest first, 6 at a time with a "Továbbiak" button, as compact cards: category, time, headline, a one- or two-sentence summary, coverage dots and "Olvasd el". The pipeline adds new stories and rewrites a story once two more sources cover it, every 30 minutes, with no manual step; both lists show when the data was last updated.
-   **Each written story has its own page** (`/hir/<story id>/`, built at deploy time, so it can be shared): headline, reading time, lede, Joey, a table of contents when there are subheadings, "Amit tudunk" (the shared facts, with highlighted terms), "Ki mit ír" (each outlet's own version in a column with its author and a link to the original, stacked on phones), "Miért fontos?", the "Háttér" section with each sentence's source, the terms, every source with its headline and link, the AI note with how many sentences the source check removed, and "Hibát találtam". The top three on the front page link there too.
-4. **Legújabb címek:** a short list of the newest headlines that are not written out yet, as the sources wrote them, 10 at a time with "Továbbiak".
+1. **The front page as a marked-up sheet.** "Ma ennyit érdemes tudni.": the lead story in large type with its key terms highlighted in place, the next four under it, and **3 perc alatt a nap** beside it (under it on phones). The five are the written stories from the last 24 hours with the most sources, Hungarian and EU first (a world story counts a fifth, because that group has many more outlets; `pickTop` in `web/src/lib/personalize.ts`). Two write-ups of the same event are shown once (`withoutRepeats` in `web/src/lib/slim.ts`); the other keeps its own page. **Joey** is a small 3D figure (three.js, from the Avatar Lab file `web/src/joey.avatar.json`) that thinks while an answer loads and hops when an explanation opens. three.js (about 540 KB) is only loaded for the 3D version: on wide screens after the page, on phones when he scrolls into view or is tapped, with data saver only when tapped; with reduced motion or without WebGL the 2D figure stays. His SVG is drawn in the browser, not written into the HTML (75 KB each).
+   **3 perc alatt a nap** is written by the pipeline (`pipeline/src/daily.mjs`) under the same rules as the stories: every item cites one story, numbers must appear in it, the banned and loaded word lists apply, long runs copied from a headline are dropped, and the verification call removes items the story does not support. It is written once a day (the first run after midnight, Budapest time) and again when at least two of the top five stories change (at most every two hours). Stored as `daily` in `data/articles.json`; hidden when older than two days.
+   **Neked:** stories matching the reader's outlets, authors, categories and topics ("Mi érdekel?" in the Fiókom panel), with the reason. Preferences work without an account (this browser only).
+2. **Category tabs** (Mind / Magyarország / EU / Világ) that filter every list, and a menu to the news of one country.
+3. **Friss hírek, elmagyarázva** (written-out stories, 6 at a time) next to **Legújabb címek** (headlines not written out yet, 10 at a time). Explanations open as a card at the bottom right, on phones as a bottom sheet.
+   **Each written story has its own page** (`/hir/<story id>/`): headline, lede, share and read-aloud buttons (read-aloud only when the device has a Hungarian voice), "Amit tudunk", "Ki mit ír", "Miért fontos?", "Háttér", the terms, every source, **Kapcsolódó hírek** (`web/src/lib/related.ts`), the AI note and "Hibát találtam". The page carries only its own story: it used to contain the whole feed, about 1 MB per story, which would have filled GitHub Pages' 1 GB limit within weeks.
+4. **Kézzel írt hírek:** hand-written items from official sources (`content/news/`), two at a time.
+5. **Országok** (`/orszagok/`): see "News per country".
+6. **Alapok** (`/alapok/`): 16 topic pages on how the state, the EU and NATO work (`content/topics/`, schema in `content/SCHEMA.md`), with a two-minute and a detailed text, viewpoints at equal length, a quiz and official sources. Highlighted terms link to them through the keyword list in `content/topics/links.json` (a keyword matches when it starts a word; see `web/src/lib/topicLinks.ts`).
+7. **Kvíz** (`/kviz/`): five random questions from five of those topics.
+8. **EU-térkép** (`/eu/`): the 27 member states on a clickable inline SVG map with each country's data (`content/eu-countries.json`) and a link to its news. Every country is a keyboard button and the selection is kept in the URL (`/eu/#HU`). The outlines are Natural Earth 1:50m countries (public domain), simplified once by `web/scripts/build-eu-map.mjs`.
+9. **Politikusok** (`/politikusok/`): who held which office since 1990 on one time axis (`content/politicians/offices.json`), and 42 people grouped by office, never by "side". Each page has base facts, a sourced timeline and our stories from each period. See "Politicians" below.
+10. **Keresés** (`/kereses/`): stories, politicians, terms, topics, countries. The index is a static file (`/data/search.json`); what a reader types never leaves the browser. Accents are optional.
+11. **Hogyan dolgozunk** (`/hogyan-dolgozunk/`): sources, how the AI is used and checked, and the neutrality rules.
 
-Who covered a story is shown as a quiet row of dots, one per outlet in its group (filled: wrote about it; faded and dashed: the feed was unreachable in the latest run, tooltip "nem elérhető most"), with the count (e.g. 4/13) and the outlets' names as links. The dots are ink only: highlighter yellow is kept for explainable text, and outlets are never labelled politically.
-5. **A hét hírei, ellenőrzött forrásból:** hand-written news items with checked explanations (`content/news/`).
-6. **Alapok** (`/alapok/`): 12 hand-written topic pages on how the state and the EU work (`content/topics/`, schema in `content/SCHEMA.md`, 54 official sources), grouped Magyarország / EU. Each topic has its own page (`/alapok/<slug>/`, built at deploy time): the 30-second summary, "Miért számít neked?", the two-minute and the detailed text with a table of contents, the perspectives side by side at equal length, a five-question quiz (answers stay in the browser), every source as a link, and the key terms beside the text (below it on phones).
-   **Links from the news:** when a highlighted term or its explanation names a topic, the explanation note shows a quiet "Alapok: <topic title>" link, and a story page lists the topics its terms belong to. The matching is explicit, no fuzzy guessing: each topic has a keyword list in `content/topics/links.json` (which also says whether the topic is listed under Magyarország or EU), and a keyword matches when it starts a word, so Hungarian endings still match ("Országgyűlésen"). See `web/src/lib/topicLinks.ts`. To link a new term, add its stem to the topic's list.
-7. **EU-térkép** (`/eu/`): the 27 member states on a clickable inline SVG map, with a panel for the selected country: capital, membership year, system, head of state and of government, parliament, currency, EP seats, its official EU source and "ellenőrizve: <date>" (`content/eu-countries.json`). Every country is a keyboard button (Tab, then Enter or Space), the selection is kept in the URL (`/eu/#HU`), and small states (Malta, Luxembourg, Cyprus) also get a round marker. On phones the map becomes a list of buttons. No map library and no tile server: the outlines are Natural Earth 1:50m countries (public domain), projected and simplified once by `web/scripts/build-eu-map.mjs` into `web/src/components/eu/europe-map.json` (73 KiB). The front page links to it next to the category tabs.
-8. **Hogyan dolgozunk** (`/hogyan-dolgozunk/`): the sources, how the AI is used and checked, the neutrality rules, what we never do, and how to report an error. Every story and explanation has a "Hibát találtam" link that opens a prefilled GitHub issue (no backend).
+Also: a dark theme (follows the system until the reader chooses), an RSS feed (`/rss.xml`), a sitemap and a not-found page. Who covered a story is a quiet row of dots, one per outlet (in the large international group only those that did), with the count and the names as links. The dots are ink only: yellow is kept for explainable text.
 
-7. **Politikusok** (`/politikusok/`, in the menu): a quick wiki of about 20 Hungarian politicians, searchable and grouped by office (never by "side"). Each person has a page (`/politikusok/<slug>/`) with a photo (Wikimedia Commons, with author and licence), base facts from Wikidata, and a **timeline read top to bottom**: each period has its years and a short neutral title beside it (above it on phones), 2-4 sentences in our own words with footnotes, its sources, and "Cikkek ebből az időszakból", our archived stories from that time. Periods slide in one by one as you scroll (not with reduced motion). At the end: "Legutóbbi cikkek róla". A politician's name in a story (lede, body, "Ki mit ír", "Háttér") links to their page once per story, and a Wikipedia person card in the explanation note links there too. See "Politicians" below.
-
-Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 2 outlets cover them.
+Which stories get written out (`GROUPS` in `pipeline/src/outlets.mjs`): Hungarian stories once at least **3 outlets** cover them; EU stories from the institution's own press release (the official primary source); international stories once at least 3 outlets cover them.
 
 ### Explanations in context
 
@@ -138,6 +137,17 @@ If sign-up says the login address domain is not accepted (Supabase rejects some 
 
 Privacy: preferred outlets can say something about a reader's views, so they are stored only in the browser unless the reader signs in, and then only in their own row; "Mindet törlöm" clears them. Deleting a user in Authentication → Users deletes all their rows.
 
+## News per country
+
+`/orszagok/` lists 42 European countries (the 27 EU members and 15 others), and each has its own page (`/orszagok/<slug>/`) with what its own press is reporting, in Hungarian. The front page has a country menu next to the category tabs, and the EU map's panel links to the country's news.
+
+- **Sources:** `pipeline/src/countries.mjs`, about 550 outlets, at most 20 per country, public broadcasters and agencies first. Only feeds that answer the pipeline are listed. Sites that refuse automated requests (HTTP 403) are left out, not worked around, so some countries have fewer (Montenegro and Belarus: 4). Russian outlets under EU broadcasting sanctions are not included. Outlets are never labelled politically; state news agencies have it in their name.
+- **`pipeline/src/country-news.mjs`** runs after the main pipeline in the same job, up to 20 countries per run (`MAX_COUNTRIES_PER_RUN`), the longest waiting first and each at most every 3 hours. It takes the last 36 hours' headlines, outlets in turn, and Gemini picks up to 12 political stories, groups the ones about the same event, and writes a Hungarian headline and at most two sentences. Result: `data/countries/<CODE>.json`; a story stays for three days.
+- **Checks:** every story rests on one named headline and lead; every number must be in it; the same banned and loaded word lists apply as for the Hungarian news; text that is not Hungarian, or still has Greek or Cyrillic letters, is refused; then the verification call drops what the source does not support. If that call fails, nothing new is published for the country.
+- The page always shows each outlet's **original headline** as the link to its article. Before a country's first translation the original headlines are shown, and the page says so.
+- **Hungary's** page uses the main feed (`data/articles.json`).
+- **`feed-check.yml`** tests every feed weekly and whenever the list changes, from GitHub Actions, where the pipeline runs. On a push it also prints a preview of the country pages without publishing anything. Locally: `cd pipeline && node scripts/check-country-feeds.mjs`.
+
 ## News archive
 
 `data/articles.json` only keeps a 48-hour window. Every pipeline run also folds its stories into the archive, `data/archive/YYYY-MM/YYYY-MM-DD.json` (by the UTC day a story was first seen, one story per line so diffs stay small; `pipeline/src/archive.mjs`, one call in `run.mjs`):
@@ -149,11 +159,11 @@ Privacy: preferred outlets can say something about a reader's views, so they are
 
 ## Politicians
 
-- `content/politicians/index.json`: who is on the list and **why** (the written criterion: the President, the Speaker, the PM, every parliamentary party's chair and group leader, the Budapest mayor, the Hungarian EP delegation heads, and the 8 ministers our archive mentions most), their group, role and Wikipedia title. A hand-checked `parties` list can override a wrong Wikidata entry (with `partiesSource`).
+- `content/politicians/index.json`: who is on the list and **why** (the written criterion: the President, the Speaker, the PM, every parliamentary party's chair and group leader, the Budapest mayor, the Hungarian EP delegation heads, every minister, and every prime minister since 1990), their group, role and Wikipedia title. A hand-checked `parties` list can override a wrong Wikidata entry (with `partiesSource`).
 - `content/politicians/<slug>.json`: `facts` and `photo` (written by the refresh script) and `timeline`: periods with `from`, `to` (null = ongoing), `title`, `sentences` (each with `refs` into the period's `sources`). The first timelines were written by hand (no Gemini key was available) from hu.wikipedia, kormany.hu, europarl.europa.eu, valasztas.hu, sandorpalota.hu and news articles, in our own words; a period with thin sources was left out rather than padded. People without a timeline show only facts and articles, never an empty section.
 - `content/politicians/REVIEW.md` (generated): every timeline sentence with the sources it cites, for a human read-through.
 - `cd pipeline && node scripts/check-politicians.mjs` checks every page under the pipeline's rules (each sentence cites a source of its period; no `BANNED` stock phrases, no `LOADED` words or party labels in our own voice; 2-4 sentences, short titles, time order) and rewrites REVIEW.md. The same check runs in `npm test`.
-- `cd pipeline && node scripts/refresh-politicians.mjs` (by hand or weekly, **not** in the 30-minute job): updates the Wikidata facts and Commons photo credits, keeps the timelines, re-tags the archive with the current list, and prints how often each person appears in the archive (the minister part of the list follows this).
+- `cd pipeline && node scripts/refresh-politicians.mjs` (run weekly and after every change to the list by `politicians.yml`, **not** in the 30-minute job): updates the Wikidata facts and Commons photo credits, keeps the timelines, re-tags the archive with the current list, and prints how often each person appears in the archive.
 
 ## Live explanations (Cloudflare Worker)
 
@@ -200,6 +210,8 @@ You need a Cloudflare account (free plan is enough) and Node 22+. Run these in P
    Check it after the next :07 or :37: **Actions → News pipeline** shows a `workflow_dispatch` run, and `npx wrangler tail` logs nothing (it logs only when the token is missing or GitHub refuses it). When the token expires, the pipeline falls back to GitHub's own schedule until you put a new one.
 
 To check it, select a word on the live site that has no underline (for example "EU" in a headline) and press "Magyarázd el". An answer labelled "Élő AI-magyarázat" should appear.
+
+**Without a computer:** `worker-deploy.yml` deploys the Worker from GitHub on every change under `worker/` and on demand (**Actions → Deploy the Worker → Run workflow**). It needs one repository secret, `CLOUDFLARE_API_TOKEN`: create it at <https://dash.cloudflare.com/profile/api-tokens> with the "Edit Cloudflare Workers" template and add it under **Settings → Secrets and variables → Actions**. The Worker's own secrets stay on Cloudflare.
 
 Logs: `npx wrangler tail`. To switch it off, delete the `EXPLAIN_API_URL` variable and redeploy the site.
 

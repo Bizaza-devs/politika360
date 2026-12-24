@@ -387,7 +387,7 @@ function Head({ title, onClose }: { title: string; onClose: () => void }) {
 }
 
 const LEAD = "font-head text-[14px] font-bold";
-const LABEL = "font-head text-[12px] font-bold uppercase tracking-[0.06em] text-ink-soft";
+const LABEL = "font-head text-[12px] font-bold text-ink-soft";
 
 /**
  * Wikipedia, like following a link. People and organisations get an infobox card (photo, role, party,
@@ -484,7 +484,7 @@ function AskBox({ about }: { about: string }) {
         <label htmlFor={id} className="font-head text-[13px] font-semibold">
           Kérdezz erről…
         </label>
-        <span className="rounded-full bg-ink px-2 py-0.5 font-head text-[11px] font-bold uppercase tracking-wide text-paper">Hamarosan</span>
+        <span className="rounded-full bg-ink px-2 py-0.5 font-head text-[11px] font-bold text-paper">Hamarosan</span>
       </div>
       <div className="mt-2 flex gap-2">
         <input
