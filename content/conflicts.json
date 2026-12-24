@@ -1,0 +1,923 @@
+{
+ "verifiedAt": "2026-12-24",
+ "criterion": "Azok a fegyveres konfliktusok szerepelnek, amelyekben 2025-ben vagy 2026-ban legalább 1000 ember halt meg harcokban a Wikipédia összesítése szerint. Nagy háború: legalább 10 000 halott valamelyik évben, a rokon konfliktusokkal együtt, a lista besorolása szerint.",
+ "conflicts": [
+  {
+   "id": "ukrajna",
+   "name": "Orosz–ukrán háború",
+   "lat": 48.6,
+   "lng": 37.6,
+   "countries": [
+    "UA",
+    "RU"
+   ],
+   "level": "major",
+   "since": "2014, teljes körű invázió 2022 óta",
+   "deaths": {
+    "2025": "80 245",
+    "2026": "56 251"
+   },
+   "status": [
+    "Karácsonyi tűzszünetet jelentettek be december 23-án, az amerikai elnök szerint december 26-ig tart. Néhány órával előtte Oroszország még ballisztikus rakétákkal támadta Ukrajnát.",
+    "Az amerikai közvetítésű béketárgyalások novemberben kilenc hónap szünet után újraindultak, áttörés nélkül."
+   ],
+   "sides": [
+    {
+     "name": "Ukrajna",
+     "support": "Fegyverrel és pénzzel támogatja több nyugati ország, köztük NATO- és EU-tagok."
+    },
+    {
+     "name": "Oroszország",
+     "support": "Katonákkal segíti Észak-Korea, területével Belarusz."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Axios, 2026. december 23.",
+     "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+    },
+    {
+     "publisher": "Wikipédia: orosz–ukrán háború",
+     "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "gaza",
+   "name": "Izraeli–palesztin konfliktus és a gázai háború",
+   "lat": 31.45,
+   "lng": 34.4,
+   "countries": [
+    "IL",
+    "PS",
+    "LB"
+   ],
+   "level": "major",
+   "since": "1948, a gázai háború 2023 óta",
+   "deaths": {
+    "2025": "28 111",
+    "2026": "12 169"
+   },
+   "status": [
+    "Izrael novemberben is halálos csapásokat mért a Gázai övezetre, Ciszjordániában pedig az ENSZ szerint 2026 volt a telepes erőszak eddigi legsúlyosabb éve.",
+    "Libanonban folytatódtak az izraeli légicsapások; a közvetlen libanoni–izraeli tárgyalások az októberi izraeli választás óta állnak."
+   ],
+   "sides": [
+    {
+     "name": "Izrael"
+    },
+    {
+     "name": "Hamász és más fegyveres csoportok"
+    },
+    {
+     "name": "Hezbollah (Libanon)"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Wikipédia: gázai háború",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "name": "Iráni háború",
+   "lat": 27.0,
+   "lng": 56.3,
+   "countries": [
+    "IR",
+    "US",
+    "IL"
+   ],
+   "level": "minor",
+   "since": "2026. február 28.",
+   "deaths": {
+    "2025": "63",
+    "2026": "7060+"
+   },
+   "status": [
+    "Az Egyesült Államok és Irán júniusban megállapodott a háború lezárásáról, de a tűzszünet július 8-án összeomlott.",
+    "A tárgyalások megakadtak. Decemberben is támadások értek tankhajókat a Hormuzi-szorosban."
+   ],
+   "sides": [
+    {
+     "name": "Egyesült Államok és Izrael",
+     "support": "A Wikipédia velük egy oldalon tünteti fel Szaúd-Arábiát, az Egyesült Arab Emírségeket, Kuvaitot és Bahreint."
+    },
+    {
+     "name": "Irán",
+     "support": "Vele egy oldalon: a jemeni húszik, a Hezbollah és iraki fegyveres csoportok."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "CFR Global Conflict Tracker",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"
+    },
+    {
+     "publisher": "Wikipédia: 2026-os iráni háború",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "jemen",
+   "name": "Jemeni polgárháború",
+   "lat": 13.9,
+   "lng": 44.6,
+   "countries": [
+    "YE",
+    "SA"
+   ],
+   "level": "major",
+   "since": "2011, a polgárháború 2014 óta",
+   "deaths": {
+    "2025": "2940",
+    "2026": "13 876"
+   },
+   "status": [
+    "A húszik novemberben délnyugaton előretörtek Áden felé, és rakétákkal, drónokkal támadták Szaúd-Arábiát.",
+    "Szaúd-Arábia légicsapásokkal válaszolt, többek között Hodeida és Mokha kikötőjére."
+   ],
+   "sides": [
+    {
+     "name": "A nemzetközileg elismert kormány",
+     "support": "Szaúd-Arábia vezette koalíció támogatja."
+    },
+    {
+     "name": "Húszik"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Wikipédia: jemeni polgárháború",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "szudan",
+   "name": "Szudáni polgárháború",
+   "lat": 13.2,
+   "lng": 29.9,
+   "countries": [
+    "SD",
+    "SS"
+   ],
+   "level": "major",
+   "since": "1955 óta több polgárháború, a mostani 2023 óta",
+   "deaths": {
+    "2025": "21 994–80 000+",
+    "2026": "14 518"
+   },
+   "status": [
+    "Novemberben a hadsereg Kordofánban nyert teret, a Gyorsreagálású Erők (RSF) a Kék-Nílus államban.",
+    "A szudáni hadsereg és Etiópia kölcsönösen azzal vádolja egymást, hogy a másik ellenfeleit támogatja."
+   ],
+   "sides": [
+    {
+     "name": "Szudáni hadsereg"
+    },
+    {
+     "name": "Gyorsreagálású Erők (RSF)",
+     "support": "A Kék-Nílus államban vele harcol az SPLM–Észak fegyveres szárnya."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Wikipédia: szudáni polgárháború",
+     "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "kongo",
+   "name": "Kongói konfliktusok",
+   "lat": -1.9,
+   "lng": 28.8,
+   "countries": [
+    "CD",
+    "RW"
+   ],
+   "level": "major",
+   "since": "1960, az M23 hadjárata 2022 óta",
+   "deaths": {
+    "2025": "7737–10 000+",
+    "2026": "4510"
+   },
+   "status": [
+    "Joseph Kabila volt elnök lázadó szövetsége, benne a Ruanda által támogatott M23, novemberben Uvira felé nyomult előre.",
+    "Ituriban és Észak-Kivuban az ADF nevű fegyveres csoport támadásai több tucat civil életét követelték."
+   ],
+   "sides": [
+    {
+     "name": "Kongói Demokratikus Köztársaság",
+     "support": "Mellette harcol Burundi és a wazalendo milíciák."
+    },
+    {
+     "name": "M23 és szövetségesei",
+     "support": "Ruanda támogatja."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Wikipédia: az M23 hadjárata",
+     "url": "https://en.wikipedia.org/wiki/M23_campaign_(2022%E2%80%93present)"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "mianmar",
+   "name": "Mianmari polgárháború",
+   "lat": 20.8,
+   "lng": 94.4,
+   "countries": [
+    "MM"
+   ],
+   "level": "major",
+   "since": "1948, a mostani polgárháború 2021 óta",
+   "deaths": {
+    "2025": "15 917",
+    "2026": "10 451"
+   },
+   "status": [
+    "Rakhine államban a hadsereg szeptemberi támadása megakadt az Arakán Hadsereggel szemben, a harcok Sittwe közelébe értek.",
+    "Délkeleten a karen csapatokkal vívott összecsapások többször átterjedtek Thaiföldre."
+   ],
+   "sides": [
+    {
+     "name": "A katonai vezetés hadserege"
+    },
+    {
+     "name": "Arakán Hadsereg, karen és más ellenálló csoportok"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "szahel",
+   "name": "Száhel-övezeti háború",
+   "lat": 15.8,
+   "lng": -1.5,
+   "countries": [
+    "ML",
+    "BF",
+    "NE"
+   ],
+   "level": "major",
+   "since": "2002",
+   "deaths": {
+    "2025": "24 046",
+    "2026": "23 528"
+   },
+   "status": [
+    "Maliban az al-Kaidához kötődő JNIM novemberben a hadsereget és az orosz Afrika Hadtestet is támadta; északon az azavadi szeparatisták drónokkal harcolnak.",
+    "Burkina Fasóban és Nigerben is folytatódtak a fegyveres támadások."
+   ],
+   "sides": [
+    {
+     "name": "Mali, Burkina Faso és Niger hadserege",
+     "support": "Oroszország katonai segítséget ad nekik."
+    },
+    {
+     "name": "JNIM, az Iszlám Állam helyi ága, azavadi szeparatisták"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "The Moscow Times / Reuters, 2026. július 9.",
+     "url": "https://www.themoscowtimes.com/2026/07/09/russia-and-sahel-states-pledge-stronger-military-ties-amid-insurgent-attacks-a93211/pdf"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "szomalia",
+   "name": "Szomáliai polgárháború",
+   "lat": 3.2,
+   "lng": 45.0,
+   "countries": [
+    "SO"
+   ],
+   "level": "major",
+   "since": "1978, a mostani szakasz 2009 óta",
+   "deaths": {
+    "2025": "10 788",
+    "2026": "7616"
+   },
+   "status": [
+    "A szövetségi kormány az as-Sabáb nevű szélsőséges csoport ellen harcol.",
+    "Novemberben belpolitikai válság is kialakult: a legfelsőbb bíróság jogellenesnek mondta ki az elnök mandátumának meghosszabbítását."
+   ],
+   "sides": [
+    {
+     "name": "Szomália kormánya"
+    },
+    {
+     "name": "as-Sabáb"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "CFR Global Conflict Tracker",
+     "url": "https://www.cfr.org/global-conflict-tracker"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "mexiko",
+   "name": "Mexikói drogháború",
+   "lat": 24.6,
+   "lng": -107.4,
+   "countries": [
+    "MX"
+   ],
+   "level": "major",
+   "since": "2006",
+   "deaths": {
+    "2025": "8973–10 767",
+    "2026": "7116"
+   },
+   "status": [
+    "Folytatódott a kartellek erőszakja Sinaloában és más térségekben; novemberben a biztonsági erők elfogtak egy ismert kartellvezért."
+   ],
+   "sides": [
+    {
+     "name": "Mexikói állam"
+    },
+    {
+     "name": "Drogkartellek (egymással is harcolnak)"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "etiopia",
+   "name": "Etiópiai polgárháborúk",
+   "lat": 13.9,
+   "lng": 38.4,
+   "countries": [
+    "ET",
+    "ER"
+   ],
+   "level": "minor",
+   "since": "1961, a mostani harcok 2018 óta",
+   "deaths": {
+    "2025": "6332",
+    "2026": "7293"
+   },
+   "status": [
+    "A szövetségi hadsereg és a Tigréi Népi Felszabadítási Front (TPLF) harcai novemberben elérték az eritreai határt.",
+    "Félő, hogy Etiópia és Eritrea között is háború tör ki."
+   ],
+   "sides": [
+    {
+     "name": "Etióp szövetségi kormány"
+    },
+    {
+     "name": "TPLF",
+     "support": "Eritrea támogatja."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "afganisztan",
+   "name": "Afganisztáni konfliktusok",
+   "lat": 34.4,
+   "lng": 69.6,
+   "countries": [
+    "AF"
+   ],
+   "level": "minor",
+   "since": "1978",
+   "deaths": {
+    "2025": "4409",
+    "2026": "6427"
+   },
+   "status": [
+    "A tálibokkal szemben álló fegyveres csoportok novemberben is támadásokat jelentettek be. A pakisztáni határon 2026-ban nyílt harcok is voltak."
+   ],
+   "sides": [
+    {
+     "name": "A tálib vezetés"
+    },
+    {
+     "name": "Az Iszlám Állam helyi ága és tálibellenes csoportok"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "pakisztan",
+   "name": "Pakisztáni felkelések",
+   "lat": 30.6,
+   "lng": 68.2,
+   "countries": [
+    "PK"
+   ],
+   "level": "minor",
+   "since": "1948",
+   "deaths": {
+    "2025": "985",
+    "2026": "2365"
+   },
+   "status": [
+    "A nyugati határvidéken folytatódtak a fegyveres támadások: Beludzsisztánban novemberben 11 bányászt öltek meg.",
+    "Pakisztán Kabult teszi felelőssé, a viszony feszült maradt."
+   ],
+   "sides": [
+    {
+     "name": "Pakisztáni állam"
+    },
+    {
+     "name": "Pakisztáni tálibok (TTP), beludzs fegyveresek"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "sziria",
+   "name": "A szíriai polgárháború utóélete",
+   "lat": 32.9,
+   "lng": 36.2,
+   "countries": [
+    "SY"
+   ],
+   "level": "minor",
+   "since": "2011",
+   "deaths": {
+    "2025": "8837",
+    "2026": "1891"
+   },
+   "status": [
+    "Izraeli csapatok novemberben is behatoltak Dél-Szíriába.",
+    "Damaszkusz és Szaúd-Arábia védelmi megállapodást kötött; felekezeti támadások továbbra is előfordulnak."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "nigeria",
+   "name": "Nigériai belső konfliktusok",
+   "lat": 11.6,
+   "lng": 12.6,
+   "countries": [
+    "NG"
+   ],
+   "level": "minor",
+   "since": "1998",
+   "deaths": {
+    "2025": "3200",
+    "2026": "3650"
+   },
+   "status": [
+    "Észak- és Közép-Nigériában folytatódott a dzsihadista és bűnözői erőszak, valamint a pásztorok és földművesek közti harc."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "kamerun",
+   "name": "Kameruni konfliktusok",
+   "lat": 6.0,
+   "lng": 10.2,
+   "countries": [
+    "CM"
+   ],
+   "level": "minor",
+   "since": "2012",
+   "deaths": {
+    "2025": "1966",
+    "2026": "1853"
+   },
+   "status": [
+    "Az angol nyelvű térségekben szeparatisták támadták a biztonsági erőket, a Távoli Észak régióban a Boko Haram csoportjai folytatták a rajtaütéseket."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "kozep-afrika",
+   "name": "Közép-afrikai polgárháború",
+   "lat": 5.6,
+   "lng": 16.2,
+   "countries": [
+    "CF"
+   ],
+   "level": "minor",
+   "since": "2012",
+   "deaths": {
+    "2025": "1276",
+    "2026": "566"
+   },
+   "status": [
+    "A kormányerők és szövetségeseik novemberben lázadó állásokat támadtak nyugaton. Az ENSZ egy évvel meghosszabbította békefenntartóinak megbízatását."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "haiti",
+   "name": "Haiti konfliktus",
+   "lat": 18.6,
+   "lng": -72.3,
+   "countries": [
+    "HT"
+   ],
+   "level": "minor",
+   "since": "2018",
+   "deaths": {
+    "2025": "4828",
+    "2026": "3415"
+   },
+   "status": [
+    "A rendőrség, külföldi erők és mintegy 2500 salvadori katona lép fel a bandák ellen, a bandák megtorlásokkal válaszolnak."
+   ],
+   "sides": [
+    {
+     "name": "Haiti állam",
+     "support": "Az ENSZ által támogatott bandaellenes erő és El Salvador segíti."
+    },
+    {
+     "name": "Fegyveres bandák"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "kolumbia",
+   "name": "Kolumbiai konfliktus",
+   "lat": 5.2,
+   "lng": -74.6,
+   "countries": [
+    "CO"
+   ],
+   "level": "minor",
+   "since": "1964",
+   "deaths": {
+    "2025": "2293",
+    "2026": "1966"
+   },
+   "status": [
+    "A hadsereg fokozta a műveleteit, a fegyveres csoportok novemberben két megyeszékhelyet támadtak drónokkal és robbanóanyaggal."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "ecuador",
+   "name": "Ecuadori drogháború",
+   "lat": -2.2,
+   "lng": -79.6,
+   "countries": [
+    "EC"
+   ],
+   "level": "minor",
+   "since": "1993, a drogháború 2024 óta",
+   "deaths": {
+    "2025": "4059",
+    "2026": "3556"
+   },
+   "status": [
+    "A kormány meghosszabbította a rendkívüli állapotot, és új törvényt hozott a szervezett bűnözés ellen."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  },
+  {
+   "id": "venezuela",
+   "name": "Venezuelai konfliktus",
+   "lat": 7.6,
+   "lng": -66.2,
+   "countries": [
+    "VE"
+   ],
+   "level": "minor",
+   "since": "2010",
+   "deaths": {
+    "2025": "2602",
+    "2026": "435"
+   },
+   "status": [
+    "Caracas és Washington katonai együttműködési megállapodást írt alá; hírek szerint közösen lépnek fel egy kolumbiai gerillamozgalom ellen."
+   ],
+   "sources": [
+    {
+     "publisher": "Wikipédia: folyamatban lévő fegyveres konfliktusok",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+     "publisher": "Crisis Group, CrisisWatch (2026. november)",
+     "url": "https://www.crisisgroup.org/crisiswatch"
+    }
+   ]
+  }
+ ],
+ "alliances": [
+  {
+   "id": "nato",
+   "name": "NATO",
+   "members": [
+    "AL",
+    "BE",
+    "BG",
+    "CA",
+    "HR",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "GR",
+    "HU",
+    "IS",
+    "IT",
+    "LV",
+    "LT",
+    "LU",
+    "ME",
+    "NL",
+    "MK",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+    "TR",
+    "GB",
+    "US"
+   ],
+   "note": "32 ország katonai szövetsége: ha egyiküket megtámadják, a többi is megtámadottnak tekinti magát.",
+   "sources": [
+    {
+     "publisher": "NATO",
+     "url": "https://www.nato.int/cps/en/natohq/topics_52044"
+    },
+    {
+     "publisher": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Member_states_of_NATO"
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "name": "EU",
+   "members": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "GR",
+    "NL",
+    "HR",
+    "IE",
+    "PL",
+    "LV",
+    "LT",
+    "LU",
+    "HU",
+    "MT",
+    "DE",
+    "IT",
+    "PT",
+    "RO",
+    "ES",
+    "SE",
+    "SK",
+    "SI"
+   ],
+   "note": "27 ország politikai és gazdasági uniója. Nem katonai szövetség, de a tagoknak segíteniük kell egymást támadás esetén.",
+   "sources": [
+    {
+     "publisher": "Európai Unió",
+     "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
+    },
+    {
+     "publisher": "EUR-Lex, az EU-Szerződés 42. cikk (7) bekezdése",
+     "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/?uri=CELEX:12016M042"
+    }
+   ]
+  },
+  {
+   "id": "kbszsz",
+   "name": "KBSZSZ",
+   "members": [
+    "RU",
+    "BY",
+    "KZ",
+    "KG",
+    "TJ"
+   ],
+   "partial": [
+    "AM"
+   ],
+   "note": "Az Oroszország vezette Kollektív Biztonsági Szerződés Szervezete. Örményország (csíkozva) hivatalosan tag, de 2024-ben befagyasztotta a részvételét, 2026 novemberében pedig a szavazati jogát is elvesztette.",
+   "sources": [
+    {
+     "publisher": "The Times of Central Asia",
+     "url": "https://timesca.com/csto-without-armenia-what-keeps-yerevan-from-leaving-and-what-the-summit-means-for-central-asia/"
+    },
+    {
+     "publisher": "Economist.kg",
+     "url": "https://economist.kg/en/armenia-stripped-of-voting-rights-in-csto/"
+    }
+   ]
+  },
+  {
+   "id": "aes",
+   "name": "Száhel-államok",
+   "members": [
+    "ML",
+    "BF",
+    "NE"
+   ],
+   "note": "Mali, Burkina Faso és Niger szövetsége (AES), 2025 óta közös haderővel.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/9/21/the-sahel-and-the-un-a-smaller-footprint-a-different-role"
+    },
+    {
+     "publisher": "AllAfrica",
+     "url": "https://allafrica.com/stories/202512300003.html"
+    }
+   ]
+  }
+ ]
+}

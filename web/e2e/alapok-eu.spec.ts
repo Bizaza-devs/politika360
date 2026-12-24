@@ -144,11 +144,11 @@ test.describe("EU-térkép", () => {
     await expect(panel).toContainText("Válassz egy országot.");
   });
 
-  test("phones: the map becomes a list of the 27 countries, and a tap shows the panel", async ({ page, isMobile }) => {
+  test("phones: the map and the list of the 27 countries are both there, and a tap shows the panel", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile only");
     const errors = watchErrors(page);
     await page.goto("./eu/");
-    await expect(page.locator("figure svg")).toBeHidden();
+    await expect(page.locator("figure svg[role=group]")).toBeVisible();
     const buttons = page.locator("[data-country-button]");
     await expect(buttons).toHaveCount(27);
     const mt = eu.countries.find((c) => c.code === "MT")!;

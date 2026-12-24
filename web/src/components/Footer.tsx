@@ -3,7 +3,7 @@ import { asset } from "@/lib/asset";
 import { Logo } from "./Logo";
 
 const COLS: { title: string; links: [string, string][] }[] = [
-  { title: "Olvasnivaló", links: [["/orszagok/", "Hírek országonként"], ["/politikusok/", "Politikusok"], ["/alapok/", "Alapok"], ["/eu/", "EU-térkép"], ["/kviz/", "Kvíz"], ["/kereses/", "Keresés"]] },
+  { title: "Olvasnivaló", links: [["/orszagok/", "Hírek országonként"], ["/politikusok/", "Politikusok"], ["/alapok/", "Alapok"], ["/foldgomb/", "Földgömb"], ["/eu/", "EU-térkép"], ["/kviz/", "Kvíz"], ["/kereses/", "Keresés"]] },
   { title: "Rólunk", links: [["/#mi-ez", "Mi ez?"], ["/hogyan-dolgozunk/", "Hogyan dolgozunk"], ["/iskolaknak/", "Iskoláknak"]] },
 ];
 

@@ -78,6 +78,17 @@ test("countries take turns: never translated first, then the longest waiting", (
   assert.deepEqual(dueCountries(docs, { max: 5, minAgeMs: 3 * 3600e3, now }).map((c) => c.code), ["MT", "BG", "IE"]);
 });
 
+test("without AI quota every country still gets its turn", () => {
+  const docs = new Map();
+  const seen = new Set();
+  for (let run = 0; run < 3; run++)
+    for (const c of dueCountries(docs, { max: 20, minAgeMs: 0, now })) {
+      docs.set(c.code, { generatedAt: new Date(now + run * 3600e3).toISOString() });
+      seen.add(c.code);
+    }
+  assert.equal(seen.size, COUNTRIES.length);
+});
+
 test("answers in another language or alphabet are refused, Hungarian ones with foreign names are not", () => {
   for (const t of [
     "Regierung beschließt dreißig Einbürgerungen im Interesse der Republik",

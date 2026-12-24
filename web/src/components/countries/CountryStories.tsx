@@ -4,14 +4,23 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { CountryStory } from "@/lib/countries";
+import { COUNTRY_LANGS } from "@/lib/region";
+import { useRegion } from "@/lib/useRegion";
 
 const fmt = new Intl.DateTimeFormat("hu-HU", { month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Budapest" });
 const STEP = 10;
 
-type Props = { stories: CountryStory[]; outlets: { id: string; name: string }[]; hungarian?: boolean };
+type Props = { stories: CountryStory[]; outlets: { id: string; name: string }[]; code: string };
 
-/** A country's stories: our Hungarian headline and summary, and every outlet's own headline as the link to its article. */
-export function CountryStories({ stories, outlets, hungarian = false }: Props) {
+/**
+ * A country's stories. Hungarian readers get our Hungarian headline and summary with every outlet's own headline as the
+ * link; everyone else gets the outlets' own headlines, so an Italian reads Italian news in Italian.
+ */
+export function CountryStories({ stories, outlets, code }: Props) {
+  const hungarian = code === "HU";
+  const own = useRegion().lang !== "hu" && !hungarian;
+  const langs = COUNTRY_LANGS[code];
+  const press = langs.length === 1 ? langs[0] : undefined;
   const [topic, setTopic] = useState("");
   const [limit, setLimit] = useState(STEP);
   const topics = [...new Set(stories.map((s) => s.topic).filter((t): t is string => !!t))];
@@ -41,7 +50,9 @@ export function CountryStories({ stories, outlets, hungarian = false }: Props) {
       )}
       <ol className="mt-4">
         {inTopic.slice(0, limit).map((s) => {
-          const translated = Boolean(s.titleHu);
+          const translated = Boolean(s.titleHu) && !own;
+          const title = (translated && s.titleHu) || s.reports[0].title;
+          const titleLang = translated || hungarian ? "hu" : press;
           const showOriginal = translated && !hungarian;
           return (
             <li key={s.id} data-country-story={s.id} className="border-t border-ink/15 py-6 first:border-t-0">
@@ -49,7 +60,7 @@ export function CountryStories({ stories, outlets, hungarian = false }: Props) {
                 {s.topic && <span className="mr-2.5 font-semibold text-ink">{s.topic}</span>}
                 <time dateTime={s.latest}>{fmt.format(new Date(s.latest))}</time>
               </p>
-              <h2 className="mt-1.5 max-w-[36ch] font-head text-[22px] font-extrabold leading-[1.18] tracking-[-0.02em] sm:text-[25px]">
+              <h2 lang={titleLang} className="mt-1.5 max-w-[36ch] font-head text-[22px] font-extrabold leading-[1.18] tracking-[-0.02em] sm:text-[25px]">
                 {s.href ? (
                   <Link href={s.href} className="hover:underline">
                     {s.titleHu}
@@ -58,16 +69,16 @@ export function CountryStories({ stories, outlets, hungarian = false }: Props) {
                   s.titleHu
                 ) : (
                   <a href={s.reports[0].url} target="_blank" rel="noopener" className="hover:underline">
-                    {s.titleHu ?? s.reports[0].title}
+                    {hungarian ? (s.titleHu ?? title) : title}
                   </a>
                 )}
               </h2>
-              {s.summaryHu && <p className="mt-2 max-w-[62ch] font-text text-[18px] leading-[1.5]">{s.summaryHu}</p>}
+              {s.summaryHu && !own && <p lang="hu" className="mt-2 max-w-[62ch] font-text text-[18px] leading-[1.5]">{s.summaryHu}</p>}
               <ul className="mt-3 space-y-1.5">
                 {s.reports.map((r) => (
                   <li key={r.url} className="font-head text-[14px] leading-snug">
                     <span className="mr-2 font-bold">{nameOf(r.outlet)}</span>
-                    <a href={r.url} target="_blank" rel="noopener" className={linkCls}>
+                    <a href={r.url} target="_blank" rel="noopener" lang={showOriginal || s.reports.length > 1 ? press : undefined} className={linkCls}>
                       {showOriginal || s.reports.length > 1 ? r.title : "Az eredeti cikk"}
                       <ArrowUpRight className="ml-0.5 inline h-3.5 w-3.5 align-[-2px]" aria-hidden />
                     </a>

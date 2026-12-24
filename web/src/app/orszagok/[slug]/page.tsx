@@ -4,6 +4,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CountryPicker } from "@/components/countries/CountryPicker";
 import { CountryStories } from "@/components/countries/CountryStories";
+import { getEuropePeople } from "@/lib/europePeople";
 import { COUNTRY_INFO, euFacts, euVerifiedAt, getCountry } from "@/lib/countries";
 
 export const dynamicParams = false;
@@ -37,6 +38,11 @@ export default async function CountryPage({ params }: Props) {
           <CountryPicker countries={COUNTRY_INFO} current={c.slug} />
         </div>
         <h1 className="mt-6 font-head text-[44px] font-extrabold leading-[1] tracking-[-0.04em] sm:text-[68px]">{c.name}</h1>
+        <p className="mt-4">
+          <Link href={`/orszagok/${c.slug}/politikusok/`} data-country-politicians className="inline-flex rounded-full bg-ink px-4 py-2 font-head text-[14px] font-bold text-paper hover:bg-ink/85">
+            <span>Politikusok</span>&nbsp;({getEuropePeople(c.code).length})
+          </Link>
+        </p>
         {doc && (
           <p className="mt-3 max-w-[62ch] font-text text-[19px] leading-[1.5] text-ink-soft">
             {hungarian ? "Miről írnak most a magyar lapok." : "Miről ír most az ország saját sajtója."} Frissítve: {fmt.format(new Date(doc.translatedAt ?? doc.generatedAt))}.
@@ -45,11 +51,9 @@ export default async function CountryPage({ params }: Props) {
         <div className="mt-8 grid gap-x-14 gap-y-12 border-t-2 border-ink pt-7 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0">
             {doc?.stories.length ? (
-              <CountryStories stories={doc.stories} outlets={doc.outlets} hungarian={hungarian} />
+              <CountryStories stories={doc.stories} outlets={doc.outlets} code={c.code} />
             ) : (
-              <p className="font-text text-[19px]">
-                Innen még nincs hírünk. A lapokat naponta többször nézzük, addig válassz másik országot a fenti listából.
-              </p>
+              <p className="font-text text-[19px]">Hamarosan jönnek a hírek.</p>
             )}
           </div>
           <aside className="space-y-9 font-head text-[14px] leading-snug">

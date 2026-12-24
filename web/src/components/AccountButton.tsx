@@ -86,12 +86,13 @@ export function AccountButton() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-haspopup="dialog"
-        className="flex items-center gap-2 rounded-full border-2 border-ink bg-paper py-0.5 pl-0.5 pr-3 font-head text-[14px] font-bold shadow-[2px_2px_0_var(--color-ink)] transition-transform active:translate-x-px active:translate-y-px"
+        className="flex items-center gap-2 rounded-full border-2 border-ink bg-paper p-0.5 font-head min-[480px]:pr-3 text-[14px] font-bold shadow-[2px_2px_0_var(--color-ink)] transition-transform active:translate-x-px active:translate-y-px"
       >
         <span className="flex h-9 w-9 items-center justify-center overflow-visible rounded-full bg-mist">
           <Joey state={mood} size={34} followPointer label="Joey, a fiókod" />
         </span>
-        {account.state.status === "signedIn" ? account.state.username : "Fiókom"}
+        {/* On narrow phones Joey alone is the button; the name stays for screen readers. */}
+        <span className="max-[479px]:sr-only">{account.state.status === "signedIn" ? account.state.username : "Fiókom"}</span>
         {saved.length > 0 && (
           <span className="rounded-full bg-marker px-1.5 text-[12px] tabular-nums ring-1 ring-ink">{saved.length}</span>
         )}

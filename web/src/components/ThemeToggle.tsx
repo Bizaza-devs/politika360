@@ -14,7 +14,7 @@ export function ThemeToggle() {
     }
   };
   return (
-    <button type="button" onClick={flip} aria-label="Világos vagy sötét mód" title="Világos vagy sötét mód" className="rounded-full p-2 hover:bg-mist">
+    <button type="button" onClick={flip} aria-label="Világos vagy sötét mód" title="Világos vagy sötét mód" className="rounded-full p-1.5 hover:bg-mist sm:p-2">
       <Moon className="h-5 w-5 [[data-theme=dark]_&]:hidden" aria-hidden />
       <Sun className="hidden h-5 w-5 [[data-theme=dark]_&]:block" aria-hidden />
     </button>

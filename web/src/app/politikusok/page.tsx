@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PeopleList, type PersonCard } from "@/components/PeopleList";
+import { CountryPicker } from "@/components/countries/CountryPicker";
+import { COUNTRY_INFO } from "@/lib/countries";
 import { OfficeTimeline } from "@/components/OfficeTimeline";
 import { getPeopleIndex, getPerson, storiesAbout } from "@/lib/politicians";
 import { huDate } from "@/lib/people";
@@ -32,9 +34,12 @@ export default function PoliticiansPage() {
       <Header />
       <main className="flex-1">
         <div className="mx-auto max-w-[1080px] px-5 pb-20 pt-10">
-          <Link href="/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
-            Vissza a hírekhez
-          </Link>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <Link href="/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+              Vissza a hírekhez
+            </Link>
+            <CountryPicker countries={COUNTRY_INFO} people />
+          </div>
           <h1 className="mt-6 font-head text-[40px] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-[52px]">Politikusok</h1>
           <p className="mt-4 max-w-[62ch] font-text text-[21px] leading-[1.5] text-ink-soft">
             Ki honnan jött, és milyen tisztségeken át jutott oda, ahol most van. Minden életszakasz mellett ott a forrás, alatta a róla szóló
@@ -59,6 +64,11 @@ export default function PoliticiansPage() {
           )}
           <OfficeTimeline />
           <PeopleList people={people} groups={index?.groups ?? []} />
+          <p className="mt-10 font-head text-[15px]">
+            <Link href="/orszagok/magyarorszag/politikusok/" className="font-bold underline underline-offset-[3px] hover:bg-marker">
+              Mind a 20 magyar EP-képviselő
+            </Link>
+          </p>
         </div>
       </main>
       <Footer />

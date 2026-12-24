@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import Link from "next/link";
 import { ArrowUpRight, X } from "lucide-react";
 import map from "./europe-map.json";
+import { ZoomFrame } from "../map/ZoomFrame";
 import { Joey } from "../Joey";
 import { countryPath } from "@/lib/countrySlug";
 
@@ -29,8 +30,8 @@ const cap = (s: string) => s.charAt(0).toLocaleUpperCase("hu") + s.slice(1);
 const DOTS = new Set(["MT", "LU", "CY"]);
 
 /**
- * The 27 member states: a clickable, keyboard-usable inline SVG map (wide screens) or a list of buttons
- * (phones), and a panel with the selected country's data, its source and the date it was checked.
+ * The 27 member states: a clickable, keyboard-usable inline SVG map that can be enlarged, on phones also a list of
+ * buttons, and a panel with the selected country's data, its source and the date it was checked.
  * The selection is kept in the URL hash (#HU), so a country can be linked.
  */
 export function EuMap({ countries, verifiedAt }: Props) {
@@ -77,13 +78,14 @@ export function EuMap({ countries, verifiedAt }: Props) {
   return (
     <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_340px] lg:grid-cols-[minmax(0,1fr)_380px]">
       <div className="min-w-0">
-        {/* Wide screens: the map. */}
-        <figure className="hidden md:block">
+        {/* Every screen: the map, enlarged with buttons on phones. */}
+        <figure>
+          <ZoomFrame>
           <svg
             viewBox={`0 0 ${map.width} ${map.height}`}
             role="group"
             aria-label="Az Európai Unió 27 tagállama. Válassz egy országot."
-            className="h-auto w-full rounded-2xl border-[1.5px] border-ink bg-mist/40"
+            className="block h-auto w-full"
           >
             {shapes
               .filter((s) => !s.member)
@@ -121,14 +123,15 @@ export function EuMap({ countries, verifiedAt }: Props) {
               />
             ))}
           </svg>
+          </ZoomFrame>
           <figcaption className="mt-2 font-head text-[12px] text-ink-soft">
             Térkép: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">Natural Earth</a> (közkincs),
             egyszerűsítve. A kis országokat (Málta, Luxemburg, Ciprus) kör is jelöli. A sárga a kiválasztott ország.
           </figcaption>
         </figure>
 
-        {/* Every screen: the list (on phones it replaces the map). */}
-        <nav aria-label="Tagállamok listája" className="md:mt-8">
+        {/* Phones and tablets also get the list under the map. */}
+        <nav aria-label="Tagállamok listája" className="mt-8">
           <h2 className="font-head text-[13px] font-bold md:sr-only">A 27 tagállam</h2>
           <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 md:mt-0 md:hidden">
             {sorted.map((c) => (
@@ -215,8 +218,7 @@ export function EuMap({ countries, verifiedAt }: Props) {
               <div>
                 <p className="font-head text-[16px] font-bold">Válassz egy országot.</p>
                 <p className="mt-1.5 font-text text-[16px] leading-relaxed text-ink-soft">
-                  <span className="hidden md:inline">Kattints a térképen egy tagállamra, vagy lépj rá a Tab billentyűvel, és nyomj Entert.</span>
-                  <span className="md:hidden">Koppints lent egy tagállamra.</span> Megmutatom, ki vezeti, milyen a parlamentje,
+                  Válassz egy tagállamot a térképen: koppints rá, vagy lépj rá a Tab billentyűvel, és nyomj Entert. Megmutatom, ki vezeti, milyen a parlamentje,
                   és hány EP-képviselőt választ.
                 </p>
                 <p className="mt-3 font-head text-[12.5px] text-ink-soft">Az adatok ellenőrzésének napja: {dayFmt.format(new Date(`${verifiedAt}T12:00:00Z`))}</p>
