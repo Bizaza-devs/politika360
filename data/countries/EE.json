@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "EE",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "ee-err",
@@ -92,194 +94,83 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-88c720b6cc",
-   "latest": "2026-12-24T07:16:35.000Z",
-   "reports": [
-    {
-     "outlet": "ee-postimees2",
-     "title": "Почему Россия и Украина стали чаще и точнее бить по мостам",
-     "url": "https://rus.postimees.ee/8607004/pochemu-rossiya-i-ukraina-stali-chashche-i-tochnee-bit-po-mostam",
-     "published": "2026-12-24T07:16:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a71a987cc8",
-   "latest": "2026-12-24T07:11:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-ohtuleht",
-     "title": "MAITSETE ADVENDIKALENDER | Karamellikook vanilliste pohladega",
-     "url": "https://www.ohtuleht.ee/toidutare/1172061/maitsete-advendikalender-karamellikook-vanilliste-pohladega",
-     "published": "2026-12-24T07:11:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e35b88c9a9",
-   "latest": "2026-12-24T07:11:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-ohtuleht",
-     "title": "Jõuluajal pistavad eestimaalased pintsli miljon purki kapsast",
-     "url": "https://www.ohtuleht.ee/toidutare/1174399/jouluajal-pistavad-eestimaalased-pintsli-miljon-purki-kapsast",
-     "published": "2026-12-24T07:11:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-83db4dae2a",
-   "latest": "2026-12-24T07:10:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-postimees",
-     "title": "TAAVI EELMAA ⟩ Kasside näoilme on naljakas. Mõtlen sellest kaugelt rohkem kui võimalikust tsivilisatsiooni hukust",
-     "url": "https://arvamus.postimees.ee/8602125/taavi-eelmaa-kasside-naoilme-on-naljakas-motlen-sellest-kaugelt-rohkem-kui-voimalikust-tsivilisatsiooni-hukust",
-     "published": "2026-12-24T07:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dbd512f6c7",
-   "latest": "2026-12-24T07:04:02.000Z",
-   "reports": [
-    {
-     "outlet": "ee-postimees2",
-     "title": "ГАЛЕРЕЯ ⟩ Накануне Рождества открылась пекарня, вдохновленная воспоминаниями о детстве",
-     "url": "https://rus.postimees.ee/8606997/galereya-nakanune-rozhdestva-otkrylas-pekarnya-vdohnovlennaya-vospominaniyami-o-detstve",
-     "published": "2026-12-24T07:04:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5585892b32",
-   "latest": "2026-12-24T07:02:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-saartehaal",
-     "title": "Jööri külas süttis maja küljes asuv elektrikilp",
-     "url": "https://saartehaal.postimees.ee/8606939/joori-kulas-suttis-maja-kuljes-asuv-elektrikilp",
-     "published": "2026-12-24T07:02:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5eb946d2b2",
-   "latest": "2026-12-24T07:00:29.000Z",
-   "reports": [
-    {
-     "outlet": "ee-postimees",
-     "title": "VIDEO ⟩ Euroliiga äss kaotas kukkumise järel teadvuse",
-     "url": "https://sport.postimees.ee/8606995/video-euroliiga-ass-kaotas-kukkumise-jarel-teadvuse",
-     "published": "2026-12-24T07:00:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2eac2ca348",
-   "latest": "2026-12-24T07:00:00.000Z",
+   "id": "s-dc5d64fc46",
+   "titleHu": "Megtalálták a Finnország által lelőtt objektum darabjait",
+   "summaryHu": "Az oului rendőrség irányítóközpontja szerint szerdáról csütörtökre virradóra találták meg a Pyhäjärvinél a légierő által letámadott, feltételezett drón vagy rakéta részeit.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T08:03:00.000Z",
    "reports": [
     {
      "outlet": "ee-err",
-     "title": "Indrek Tarand: olen andnud halba eeskuju, aga mu lapsed on sellest hästi õppinud",
-     "url": "https://eeter.err.ee/1610232742/indrek-tarand-olen-andnud-halba-eeskuju-aga-mu-lapsed-on-sellest-hasti-oppinud",
-     "published": "2026-12-24T07:00:00.000Z"
+     "title": "Soome politsei leidis kolmapäeval allatulistatud objekti tükid",
+     "url": "https://www.err.ee/1610233237/soome-politsei-leidis-kolmapaeval-allatulistatud-objekti-tukid",
+     "published": "2026-12-24T08:03:00.000Z"
+    },
+    {
+     "outlet": "ee-postimees2",
+     "title": "Полиция Финляндии нашла сбитый в центральной части страны летательный аппарат",
+     "url": "https://rus.postimees.ee/8607007/policiya-finlyandii-nashla-sbityy-v-centralnoy-chasti-strany-letatelnyy-apparat",
+     "published": "2026-12-24T07:33:47.000Z"
     }
    ]
   },
   {
-   "id": "s-f2f4f8549f",
-   "latest": "2026-12-24T07:00:00.000Z",
+   "id": "s-9252d0b167",
+   "titleHu": "A bíróság elengedte volna, de a börtönben maradt a magas rezsiköltségek miatt",
+   "summaryHu": "A Harjui Megyei Bíróság december 21-én feltételesen szabadlábra helyezte Andrej Platonovot, aki azonban kérelmet nyújtott be, hogy tavaszig a börtönben maradhasson a magas rezsiköltségek miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:00:00.000Z",
    "reports": [
     {
-     "outlet": "ee-aripaev",
-     "title": "Ülirikas päkapikk Jaan Tallinn lõi rikaste TOPis täiesti uue liiga",
-     "url": "https://www.aripaev.ee/uudised/2026/12/24/ulirikas-pakapikk-jaan-tallinn-loi-rikaste-topis-taiesti-uue-liiga",
-     "published": "2026-12-24T07:00:00.000Z"
+     "outlet": "ee-postimees",
+     "title": "VANGLAS ON ODAVAM ⟩ Kohus otsustas mehe enne jõule vabadusse lasta, kuid too palus end hoopis trellide taha jätta: kommunaalkulud on liiga suured",
+     "url": "https://elu24.postimees.ee/8606854/vanglas-on-odavam-kohus-otsustas-mehe-enne-joule-vabadusse-lasta-kuid-too-palus-end-hoopis-trellide-taha-jatta-kommunaalkulud-on-liiga-suured",
+     "published": "2026-12-24T08:00:00.000Z"
     }
    ]
   },
   {
-   "id": "s-1c18e36c2d",
-   "latest": "2026-12-24T06:24:48.000Z",
-   "reports": [
-    {
-     "outlet": "ee-telegram",
-     "title": "Šamaanivana: jõulupühade šamanistlikud juured",
-     "url": "https://www.telegram.ee/maavaline/samaanivana-joulupuhade-samanistlikud-juured",
-     "published": "2026-12-24T06:24:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8983d0e56a",
-   "latest": "2026-12-24T06:09:43.000Z",
-   "reports": [
-    {
-     "outlet": "ee-lounaeestipostimees",
-     "title": "VIDEOTERVITUS ⟩ Kati Taal: kindlasti tasub jätta toitu ööseks lauale",
-     "url": "https://lounapostimees.postimees.ee/8606768/videotervitus-kati-taal-kindlasti-tasub-jatta-toitu-ooseks-lauale",
-     "published": "2026-12-24T06:09:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-27869fbe99",
-   "latest": "2026-12-24T05:50:00.000Z",
+   "id": "s-6988c92592",
+   "titleHu": "Az új kormányért is dolgoznak az EKRE-nél",
+   "summaryHu": "Siim Pohlak, az EKRE alelnöke békés karácsonyt kívánt, és ígéretet tett arra, hogy pártjával azon fognak dolgozni, hogy az új év jobb kormányt hozzon.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:56:00.000Z",
    "reports": [
     {
      "outlet": "ee-uueduudised",
-     "title": "22. detsember võis olla ajalooline päev",
-     "url": "https://uueduudised.ee/22-detsember-vois-olla-ajalooline-paev/",
-     "published": "2026-12-24T05:50:00.000Z"
+     "title": "JÕULUD | Siim Pohlak: pingutame selle nimel, et uus aasta tooks parema valitsuse",
+     "url": "https://uueduudised.ee/joulud-i-siim-pohlak-pingutame-selle-nimel-et-uus-aasta-tooks-parema-valitsuse/",
+     "published": "2026-12-24T07:56:00.000Z"
     }
    ]
   },
   {
-   "id": "s-cce0118517",
-   "latest": "2026-12-23T22:01:00.000Z",
+   "id": "s-410079d423",
+   "titleHu": "Harminchat halálos tűzeset történt idén Észtországban",
+   "summaryHu": "Idén eddig 36 ember vesztette életét tüzekben Észtországban. A katasztrófavédelem emlékeztet a lakásokban figyelmen kívül hagyott veszélyekre.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T00:09:15.000Z",
+   "reports": [
+    {
+     "outlet": "ee-lounaeestipostimees",
+     "title": "36 tulesurma: päästeamet loodab, et tänavune kurb statistika jõulude ajal ei täiene",
+     "url": "https://lounapostimees.postimees.ee/8606956/36-tulesurma-paasteamet-loodab-et-tanavune-kurb-statistika-joulude-ajal-ei-taiene",
+     "published": "2026-12-24T00:09:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3df547ddf0",
+   "titleHu": "Győzelemmel zárta az európai kupasorozatot a Pärnu",
+   "summaryHu": "A BC Pärnu szerdán idegenben 95-93-ra megnyerte az Európa-kupa csoportkörének utolsó mérkőzését a lengyel King Szczecin ellen a mérkőzés utolsó másodpercében dobott kosárral.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T19:50:00.000Z",
    "reports": [
     {
      "outlet": "ee-parnupostimees",
-     "title": "Pärnu ja Pärnumaa üritused pühapäeval, 27. detsembril",
-     "url": "https://parnu.postimees.ee/8605572/parnu-ja-parnumaa-uritused-puhapaeval-27-detsembril",
-     "published": "2026-12-23T22:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-290bc88faf",
-   "latest": "2026-12-23T20:05:34.000Z",
-   "reports": [
-    {
-     "outlet": "ee-tartupostimees",
-     "title": "Lembitu Konsumis levis pipragaas, kauplus evakueeriti",
-     "url": "https://tartu.postimees.ee/8606921/lembitu-konsumis-levis-pipragaas-kauplus-evakueeriti",
-     "published": "2026-12-23T20:05:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2498ebb6b3",
-   "latest": "2026-12-23T14:44:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-saartehaal",
-     "title": "GALERII ⟩ Muhu laste väikesed soovid, aga suur jõulurõõm",
-     "url": "https://saartehaal.postimees.ee/8606133/galerii-muhu-laste-vaikesed-soovid-aga-suur-jouluroom",
-     "published": "2026-12-23T14:44:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-591f9f8e20",
-   "latest": "2026-12-23T08:23:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-estonianworld",
-     "title": "Old Yule, the Estonian Santa Claus",
-     "url": "https://estonianworld.com/life/old-yule-estonian-santa-claus/",
-     "published": "2026-12-23T08:23:00.000Z"
+     "title": "Pärnu lõpetas eurosarja tabatud lõpuviskest võiduga",
+     "url": "https://sport.postimees.ee/8606916/parnu-lopetas-eurosarja-tabatud-lopuviskest-voiduga",
+     "published": "2026-12-23T19:50:00.000Z"
     }
    ]
   }

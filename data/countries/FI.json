@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "FI",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "fi-yle",
@@ -92,194 +94,17 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-9604eead3d",
-   "latest": "2026-12-24T07:18:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-aamulehti",
-     "title": "Pelastuslaitoksella rauhallista – yksittäisiä ensihoidon tehtäviä ja palovaroittimien tarkistuksia – Aamulehti seuraa joulun­viettoa Pirkanmaalla",
-     "url": "https://www.aamulehti.fi/pirkanmaa/art-2000012494359.html",
-     "published": "2026-12-24T07:18:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b8b523de43",
-   "latest": "2026-12-24T07:17:18.000Z",
-   "reports": [
-    {
-     "outlet": "fi-ylenews",
-     "title": "What to stream on Yle this holiday season",
-     "url": "https://yle.fi/a/74-20262918?origin=rss",
-     "published": "2026-12-24T07:17:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-621b439fc5",
-   "latest": "2026-12-24T07:15:00.000Z",
+   "id": "s-2897f1faac",
+   "titleHu": "Csökken a tanulmányi célú tartózkodási engedélyek száma",
+   "summaryHu": "Kevesebb első alkalommal kiadott és megújított tanulmányi engedélyt hagytak jóvá.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:20:43.000Z",
    "reports": [
     {
      "outlet": "fi-verkkouutiset",
-     "title": "Ruotsin Ukrainalle lahjoittamat alukset jumissa Göteborgissa – Turkki estää matkan",
-     "url": "https://www.verkkouutiset.fi/a/ruotsin-ukrainalle-lahjoittamat-alukset-jumissa-goteborgissa-turkki-estaa-matkan/",
-     "published": "2026-12-24T07:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c247d625ef",
-   "latest": "2026-12-24T07:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-mt",
-     "title": "Jouluna Jone Illi koristelee kuusen ja nukkuu",
-     "url": "https://www.maaseuduntulevaisuus.fi/hevoset/08a4d87b-3b65-4204-a7c2-73481ff1ba52",
-     "published": "2026-12-24T07:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bf933c0527",
-   "latest": "2026-12-24T07:05:20.000Z",
-   "reports": [
-    {
-     "outlet": "fi-hufvudstadsbladet",
-     "title": "Polisen: Drönaren hittad",
-     "url": "https://www.hbl.fi/finland/polisen-letade-efter-dronaren-genom-natten/",
-     "published": "2026-12-24T07:05:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-39077a8431",
-   "latest": "2026-12-24T07:00:48.000Z",
-   "reports": [
-    {
-     "outlet": "fi-demokraatti",
-     "title": "Kulttuuriministeri pitäisi kutsua politiikan ulkopuolelta, Jorma Uotinen sanoo – ”Se olisi valtiomiehen teko”",
-     "url": "https://demokraatti.fi/kulttuuriministeri-pitaisi-kutsua-politiikan-ulkopuolelta-jorma-uotinen-ajattelee-se-olisi-valtiomiehen-teko/",
-     "published": "2026-12-24T07:00:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2c0207312d",
-   "latest": "2026-12-24T06:56:30.000Z",
-   "reports": [
-    {
-     "outlet": "fi-ksml",
-     "title": "Näin Antti Niemeä muistetaan Kiekko-Vantaan kotiottelussa",
-     "url": "https://www.ksml.fi/urheilu/10072314",
-     "published": "2026-12-24T06:56:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-46c39eca90",
-   "latest": "2026-12-24T06:49:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-hs",
-     "title": "Some | Nasima Razmyar kertoo tehneensä rikos­ilmoituksen Sebastian Tynkkysestä",
-     "url": "https://www.hs.fi/politiikka/art-2000012501414.html",
-     "published": "2026-12-24T06:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-54cb4312ee",
-   "latest": "2026-12-24T06:30:14.000Z",
-   "reports": [
-    {
-     "outlet": "fi-svenskayle",
-     "title": "Det blir svårare att undvika skatt på kryptovalutor – det här ändras i beskattningen 2027",
-     "url": "https://yle.fi/a/7-10110865?origin=rss",
-     "published": "2026-12-24T06:30:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-30a2d8a562",
-   "latest": "2026-12-24T06:28:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-kauppalehti",
-     "title": "Ilmavoimien alas ampuma kohde on löytynyt",
-     "url": "https://www.kauppalehti.fi/uutiset/a/9ce31d9a-f679-4d86-87f7-a38394fd85f5?utm_source=rss",
-     "published": "2026-12-24T06:28:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cf5207dbae",
-   "latest": "2026-12-24T06:23:18.000Z",
-   "reports": [
-    {
-     "outlet": "fi-iltalehti",
-     "title": "Alexander Stubb kertoi vaimolleen yllättävästä havainnosta – ”Ensimmäistä kertaa”",
-     "url": "https://www.iltalehti.fi/politiikka/a/e165648f-5bc2-4d9d-a6f9-110880163095?utm_source=rss",
-     "published": "2026-12-24T06:23:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-17b8a2e61a",
-   "latest": "2026-12-24T06:00:08.000Z",
-   "reports": [
-    {
-     "outlet": "fi-suomenuutiset",
-     "title": "Hyvää ja rauhallista joulua!",
-     "url": "https://www.suomenuutiset.fi/hyvaa-ja-rauhallista-joulua-4/",
-     "published": "2026-12-24T06:00:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c1b59e6387",
-   "latest": "2026-12-24T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-is",
-     "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
-     "url": "https://www.is.fi/politiikka/art-2000012462775.html",
-     "published": "2026-12-24T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6d4d9746d5",
-   "latest": "2026-12-24T05:46:11.000Z",
-   "reports": [
-    {
-     "outlet": "fi-yle",
-     "title": "Lähetä jouluterveisesi Joulupukin kuuman linjan chatissa",
-     "url": "https://yle.fi/a/74-20263957?origin=rss",
-     "published": "2026-12-24T05:46:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ac299efee5",
-   "latest": "2026-12-24T04:10:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-turunsanomat",
-     "title": "Matti Anttonen: Sähköistäminen ilmastonmuutoksen hillitsemisen keskiöön",
-     "url": "https://www.ts.fi/a/7172478",
-     "published": "2026-12-24T04:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-eeca76837a",
-   "latest": "2026-12-23T14:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-kansanuutiset",
-     "title": "Keljumi jouluna 2026: Ja tapahtui niinä päivinä, että Rydmanilta kävi kaksi käskyä",
-     "url": "https://www.ku.fi/artikkeli/5447265-keljumi-jouluna-2026-ja-tapahtui-niina-paivina-etta-rydmanilta-kavi-kaksi-kaskya",
-     "published": "2026-12-23T14:00:00.000Z"
+     "title": "USU: Opiskelun perusteella myönnettyjen oleskelulupien määrä laskussa",
+     "url": "https://www.verkkouutiset.fi/a/usu-opiskelun-perusteella-myonnettyjen-oleskelulupien-maara-laskussa/",
+     "published": "2026-12-24T08:20:43.000Z"
     }
    ]
   }

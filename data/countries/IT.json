@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "IT",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "it-ansa",
@@ -87,55 +89,25 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-8b033680d7",
-   "latest": "2026-12-24T07:21:04.000Z",
-   "reports": [
-    {
-     "outlet": "it-askanews",
-     "title": "Radio Italia Live – Il Concerto torna a Milano il 12 maggio 2027",
-     "url": "https://askanews.it/2026/12/24/radio-italia-live-il-concerto-torna-a-milano-il-12-maggio-2027/",
-     "published": "2026-12-24T07:21:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cc9e829050",
-   "latest": "2026-12-24T07:14:57.000Z",
-   "reports": [
-    {
-     "outlet": "it-fatto",
-     "title": "Il portiere va in tilt, si gira e tira una “fucilata” nella sua porta | Domeniche Bestiali",
-     "url": "https://www.ilfattoquotidiano.it/2026/12/24/domeniche-bestiali-autogol-portiere-francia/8612083/",
-     "published": "2026-12-24T07:14:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9d3455b82d",
-   "latest": "2026-12-24T07:02:12.000Z",
+   "id": "s-86e2958aa3",
+   "titleHu": "Elon Musk elismerte, hogy lelassította az ukrán drónokat Oroszország ellen",
+   "summaryHu": "A SpaceX hivatalos közleménye szerint a probléma a földi alapú használatból adódott.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T07:44:48.000Z",
    "reports": [
     {
      "outlet": "it-open",
-     "title": "Amedeo Della Valle e la sindrome di depersonalizzazione: «Mi sentivo fuori dal mio corpo»",
-     "url": "https://www.open.online/2026/12/24/amedeo-della-valle-sindrome-depersonalizzazione/",
-     "published": "2026-12-24T07:02:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e2f51ca49f",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "it-today",
-     "title": "Annamaria Bernardini de Pace: \"Sì, Raoul Bova e Beatrice Arnera aspettano una bambina. Sono fiera di lui\"",
-     "url": "https://www.today.it/gossip/vip/raoul-bova-beatrice-arnera-figlia-conferma.html",
-     "published": "2026-12-24T07:00:00.000Z"
+     "title": "E alla fine Musk ammette di aver rallentato i droni dell’Ucraina contro la Russia",
+     "url": "https://www.open.online/2026/12/24/spacex-droni-ucraina-starshiel-musk/",
+     "published": "2026-12-24T07:44:48.000Z"
     }
    ]
   },
   {
    "id": "s-e2093b2c0a",
+   "titleHu": "Amerikai katonai beavatkozás lehetősége Cuba ellen",
+   "summaryHu": "Az Egyesült Államok elnöke a Wall Street Journalnak adott interjúban beszélt a szigetország elleni lehetséges lépésekről.",
+   "topic": "Külpolitika",
    "latest": "2026-12-24T06:57:24.000Z",
    "reports": [
     {
@@ -143,71 +115,80 @@
      "title": "Trump valuta un attacco a Cuba ma non può replicare il modello venezuelano",
      "url": "https://www.linkiesta.it/2026/12/trump-cuba-attacco-militare-cambio-regime/",
      "published": "2026-12-24T06:57:24.000Z"
+    },
+    {
+     "outlet": "it-domani",
+     "title": "Morandini: «Cuba è allo stremo e ricoperta di rifiuti. Ma non teme l’attacco degli Usa»",
+     "url": "https://www.editorialedomani.it/politica/mondo/luisa-morandini-cuba-allo-stremo-ricoperta-rifiuti-non-teme-attacco-usa-tg2pah2u",
+     "published": "2026-12-24T06:00:00.000Z"
+    },
+    {
+     "outlet": "it-ilmanifesto",
+     "title": "Cuba, la guerra psicologica della Casa bianca: invasione sì, no, forse",
+     "url": "https://ilmanifesto.it/cuba-la-guerra-psicologica-della-casa-bianca-invasione-si-no-forse",
+     "published": "2026-12-23T23:04:58.000Z"
     }
    ]
   },
   {
-   "id": "s-71a8246b26",
-   "latest": "2026-12-24T06:12:21.000Z",
+   "id": "s-4cb9d0fcc7",
+   "titleHu": "Készíti elő a választási listákat a kormánypárt",
+   "summaryHu": "A miniszterelnök megbízta a testvérét a jelöltlisták összeállításával. Urso, Giuli és Nordio helye is veszélyben lehet a következő választásokon.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T06:37:21.000Z",
    "reports": [
     {
-     "outlet": "it-corriere",
-     "title": "Goffredo Bettini (Pd): «Le primarie del Campo largo scioglieranno i nodi sull'Ucraina. Altre liti ora sarebbero una diserzione»",
-     "url": "https://roma.corriere.it/notizie/politica/26_dicembre_24/bettini-intervista-campo-largo-ucraina-democratici-gazebo-7e9d4bda-5e89-4d42-917b-c5397e077xlk.shtml",
-     "published": "2026-12-24T06:12:21.000Z"
+     "outlet": "it-open",
+     "title": "Urso, Giuli e Nordio: i ministri che rischiano il posto alle prossime elezioni",
+     "url": "https://www.open.online/2026/12/24/elezioni-governo-meloni-urso-giuli-nordio/",
+     "published": "2026-12-24T06:37:21.000Z"
+    },
+    {
+     "outlet": "it-repubblica",
+     "title": "FdI prepara le liste: promossi e bocciati entro la Befana",
+     "url": "https://www.repubblica.it/politica/2026/12/24/news/fdi_prepara_liste_promossi_bocciati-425822908/?rss",
+     "published": "2026-12-24T00:00:00.000Z"
+    },
+    {
+     "outlet": "it-domani",
+     "title": "Tra election day e regole sulle candidature: il “codice” di Meloni e Lollobrigida agita Fratelli d’Italia",
+     "url": "https://www.editorialedomani.it/politica/italia/election-day-regole-candidature-meloni-lollo-agitano-fratelli-ditalia-hkgv44n9",
+     "published": "2026-12-24T06:00:00.000Z"
     }
    ]
   },
   {
    "id": "s-d78de57ee7",
-   "latest": "2026-12-24T06:01:00.000Z",
+   "titleHu": "A szenátusban folytatódik a költségvetési törvény tárgyalása",
+   "summaryHu": "A képviselőház után a költségvetési törvény a Palazzo Madamába került, ahol december 29-én várják a végleges jóváhagyást.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T06:08:48.000Z",
    "reports": [
     {
      "outlet": "it-adnkronos",
      "title": "Manovra, rush finale in Senato dopo Natale: martedì 29 atteso il via libera definitivo",
      "url": "https://www.adnkronos.com/politica/manovra-2027-senato-calendario-lavori_4368wbfbKDfndxVVUEqNMy",
      "published": "2026-12-24T06:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cc1bd1491f",
-   "latest": "2026-12-24T06:00:00.000Z",
-   "reports": [
+    },
     {
-     "outlet": "it-domani",
-     "title": "Mettere in dubbio ciò che si dà per scontato: Schlein e quell’idea alternativa di Italia",
-     "url": "https://www.editorialedomani.it/politica/italia/schlein-primarie-campo-largo-circoli-pd-italia-alternativa-libro-mila-spicola-mlyq6wse",
-     "published": "2026-12-24T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-20368a24cd",
-   "latest": "2026-12-24T00:00:00.000Z",
-   "reports": [
+     "outlet": "it-rainews",
+     "title": "Manovra 2027, Irpef, bollo auto, pensioni e bonus figli: tutte le novità",
+     "url": "https://www.rainews.it/video/2026/12/manovra-2027-irpef-bollo-auto-pensioni-e-bonus-figli-tutte-le-novita-109e338c-81c9-46e1-ae62-a060b7472070.html",
+     "published": "2026-12-23T19:20:00.000Z"
+    },
     {
-     "outlet": "it-repubblica",
-     "title": "Sensi: “I gazebo non siano un rodeo sull’Ucraina. Il cinismo sarà sconfitto”",
-     "url": "https://www.repubblica.it/politica/2026/12/24/news/filippo_sensi_primarie_ucraina_intervista-425822938/?rss",
-     "published": "2026-12-24T00:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c52e4b1739",
-   "latest": "2026-12-23T23:07:03.000Z",
-   "reports": [
-    {
-     "outlet": "it-ilmanifesto",
-     "title": "Bufale, i «data center» della mozzarella dop",
-     "url": "https://ilmanifesto.it/bufale-i-data-center-della-mozzarella-dop",
-     "published": "2026-12-23T23:07:03.000Z"
+     "outlet": "it-corriere",
+     "title": "Donzelli (FdI): «In Manovra più fondi per i giovani. La sinistra ci accusa? È scollegata dalla realtà»",
+     "url": "https://roma.corriere.it/notizie/politica/26_dicembre_24/donzelli-fdi-in-manovra-piu-fondi-per-i-giovani-la-sinistra-ci-accusa-e-scollegata-dalla-realta-794c40f3-a19b-408e-bc21-9c4012e5axlk.shtml",
+     "published": "2026-12-24T06:08:48.000Z"
     }
    ]
   },
   {
    "id": "s-986d1c032d",
+   "titleHu": "Az olasz parlament elfogadta az első törvényt a gondozókról",
+   "summaryHu": "Az ellenzék a törvény ellen szavazott. Locatelli áttörésnek nevezte a döntést, míg az ellenzék alamizsnának és visszalépésnek minősítette azt.",
+   "topic": "Társadalom",
    "latest": "2026-12-23T22:20:20.000Z",
    "reports": [
     {
@@ -219,55 +200,25 @@
    ]
   },
   {
-   "id": "s-324267e740",
-   "latest": "2026-12-23T21:34:31.000Z",
+   "id": "s-07a2f69e4f",
+   "titleHu": "Donato Luciano lett a Kulturális Minisztérium új kabinetfuttatója",
+   "summaryHu": "A kinevezés két nappal az előző kabinetfuttató, Valentina Gemignani elmozdítása után történt.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T16:01:09.000Z",
    "reports": [
     {
-     "outlet": "it-secolo",
-     "title": "Gruppo Fs, il nuovo spot per le feste 2026: il Natale si accende con le voci dei dipendenti",
-     "url": "https://www.secoloditalia.it/2026/12/gruppo-fs-il-nuovo-spot-per-le-feste-2026-il-natale-si-accende-con-le-voci-dei-dipendenti/",
-     "published": "2026-12-23T21:34:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5bd9e09e8a",
-   "latest": "2026-12-23T19:20:00.000Z",
-   "reports": [
-    {
-     "outlet": "it-rainews",
-     "title": "Manovra 2027, Irpef, bollo auto, pensioni e bonus figli: tutte le novità",
-     "url": "https://www.rainews.it/video/2026/12/manovra-2027-irpef-bollo-auto-pensioni-e-bonus-figli-tutte-le-novita-109e338c-81c9-46e1-ae62-a060b7472070.html",
-     "published": "2026-12-23T19:20:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-081302f47c",
-   "latest": "2026-12-23T17:03:27.000Z",
-   "reports": [
-    {
-     "outlet": "it-ilpost",
-     "title": "Come funzionerebbe la patrimoniale del Campo largo, sempre che funzioni",
-     "url": "https://www.ilpost.it/2026/12/23/patrimoniale-campo-largo-come-funziona/",
-     "published": "2026-12-23T17:03:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0148ae8cfb",
-   "latest": "2026-12-23T01:42:00.000Z",
-   "reports": [
-    {
-     "outlet": "it-agi",
-     "title": "Salvini prepara la Lega alle urne: manovra, preferenze e obiettivo 10%",
-     "url": "https://www.agi.it/politica/news/2026-12-23/centrodestra-salvini-voto-40566959/",
-     "published": "2026-12-23T01:42:00.000Z"
+     "outlet": "it-adnkronos",
+     "title": "Ministero Cultura, Donato Luciano è il nuovo capo di Gabinetto",
+     "url": "https://www.adnkronos.com/politica/mic-donato-luciano-capo-gabinetto_4u663bsVoxZjppPsemZLFk",
+     "published": "2026-12-23T16:01:09.000Z"
     }
    ]
   },
   {
    "id": "s-d41a04a531",
+   "titleHu": "A kormány az Alkotmánybíróság elé vitette az umbriai eutanáziatörvényt",
+   "summaryHu": "A Minisztertanács a Chigi-palota közleménye szerint a miniszter javaslatára támadta meg a regionális jogszabályt.",
+   "topic": "Igazságügy",
    "latest": "2026-12-22T21:57:46.000Z",
    "reports": [
     {

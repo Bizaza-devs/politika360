@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "HR",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "hr-index",
@@ -84,197 +86,181 @@
    "url": "https://h-alter.org"
   }
  ],
- "failed": [],
+ "failed": [
+  "hr-halter"
+ ],
  "stories": [
   {
-   "id": "s-aade7192fb",
-   "latest": "2026-12-24T07:22:36.000Z",
-   "reports": [
-    {
-     "outlet": "hr-telegram",
-     "title": "Dončić je igrao sjajno, a onda doživio težak sudar. Pogledajte kako ga je ozlijedio bivši suigrač",
-     "url": "https://www.telegram.hr/telesport/na-prvu/doncic-je-igrao-sjajno-a-onda-dozivio-tezak-sudar-pogledajte-kako-ga-je-ozlijedio-bivsi-suigrac/",
-     "published": "2026-12-24T07:22:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-564662824e",
-   "latest": "2026-12-24T07:21:31.000Z",
-   "reports": [
-    {
-     "outlet": "hr-nethr",
-     "title": "Vučićeva imovinska kartica djeluje pomalo nestvarno: Pogledajte što je sve prijavio",
-     "url": "https://net.hr/danas/svijet/pogledajte-sto-sve-posjeduje-aleksandar-vucic-ad27a4d3-ff67-11f1-96ed-9600040c8f8e",
-     "published": "2026-12-24T07:21:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ba1b8920cf",
-   "latest": "2026-12-24T07:18:18.000Z",
-   "reports": [
-    {
-     "outlet": "hr-slobodna",
-     "title": "Vatrogasci pojurili na intervenciju u Poljičku: u Splitu gorjelo na više lokacija, morali intervenirati i u laboratoriju",
-     "url": "https://slobodnadalmacija.hr/split-i-zupanija/split/vatrogasci-pojurili-na-intervenciju-u-poljicku-u-splitu-gorjelo-na-vise-lokacija-morali-intervenirati-i-u-laboratoriju-1597286",
-     "published": "2026-12-24T07:18:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c83a63f774",
-   "latest": "2026-12-24T07:17:00.000Z",
-   "reports": [
-    {
-     "outlet": "hr-vecernji",
-     "title": "Stupilo na snagu božićno primirje između Rusije i Ukrajine",
-     "url": "https://www.vecernji.hr/vijesti/stupilo-na-snagu-bozicno-primirje-izmedu-rusije-i-ukrajine-2025443",
-     "published": "2026-12-24T07:17:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a5bd2b4df7",
-   "latest": "2026-12-24T07:16:27.000Z",
-   "reports": [
-    {
-     "outlet": "hr-dnevno",
-     "title": "Splićanka izgubila torbu s novcem i svim dokumentima: Kraj trgovine ugledala prizor koji će dugo pamtiti",
-     "url": "https://www.dnevno.hr/magazin/splicanka-izgubila-torbu-s-novcem-i-svim-dokumentima-kraj-trgovine-ugledala-prizor-koji-ce-dugo-pamtiti-3505613/",
-     "published": "2026-12-24T07:16:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d3426954ae",
-   "latest": "2026-12-24T07:12:38.000Z",
-   "reports": [
-    {
-     "outlet": "hr-novilist",
-     "title": "U malom creskom selu se božićna koledva ne prekida: Dječaci i muškarci zajedno čuvaju stari običaj",
-     "url": "https://www.novilist.hr/rijeka-regija/u-malom-creskom-selu-se-bozicna-koledva-ne-prekida-djecaci-i-muskarci-zajedno-cuvaju-stari-obicaj/",
-     "published": "2026-12-24T07:12:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c7d9688f90",
-   "latest": "2026-12-24T07:12:00.000Z",
-   "reports": [
-    {
-     "outlet": "hr-dnevnikhr",
-     "title": "Oluje i poplave prijete na Badnjak: Proglašeno izvanredno stanje, oštećeno 150 kuća, ima i poginulih",
-     "url": "https://dnevnik.hr/vijesti/svijet/oluje-i-poplave-prijete-na-badnjak-proglaseno-izvanredno-stanje-osteceno-150-kuca---1022796.html",
-     "published": "2026-12-24T07:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-186ae37827",
-   "latest": "2026-12-24T07:03:00.000Z",
-   "reports": [
-    {
-     "outlet": "hr-tportal",
-     "title": "Od sadnje pšenice do posta: Evo hrvatskih božićnih običaja",
-     "url": "https://www.tportal.hr/vijesti/clanak/od-sadnje-psenice-do-posta-evo-hrvatskih-bozicnih-obicaja-20261224",
-     "published": "2026-12-24T07:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c155690870",
-   "latest": "2026-12-24T06:58:22.000Z",
+   "id": "s-fee8e619b6",
+   "titleHu": "Külföldi állampolgárok bántalmaztak egy férfit Pozsegán",
+   "summaryHu": "A 21 és 31 éves gyanúsított egy családi ház udvarán támadt rá a szintén külföldi, 31 éves áldozatra, aki súlyosan megsérült.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:15:35.000Z",
    "reports": [
     {
      "outlet": "hr-jutarnji",
-     "title": "Elita odabrala nogometaša godine, presudio bod! Glasali Bjelica, Jakir, a Dalić nam rekao samo jednu rečenicu",
-     "url": "https://www.jutarnji.hr/sportske/nogomet/hnl/prva-hnl/elita-odabrala-nogometasa-godine-presudio-bod-glasali-bjelica-jakir-a-dalic-nam-rekao-samo-jednu-recenicu-15777693",
-     "published": "2026-12-24T06:58:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8ab333e044",
-   "latest": "2026-12-24T06:58:03.000Z",
-   "reports": [
+     "title": "Dvoje stranih državljana napali trećeg u Požegi i teško ga ozlijedili",
+     "url": "https://www.jutarnji.hr/vijesti/crna-kronika/dvoje-stranih-drzavljana-napali-treceg-u-pozegi-i-tesko-ga-ozlijedili-15777712",
+     "published": "2026-12-24T08:15:35.000Z"
+    },
     {
-     "outlet": "hr-direktno",
-     "title": "Klinika za tumore o optužbama: 'Među najtežim bolesnicima neutemeljeno se širi strah'",
-     "url": "https://direktno.hr/domovina/klinika-tumore-o-optuzbama-medu-najtezim-bolesnicima-neutemeljeno-se-siri-strah-411547/",
-     "published": "2026-12-24T06:58:03.000Z"
+     "outlet": "hr-telegram",
+     "title": "Dvojica stranih radnika pretukla trećeg u kući u Požegi, teško je ozlijeđen. Policija: ‘Svi su bili pijani’",
+     "url": "https://www.telegram.hr/vijesti/dvojica-stranih-radnika-pretukla-treceg-u-kuci-u-pozegi-tesko-je-ozlijeden-policija-svi-su-bili-pijani/",
+     "published": "2026-12-24T07:55:02.000Z"
     }
    ]
   },
   {
-   "id": "s-d4d1e197a5",
-   "latest": "2026-12-24T06:57:21.000Z",
+   "id": "s-5ca167ca35",
+   "titleHu": "Új szabályok lépnek életbe a fiskalizációban január 1-jén",
+   "summaryHu": "Az új törvény elektronikus számlázást és a tranzakciók valós idejű felügyeletét irányozza elő.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T08:03:38.000Z",
    "reports": [
     {
      "outlet": "hr-poslovni",
-     "title": "Koliko gotovine treba držati kod kuće? Guverner HNB-a dao preporuku",
-     "url": "https://www.poslovni.hr/hrvatska/koliko-gotovine-treba-drzati-kod-kuce-guverner-hnb-a-dao-preporuku-4570743",
-     "published": "2026-12-24T06:57:21.000Z"
+     "title": "Od 1. siječnja stižu nova pravila za brojne hrvatske radnike, umirovljenike, vozače, pušače i poduzetnike",
+     "url": "https://www.poslovni.hr/vijesti/od-1-sijecnja-stizu-nova-pravila-za-brojne-hrvatske-radnike-umirovljenike-vozace-pusace-i-poduzetnike-4570752",
+     "published": "2026-12-24T08:03:38.000Z"
     }
    ]
   },
   {
-   "id": "s-61bbfcf08f",
-   "latest": "2026-12-24T06:55:41.000Z",
+   "id": "s-639ac7ece0",
+   "titleHu": "A ruski nagykövetség bírálta a horvát sajtót a szerbiai robbanás miatt",
+   "summaryHu": "A zágrábi orosz nagykövetség elutasította azokat a sajtóhíreket, amelyek Oroszországot hozták összefüggésbe a szerbiai Baričban lévő Prva iskra gyárban történt robbanással.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T08:02:00.000Z",
    "reports": [
+    {
+     "outlet": "hr-novilist",
+     "title": "Rusko veleposlanstvo oštro napalo hrvatske medije zbog pisanja o eksploziji u Srbiji: “Plešete na tuđem grobu”",
+     "url": "https://www.novilist.hr/novosti/svijet/rusko-veleposlanstvo-ostro-napalo-hrvatske-medije-zbog-pisanja-o-eksploziji-u-srbiji-plesete-na-tudem-grobu/",
+     "published": "2026-12-24T08:02:00.000Z"
+    },
     {
      "outlet": "hr-n1",
-     "title": "Bura će ponovno pokazati zube, u gorju mogući susnježica i snijeg. Evo što nas čeka na Božić",
-     "url": "https://n1info.hr/vrijeme/vremenska-prognoza-stizu-kisa-snijeg-i-jaka-bura/",
-     "published": "2026-12-24T06:55:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-93d0787ff9",
-   "latest": "2026-12-24T06:48:00.000Z",
-   "reports": [
+     "title": "Rusi se obrušili na hrvatske medije: \"To je ples na tuđem grobu! Doći će na naplatu...\"",
+     "url": "https://n1info.hr/vijesti/rusi-napali-hrvatske-medije-ples-na-tudjem-grobu/",
+     "published": "2026-12-24T07:43:49.000Z"
+    },
     {
-     "outlet": "hr-24sata",
-     "title": "Pismo Djedu Božićnjaku staro 50 godina slomilo ju je: 'Kako dijete može ovo napisati?!'",
-     "url": "https://www.24sata.hr/news/pismo-djedu-bozicnjaku-staro-50-godina-slomilo-ju-je-kako-dijete-moze-ovo-napisati-1177841",
-     "published": "2026-12-24T06:48:00.000Z"
+     "outlet": "hr-telegram",
+     "title": "Rusko veleposlanstvo u Zagrebu bjesni na hrvatske medije: ‘Plešete na tuđem grobu, doći će vam na naplatu’",
+     "url": "https://www.telegram.hr/vijesti/rusko-veleposlanstvo-u-zagrebu-bjesni-na-hrvatske-medije-plesete-na-tudem-grobu-doci-ce-vam-na-naplatu/",
+     "published": "2026-12-24T07:59:22.000Z"
+    },
+    {
+     "outlet": "hr-tportal",
+     "title": "Burna reakcija ruskog veleposlanstva u Hrvatskoj: 'Plešete na tuđim grobovima!'",
+     "url": "https://www.tportal.hr/vijesti/clanak/rusko-veleposlanstvo-prozvalo-hrvatske-medije-zbog-barica-plesanje-na-tudem-grobu-foto-20261224",
+     "published": "2026-12-24T07:53:00.000Z"
+    },
+    {
+     "outlet": "hr-index",
+     "title": "Rusko veleposlanstvo napalo hrvatske medije: Plešete na tuđem grobu",
+     "url": "https://www.index.hr/vijesti/clanak/rusko-veleposlanstvo-napalo-hrvatske-medije-plesete-na-tudjem-grobu/2872275.aspx",
+     "published": "2026-12-24T07:19:00.000Z"
+    },
+    {
+     "outlet": "hr-dnevno",
+     "title": "Rusija oplela po hrvatskim medijima: ‘To se može opisati kao ples na tuđem grobu’",
+     "url": "https://www.dnevno.hr/vijesti/rusija-oplela-po-hrvatskim-medijima-to-se-moze-opisati-kao-ples-na-tudem-grobu-3505632/",
+     "published": "2026-12-24T07:35:20.000Z"
+    },
+    {
+     "outlet": "hr-nethr",
+     "title": "Rusija udara po hrvatskim medijima: 'Ovo je ples na tuđem grobu'",
+     "url": "https://net.hr/danas/vijesti/rusija-udara-po-hrvatskim-medijima-ovo-je-ples-na-tudem-grobu-43476408-ff6e-11f1-96ed-9600040c8f8e",
+     "published": "2026-12-24T07:49:00.000Z"
+    },
+    {
+     "outlet": "hr-jutarnji",
+     "title": "Žestoka reakcija ruskog veleposlanstva u Hrvatskoj: ‘Plešete na tuđim grobovima!‘",
+     "url": "https://www.jutarnji.hr/vijesti/hrvatska/zestoka-reakcija-ruskog-veleposlanstva-u-hrvatskoj-plesete-na-tudim-grobovima-15777703",
+     "published": "2026-12-24T07:51:00.000Z"
     }
    ]
   },
   {
-   "id": "s-a4f995b909",
-   "latest": "2026-12-24T06:39:00.000Z",
+   "id": "s-85838c48a5",
+   "titleHu": "Vesna Škare Ožbolt szerint lehetségesek előrehozott parlamenti választások",
+   "summaryHu": "A volt igazságügyi miniszter a Horvát Demokratikus Közösség és a Haza Mozgalom koalíciójának felbomlását kommentálta.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:59:00.000Z",
    "reports": [
     {
      "outlet": "hr-index",
-     "title": "Kolnici mokri i skliski, moguća i poledica. Gužve na A3",
-     "url": "https://www.index.hr/vijesti/clanak/kolnici-mokri-i-skliski-moguca-i-poledica-guzve-na-a3/2872268.aspx",
-     "published": "2026-12-24T06:39:00.000Z"
+     "title": "Škare Ožbolt: Mogući su prijevremeni izbori",
+     "url": "https://www.index.hr/vijesti/clanak/skare-ozbolt-moguci-su-prijevremeni-izbori/2872289.aspx",
+     "published": "2026-12-24T07:59:00.000Z"
+    },
+    {
+     "outlet": "hr-n1",
+     "title": "Što gepard ima s Plenkovićevom koalicijom? Evo za kad Škare Ožbolt predviđa parlamentarne izbore",
+     "url": "https://n1info.hr/vijesti/sto-gepard-ima-s-plenkovicevom-koalicijom/",
+     "published": "2026-12-24T07:36:30.000Z"
     }
    ]
   },
   {
-   "id": "s-c576e0763a",
-   "latest": "2026-12-23T20:59:47.000Z",
+   "id": "s-239efaf531",
+   "titleHu": "Adategyeztetésre szólította fel a családi pótlék felhasználóit a HZMO",
+   "summaryHu": "A jogosultság időben történő megállapításához a háztartási tagok adatainak ellenőrzését kérik.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:58:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-vecernji",
+     "title": "Imate još samo nekoliko dana da ovo provjerite: Jedan krivi podatak mogao bi zakomplicirati život brojnih Hrvata",
+     "url": "https://www.vecernji.hr/vijesti/imate-jos-samo-nekoliko-dana-da-ovo-provjerite-jedan-krivi-podatak-mogao-bi-zakomplicirati-zivot-brojnih-hrvata-2025454",
+     "published": "2026-12-24T07:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5c563ad002",
+   "titleHu": "Egy év börtönbüntetésre ítélték Popovača polgármesterét",
+   "summaryHu": "Josip Miškovićot első fokon ítélték el labdarúgó-öltözők felújítására kiírt közbeszerzés meghamisítása miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T07:49:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-24sata",
+     "title": "Gradonačelnik Popovače dobio godinu dana zatvora: Posao namjestio i tvrtki svoje supruge",
+     "url": "https://www.24sata.hr/news/gradonacelnik-popovace-dobio-godinu-dana-zatvora-posao-namjestio-i-tvrtki-svoje-supruge-1178022",
+     "published": "2026-12-24T07:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-10e2782202",
+   "titleHu": "Válaszolt a daganatos betegségek klinikájának vezetősége",
+   "summaryHu": "A Sestre milosrdnice Kórház klinikai vezetősége elutasította a személyi állomány leépüléséről szóló sajtóhíreket.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T06:39:57.000Z",
+   "reports": [
+    {
+     "outlet": "hr-n1",
+     "title": "Što se događa u Klinici za tumore? Vodstvo prvi put opširno odgovorilo na kritike liječnika i pacijenata",
+     "url": "https://n1info.hr/vijesti/klinika-za-tumore-odlazak-onkolozi/",
+     "published": "2026-12-24T06:39:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4c4f9daedf",
+   "titleHu": "Zágráb közzétette a városi lakások bérlésére jogosultak listáját",
+   "summaryHu": "A lakások elosztása a következő három évben történik meg az április végén indult pályázat alapján.",
+   "topic": "Társadalom",
+   "latest": "2026-12-23T20:13:44.000Z",
    "reports": [
     {
      "outlet": "hr-nacional",
-     "title": "CIJENE NEKRETNINA Očekuje se pad cijena starije gradnje, a onda će i novi stanovi biti pod drugačijom lupom",
-     "url": "https://www.nacional.hr/cijene-nekretnina-ocekuje-se-pad-cijena-starije-gradnje-a-onda-ce-i-novi-stanovi-biti-pod-drugacijom-lupom/",
-     "published": "2026-12-23T20:59:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-722731b4c3",
-   "latest": "2026-12-23T13:40:04.000Z",
-   "reports": [
-    {
-     "outlet": "hr-halter",
-     "title": "Nevidljive pod vedrim nebom",
-     "url": "https://h-alter.org/ljudska-prava/nevidljive-pod-vedrim-nebom/",
-     "published": "2026-12-23T13:40:04.000Z"
+     "title": "PRIUŠTIVI NAJAM Zagreb objavio listu od 528 građana koji imaju pravo na gradski stan. Dodjela iduće tri godine",
+     "url": "https://www.nacional.hr/priustivi-najam-zagreb-objavio-listu-od-528-gradana-koji-imaju-pravo-na-gradski-stan-dodjela-iduce-tri-godine/",
+     "published": "2026-12-23T20:13:44.000Z"
     }
    ]
   }

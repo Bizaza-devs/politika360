@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "FR",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "fr-franceinfo",
@@ -84,197 +86,168 @@
    "url": "https://www.latribune.fr"
   }
  ],
- "failed": [],
+ "failed": [
+  "fr-lcp"
+ ],
  "stories": [
   {
-   "id": "s-5fb6f0c085",
-   "latest": "2026-12-24T07:21:59.000Z",
-   "reports": [
-    {
-     "outlet": "fr-mediapart",
-     "title": "Librairies Gibert en difficulté: la bataille pour éviter la mainmise des milliardaires",
-     "url": "https://www.mediapart.fr/journal/economie-et-social/241226/librairies-gibert-en-difficulte-la-bataille-pour-eviter-la-mainmise-des-milliardaires",
-     "published": "2026-12-24T07:21:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-72467b0e7e",
-   "latest": "2026-12-24T07:20:13.000Z",
-   "reports": [
-    {
-     "outlet": "fr-lcp",
-     "title": "Faut-il baisser d’urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
-     "url": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
-     "published": "2026-12-24T07:20:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-20de6bc31a",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "fr-lexpress",
-     "title": "Budget 2027 : ce que le RN pourra vraiment défaire en cas d'élection",
-     "url": "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
-     "published": "2026-12-24T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-65d03ab26e",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "fr-valeursactuelles",
-     "title": "77 % des Français considèrent que la transmission des règles de vie, du respect et de l’autorité s’est érodée",
-     "url": "https://www.valeursactuelles.com/clubvaleurs/politique/77-des-francais-considerent-que-la-transmission-des-regles-de-vie-du-respect-et-de-lautorite-sest-erodee",
-     "published": "2026-12-24T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2d8a1ad1e9",
-   "latest": "2026-12-24T06:38:42.000Z",
-   "reports": [
-    {
-     "outlet": "fr-france24",
-     "title": "Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
-     "url": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
-     "published": "2026-12-24T06:38:42.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-afcd9ae9e6",
-   "latest": "2026-12-24T06:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "fr-humanite",
-     "title": "Harry Potter : de l’illibéralisme au nazisme, les leçons politiques du monde des sorciers",
-     "url": "https://www.humanite.fr/culture-et-savoir/chapoutot/harry-potter-de-lilliberalisme-au-nazisme-les-lecons-politiques-du-monde-des-sorciers",
-     "published": "2026-12-24T06:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-af7d8b1df2",
-   "latest": "2026-12-24T06:00:04.000Z",
-   "reports": [
-    {
-     "outlet": "fr-latribune",
-     "title": "Nanolab Academy : ils apprennent le spatial en construisant des satellites",
-     "url": "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
-     "published": "2026-12-24T06:00:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a5fb00a1f0",
-   "latest": "2026-12-24T05:30:08.000Z",
-   "reports": [
-    {
-     "outlet": "fr-lemonde",
-     "title": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
-     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
-     "published": "2026-12-24T05:30:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bb880da36f",
-   "latest": "2026-12-24T05:02:36.000Z",
-   "reports": [
-    {
-     "outlet": "fr-20minutes",
-     "title": "Présidentielle 2027 : C’est quoi la « théorie de la dinde » qui annonce la période de Noël comme décisive pour le vote ?",
-     "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149",
-     "published": "2026-12-24T05:02:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0f46d490c5",
-   "latest": "2026-12-24T05:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "fr-liberation",
-     "title": "Bulle, sondages, toboggan, projet… Les théorèmes de la présidentielle ont-ils un fond de vérité ?",
-     "url": "https://www.liberation.fr/politique/elections/bulle-sondages-toboggan-projet-les-theoremes-de-la-presidentielle-ont-ils-un-fond-de-verite-20261224_IJODQZGFEJAWXLYG45OMMN7S6M/",
-     "published": "2026-12-24T05:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a64224fdb6",
-   "latest": "2026-12-23T23:11:01.000Z",
+   "id": "s-46e2e9c4b8",
+   "titleHu": "Át hẳn az elnökválasztás időpontját az elnöki hivatal",
+   "summaryHu": "Április 11-re és 25-re hozta előre a 2027-es elnökválasztás két fordulóját az Elysée-palota, hogy elkerüljék a május elsejei felvonulások utáni második fordulót.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T08:02:19.000Z",
    "reports": [
     {
      "outlet": "fr-rfi",
-     "title": "Journal d'Outre-mer du 24 décembre 2026",
-     "url": "https://www.rfi.fr/fr/podcasts/le-journal-d-outre-mer-la-1%C3%A8re/20261223-journal-d-outre-mer-du-24-d%C3%A9cembre-2026",
-     "published": "2026-12-23T23:11:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-445715ad3d",
-   "latest": "2026-12-23T22:55:52.000Z",
-   "reports": [
-    {
-     "outlet": "fr-bfm",
-     "title": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-ont-de-la-memoire-gaetan-dussausaye-depute-rn-des-vosges-et-porte-parole-de-campagne-de-marine-le-pen-repond-aux-critiques-formulees-par-edouard-philippe-et-gabriel-attal-a-l-egard-d-emmanuel-macron_VN-202612230674.html",
-     "published": "2026-12-23T22:55:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-01453611ca",
-   "latest": "2026-12-23T22:16:25.000Z",
-   "reports": [
-    {
-     "outlet": "fr-lenouvelobs",
-     "title": "A mes neveux et nièces tentés de voter Mélenchon",
-     "url": "https://www.nouvelobs.com/opinions/20261223.OBS290483/a-mes-neveux-et-nieces-tentes-de-voter-melenchon.html",
-     "published": "2026-12-23T22:16:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0575a6df20",
-   "latest": "2026-12-23T20:03:18.000Z",
-   "reports": [
+     "title": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+     "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+     "published": "2026-12-23T15:09:36.000Z"
+    },
     {
      "outlet": "fr-franceinfo",
-     "title": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
-     "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published": "2026-12-23T20:03:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9f76da90db",
-   "latest": "2026-12-23T16:58:51.000Z",
-   "reports": [
+     "title": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
+     "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8314692.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published": "2026-12-24T08:02:19.000Z"
+    },
     {
      "outlet": "fr-lacroix",
      "title": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
      "url": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
      "published": "2026-12-23T16:58:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6de907db94",
-   "latest": "2026-12-23T15:19:50.000Z",
-   "reports": [
+    },
     {
      "outlet": "fr-lefigaro",
      "title": "Présidentielle : parrainages, candidatures, campagne, temps de parole… Tout ce qui évolue avec le changement de date",
      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223",
      "published": "2026-12-23T15:19:50.000Z"
+    },
+    {
+     "outlet": "fr-bfm",
+     "title": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-ont-de-la-memoire-gaetan-dussausaye-depute-rn-des-vosges-et-porte-parole-de-campagne-de-marine-le-pen-repond-aux-critiques-formulees-par-edouard-philippe-et-gabriel-attal-a-l-egard-d-emmanuel-macron_VN-202612230674.html",
+     "published": "2026-12-23T22:55:52.000Z"
+    },
+    {
+     "outlet": "fr-liberation",
+     "title": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+     "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+     "published": "2026-12-23T21:04:08.000Z"
+    },
+    {
+     "outlet": "fr-lenouvelobs",
+     "title": "Présidentielle 2027 : le premier tour avancé au 11 avril, le second tour au 25 avril",
+     "url": "https://www.nouvelobs.com/politique/20261223.OBS292410/presidentielle-2027-le-premier-tour-avance-au-11-avril-le-second-tour-au-25-avril.html",
+     "published": "2026-12-23T16:44:33.000Z"
+    },
+    {
+     "outlet": "fr-france24",
+     "title": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+     "published": "2026-12-23T16:24:36.000Z"
+    },
+    {
+     "outlet": "fr-20minutes",
+     "title": "Présidentielle 2027 : Comment les candidats réagissent-ils au changement de date ?",
+     "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date?at_medium=display&at_campaign=149",
+     "published": "2026-12-23T17:35:07.000Z"
+    },
+    {
+     "outlet": "fr-lexpress",
+     "title": "Présidentielle 2027 : les deux tours auront finalement lieu les 11 et 25 avril",
+     "url": "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
+     "published": "2026-12-23T16:16:06.000Z"
+    },
+    {
+     "outlet": "fr-humanite",
+     "title": "Présidentielle 2027 : en pleine improvisation, Emmanuel Macron change les dates de l’élection à quatre mois du scrutin",
+     "url": "https://www.humanite.fr/politique/emmanuel-macron/presidentielle-2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection-a-quatre-mois-du-scrutin",
+     "published": "2026-12-23T18:39:18.000Z"
+    },
+    {
+     "outlet": "fr-latribune",
+     "title": "Présidentielle : les dates de l'élection avancées d'une semaine, aux 11 et 25 avril 2027",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3463030069139/presidentielle-les-dates-de-lelection-avancees-dune-semaine-aux-11-et-25-avril-2027",
+     "published": "2026-12-23T15:20:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-504e84a658",
+   "titleHu": "Megugrott az Emberi Jogi Liga tagjainak száma",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:31:57.000Z",
+   "reports": [
+    {
+     "outlet": "fr-franceinfo",
+     "title": "Les adhésions à la Ligue des droits de l'homme explosent depuis qu'elle a été critiquée par Marine Le Pen",
+     "url": "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published": "2026-12-24T07:31:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-400c01f259",
+   "titleHu": "A CGT maradt az első helyen a közszolgálati szakszervezeti választásokon",
+   "summaryHu": "A december 3. és 10. között tartott szavazás eredményei szerint a szakszervezetek sorrendje nem változott.",
+   "topic": "Társadalom",
+   "latest": "2026-12-23T18:00:04.000Z",
+   "reports": [
+    {
+     "outlet": "fr-lemonde",
+     "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+     "published": "2026-12-23T18:00:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-839daa6db1",
+   "titleHu": "Raphaël Glucksmann kampányához csatlakozott Amine Kessaci",
+   "summaryHu": "A kábítószer-ellenes aktivista kilépett a Zöldektől, és a szociáldemokrata jelölt táborát támogatja.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T16:19:12.000Z",
+   "reports": [
+    {
+     "outlet": "fr-rfi",
+     "title": "Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
+     "published": "2026-12-23T16:19:12.000Z"
+    },
+    {
+     "outlet": "fr-lacroix",
+     "title": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann… Le résumé de ce mardi 22 décembre",
+     "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
+     "published": "2026-12-23T14:35:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0b2ead8aea",
+   "titleHu": "Feljelentést tett a clermont-ferrandi polgármester halálos fenyegetések miatt",
+   "summaryHu": "Julien Bony polgármester azért fordult a bírósághoz, mert olyan plakátot terjesztettek, amely Mussoliniként ábrázolta.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T16:04:49.000Z",
+   "reports": [
+    {
+     "outlet": "fr-liberation",
+     "title": "Clermont-Ferrand : le maire Julien Bony porte plainte pour menaces de mort après la diffusion d’une affiche le grimant en Mussolini",
+     "url": "https://www.liberation.fr/politique/clermont-ferrand-le-maire-julien-bony-porte-plainte-pour-menaces-de-mort-apres-la-diffusion-dune-affiche-le-grimant-en-mussolini-20261223_AU55LDQNW5BZ5LAC7UPXZSMFY4/",
+     "published": "2026-12-23T16:04:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c1304e226a",
+   "titleHu": "A biztonság megerősítését kérte a belügyminiszter az ünnepekre",
+   "summaryHu": "Laurent Nuñez a magas terrorkészültség miatt a keresztény imádhelyek és a karácsonyi gyülekezések védelmének fokozását utasította a prefektusoknak.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T14:44:52.000Z",
+   "reports": [
+    {
+     "outlet": "fr-rfi",
+     "title": "France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes",
+     "url": "https://www.rfi.fr/fr/france/20261223-france-laurent-nu%C3%B1ez-demande-aux-pr%C3%A9fets-de-renforcer-la-s%C3%A9curit%C3%A9-pendant-les-f%C3%AAtes",
+     "published": "2026-12-23T14:44:52.000Z"
     }
    ]
   }

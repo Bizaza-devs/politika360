@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "RU",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "ru-meduza",
@@ -92,79 +94,151 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-e095565a1c",
-   "latest": "2026-12-24T07:20:52.000Z",
+   "id": "s-ba37d915a5",
+   "titleHu": "Fűtés nélkül maradt lakások Dudinkában",
+   "summaryHu": "A Krasznojarszki határterületen fekvő Dudinkában a 126 lakóépületből 74-ben állították helyre a központi fűtést egy kommunális hiba után.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:23:53.000Z",
    "reports": [
+    {
+     "outlet": "ru-rbk",
+     "title": "Глава Таймыра назвал число домов в Дудинке, в которые вернули тепло",
+     "url": "https://www.rbc.ru/rbcfreenews/6b2cd1343143405b9f43ea3c",
+     "published": "2026-12-24T08:23:53.000Z"
+    },
+    {
+     "outlet": "ru-novayagazetaeuropeen",
+     "title": "Arctic Russian port town left without heat and water for second day as temperatures reach -24C",
+     "url": "https://novayagazeta.eu/articles/2026/12/23/russian-arctic-port-town-left-without-heat-and-water-for-second-day-as-temperatures-reach-24c-en-news",
+     "published": "2026-12-23T14:43:41.000Z"
+    },
+    {
+     "outlet": "ru-lenta",
+     "title": "«Апокалипсис стал реальностью!» Российская Дудинка третьи сутки живет без света и тепла. Сообщается о двух погибших от холода",
+     "url": "https://lenta.ru/news/2026/12/24/long-apokalipsis-stal-realnostyu-rossiyskaya-dudinka-treti-sutki-zhivet-bez-sveta-i-tepla-soobschaetsya-o-dvuh-pogibshih-ot-holoda/",
+     "published": "2026-12-24T07:51:00.000Z"
+    },
+    {
+     "outlet": "ru-meduzaen",
+     "title": "Residents of Russian Arctic town left without heat and water for second day in subzero temperatures. They’re melting snow to get by.",
+     "url": "https://meduza.io/en/feature/2026/12/23/residents-of-russian-arctic-town-left-without-heat-and-water-for-second-day-in-subzero-temperatures-they-re-melting-snow-to-get-by",
+     "published": "2026-12-23T12:39:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-14241a56e8",
+   "titleHu": "Csökkent a jelzáloghitelek átlagos összege Oroszországban",
+   "summaryHu": "Novemberben 10,9 százalékkal csökkent a jelzáloghitelek átlagos összege az előző év azonos időszakához képest.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T08:17:53.000Z",
+   "reports": [
+    {
+     "outlet": "ru-taszsz",
+     "title": "НБКИ: средний размер ипотечных кредитов в ноябре снизился на 10,9% год к году",
+     "url": "https://tass.ru/nedvizhimost/28448803",
+     "published": "2026-12-24T08:17:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c9f004966d",
+   "titleHu": "Lakásokat és telkeket vett el az állam egy volt moszkvai adóhatósági dolgozótól",
+   "summaryHu": "A Butirszki kerületi bíróság az állam javára ítélte egy volt moszkvai adóhatósági alkalmazott ingatlanjait, és 26 millió rubelt is behajtott rajta.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:17:00.000Z",
+   "reports": [
+    {
+     "outlet": "ru-interfax",
+     "title": "Суд обратил в доход РФ земельные участки и жилье экс-сотрудницы ИФНС по Москве",
+     "url": "https://www.interfax.ru/moscow/1138658",
+     "published": "2026-12-24T08:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-87f3410201",
+   "titleHu": "Vádemelés a moszkvai étkezde tüzének ügyében",
+   "summaryHu": "A nyomozók biztonsági előírásoknak nem megfelelő szolgáltatások nyújtásával vádoltak meg egy animátort a Butler étteremben történt tűz miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:16:00.000Z",
+   "reports": [
+    {
+     "outlet": "ru-interfax",
+     "title": "По делу о пожаре в ресторане Butler предъявили обвинение аниматору",
+     "url": "https://www.interfax.ru/russia/1138659",
+     "published": "2026-12-24T08:16:00.000Z"
+    },
+    {
+     "outlet": "ru-rbk",
+     "title": "СК задержал аниматора после пожара в «Батлере»",
+     "url": "https://www.rbc.ru/rbcfreenews/6b2cd09c97ecf20cc3bb765f",
+     "published": "2026-12-24T08:15:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8d2fb08cb2",
+   "titleHu": "Almaimport-korlátozások lehetősége a Rosselkhoznadzornál",
+   "summaryHu": "Az állategészségügyi hatóság korlátozhatja egyes országokból az alma behozatalát a karantén alá eső kártevők ismételt megjelenése miatt.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T08:09:00.000Z",
+   "reports": [
+    {
+     "outlet": "ru-interfax",
+     "title": "Россельхознадзор может ограничить ввоз яблок из ряда стран из-за выявления карантинных объектов",
+     "url": "https://www.interfax.ru/russia/1138656",
+     "published": "2026-12-24T08:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-de02b9c425",
+   "titleHu": "Hadifoglyok és elesett katonák testének cseréje várható",
+   "summaryHu": "Oroszország és Ukrajna elhunyt katonák testének cseréjét hajtja végre Fehéroroszországban.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T07:38:00.000Z",
+   "reports": [
+    {
+     "outlet": "ru-vedomosztyi",
+     "title": "Россия и Украина проведут в Белоруссии обмен телами погибших военных",
+     "url": "https://www.vedomosti.ru/society/news/2026/12/24/1423524-obmen-pogibshih",
+     "published": "2026-12-24T07:27:36.000Z"
+    },
     {
      "outlet": "ru-theinsider",
      "title": "Россия и Украина обменяют еще 1400 пленных до праздников — Кушнер",
      "url": "https://theins.ru/news/301015",
      "published": "2026-12-24T07:20:52.000Z"
+    },
+    {
+     "outlet": "ru-lenta",
+     "title": "Стало известно о возможном проведении новой гуманитарной акции между Россией и Украиной",
+     "url": "https://lenta.ru/news/2026/12/24/stalo-izvestno-o-vozmozhnom-provedenii-novoy-gumanitarnoy-aktsii-mezhdu-rossiey-i-ukrainoy/",
+     "published": "2026-12-24T07:38:00.000Z"
     }
    ]
   },
   {
-   "id": "s-5661b15835",
-   "latest": "2026-12-24T07:20:00.000Z",
+   "id": "s-e97d31be56",
+   "titleHu": "Pénzbírságot kapott a Moszkvai szórakozóhely",
+   "summaryHu": "A Baszmannij kerületi bíróság megbírságolta a Mesto Mesto klubot egy szeptemberi rapkoncert miatt a tömeges rendezvények szabályainak megsértése miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T07:37:11.000Z",
    "reports": [
     {
-     "outlet": "ru-nyezaviszimajagazeta",
-     "title": "В Вашингтоне после снежной бури свыше 20 тыс. домохозяйств остались без электроснабжения",
-     "url": "https://www.ng.ru/news/853622.html",
-     "published": "2026-12-24T07:20:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d1f21e37af",
-   "latest": "2026-12-24T07:19:42.000Z",
-   "reports": [
-    {
-     "outlet": "ru-taszsz",
-     "title": "ФСБ завела дело о диверсии на объекте ТЭК под Псковом",
-     "url": "https://tass.ru/proisshestviya/28449555",
-     "published": "2026-12-24T07:19:42.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5547eae23f",
-   "latest": "2026-12-24T07:17:51.000Z",
-   "reports": [
-    {
-     "outlet": "ru-tassen",
-     "title": "Banking cybersecurity situation more stable in Russia than in Europe — expert",
-     "url": "https://tass.com/economy/2240373",
-     "published": "2026-12-24T07:17:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-21ded03465",
-   "latest": "2026-12-24T07:17:00.000Z",
-   "reports": [
-    {
-     "outlet": "ru-interfax",
-     "title": "В Нижнекамске осталось заменить окна в 212 квартирах после атак БПЛА",
-     "url": "https://www.interfax.ru/russia/1138642",
-     "published": "2026-12-24T07:17:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-124a09ebc5",
-   "latest": "2026-12-24T07:16:46.000Z",
-   "reports": [
-    {
-     "outlet": "ru-rbk",
-     "title": "Путин назвал стратегическое партнерство основой отношений Москвы и Баку",
-     "url": "https://www.rbc.ru/rbcfreenews/6b2cc3fffdd3800b76a5adb6",
-     "published": "2026-12-24T07:16:46.000Z"
+     "outlet": "ru-novajagazetajevropa",
+     "title": "Клуб «Место Место» оштрафовали за призыв «проверить, выдержит ли» Китай-Город концерт рэпера Madk1d",
+     "url": "https://novayagazeta.eu/articles/2026/12/24/klub-mesto-mesto-oshtrafovali-za-prizyv-proverit-vyderzhit-li-kitai-gorod-kontsert-repera-madk1d-news",
+     "published": "2026-12-24T07:37:11.000Z"
     }
    ]
   },
   {
    "id": "s-d5c82cf3e6",
+   "titleHu": "Milliárdos támogatás regionális infrastrukturális projektekhez",
+   "summaryHu": "Huszonkét orosz régió kapott összesen mintegy 88 milliárd rubelt kincstári infrastrukturális hitelek programjából 2026-ban.",
+   "topic": "Gazdaság",
    "latest": "2026-12-24T07:11:02.000Z",
    "reports": [
     {
@@ -176,67 +250,10 @@
    ]
   },
   {
-   "id": "s-4344b345c1",
-   "latest": "2026-12-24T07:06:00.000Z",
-   "reports": [
-    {
-     "outlet": "ru-lenta",
-     "title": "Власти сделали заявление о последствиях атаки на регион России перед перемирием",
-     "url": "https://lenta.ru/news/2026/12/24/vlasti-sdelali-zayavlenie-o-posledstviyah-ataki-na-region-rossii-pered-peremiriem/",
-     "published": "2026-12-24T07:06:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8a830aadac",
-   "latest": "2026-12-24T07:02:26.000Z",
-   "reports": [
-    {
-     "outlet": "ru-vedomosztyi",
-     "title": "Губернатор Костюк: россияне ждут мира и победы",
-     "url": "https://www.vedomosti.ru/politics/news/2026/12/23/1423335-zhdut-mira-i-pobedi",
-     "published": "2026-12-24T07:02:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f25e376b18",
-   "latest": "2026-12-24T06:58:19.000Z",
-   "reports": [
-    {
-     "outlet": "ru-novajagazetajevropa",
-     "title": "Неполное собрание",
-     "url": "https://novayagazeta.eu/articles/2026/12/24/nepolnoe-sobranie",
-     "published": "2026-12-24T06:58:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c0f6407f3c",
-   "latest": "2026-12-24T06:49:39.000Z",
-   "reports": [
-    {
-     "outlet": "ru-meduza",
-     "title": "ООН временно возглавила Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации",
-     "url": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii",
-     "published": "2026-12-24T06:49:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ea863be4db",
-   "latest": "2026-12-24T06:36:51.000Z",
-   "reports": [
-    {
-     "outlet": "ru-agentsztvo",
-     "title": "Любовница помощника Путина устроилась на работу в «Роснефть» в месяц рождения сына",
-     "url": "https://www.agents.media/lyubovnitsa-pomoshhnika-putina-ustroilas-na-rabotu-v-rosneft-v-mesyats-rozhdeniya-syna/",
-     "published": "2026-12-24T06:36:51.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-3a69826190",
+   "titleHu": "Börtönbüntetés külföldi finanszírozás miatt a Krímben",
+   "summaryHu": "Egy ukrán állampolgárt 11 év börtönre ítéltek a Krímben egy idegen államnak nyújtott pénzügyi segítség ügyében.",
+   "topic": "Igazságügy",
    "latest": "2026-12-23T18:29:16.000Z",
    "reports": [
     {
@@ -248,38 +265,17 @@
    ]
   },
   {
-   "id": "s-db2d514c6b",
-   "latest": "2026-12-23T18:14:28.000Z",
+   "id": "s-8acbeedfaa",
+   "titleHu": "Kémkedés miatt letartóztatott fehérorosz állampolgár Moszkvában",
+   "summaryHu": "Moszkvában letartóztattak egy 20 éves fehérorosz állampolgárt, aki dezertált az orosz hadseregből, és kémkedéssel gyanúsítják.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T15:15:56.000Z",
    "reports": [
     {
-     "outlet": "ru-meduzaen",
-     "title": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
-     "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
-     "published": "2026-12-23T18:14:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b4af7a254a",
-   "latest": "2026-12-23T16:43:04.000Z",
-   "reports": [
-    {
-     "outlet": "ru-themoscowtimes",
-     "title": "Sochi Ski Season Opens to Thin Crowds",
-     "url": "https://www.themoscowtimes.com/2026/12/23/sochi-ski-season-opens-to-thin-crowds-a812608",
-     "published": "2026-12-23T16:43:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-acf8500d20",
-   "latest": "2026-12-23T15:04:09.000Z",
-   "reports": [
-    {
-     "outlet": "ru-verstka",
-     "title": "Еврокомиссия призвала Сербию прекратить выдавать россиянам гражданство «в интересах республики»",
-     "url": "https://verstka.media/evrokomissiya-prizvala-serbiyu-prekratit-vydavat-rossiyanam-grazhdanstvo-v-interesah-respubliki",
-     "published": "2026-12-23T15:04:09.000Z"
+     "outlet": "ru-mediazona",
+     "title": "В Москве по делу о шпионаже арестовали 20‑летнего беларуса, дезертировавшего из российской армии",
+     "url": "https://zona.media/news/2026/12/23/kartel",
+     "published": "2026-12-23T15:15:56.000Z"
     }
    ]
   }

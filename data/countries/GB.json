@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "GB",
- "generatedAt": "2026-12-24T08:11:36.077Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "gb-bbc",
@@ -107,19 +109,10 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-b64a4496ad",
-   "latest": "2026-12-24T08:04:35.000Z",
-   "reports": [
-    {
-     "outlet": "gb-mail",
-     "title": "The two neighbours at war after HALF of semi-detached was illegally demolished: Police are called in over 'harassment' claims as new owner tries to rebuild missing home",
-     "url": "https://www.dailymail.com/news/article-16387737/Police-called-bitter-row-two-neighbours-semi-detached-house.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "published": "2026-12-24T08:04:35.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-c0be90c3a0",
+   "titleHu": "Több gyermek vállalására szólított fel Bridget Phillipson",
+   "summaryHu": "Bridget Phillipson esélyegyenlőségi miniszter szerint a rekord alacsony születésszám az egész társadalomra hatással van, miközben az elöregedő népesség fenntartása miatt az Egyesült Királyság migrációra utalhat.",
+   "topic": "Társadalom",
    "latest": "2026-12-24T07:59:13.000Z",
    "reports": [
     {
@@ -131,127 +124,10 @@
    ]
   },
   {
-   "id": "s-d3058dc3a3",
-   "latest": "2026-12-24T07:31:00.000Z",
-   "reports": [
-    {
-     "outlet": "gb-express",
-     "title": "New Andy Burnham 'three-year rule' plan for unmarried couples' living together update",
-     "url": "https://www.express.co.uk/finance/personalfinance/2276726/new-three-year-rule-proposed-unmarried-couples-england-wales",
-     "published": "2026-12-24T07:31:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-26fd86885c",
-   "latest": "2026-12-24T07:30:20.000Z",
-   "reports": [
-    {
-     "outlet": "gb-eveningstandard",
-     "title": "Andy Burnham delivers Christmas message from homelessness charity in London",
-     "url": "https://www.standard.co.uk/news/politics/andy-burnham-christmas-message-homelessness-b1310110.html",
-     "published": "2026-12-24T07:30:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-90b1959ae1",
-   "latest": "2026-12-24T07:03:00.000Z",
-   "reports": [
-    {
-     "outlet": "gb-theherald",
-     "title": "John Swinney pays tribute to emergency workers in Christmas message",
-     "url": "https://www.heraldscotland.com/news/26845079.john-swinney-delivers-christmas-message-scotland/?ref=rss",
-     "published": "2026-12-24T07:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c36e539b03",
-   "latest": "2026-12-24T07:00:47.000Z",
-   "reports": [
-    {
-     "outlet": "gb-conservativehome",
-     "title": "The only thing I want for Christmas is time",
-     "url": "https://conservativehome.com/2026/12/24/the-only-thing-i-want-for-christmas-is-time/",
-     "published": "2026-12-24T07:00:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3b8618a225",
-   "latest": "2026-12-24T06:48:57.000Z",
-   "reports": [
-    {
-     "outlet": "gb-independent",
-     "title": "Nigel Farage says tax authorities are ‘all over’ him",
-     "url": "https://www.independent.co.uk/news/uk/politics/nigel-farage-tax-joe-lonsdale-american-optimist-b3107971.html",
-     "published": "2026-12-24T06:48:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ddba9e0b93",
-   "latest": "2026-12-24T06:08:43.000Z",
-   "reports": [
-    {
-     "outlet": "gb-bbc",
-     "title": "£50k reward offered in hunt for ex-minister's stolen medals",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T06:08:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-356678aaa0",
-   "latest": "2026-12-24T06:00:57.000Z",
-   "reports": [
-    {
-     "outlet": "gb-thescotsman",
-     "title": "Scotland-Northern Ireland border checks may be bizarre but they are necessary",
-     "url": "https://www.scotsman.com/news/opinion/columnists/scotland-northern-ireland-border-checks-may-be-bizarre-but-they-are-necessary-9525474",
-     "published": "2026-12-24T06:00:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-40af5c8c9b",
-   "latest": "2026-12-24T06:00:04.000Z",
-   "reports": [
-    {
-     "outlet": "gb-gbnews",
-     "title": "The left's war on British culture has reached our children's Christmas carols",
-     "url": "https://www.gbnews.com/opinion/left-snp-labour-british-culture-children-christmas-carols-joy-morrissey",
-     "published": "2026-12-24T06:00:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-947c15c31b",
-   "latest": "2026-12-24T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "gb-belfasttelegraph",
-     "title": "Turkey dinner, a video call and hours locked in his cell: What Jeffrey Donaldson’s first Christmas in prison will look like",
-     "url": "https://www.belfasttelegraph.co.uk/news/turkey-dinner-a-video-call-and-hours-locked-in-his-cell-what-jeffrey-donaldsons-first-christmas-in-prison-will-look-like/a/166618284.html",
-     "published": "2026-12-24T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-281e04ed05",
-   "latest": "2026-12-24T05:59:00.000Z",
-   "reports": [
-    {
-     "outlet": "gb-sky",
-     "title": "What your nativity role says about your politics",
-     "url": "https://news.sky.com/story/what-your-nativity-role-says-about-your-politics-13626738",
-     "published": "2026-12-24T05:59:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-9fb49f97fd",
+   "titleHu": "Megkétszereződtek az előregyártott kínai acél behozatalai",
+   "summaryHu": "A Kínából érkező olcsó acéltermékek beáramlása egzisztenciális fenyegetést jelent a hazai iparra nézve a kereskedelmi védőintézkedések ellenére.",
+   "topic": "Gazdaság",
    "latest": "2026-12-24T05:00:27.000Z",
    "reports": [
     {
@@ -263,38 +139,62 @@
    ]
   },
   {
-   "id": "s-2edb13aa2c",
-   "latest": "2026-12-24T02:00:02.000Z",
+   "id": "s-2e009c6635",
+   "titleHu": "Megvétózhatja Argentína kereskedelmi egyezményét az Egyesült Királyság",
+   "summaryHu": "Brit vétó fenyeget az Argentínával kötendő kereskedelmi megállapodásban a Falkland-szigetek hovatartozása miatt.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-23T19:24:06.000Z",
    "reports": [
     {
-     "outlet": "gb-newstatesman",
-     "title": "Inside Burnham’s battle to end rough sleeping",
-     "url": "https://www.newstatesman.com/politics/society/2026/12/inside-burnhams-battle-to-end-rough-sleeping",
-     "published": "2026-12-24T02:00:02.000Z"
+     "outlet": "gb-independent",
+     "title": "Britain ‘could veto’ Argentina joining trade deal over Falklands stance",
+     "url": "https://www.independent.co.uk/news/uk/politics/falkland-islands-uk-government-trade-deal-b3107729.html",
+     "published": "2026-12-23T19:24:06.000Z"
     }
    ]
   },
   {
-   "id": "s-7d7d7ef235",
-   "latest": "2026-12-24T00:04:52.000Z",
-   "reports": [
-    {
-     "outlet": "gb-unherd",
-     "title": "The case for re-enchantment",
-     "url": "https://unherd.com/2026/12/the-case-for-re-enchantment/?edition=us",
-     "published": "2026-12-24T00:04:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-98d9937357",
-   "latest": "2026-12-24T00:01:46.000Z",
+   "id": "s-c19159f931",
+   "titleHu": "Nyolcmillió fontot kerestek a brit képviselők mellékállásokból",
+   "summaryHu": "Több mint száz parlamenti képviselő szerzett bevételt mellékállásból és szabadúszó munkából az év során.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T18:00:38.000Z",
    "reports": [
     {
      "outlet": "gb-guardian",
-     "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-     "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-     "published": "2026-12-24T00:01:46.000Z"
+     "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+     "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+     "published": "2026-12-23T18:00:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-332640db73",
+   "titleHu": "Államilag finanszírozott fegyveres védelmet kap Nigel Farage",
+   "summaryHu": "Fokozott fenyegetések miatt kap államilag finanszírozott fegyveres biztonsági őrizetet a Reform UK vezetője.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T16:53:24.000Z",
+   "reports": [
+    {
+     "outlet": "gb-bbc",
+     "title": "Farage to receive state-funded armed security after increase in threats",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:53:24.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-022a97bc02",
+   "titleHu": "Nem hátrált meg a kormány a stormonti költségvetési tárgyalásokon",
+   "summaryHu": "Másfél milliárd font plusz finanszírozást ajánlott fel a kormány a három évre szóló megállapodásban az Észak-írországi Végrehajtó Testületnek.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T16:34:01.000Z",
+   "reports": [
+    {
+     "outlet": "gb-bbc",
+     "title": "Burnham says government did not buckle in Stormont budget negotiations",
+     "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:34:01.000Z"
     }
    ]
   }

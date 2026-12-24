@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "LT",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "lt-lrt",
@@ -42,67 +44,31 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-1ea9a1767e",
-   "latest": "2026-12-24T07:17:58.000Z",
+   "id": "s-47b9f76671",
+   "titleHu": "Rövidebb nyitvatartás és zárvatartás a boltokban karácsonykor",
+   "summaryHu": "Szenteste a Maxima, az Iki, a Rimi és a Lidl áruházak, valamint az Akropolis bevásárlóközpontok rövidebb ideig tartanak nyitva. December huszonötödikén, karácsony első napján az ország összes boltja zárva tart.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:00:26.000Z",
    "reports": [
     {
      "outlet": "lt-bernardinai",
-     "title": "„SpaceX“ patvirtino „Starlink“ ir „Starshield“ paslaugų suvaržymus Ukrainoje",
-     "url": "https://www.bernardinai.lt/spacex-patvirtino-starlink-ir-starshield-paslaugu-suvarzymus-ukrainoje/",
-     "published": "2026-12-24T07:17:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f867145246",
-   "latest": "2026-12-24T07:11:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrt",
-     "title": "Liberalai: planas atleisti LRT vadovę užmeta Lietuvai dėmę prieš visą Europą",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3154021/liberalai-planas-atleisti-lrt-vadove-uzmeta-lietuvai-deme-pries-visa-europa",
-     "published": "2026-12-24T07:11:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9096b2006e",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-vz",
-     "title": "Estijos statybininkas ėmėsi verslo kartu su „WikiLeaks“ partijos įkūrėju",
-     "url": "https://www.vz.lt/statyba-ir-nt/2026/12/24/estijos-statybininkas-emesi-verslo-kartu-su-wikileaks-partijos-ikureju-594418",
-     "published": "2026-12-24T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6ee0e83a19",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
+     "title": "Prekybos tinklai per Kūčias dirbs trumpiau, pirmąją Kalėdų dieną visos parduotuvės bus uždarytos",
+     "url": "https://www.bernardinai.lt/prekybos-tinklai-per-kucias-dirbs-trumpiau-pirmaja-kaledu-diena-visos-parduotuves-bus-uzdarytos/",
+     "published": "2026-12-24T08:00:26.000Z"
+    },
     {
      "outlet": "lt-madeinvilnius",
-     "title": "Dėl Bernardinų bažnyčioje laikomų avių kreiptasi į tarnybą: prašoma jas išlaisvinti",
-     "url": "https://madeinvilnius.lt/naujienos/miestas/del-bernardinu-baznycioje-laikomu-aviu-kreiptasi-i-tarnyba-prasoma-jas-islaisvinti/",
-     "published": "2026-12-24T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6d55a24f63",
-   "latest": "2026-12-24T06:55:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrt",
-     "title": "Prasidedant šventėms pagalbos tarnybos stiprina pajėgas, įspėja dėl gaisrų skaičiaus",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3154019/prasidedant-sventems-pagalbos-tarnybos-stiprina-pajegas-ispeja-del-gaisru-skaiciaus",
-     "published": "2026-12-24T06:55:00.000Z"
+     "title": "Parduotuvių darbo laikas per Kūčias – iki kada dar galima apsipirkti?",
+     "url": "https://madeinvilnius.lt/verslas/vilniaus-rinka/parduotuviu-darbo-laikas-per-kucias-iki-kada-dar-galima-apsipirkti/",
+     "published": "2026-12-24T06:00:00.000Z"
     }
    ]
   },
   {
    "id": "s-120e3f81b8",
+   "titleHu": "A minisztérium a klaipėdai kórház igazgatójának leváltását kezdeményezi",
+   "summaryHu": "Az Egészségügyi Minisztérium hivatalos levélben kezdeményezte Audrius Šimaitis, a Klaipėdai Egyetemi Kórház vezérigazgatójának az eltávolítását a pozíciójából.",
+   "topic": "Belpolitika",
    "latest": "2026-12-24T06:45:17.000Z",
    "reports": [
     {
@@ -114,55 +80,10 @@
    ]
   },
   {
-   "id": "s-01d706d4c0",
-   "latest": "2026-12-24T06:44:03.000Z",
-   "reports": [
-    {
-     "outlet": "lt-15min",
-     "title": "Per šventes ugniagesiai ir medikai ruošiasi darbymečiui – įspėja dėl išaugusio gaisrų pavojaus",
-     "url": "https://www.15min.lt/naujiena/aktualu/lietuva/prasidedant-sventems-pagalbos-tarnybos-stiprina-pajegas-ispeja-del-isaugancio-gaisru-skaiciaus-56-2836050?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2026-12-24T06:44:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-db8cf9040b",
-   "latest": "2026-12-24T06:40:52.000Z",
-   "reports": [
-    {
-     "outlet": "lt-15min",
-     "title": "Šventinis rytas Kaune prasidėjo avarija – automobilis rėžėsi į pastatą",
-     "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/sventinis-rytas-kaune-prasidejo-avarija-automobilis-rezesi-i-pastata-59-2836048?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2026-12-24T06:40:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-64047ee2c4",
-   "latest": "2026-12-24T06:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-madeinvilnius",
-     "title": "Ko negalima daryti per Kūčias? Senoliai tikėjo, kad tai gali užtraukti nelaimę visiems metams",
-     "url": "https://madeinvilnius.lt/naujienos/lietuvos-naujienos/ko-negalima-daryti-per-kucias-senoliai-tikejo-kad-tai-gali-uztraukti-nelaime-visiems-metams/",
-     "published": "2026-12-24T06:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c39f7d424e",
-   "latest": "2026-12-24T06:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-vz",
-     "title": "„Nvidia“ lustų skandalas gilina nesutarimus D. Trumpo partijoje",
-     "url": "https://www.vz.lt/verslo-aplinka/2026/12/24/nvidia-lustu-skandalas-gilina-nesutarimus-d-trumpo-partijoje-594485",
-     "published": "2026-12-24T06:15:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-8f7edb342a",
+   "titleHu": "Kęstutis Budrys a Oroszország elleni nyomás fokozását sürgeti",
+   "summaryHu": "Miután a finn vadászgépek lelőttek egy orosz légtérbe hatoló objektumot, a külügyminiszter a szankciók szigorítását és Ukrajna támogatásának növelését követelte.",
+   "topic": "Külpolitika",
    "latest": "2026-12-24T06:12:57.000Z",
    "reports": [
     {
@@ -174,62 +95,62 @@
    ]
   },
   {
-   "id": "s-3f47f5c9f4",
-   "latest": "2026-12-24T06:04:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrt",
-     "title": "Seimo pirmininkas Juozas Olekas: „Didžiausia Kalėdų dovana yra mūsų dėmesys vieni kitiems“",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3153316/seimo-pirmininkas-juozas-olekas-didziausia-kaledu-dovana-yra-musu-demesys-vieni-kitiems",
-     "published": "2026-12-24T06:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-098f528397",
-   "latest": "2026-12-24T06:00:00.000Z",
+   "id": "s-c3683b813a",
+   "titleHu": "Külföldi azonos nemű házasságok regisztrálásáról döntött a bíróság",
+   "summaryHu": "A Legfelsőbb Közigazgatási Bíróság szerdai határozata értelmében Litvánia nem utasíthatja el a külföldön kötött azonos nemű házasságok hazai nyilvántartásba vételét kizárólag a felek neme miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T13:12:00.000Z",
    "reports": [
     {
      "outlet": "lt-lrten",
-     "title": "Which Lithuanian cities went all out on Christmas? – photos",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3152425/which-lithuanian-cities-went-all-out-on-christmas-photos",
-     "published": "2026-12-24T06:00:00.000Z"
+     "title": "Lithuanian court says authorities must register same-sex marriages performed abroad",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3153315/lithuanian-court-says-authorities-must-register-same-sex-marriages-performed-abroad",
+     "published": "2026-12-23T13:12:00.000Z"
     }
    ]
   },
   {
-   "id": "s-5056acf67e",
-   "latest": "2026-12-24T06:00:00.000Z",
+   "id": "s-a0632da38b",
+   "titleHu": "Visszafogottabb gazdasági növekedést valószínűsít a jegybank",
+   "summaryHu": "A litván központi bank a gyengébb lakossági fogyasztás és az export lassulása miatt 2,2 százalékra mérsékelte a 2027-es gazdasági növekedési előrejelzését.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T11:12:00.000Z",
    "reports": [
     {
      "outlet": "lt-lrten",
-     "title": "Forget panettone: Lithuanian baker tries to bring back old recipes",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3152346/forget-panettone-lithuanian-baker-tries-to-bring-back-old-recipes",
-     "published": "2026-12-24T06:00:00.000Z"
+     "title": "Bank of Lithuania cuts 2027 economic growth forecast to 2.2%, inflation to remain elevated",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3153229/bank-of-lithuania-cuts-2027-economic-growth-forecast-to-2-2-inflation-to-remain-elevated",
+     "published": "2026-12-23T11:12:00.000Z"
     }
    ]
   },
   {
-   "id": "s-7b6da5481b",
-   "latest": "2026-12-23T14:25:00.000Z",
+   "id": "s-993f2f598f",
+   "titleHu": "Törvényjavaslat érkezett a litván személynevek helyesírásáról",
+   "summaryHu": "Hatvan parlamenti képviselő írta alá azt a törvénymódosítási tervezetet, amely a litván személynevek hagyományos formájának rögzítését célozza.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T10:21:42.000Z",
    "reports": [
     {
      "outlet": "lt-alkas",
-     "title": "Kalėdų ekonomika: šiemet pirkiniams lietuviai išleis apie 125 eurus",
-     "url": "https://alkas.lt/2026/12/23/kaledu-ekonomika-siemet-pirkiniams-lietuviai-isleis-apie-125-eurus/",
-     "published": "2026-12-23T14:25:00.000Z"
+     "title": "Kalėdinė dovana lietuvių kalbai – 60 Seimo narių parašų!",
+     "url": "https://alkas.lt/2026/12/23/kaledine-dovana-lietuviu-kalbai-60-seimo-nariu-parasu/",
+     "published": "2026-12-23T10:21:42.000Z"
     }
    ]
   },
   {
-   "id": "s-40ad66109d",
-   "latest": "2026-12-23T13:51:00.000Z",
+   "id": "s-3d9103bbe1",
+   "titleHu": "Kiberbiztonsági incidens érte a védelmi minisztériumot és a hadsereget",
+   "summaryHu": "Robertas Kaunas védelmi miniszter megerősítése szerint a Microsoft rendszereinek globális sérülékenysége a litván védelmi tárca és a katonaság szervereit, valamint a dolgozók e-mail fiókjait is érintette.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T07:25:00.000Z",
    "reports": [
     {
-     "outlet": "lt-alkas",
-     "title": "Kaip paragauti visų 12 Kūčių patiekalų ir nepersivalgyti? Gydytojo dietologo gudrybės",
-     "url": "https://alkas.lt/2026/12/23/kaip-paragauti-visu-12-kuciu-patiekalu-ir-nepersivalgyti-gydytojo-dietologo-gudrybes/",
-     "published": "2026-12-23T13:51:00.000Z"
+     "outlet": "lt-lrten",
+     "title": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+     "published": "2026-12-23T07:25:00.000Z"
     }
    ]
   }

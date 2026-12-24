@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "MT",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:23:50.282Z",
+ "translatedAt": "2026-12-24T08:23:50.282Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "mt-times",
@@ -59,10 +61,43 @@
    "url": "https://www.illum.com.mt"
   }
  ],
- "failed": [],
+ "failed": [
+  "mt-shift",
+  "mt-gozo"
+ ],
  "stories": [
   {
+   "id": "s-6f8a171928",
+   "titleHu": "Óvadék ellenében szabadlábra helyezték a bántalmazással vádolt férfit",
+   "summaryHu": "Óvadékot és személyes garanciát követően szabadlábra engedték James Manfrét, akit egy vallettai verekedés során rendőrtiszt megtámadásával és halálos fenyegetésével vádolnak.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:08:33.000Z",
+   "reports": [
+    {
+     "outlet": "mt-newsbook",
+     "title": "Man facing 16 charges over Valletta brawl granted bail",
+     "url": "https://newsbook.com.mt/en/man-facing-16-charges-over-valletta-brawl-granted-bail/",
+     "published": "2026-12-24T08:08:33.000Z"
+    },
+    {
+     "outlet": "mt-lovin",
+     "title": "Man Accused Of Assaulting Police Officers In Valletta Brawl Granted Bail",
+     "url": "https://lovinmalta.com/court/man-accused-of-assaulting-police-officers-in-valletta-brawl-granted-bail/",
+     "published": "2026-12-23T13:36:56.000Z"
+    },
+    {
+     "outlet": "mt-illum",
+     "title": "Jingħata l-ħelsien mill-arrest wara ġlieda fil-Belt li fiha allegatament ġew aggrediti Pulizija",
+     "url": "https://www.illum.com.mt/ahbarijiet/qrati_u_pulizija/76902/jingata_lelsien_millarrest_wara_lieda_filbelt_li_fiha_allegatament_ew_aggrediti_pulizija",
+     "published": "2026-12-23T14:34:08.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-4f9737aa6a",
+   "titleHu": "A Költségvetési Tanács véleményt mondott a büdzsécsomagról",
+   "summaryHu": "A Máltai Költségvetési Tanács decemberi értékelése szerint az ország hiány- és adósságrámutatói az európai uniós referenciaértékek alatt maradtak.",
+   "topic": "Gazdaság",
    "latest": "2026-12-24T07:19:45.000Z",
    "reports": [
     {
@@ -74,182 +109,68 @@
    ]
   },
   {
-   "id": "s-6af03bf66b",
-   "latest": "2026-12-24T07:12:53.000Z",
-   "reports": [
-    {
-     "outlet": "mt-themaltabusinessweek",
-     "title": "Is Spain economy galloping like that of Malta",
-     "url": "https://maltabusinessweekly.com/is-spain-economy-galloping-like-that-of-malta/31450/",
-     "published": "2026-12-24T07:12:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-afd2e16bca",
-   "latest": "2026-12-24T07:06:32.000Z",
-   "reports": [
-    {
-     "outlet": "mt-cde",
-     "title": "The Malta Bankers’ Association Notes That Sensible Financial Preparedness Is Important, but There Is No Cause for Alarm",
-     "url": "https://cde.news/the-malta-bankers-association-notes-that-sensible-financial-preparedness-is-important-but-there-is-no-cause-for-alarm/",
-     "published": "2026-12-24T07:06:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-30ebd9582a",
-   "latest": "2026-12-24T07:02:19.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook2",
-     "title": "Sewwieq ta’ mutur iweġġa’ gravi fil-Marsa",
-     "url": "https://newsbook.com.mt/sewwieq-ta-mutur-iwegga-gravi-fil-marsa-2/",
-     "published": "2026-12-24T07:02:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b67fd232f5",
-   "latest": "2026-12-24T07:02:00.000Z",
-   "reports": [
-    {
-     "outlet": "mt-times",
-     "title": "December 24: The front page of Times of Malta 10, 25 and 50 years ago",
-     "url": "https://timesofmalta.com/article/december-24-front-page-times-malta-10-25-50-years-ago.1138690",
-     "published": "2026-12-24T07:02:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a20c46f977",
-   "latest": "2026-12-24T06:47:38.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook2",
-     "title": "Il-veterinarji fir-Renju Unit se jkunu obbligati jippubblikaw il-prezzijiet tagħhom",
-     "url": "https://newsbook.com.mt/il-veterinarji-fir-renju-unit-se-jkunu-obbligati-jippubblikaw-il-prezzijiet-taghhom/",
-     "published": "2026-12-24T06:47:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a706b7ade7",
-   "latest": "2026-12-24T06:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "mt-cde",
-     "title": "Zelensky open to longer truce as ceasefire begins after deadly Russian barrage",
-     "url": "https://cde.news/zelensky-open-to-longer-truce-as-ceasefire-begins-after-deadly-russian-barrage/",
-     "published": "2026-12-24T06:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-558ae8e456",
-   "latest": "2026-12-24T06:00:00.000Z",
+   "id": "s-e37f2c5dc4",
+   "titleHu": "A börtönbe bekerülő mobiltelefonokról kérdezi a minisztert az ellenzék",
+   "summaryHu": "Az ellenzék a börtön biztonsági intézkedéseinek tisztázását követeli Glenn Bedingfield belügyminisztertől, miután három hónap alatt az ötödik mobiltelefont találták meg a kordini büntetés-végrehajtási intézetben.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T14:17:00.000Z",
    "reports": [
     {
      "outlet": "mt-illum",
-     "title": "Darba, f’Milied Malti… vjaġġ lura lejn l-1948",
-     "url": "https://www.illum.com.mt/ahbarijiet/socjali/76904/darba_fmilied_malti_vja_lura_lejn_l1948",
-     "published": "2026-12-24T06:00:00.000Z"
+     "title": "Il-PN jisfida lil Bedingfield jispjega kif qed jidħlu l-mobiles fil-ħabs",
+     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76901/ilpn_jisfida_lil_bedingfield_jispjega_kif_qed_jidlu_lmobiles_filabs",
+     "published": "2026-12-23T14:17:00.000Z"
     }
    ]
   },
   {
-   "id": "s-9c2f5026c6",
-   "latest": "2026-12-24T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "mt-times",
-     "title": "Man allegedly throws twin babies from third-floor apartment window in Paris",
-     "url": "https://timesofmalta.com/article/man-allegedly-throws-twin-babies-thirdfloor-apartment-window-paris.1138998",
-     "published": "2026-12-24T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8cb01c1c9e",
-   "latest": "2026-12-24T05:46:39.000Z",
-   "reports": [
-    {
-     "outlet": "mt-gozo",
-     "title": "Gozo Epiphany Concert to feature Glen Vella at St Anthony Friary",
-     "url": "https://gozo.news/129618/gozo-epiphany-concert-to-feature-glen-vella-at-st-anthony-friary/",
-     "published": "2026-12-24T05:46:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e1ae101461",
-   "latest": "2026-12-24T03:33:23.000Z",
-   "reports": [
-    {
-     "outlet": "mt-gozo",
-     "title": "Gozo pharmacies open in Victoria and Xaghra Christmas Day",
-     "url": "https://gozo.news/129616/gozo-pharmacies-open-in-victoria-and-xaghra-christmas-day/",
-     "published": "2026-12-24T03:33:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e0b931f84c",
-   "latest": "2026-12-23T18:46:00.000Z",
-   "reports": [
-    {
-     "outlet": "mt-illum",
-     "title": "L-Istrina minn Ta’ Qali din is-sena: il-President iżżur l-aħħar tħejjijiet",
-     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76908/listrina_minn_ta_qali_din_issena_ilpresident_iur_laar_tejjijiet",
-     "published": "2026-12-23T18:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2d3d6a2523",
-   "latest": "2026-12-23T17:37:46.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook",
-     "title": "Keep some cash, but no need for panic – Malta bankers",
-     "url": "https://newsbook.com.mt/en/keep-some-cash-but-no-need-for-panic-malta-bankers/",
-     "published": "2026-12-23T17:37:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8636330e55",
-   "latest": "2026-12-23T17:10:10.000Z",
-   "reports": [
-    {
-     "outlet": "mt-shift",
-     "title": "Clyde Caruana widens cash deficit by 32 per cent in a year",
-     "url": "https://theshiftnews.com/2026/12/23/clyde-caruana-widens-cash-deficit-by-32-per-cent-in-a-year/",
-     "published": "2026-12-23T17:10:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d1dcfa9c82",
-   "latest": "2026-12-23T16:30:54.000Z",
-   "reports": [
-    {
-     "outlet": "mt-lovin",
-     "title": "‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage",
-     "url": "https://lovinmalta.com/news/local/rising-stars-concert-series-to-give-young-maltese-musicians-a-professional-stage/",
-     "published": "2026-12-23T16:30:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c61fbae1e7",
-   "latest": "2026-12-23T14:04:36.000Z",
+   "id": "s-8285c063e0",
+   "titleHu": "Máltán volt a legalacsonyabb a megújuló energia aránya az EU-ban",
+   "summaryHu": "A harmadik negyedévben Máltán regisztrálták a legalacsonyabb arányú megújuló energiából előállított villamos energiát az Európai Unióban.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T13:13:19.000Z",
    "reports": [
     {
      "outlet": "mt-businessnow",
-     "title": "Government expenditure rises by over €1 billion in first 11 months of 2026",
-     "url": "https://businessnow.mt/government-expenditure-rises-by-over-e1-billion-in-first-11-months-of-2026/",
-     "published": "2026-12-23T14:04:36.000Z"
+     "title": "Malta records EU’s lowest share of electricity from renewable sources in Q3 of 2026",
+     "url": "https://businessnow.mt/malta-records-eus-lowest-share-of-electricity-from-renewable-sources-in-q3-of-2026/",
+     "published": "2026-12-23T13:13:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1ecfe3ca32",
+   "titleHu": "Harminchét év börtönre ítéltek egy férfit gyilkosság miatt",
+   "summaryHu": "Mohamed Hamdant 37 év börtönbüntetésre ítélték Jean Paul Busuttil 2025 júniusában elkövetett bidnijai meggyilkolásáért, miután beismerte tettét.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T12:27:07.000Z",
+   "reports": [
+    {
+     "outlet": "mt-lovin",
+     "title": "Mohamed Hamdan Sentenced To 37 Years In Prison For Murder Of Jean Paul Busuttil",
+     "url": "https://lovinmalta.com/court/mohamed-hamdan-sentenced-to-37-years-in-prison-for-murder-of-jean-paul-busuttil/",
+     "published": "2026-12-23T12:01:53.000Z"
+    },
+    {
+     "outlet": "mt-illum",
+     "title": "Mohammed Hamdan ikkundannat 37 sena ħabs għall-qtil ta’ Jean Paul Busuttil",
+     "url": "https://www.illum.com.mt/ahbarijiet/qrati_u_pulizija/76898/mohammed_hamdan_ikkundannat_37_sena_abs_gallqtil_ta_jean_paul_busuttil",
+     "published": "2026-12-23T12:27:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6bbcadc640",
+   "titleHu": "Két egész négy tized százalék maradt az infláció novemberben",
+   "summaryHu": "Novemberben is 2,4 százalékos maradt az inflációs ráta Máltán, miközben a lakhatási és otthonfenntartási költségek tovább növekedtek.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T10:32:28.000Z",
+   "reports": [
+    {
+     "outlet": "mt-businessnow",
+     "title": "Inflation remains at 2.4% in November as housing costs continue to rise",
+     "url": "https://businessnow.mt/inflation-remains-at-2-4-in-november-as-housing-costs-continue-to-rise/",
+     "published": "2026-12-23T10:32:28.000Z"
     }
    ]
   }
