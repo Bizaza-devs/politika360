@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "code": "BG",
+ "generatedAt": "2026-12-24T00:39:48.540Z",
+ "outlets": [
+  {
+   "id": "bg-dnevnik",
+   "name": "Dnevnik",
+   "url": "https://www.dnevnik.bg"
+  },
+  {
+   "id": "bg-novinite",
+   "name": "Novinite",
+   "url": "https://www.novinite.com"
+  },
+  {
+   "id": "bg-actualno",
+   "name": "Actualno",
+   "url": "https://www.actualno.com"
+  },
+  {
+   "id": "bg-offnews",
+   "name": "OFFNews",
+   "url": "https://offnews.bg"
+  },
+  {
+   "id": "bg-24chasa",
+   "name": "24 Csasza",
+   "url": "https://www.24chasa.bg"
+  },
+  {
+   "id": "bg-fakti",
+   "name": "Fakti.bg",
+   "url": "https://fakti.bg"
+  },
+  {
+   "id": "bg-dnes",
+   "name": "Dnes.bg",
+   "url": "https://www.dnes.bg"
+  },
+  {
+   "id": "bg-focus",
+   "name": "Focus",
+   "url": "https://www.focus-news.net"
+  },
+  {
+   "id": "bg-kapital",
+   "name": "Kapital",
+   "url": "https://www.capital.bg"
+  },
+  {
+   "id": "bg-dirbg",
+   "name": "Dir.bg",
+   "url": "https://dnes.dir.bg"
+  },
+  {
+   "id": "bg-vestibg",
+   "name": "Vesti.bg",
+   "url": "https://www.vesti.bg"
+  }
+ ],
+ "failed": [
+  "bg-dirbg"
+ ],
+ "stories": [
+  {
+   "id": "s-123d0551d7",
+   "latest": "2026-12-24T00:14:37.000Z",
+   "reports": [
+    {
+     "outlet": "bg-fakti",
+     "title": "На 24 декември 1871 г. в Кайро се състои световната премиера на „Аида“ от Джузепе Верди",
+     "url": "https://fakti.bg/kultura-art/1112669-na-24-dekemvri-1871-g-v-kairo-se-sastoi-svetovnata-premiera-na-aida-ot-djuzepe-verdi",
+     "published": "2026-12-24T00:14:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f24313650d",
+   "latest": "2026-12-24T00:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-24chasa",
+     "title": "Филмът „Изкуствен\" разказва за раждането на AI и изпускането му от бутилката",
+     "url": "https://www.24chasa.bg/ozhivlenie/article/24122079",
+     "published": "2026-12-24T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ade8a64296",
+   "latest": "2026-12-24T00:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnes",
+     "title": "За първи път: Шимпанзе получи животоспасяващ пейсмейкър",
+     "url": "https://www.dnes.bg/a/2-svyat/746926-za-parvi-pat-shimpanze-poluchi-zhivotospasyavasht-peysmeykar",
+     "published": "2026-12-24T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-99e2a6c593",
+   "latest": "2026-12-23T23:30:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnes",
+     "title": "Приказна студена луна на Бъдни вечер променя живота на част от зодиите",
+     "url": "https://www.dnes.bg/a/448-svobodno-vreme/746895-prikazna-studena-luna-na-badni-vecher-promenya-zhivota-na-chast-ot-zodiite",
+     "published": "2026-12-23T23:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e4ea05523c",
+   "latest": "2026-12-23T23:14:34.000Z",
+   "reports": [
+    {
+     "outlet": "bg-fakti",
+     "title": "24 декември 2015 г.: Преврат в ДПС - изключването на Лютви Местан",
+     "url": "https://fakti.bg/bulgaria/1112666-24-dekemvri-2015-g-prevrat-v-dps-izkluchvaneto-na-lutvi-mestan",
+     "published": "2026-12-23T23:14:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6e1b9ee465",
+   "latest": "2026-12-23T22:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-actualno",
+     "title": "Часове преди примирието: Украйна и Русия си размениха въздушни удари (ВИДЕО)",
+     "url": "https://www.actualno.com/europe/chasove-predi-primirieto-ukrajna-i-rusija-si-razmeniha-vyzdushni-udari-video-news_2679585.html",
+     "published": "2026-12-23T22:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4565f9d464",
+   "latest": "2026-12-23T22:18:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-actualno",
+     "title": "Официално: Решиха кой ще управлява временно ООН до избора на нов генерален секретар",
+     "url": "https://www.actualno.com/america/oficialno-reshiha-koj-shte-upravljava-vremenno-oon-do-izbora-na-nov-generalen-sekretar-news_2679584.html",
+     "published": "2026-12-23T22:18:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1fb7061b98",
+   "latest": "2026-12-23T22:05:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-focus",
+     "title": "Бъдни вечер е! Поверия разкриват каква ще бъде следващата година",
+     "url": "https://www.focus-news.net/novini/Bylgaria/Budni-vecher-e-Poveriya-razkrivat-kakva-shte-bude-sledvashtata-godina-3076705",
+     "published": "2026-12-23T22:05:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7b85bf1411",
+   "latest": "2026-12-23T22:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-24chasa",
+     "title": "Bugatti Tourbillon получи първата в света аудиосистема без високоговорители",
+     "url": "https://www.24chasa.bg/biznes/article/24153699",
+     "published": "2026-12-23T22:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-eecf7a461f",
+   "latest": "2026-12-23T21:11:22.000Z",
+   "reports": [
+    {
+     "outlet": "bg-focus",
+     "title": "Голям пожар в Бургас: 5 пожарни са на място",
+     "url": "https://www.focus-news.net/novini/regioni/Golyam-pozhar-v-Burgas-5-pozharni-sa-na-myasto-3076700",
+     "published": "2026-12-23T21:11:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4f6c9f757f",
+   "latest": "2026-12-23T20:54:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "За първи път жена оглави ООН",
+     "url": "https://www.vesti.bg/sviat/za-pyrvi-pyt-zhena-oglavi-oon-6279942",
+     "published": "2026-12-23T20:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fd2f7a78a7",
+   "latest": "2026-12-23T20:10:57.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Възможно ли е изкуственият интелект да ни превземе само след шест месеца?",
+     "url": "https://offnews.bg/analizi-i-komentari/vazmozhno-li-e-izkustveniat-intelekt-da-ni-prevzeme-samo-sled-shest-me-881115.html",
+     "published": "2026-12-23T20:10:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c340a0628a",
+   "latest": "2026-12-23T20:08:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Агенция \"Митници\" обяви рекордни приходи от над 8 млрд. евро",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/23/4995579_agenciia_mitnici_obiavi_rekordni_prihodi_ot_nad_8_mlrd/?ref=rss",
+     "published": "2026-12-23T20:08:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e028cf552d",
+   "latest": "2026-12-23T19:50:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "Кремъл заплаши с незабавна и мащабна реакция, Зеленски: Ще отвърнем със същото",
+     "url": "https://www.vesti.bg/sviat/kremyl-zaplashi-s-nezabavna-i-mashtabna-reakciia-zelenski-shte-otvyrnem-sys-syshtoto-6279941",
+     "published": "2026-12-23T19:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4e34aee62d",
+   "latest": "2026-12-23T17:15:07.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Sofia Metro Plans New Stations and Extensions in 2027",
+     "url": "https://www.novinite.com/view_news.php?id=242216",
+     "published": "2026-12-23T17:15:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f474f71fc0",
+   "latest": "2026-12-23T15:04:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-kapital",
+     "title": "Нюзлетър Net Zero Business: Кои са важните теми за климата и околната среда за идната 2027 г.",
+     "url": "https://www.capital.bg/zelen-kapital/2026/12/23/4995524_njuzletur_net_zero_business_koi_sa_vajnite_temi_za/?ref=rss",
+     "published": "2026-12-23T15:04:00.000Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "code": "IT",
+ "generatedAt": "2026-12-24T00:39:48.540Z",
+ "outlets": [
+  {
+   "id": "it-ansa",
+   "name": "ANSA",
+   "url": "https://www.ansa.it"
+  },
+  {
+   "id": "it-rainews",
+   "name": "Rai News (közmédia)",
+   "url": "https://www.rainews.it"
+  },
+  {
+   "id": "it-repubblica",
+   "name": "la Repubblica",
+   "url": "https://www.repubblica.it"
+  },
+  {
+   "id": "it-sole24ore",
+   "name": "Il Sole 24 Ore",
+   "url": "https://www.ilsole24ore.com"
+  },
+  {
+   "id": "it-ilpost",
+   "name": "Il Post",
+   "url": "https://www.ilpost.it"
+  },
+  {
+   "id": "it-agi",
+   "name": "AGI",
+   "url": "https://www.agi.it"
+  },
+  {
+   "id": "it-fatto",
+   "name": "Il Fatto Quotidiano",
+   "url": "https://www.ilfattoquotidiano.it"
+  },
+  {
+   "id": "it-corriere",
+   "name": "Corriere della Sera",
+   "url": "https://www.corriere.it"
+  },
+  {
+   "id": "it-open",
+   "name": "Open",
+   "url": "https://www.open.online"
+  },
+  {
+   "id": "it-secolo",
+   "name": "Secolo d'Italia",
+   "url": "https://www.secoloditalia.it"
+  },
+  {
+   "id": "it-adnkronos",
+   "name": "Adnkronos",
+   "url": "https://www.adnkronos.com"
+  },
+  {
+   "id": "it-ilmanifesto",
+   "name": "Il Manifesto",
+   "url": "https://ilmanifesto.it"
+  },
+  {
+   "id": "it-linkiesta",
+   "name": "Linkiesta",
+   "url": "https://www.linkiesta.it"
+  },
+  {
+   "id": "it-askanews",
+   "name": "Askanews",
+   "url": "https://askanews.it"
+  },
+  {
+   "id": "it-domani",
+   "name": "Domani",
+   "url": "https://www.editorialedomani.it"
+  },
+  {
+   "id": "it-today",
+   "name": "Today",
+   "url": "https://www.today.it"
+  }
+ ],
+ "failed": [
+  "it-repubblica"
+ ],
+ "stories": [
+  {
+   "id": "s-d628300958",
+   "latest": "2026-12-23T23:25:04.000Z",
+   "reports": [
+    {
+     "outlet": "it-askanews",
+     "title": "Amiche viaggiatrici, 300 idee di viaggio sulle tracce delle donne",
+     "url": "https://askanews.it/2026/12/24/amiche-viaggiatrici-300-idee-di-viaggio-sulle-tracce-delle-donne/",
+     "published": "2026-12-23T23:25:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-98ca0d0044",
+   "latest": "2026-12-23T23:07:07.000Z",
+   "reports": [
+    {
+     "outlet": "it-today",
+     "title": "Panariello sotto l’albero, la domanda senza filtri di Maria Di Biase che fa arrossire Federica Pellegrini",
+     "url": "https://www.today.it/tv/panariello-sotto-l-albero-maria-di-biase-spiazza-federica-pellegrini.html",
+     "published": "2026-12-23T23:07:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dee8da067c",
+   "latest": "2026-12-23T23:07:05.000Z",
+   "reports": [
+    {
+     "outlet": "it-adnkronos",
+     "title": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
+     "url": "https://www.adnkronos.com/politica/primarie-centrosinistra-storia_92O7XoXOJPxjR2WLNfaiW",
+     "published": "2026-12-23T23:07:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c52e4b1739",
+   "latest": "2026-12-23T23:07:03.000Z",
+   "reports": [
+    {
+     "outlet": "it-ilmanifesto",
+     "title": "Bufale, i «data center» della mozzarella dop",
+     "url": "https://ilmanifesto.it/bufale-i-data-center-della-mozzarella-dop",
+     "published": "2026-12-23T23:07:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fa0dc2d4e0",
+   "latest": "2026-12-23T22:40:04.000Z",
+   "reports": [
+    {
+     "outlet": "it-open",
+     "title": "Muore a 91 anni e lascia 900mila euro al Comune per gli anziani: «Voglio solo una targa per la mia famiglia»",
+     "url": "https://www.open.online/2026/12/23/meolo-venezia-eredita-900mila-euro-casa-anziani-maria-teresa-boscarato/",
+     "published": "2026-12-23T22:40:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-986d1c032d",
+   "latest": "2026-12-23T22:20:20.000Z",
+   "reports": [
+    {
+     "outlet": "it-ansa",
+     "title": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html",
+     "published": "2026-12-23T22:20:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-29c5ad0bc0",
+   "latest": "2026-12-23T21:56:04.000Z",
+   "reports": [
+    {
+     "outlet": "it-askanews",
+     "title": "Sigaro Toscano all’Ue: il rapporto Nomisma difende la filiera",
+     "url": "https://askanews.it/2026/12/23/sigaro-toscano-allue-il-rapporto-nomisma-difende-la-filiera/",
+     "published": "2026-12-23T21:56:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-324267e740",
+   "latest": "2026-12-23T21:34:31.000Z",
+   "reports": [
+    {
+     "outlet": "it-secolo",
+     "title": "Gruppo Fs, il nuovo spot per le feste 2026: il Natale si accende con le voci dei dipendenti",
+     "url": "https://www.secoloditalia.it/2026/12/gruppo-fs-il-nuovo-spot-per-le-feste-2026-il-natale-si-accende-con-le-voci-dei-dipendenti/",
+     "published": "2026-12-23T21:34:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-12f90f237b",
+   "latest": "2026-12-23T21:12:17.000Z",
+   "reports": [
+    {
+     "outlet": "it-fatto",
+     "title": "Mentana saluta La7 dopo l’ultimo tg: “Il partito più pericoloso è il partito preso” – Video",
+     "url": "https://www.ilfattoquotidiano.it/2026/12/23/mentana-addio-la7-ultimo-tg-video/8612242/",
+     "published": "2026-12-23T21:12:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0686175b9c",
+   "latest": "2026-12-23T20:24:47.000Z",
+   "reports": [
+    {
+     "outlet": "it-corriere",
+     "title": "Spid, firme, candidati. Tensione sulle primarie del Campo largo",
+     "url": "https://www.corriere.it/politica/26_dicembre_23/spid-firme-candidati-tensione-sulle-primarie-del-campo-largo-92ae814b-d791-4003-ad09-d9c9ab4ccxlk.shtml",
+     "published": "2026-12-23T20:24:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d26d8e8ce3",
+   "latest": "2026-12-23T19:46:20.000Z",
+   "reports": [
+    {
+     "outlet": "it-domani",
+     "title": "Altri due femminicidi: le donne denunciano ma non sono protette",
+     "url": "https://www.editorialedomani.it/idee/commenti/femminicidi-la-spezia-pescara-fatiha-el-haouzi-fatima-limouden-uwwylwa0",
+     "published": "2026-12-23T19:46:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5bd9e09e8a",
+   "latest": "2026-12-23T19:20:00.000Z",
+   "reports": [
+    {
+     "outlet": "it-rainews",
+     "title": "Manovra 2027, Irpef, bollo auto, pensioni e bonus figli: tutte le novità",
+     "url": "https://www.rainews.it/video/2026/12/manovra-2027-irpef-bollo-auto-pensioni-e-bonus-figli-tutte-le-novita-109e338c-81c9-46e1-ae62-a060b7472070.html",
+     "published": "2026-12-23T19:20:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-081302f47c",
+   "latest": "2026-12-23T17:03:27.000Z",
+   "reports": [
+    {
+     "outlet": "it-ilpost",
+     "title": "Come funzionerebbe la patrimoniale del Campo largo, sempre che funzioni",
+     "url": "https://www.ilpost.it/2026/12/23/patrimoniale-campo-largo-come-funziona/",
+     "published": "2026-12-23T17:03:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f261800a69",
+   "latest": "2026-12-23T11:11:12.000Z",
+   "reports": [
+    {
+     "outlet": "it-linkiesta",
+     "title": "La scarsità idrica è una questione economica e politica",
+     "url": "https://www.linkiesta.it/2026/12/acqua-economia-politica-scarsita/",
+     "published": "2026-12-23T11:11:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0148ae8cfb",
+   "latest": "2026-12-23T01:42:00.000Z",
+   "reports": [
+    {
+     "outlet": "it-agi",
+     "title": "Salvini prepara la Lega alle urne: manovra, preferenze e obiettivo 10%",
+     "url": "https://www.agi.it/politica/news/2026-12-23/centrodestra-salvini-voto-40566959/",
+     "published": "2026-12-23T01:42:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d41a04a531",
+   "latest": "2026-12-22T21:57:46.000Z",
+   "reports": [
+    {
+     "outlet": "it-sole24ore",
+     "title": "Il Governo impugna la legge dell’Umbria sul fine vita",
+     "url": "https://www.ilsole24ore.com/art/il-governo-impugna-legge-dell-umbria-fine-vita-AJ7g1ouC",
+     "published": "2026-12-22T21:57:46.000Z"
+    }
+   ]
+  }
+ ]
+}
