@@ -166,11 +166,33 @@ export function mountGlobe({ canvas, data, base, pins, still, hero, onPins, onCo
   const io = new IntersectionObserver(([e]) => (onScreen = e.isIntersecting));
   io.observe(canvas);
 
+  // A device that cannot keep up gets a coarser picture first, then a globe that only moves when it is
+  // touched: a turning Earth must never make the page around it stutter.
+  let calm = still;
+  let slow = 0;
+  const pace = (gap: number) => {
+    if (calm || gap > 5000) return;
+    slow = gap > 70 ? slow + 1 : Math.max(0, slow - 1);
+    if (slow < 8) return;
+    slow = 0;
+    if (renderer.getPixelRatio() > 1) return renderer.setPixelRatio(1);
+    calm = true;
+    controls.autoRotate = false;
+    canvas.dataset.motion = "calm";
+  };
+
   let last = performance.now();
+  let ran = false;
   const frame = (now: number) => {
-    const dt = Math.min(0.05, (now - last) / 1000);
+    const gap = now - last;
+    const dt = Math.min(0.05, gap / 1000);
     last = now;
-    if (!onScreen || document.hidden) return;
+    if (!onScreen || document.hidden) {
+      ran = false;
+      return;
+    }
+    if (ran) pace(gap);
+    ran = true;
     if (fly) {
       fly.t = still ? 1 : Math.min(1, fly.t + dt / 1.1);
       const k = 1 - (1 - fly.t) ** 3;
@@ -183,7 +205,7 @@ export function mountGlobe({ canvas, data, base, pins, still, hero, onPins, onCo
       dirty = true;
     }
     controls.update(dt);
-    if (!still) {
+    if (!calm) {
       uniforms.drift.value = (uniforms.drift.value + dt * 0.00035) % 1;
       dirty = true;
     }
