@@ -5,6 +5,7 @@ import { useRouter, usePathname } from "next/navigation";
 import { Globe, X } from "lucide-react";
 import { LANGUAGES, setRegion } from "@/lib/region";
 import { useRegion } from "@/lib/useRegion";
+import { DemoNote } from "./DemoNote";
 import { newsPath, peoplePath, REGION_COUNTRIES } from "./countryList";
 
 /** Header button that opens the country and the language, two separate choices. */
@@ -70,6 +71,7 @@ export function RegionPicker() {
               {Object.entries(LANGUAGES).map(([code, name]) => <option key={code} value={code} lang={code}>{name}</option>)}
             </select>
           </label>
+          <DemoNote className="mt-5 rounded-xl bg-mist p-3" />
           <p className="mt-4 font-head text-[13px] leading-snug text-ink-soft">
             Elsőre a készüléked időzónája alapján választunk. A választásod csak ebben a böngészőben marad meg.
           </p>

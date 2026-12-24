@@ -4,8 +4,8 @@
 // Usage:  node src/country-news.mjs [--no-ai] [--only BG,IE] [--print]
 // Env:    GEMINI_API_KEY, GEMINI_MODEL     as in run.mjs; without a key a country keeps its earlier translations, and
 //                                          a country that has none yet shows the original headlines
-//         MAX_COUNTRIES_PER_RUN (20)       countries translated per run, the longest waiting first
-//         COUNTRY_MIN_AGE_H (3)            hours before a country is translated again
+//         MAX_COUNTRIES_PER_RUN (14)       countries translated per run, the longest waiting first
+//         COUNTRY_MIN_AGE_H (20)            hours before a country is translated again
 //         COUNTRIES_DIR                    default ../data/countries
 //
 // What is published: the outlet's own headline with a link, and our Hungarian version of it plus at most one or two
@@ -218,10 +218,12 @@ async function main() {
   const file = (code) => join(dir, `${code}.json`);
   const docs = new Map(COUNTRIES.filter((c) => existsSync(file(c.code))).map((c) => [c.code, JSON.parse(readFileSync(file(c.code), "utf8"))]));
 
-  // Only the countries whose turn it is are fetched: one polite request per outlet every few hours.
+  // Only the countries whose turn it is are fetched: one polite request per outlet a day.
+  // Once a day also keeps all countries within about a quarter of the free 500 requests, so the Hungarian news,
+  // which runs first, always has enough.
   const due = only
     ? COUNTRIES.filter((c) => only.has(c.code))
-    : dueCountries(docs, { max: num(process.env.MAX_COUNTRIES_PER_RUN, 20), minAgeMs: num(process.env.COUNTRY_MIN_AGE_H, 3) * HOUR, now });
+    : dueCountries(docs, { max: num(process.env.MAX_COUNTRIES_PER_RUN, 14), minAgeMs: num(process.env.COUNTRY_MIN_AGE_H, 20) * HOUR, now });
   const outlets = due.flatMap((c) => c.outlets);
   const results = new Map((await pool(outlets, 16, async (o) => [o.id, await fetchOutlet(o)])));
 

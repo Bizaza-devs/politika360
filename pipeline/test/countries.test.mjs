@@ -103,3 +103,11 @@ test("answers in another language or alphabet are refused, Hungarian ones with f
     "Visszavágta a 2027-es gazdasági növekedési előrejelzését a Litván Bank",
   ]) assert.equal(isHungarian(t), true, t);
 });
+
+test("a used-up daily quota stops the run at once instead of retrying", async () => {
+  const { generate, FatalGeminiError } = await import("../src/gemini.mjs");
+  let calls = 0;
+  const fetchImpl = async () => (calls++, new Response('{"error":{"details":[{"quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}}', { status: 429 }));
+  await assert.rejects(generate({ apiKey: "k", model: "m", prompt: "p", fetchImpl }), FatalGeminiError);
+  assert.equal(calls, 1);
+});

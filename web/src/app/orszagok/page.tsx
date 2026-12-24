@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Hero, HERO_LEAD, HERO_TITLE } from "@/components/shell/Hero";
+import { DemoNote } from "@/components/region/DemoNote";
 import { Footer } from "@/components/Footer";
 import { CountryPortrait } from "@/components/map/CountryPortrait";
 import { COUNTRY_INFO, getCountry, type CountryInfo } from "@/lib/countries";
@@ -44,6 +45,7 @@ export default function CountriesPage() {
           Válassz egy országot, és megmutatjuk, miről ír most a saját sajtója, magyarul.
           {sources > 0 && ` Összesen ${sources} lap és közmédium híreit figyeljük.`}
         </p>
+        <DemoNote className="mt-5 max-w-[62ch]" />
         <Link href="/terkep/europa/" className="btn mt-6 font-head">Válassz a térképen</Link>
       </Hero>
       <main className="mx-auto w-full max-w-[1240px] flex-1 px-5 pb-20 pt-4">
