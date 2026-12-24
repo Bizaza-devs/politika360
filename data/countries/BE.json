@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "BE",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "be-vrt",
@@ -72,91 +74,61 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-24485e75ac",
-   "latest": "2026-12-24T07:18:37.000Z",
-   "reports": [
-    {
-     "outlet": "be-rtlinfo",
-     "title": "- 5.000 clients attendus, 150 employés mobilisés : le dernier rush avant Noël a commencé",
-     "url": "http://www.rtl.be/page-videos/5000-clients-attendus-150-employes-mobilises-le-dernier-rush-avant-noel-commence/2026-12-24/video/810923",
-     "published": "2026-12-24T07:18:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-049047eefc",
-   "latest": "2026-12-24T07:16:00.000Z",
-   "reports": [
-    {
-     "outlet": "be-lavenir",
-     "title": "À Ramillies, huit semaines pour découvrir le plaisir de lire",
-     "url": "https://www.lavenir.net/regions/brabantwallon/ramillies/2026/12/24/a-ramillies-huit-semaines-pour-decouvrir-le-plaisir-de-lire-4M7MC6COXNA7JM7P34XUGVIHLM/",
-     "published": "2026-12-24T07:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a93e2e1048",
-   "latest": "2026-12-24T07:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "be-hln",
-     "title": "Rel tussen Amerikaanse ambassadeur en België gaat wereld rond en Bill White krijgt wind van voren",
-     "url": "https://www.hln.be/buitenland/rel-tussen-amerikaanse-ambassadeur-en-belgie-gaat-wereld-rond-en-bill-white-krijgt-wind-van-voren~a8e33105/",
-     "published": "2026-12-24T07:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-eae8d28ee1",
-   "latest": "2026-12-24T07:09:56.000Z",
+   "id": "s-d2b91ebeba",
+   "titleHu": "Új regionális együttműködés indul Észak-Limburgban",
+   "summaryHu": "Január 1-jétől a jóléti régió és a szolgáltató szövetség Noordkracht néven olvad össze egyetlen szervezetté a hét érintett önkormányzat döntése alapján.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:12:00.000Z",
    "reports": [
     {
      "outlet": "be-vrt",
-     "title": "Auto meerdere keren over de kop op E17 in Sint-Niklaas: jonge vrouw zwaargewond",
-     "url": "https://vrtnws.be/p.qENLDLaVX",
-     "published": "2026-12-24T07:09:56.000Z"
+     "title": "Zeven Noord-Limburgse gemeenten gaan samenwerken in Noordkracht: \"Geen extra bestuurslaag, wel stem voor de regio\"",
+     "url": "https://vrtnws.be/p.KK8V8pAPX",
+     "published": "2026-12-24T08:12:00.000Z"
     }
    ]
   },
   {
-   "id": "s-330e073123",
-   "latest": "2026-12-24T07:09:35.000Z",
+   "id": "s-dd3d834ede",
+   "titleHu": "Nő az A vagy B energetikai címkéjű lakások aránya Flandriában",
+   "summaryHu": "A flamand lakások csaknem 40 százaléka rendelkezik már A vagy B besorolással, miközben az E és F kategóriájú ingatlanok aránya tovább csökkent.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:58:31.000Z",
    "reports": [
     {
-     "outlet": "be-rtbf",
-     "title": "Près de Paris, un homme défenestre les jumelles de son ex-compagne, les deux bébés de trois mois en urgence absolue",
-     "url": "https://www.rtbf.be/article/pres-de-paris-un-homme-defenestre-les-jumelles-de-son-ex-compagne-les-deux-bebes-de-trois-mois-en-urgence-absolue-11834419",
-     "published": "2026-12-24T07:09:35.000Z"
+     "outlet": "be-hln",
+     "title": "Bijna 40 procent van Vlaamse woningen heeft energielabel A of B, aandeel met label E of F daalt",
+     "url": "https://www.hln.be/economie/bijna-40-procent-van-vlaamse-woningen-heeft-energielabel-a-of-b-aandeel-met-label-e-of-f-daalt~aa6dc40a/",
+     "published": "2026-12-24T05:24:00.000Z"
+    },
+    {
+     "outlet": "be-vrt",
+     "title": "Vlaamse woningen worden zuiniger: bijna 4 op de 10 hebben energielabel A of B",
+     "url": "https://vrtnws.be/p.E1dGebWMj",
+     "published": "2026-12-24T07:58:31.000Z"
     }
    ]
   },
   {
-   "id": "s-5f2ff1a486",
-   "latest": "2026-12-24T07:09:35.000Z",
+   "id": "s-a0bf41f0bb",
+   "titleHu": "A Vooruit továbbra sem vesz részt a titkos tárgyalásokon",
+   "summaryHu": "A belga kormányalakítási válságban a flamand szocialisták számára teljesen kizárt a folytatás, miközben a háttérben diszkrét egyeztetések zajlanak.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:54:00.000Z",
    "reports": [
     {
-     "outlet": "be-rtlinfo",
-     "title": "Jean-Pascal van Ypersele, climatologue",
-     "url": "http://www.rtl.be/page-videos/jean-pascal-van-ypersele-climatologue/2026-12-24/video/810922",
-     "published": "2026-12-24T07:09:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c64864ea13",
-   "latest": "2026-12-24T07:07:55.000Z",
-   "reports": [
-    {
-     "outlet": "be-lavenir",
-     "title": "Sydney s’apprête à célébrer son Noël le plus froid en près de 20 ans… avec un minimum de 15 °C : “Ce sera franchement désagréable”",
-     "url": "https://www.lavenir.net/actu/monde/2026/12/24/sydney-sapprete-a-celebrer-son-noel-le-plus-froid-en-pres-de-20-ans-avec-un-minimum-de-15-c-ce-sera-franchement-desagreable-WLKYBS2DNBCP3LHTY46MQPNYVI/",
-     "published": "2026-12-24T07:07:55.000Z"
+     "outlet": "be-7sur7",
+     "title": "Des discussions discrètes en coulisses, mais sans Vooruit: il ne reste plus que deux issues à De Wever",
+     "url": "https://www.7sur7.be/belgique/des-discussions-discretes-en-coulisses-mais-sans-vooruit-il-ne-reste-plus-que-deux-issues-a-de-wever~af3ba322/",
+     "published": "2026-12-24T07:54:00.000Z"
     }
    ]
   },
   {
    "id": "s-178ef306eb",
+   "titleHu": "Öt extra szabadságnapot kapnak a gyermekes szülők",
+   "summaryHu": "A szövetségi kormány második olvasatban jóváhagyta az új családi hitelt, amely 2027. április 1-jétől lép életbe, és az idei évben gyermeket vállalókra is vonatkozik.",
+   "topic": "Gazdaság",
    "latest": "2026-12-24T07:00:51.000Z",
    "reports": [
     {
@@ -169,6 +141,9 @@
   },
   {
    "id": "s-7525ff9cd9",
+   "titleHu": "A flamand támogatás megszűnése ellenére folytatódik a Zorgbib",
+   "summaryHu": "A Vöröskereszt bejelentette, hogy a támogatás elvonása után is fenntartja szolgáltatásait 2027-ben és azt követően is.",
+   "topic": "Társadalom",
    "latest": "2026-12-24T06:55:35.000Z",
    "reports": [
     {
@@ -180,86 +155,95 @@
    ]
   },
   {
-   "id": "s-80826df90a",
-   "latest": "2026-12-24T06:34:31.000Z",
-   "reports": [
-    {
-     "outlet": "be-7sur7",
-     "title": "Voici la plus grande superlune depuis plus de cinq ans",
-     "url": "https://www.7sur7.be/monde/voici-la-plus-grande-superlune-depuis-plus-de-cinq-ans~a4ba29ca/",
-     "published": "2026-12-24T06:34:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f32e02f6fb",
-   "latest": "2026-12-24T06:21:58.000Z",
-   "reports": [
-    {
-     "outlet": "be-lecho",
-     "title": "La Chine et les États-Unis prolongent la trêve sur les droits de douane jusqu’au 10 juillet",
-     "url": "https://www.lecho.be/r/t/1/id/10710549",
-     "published": "2026-12-24T06:21:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fe629e8fac",
-   "latest": "2026-12-24T06:13:15.000Z",
-   "reports": [
-    {
-     "outlet": "be-dh",
-     "title": "Météo: un réveillon de Noël assez doux",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/24/meteo-un-reveillon-de-noel-assez-doux-MUAKNAOUJFB7DASYH7WMGKXX2M/",
-     "published": "2026-12-24T06:13:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a4b08569fd",
-   "latest": "2026-12-24T06:06:40.000Z",
-   "reports": [
-    {
-     "outlet": "be-levif",
-     "title": "Cette règle de stationnement va disparaître, il faut s’y préparer: «Ce sera un peu rock’n’roll»",
-     "url": "https://www.levif.be/societe/mobilite/cette-regle-de-stationnement-va-disparaitre-il-faut-sy-preparer-ce-sera-un-peu-rocknroll/",
-     "published": "2026-12-24T06:06:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-024a6f202b",
-   "latest": "2026-12-24T05:58:14.000Z",
+   "id": "s-b1858914fd",
+   "titleHu": "A lakosság kétharmada támogatja a nagy vagyonok megadóztatását",
+   "summaryHu": "A KU Leuven új elemzése szerint a megkérdezettek 67 százaléka véli úgy, hogy a nagy vagyonokat többel kellene adóztatni.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T22:38:45.000Z",
    "reports": [
     {
      "outlet": "be-knack",
-     "title": "Trump verwacht dat Rusland en Oekraïne kerstbestand ‘volledig nakomen’",
-     "url": "https://www.knack.be/nieuws/wereld/live/oorlog-in-oekraine/trump-verwacht-dat-rusland-en-oekraine-kerstbestand-volledig-nakomen-711329/",
-     "published": "2026-12-24T05:58:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ca2cbbd44c",
-   "latest": "2026-12-24T05:56:25.000Z",
-   "reports": [
+     "title": "Analyse van KULeuven: twee op drie Belgen steunen hogere belastingen op grote vermogens",
+     "url": "https://www.knack.be/nieuws/belgie/maatschappij/analyse-van-kuleuven-twee-op-drie-belgen-steunen-hogere-belastingen-op-grote-vermogens/",
+     "published": "2026-12-23T19:40:46.000Z"
+    },
+    {
+     "outlet": "be-dh",
+     "title": "Deux Belges sur trois sont pour une hausse de l'imposition des grandes fortunes",
+     "url": "https://www.dhnet.be/actu/2026/12/23/deux-belges-sur-trois-sont-pour-une-hausse-de-limposition-des-grandes-fortunes-T6YSGWWCX5D7JLTPG7J6XRXQSA/",
+     "published": "2026-12-23T22:38:45.000Z"
+    },
     {
      "outlet": "be-lalibre",
-     "title": "Météo : un réveillon de Noël anormalement chaud",
-     "url": "https://www.lalibre.be/belgique/societe/2026/12/24/meteo-un-reveillon-de-noel-anormalement-chaud-UPWPTBEUXBCW7KDOSGHMY5D7UQ/",
-     "published": "2026-12-24T05:56:25.000Z"
+     "title": "Deux Belges sur trois favorables à une hausse de l'imposition des grandes fortunes",
+     "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/23/deux-belges-sur-trois-favorables-a-une-hausse-de-limposition-des-grandes-fortunes-VDIROLYNAJGSNG26IPI6IM2UCI/",
+     "published": "2026-12-23T19:46:26.000Z"
+    },
+    {
+     "outlet": "be-7sur7",
+     "title": "67% des Belges favorables à une hausse des impôts sur les grandes fortunes: les électeurs MR sont les plus sceptiques",
+     "url": "https://www.7sur7.be/belgique/67-des-belges-favorables-a-une-hausse-des-impots-sur-les-grandes-fortunes-les-electeurs-mr-sont-les-plus-sceptiques~ac4ff76e/",
+     "published": "2026-12-23T20:54:00.000Z"
     }
    ]
   },
   {
-   "id": "s-54fa3b53e3",
-   "latest": "2026-12-23T17:50:00.000Z",
+   "id": "s-766a1c7fcd",
+   "titleHu": "Rendőrautókat gyújtottak fel a hareni őrsnél",
+   "summaryHu": "Egy ismeretlen személy átmászott a harni rendőrkapitányság kerítésén, és felgyújtott két szolgálati járművet.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T19:23:32.000Z",
+   "reports": [
+    {
+     "outlet": "be-bruzz",
+     "title": "Man klimt over hek van commissariaat van Haren en steekt politiewagens in brand",
+     "url": "https://www.bruzz.be/actua/veiligheid/man-klimt-over-hek-van-commissariaat-van-haren-en-steekt-politiewagens-brand-2026-12-23",
+     "published": "2026-12-23T19:23:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2dda456310",
+   "titleHu": "Büntetőeljárás indult a kameruni nagykövetségre betörők miatt",
+   "summaryHu": "A brüsszeli ügyészség igazságügyi vizsgálatot indított az afrikai ország képviseletén hétfőn történt incidens ügyében.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T19:09:49.000Z",
+   "reports": [
+    {
+     "outlet": "be-bruzz",
+     "title": "Gerechtelijk onderzoek naar indringers in Kameroense ambassade",
+     "url": "https://www.bruzz.be/actua/justitie/gerechtelijk-onderzoek-naar-indringers-kameroense-ambassade-2026-12-23",
+     "published": "2026-12-23T19:09:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4613ddf3af",
+   "titleHu": "Meghosszabbítják a bpost kezelési szerződését 2027-re",
+   "summaryHu": "A minisztertanács döntése értelmében a posta megbízatása változatlan feltételekkel folytatódik jövőre, mivel az ügyvivő kormány alatt nem sikerült lezárni az új szerződésről szóló tárgyalásokat.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T15:47:41.000Z",
+   "reports": [
+    {
+     "outlet": "be-dh",
+     "title": "Le contrat de gestion de bpost prolongé en 2027 par le gouvernement en affaires courantes : \"L'ensemble des missions restent inchangées\"",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/23/le-contrat-de-gestion-de-bpost-prolonge-en-2027-par-le-gouvernement-en-affaires-courantes-lensemble-des-missions-restent-inchangees-A4FLRO2KGBH7NC2DJRX3D7XXO4/",
+     "published": "2026-12-23T15:47:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-cb597f2d56",
+   "titleHu": "Nukleáris elrettentési megállapodást kötött Belgium és Franciaország",
+   "summaryHu": "A két ország egyezményt írt alá az erős Európáért és a Oroszerszámmal szembeni előreható nukleáris elrettentésről.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-23T02:00:00.000Z",
    "reports": [
     {
      "outlet": "be-demorgen",
-     "title": "Het ‘kerstmirakel’: doet premier De Wever nog eens een allerlaatste voorstel aan Vooruit?",
-     "url": "https://www.demorgen.be/politiek/het-kerstmirakel-doet-premier-de-wever-nog-eens-een-allerlaatste-voorstel-aan-vooruit~bc5b0441/",
-     "published": "2026-12-23T17:50:00.000Z"
+     "title": "‘Voor een sterker Europa’: België en Frankrijk sluiten akkoord over ‘voorwaartse nucleaire afschrikking’ tegenover Rusland",
+     "url": "https://www.demorgen.be/nieuws/voor-een-sterker-europa-belgie-en-frankrijk-sluiten-akkoord-over-voorwaartse-nucleaire-afschrikking-tegenover-rusland~b82a4d58/",
+     "published": "2026-12-23T02:00:00.000Z"
     }
    ]
   }

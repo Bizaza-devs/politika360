@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "DE",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "de-tagesschau",
@@ -107,117 +109,72 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-f824626897",
-   "latest": "2026-12-24T07:22:30.000Z",
+   "id": "s-19b853a3a7",
+   "titleHu": "Átalakítják a Demokratie leben támogatási programot",
+   "summaryHu": "Karin Prien szövetségi családügyi miniszter átalakítja a Demokratie leben programot a nagyobb átláthatóság érdekében, ami miatt sok eddig támogatott projekt kiesik az új feltételek miatt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:11:13.000Z",
    "reports": [
     {
-     "outlet": "de-zdf",
-     "title": "Entdecken Sie das ZDF-Nachrichtenstudio",
-     "url": "https://3d.zdf.de/nachrichten-studio-design/",
-     "published": "2026-12-24T07:22:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4307e0cf97",
-   "latest": "2026-12-24T07:18:00.000Z",
-   "reports": [
-    {
-     "outlet": "de-focus",
-     "title": "Das wäre historisch: Finnische Hornet schießt mutmaßliche Drohne ab",
-     "url": "https://www.focus.de/politik/ausland/das-waere-historisch-finnische-hornet-schiesst-mutmassliche-drohne-ab_7079d21a-bcef-4f55-88ed-a88921610427.html",
-     "published": "2026-12-24T07:18:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e3468f482f",
-   "latest": "2026-12-24T07:13:29.000Z",
-   "reports": [
+     "outlet": "de-ntv",
+     "title": "40 neue Projekte dabei: Prien erklärt Umbau von \"Demokratie leben\" zum Erfolg",
+     "url": "https://www.n-tv.de/politik/Prien-erklaert-Umbau-von-Demokratie-leben-zum-Erfolg-id31677323.html",
+     "published": "2026-12-24T08:11:13.000Z"
+    },
     {
      "outlet": "de-tagesspiegel",
-     "title": "Er enthielt drei Gesprächsregeln: Bamf zieht „Spickzettel“ für Diskussionen über Migration zurück",
-     "url": "https://www.tagesspiegel.de/politik/dpa-bamf-zieht-spickzettel-fur-diskussionen-uber-migration-zuruck-16451086.html",
-     "published": "2026-12-24T07:13:29.000Z"
+     "title": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
+     "url": "https://www.tagesspiegel.de/politik/dpa-zivilgesellschaft-umbau-bei-demokratie-leben-vier-von-zehn-projekten-neu-16450955.html",
+     "published": "2026-12-24T04:02:17.000Z"
+    },
+    {
+     "outlet": "de-stern",
+     "title": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
+     "url": "https://www.stern.de/politik/deutschland/zivilgesellschaft--umbau-bei--demokratie-leben---vier-von-zehn-projekten-neu-38741082.html",
+     "published": "2026-12-24T04:00:07.000Z"
     }
    ]
   },
   {
-   "id": "s-9648f70754",
-   "latest": "2026-12-24T07:08:55.000Z",
+   "id": "s-99a137b43d",
+   "titleHu": "A Zöldek a családi pótlék csúszása miatti garanciát követelnek",
+   "summaryHu": "A gyermekenkénti nyolc eurós családi pótlék emelését nem iktatták törvénybe év végéig, ezért a Zöldek követelik a kifizetések elmaradásának pótlását.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T07:49:29.000Z",
    "reports": [
     {
-     "outlet": "de-handelsblatt",
-     "title": "Steuern: Griechenlands Steuerwunder – und was Deutschland davon lernen kann",
-     "url": "https://www.handelsblatt.com/politik/international/steuern-griechenlands-steuerwunder-und-was-deutschland-davon-lernen-kann/100273683.html",
-     "published": "2026-12-24T07:08:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7ef15ce4e2",
-   "latest": "2026-12-24T07:05:04.000Z",
-   "reports": [
+     "outlet": "de-welt",
+     "title": "„Es braucht eine verbindliche Zusage“ – Grüne kritisieren verspätete Kindergeld-Erhöhung",
+     "url": "https://www.welt.de/politik/article6b2cc65b5a25007e0a369f5b/anstieg-auf-267-euro-je-kind-es-braucht-eine-verbindliche-zusage-gruene-kritisieren-verspaetete-kindergeld-erhoehung.html",
+     "published": "2026-12-24T07:49:29.000Z"
+    },
     {
      "outlet": "de-stern",
      "title": "Familien: Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
      "url": "https://www.stern.de/politik/deutschland/familien--kindergeld-erhoehung-verspaetet---gruene-verlangen-zusage-38741398.html",
      "published": "2026-12-24T07:05:04.000Z"
+    },
+    {
+     "outlet": "de-tagesspiegel",
+     "title": "Familien: Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
+     "url": "https://www.tagesspiegel.de/politik/dpa-familien-kindergeld-erhohung-verspatet-grune-verlangen-zusage-16451114.html",
+     "published": "2026-12-24T07:06:13.000Z"
     }
    ]
   },
   {
-   "id": "s-016255d5ea",
-   "latest": "2026-12-24T07:00:37.000Z",
+   "id": "s-3229ada526",
+   "titleHu": "Horst Seehofer bírálja Friedrich Merz politikáját",
+   "summaryHu": "Horst Seehofer volt CSU-elnök csalódottságát fejezte ki a kancellár politikájával kapcsolatban, és szavahihetetlenséggel, valamint kevés cselekvéssel vádolta meg.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:29:12.000Z",
    "reports": [
     {
-     "outlet": "de-jungefreiheit",
-     "title": "Warum ein AfD-regierter Kreis Geld bei „Demokratie leben!“ beantragt",
-     "url": "https://jungefreiheit.de/deutschland/warum-ein-afd-regierter-kreis-geld-bei-demokratie-leben-beantragt.html",
-     "published": "2026-12-24T07:00:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e2a0a89a14",
-   "latest": "2026-12-24T06:54:29.000Z",
-   "reports": [
-    {
-     "outlet": "de-ntv",
-     "title": "Kritik nach Personalentscheidung: AfD-Justizminister löst Sorgenfalten bei Richterbund aus",
-     "url": "https://www.n-tv.de/politik/AfD-Justizminister-loest-Sorgenfalten-bei-Richterbund-aus-id31677295.html",
-     "published": "2026-12-24T06:54:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cbccb28407",
-   "latest": "2026-12-24T06:51:03.000Z",
-   "reports": [
-    {
-     "outlet": "de-welt",
-     "title": "UN-Vollversammlung ernennt Catherine Pollard zur kommissarischen Leiterin",
-     "url": "https://www.welt.de/politik/ausland/video6b2cb9d85a25007e0a369ea1/guterres-amtszeit-endet-un-vollversammlung-ernennt-catherine-pollard-zur-kommissarischen-leiterin.html",
-     "published": "2026-12-24T06:51:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fc3e36a70e",
-   "latest": "2026-12-24T06:47:36.000Z",
-   "reports": [
-    {
-     "outlet": "de-sz",
-     "title": "Newsblog zu KI: KI wollte Gruppenhochzeit feiern: Open-AI-Mitarbeiter soll unerwartetes Verhalten ausgelöst haben",
-     "url": "https://www.sueddeutsche.de/politik/ki-newsblog-sam-altman-open-ai-regulierung-li.3593860",
-     "published": "2026-12-24T06:47:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-643026d2a0",
-   "latest": "2026-12-24T06:47:00.000Z",
-   "reports": [
+     "outlet": "de-zeit",
+     "title": "Horst Seehofer: Ex-CSU-Chef Seehofer wirft Kanzler Merz »Wortbrüche« vor",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/horst-seehofer-friedrich-merz-cdu-kanzler-kritik-podcast-gxe",
+     "published": "2026-12-24T07:29:12.000Z"
+    },
     {
      "outlet": "de-spiegel",
      "title": "Horst Seehofer ist enttäuscht von Friedrich Merz",
@@ -227,74 +184,80 @@
    ]
   },
   {
-   "id": "s-53383cc2bc",
-   "latest": "2026-12-24T06:46:48.000Z",
+   "id": "s-e3468f482f",
+   "titleHu": "Visszavonta a migrációs vitákhoz kiadott tippeket a migrációs hivatal",
+   "summaryHu": "A Szövetségi Migrációs és Menekültügyi Hivatal visszavonta a karácsonyi politikai vitákhoz kiadott útmutatóját, miután az bírálatokat kapott.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:13:29.000Z",
    "reports": [
+    {
+     "outlet": "de-tagesspiegel",
+     "title": "Er enthielt drei Gesprächsregeln: Bamf zieht „Spickzettel“ für Diskussionen über Migration zurück",
+     "url": "https://www.tagesspiegel.de/politik/dpa-bamf-zieht-spickzettel-fur-diskussionen-uber-migration-zuruck-16451086.html",
+     "published": "2026-12-24T07:13:29.000Z"
+    },
     {
      "outlet": "de-zeit",
-     "title": "Migration: Verfahren zu Asylklagen dauern immer länger",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/asyl-klageverfahren-dauer-verwaltungsgerichte-bamf-gxe",
-     "published": "2026-12-24T06:46:48.000Z"
+     "title": "Bundesamt für Migration und Flüchtlinge: Bamf zieht »Spickzettel« für Migrationsdiskussionen zurück",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/bamf-instagram-spickzettel-weihnachtsgespraeche-asylant-gxe",
+     "published": "2026-12-24T06:36:49.000Z"
     }
    ]
   },
   {
-   "id": "s-4c749d7b66",
-   "latest": "2026-12-24T06:38:49.000Z",
+   "id": "s-e2a0a89a14",
+   "titleHu": "Aggodalmat keltett a szász-anhalti igazságügyi miniszter személyi döntése",
+   "summaryHu": "A Német Bírák Szövetsége aggodalmának adott hangot Sachsen-Anhalt igazságügyi miniszterének személyi döntései miatt, miután a tárcavezető büntetett előéletű személyt nevezett ki hivatalába.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T06:54:29.000Z",
    "reports": [
+    {
+     "outlet": "de-ntv",
+     "title": "Kritik nach Personalentscheidung: AfD-Justizminister löst Sorgenfalten bei Richterbund aus",
+     "url": "https://www.n-tv.de/politik/AfD-Justizminister-loest-Sorgenfalten-bei-Richterbund-aus-id31677295.html",
+     "published": "2026-12-24T06:54:29.000Z"
+    },
+    {
+     "outlet": "de-zeit",
+     "title": "Sachsen-Anhalt: Richterbund fordert Erklärung von AfD-Justizminister",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/bennet-braemer-afd-justizminister-sachsen-anhalt-richterbund-erklaerung-bueroleiter-vorstrafe",
+     "published": "2026-12-24T00:31:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-53fe29d023",
+   "titleHu": "Steinmeier karácsonyi beszédében a hála fontosságára hívta fel a figyelmet",
+   "summaryHu": "Utolsó karácsonyi beszédében a német szövetségi elnök a hála jelentőségét hangsúlyozta, és köszönetet mondott a közjóért dolgozóknak.",
+   "topic": "Társadalom",
+   "latest": "2026-12-23T23:01:20.000Z",
+   "reports": [
+    {
+     "outlet": "de-tagesschau",
+     "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+     "published": "2026-12-23T23:01:20.000Z"
+    },
     {
      "outlet": "de-faz",
-     "title": "UN-Generalsekretär: Guterres war selbst nur ein Amtsverweser",
-     "url": "https://www.faz.net/aktuell/politik/ausland/antonio-guterres-geht-war-der-un-generalsekretaer-nur-ein-amtsverweser-201801922.html",
-     "published": "2026-12-24T06:38:49.000Z"
+     "title": "Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut",
+     "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html",
+     "published": "2026-12-23T23:01:00.000Z"
     }
    ]
   },
   {
-   "id": "s-6702b88a31",
-   "latest": "2026-12-24T06:32:08.000Z",
+   "id": "s-797adbe5b2",
+   "titleHu": "Csökkennek a határellenőrzések Németországban",
+   "summaryHu": "Januártól Németországban csökkennek az állandó határellenőrzések, és nagyobb hangsúlyt fektetnek a mobil ellenőrzésekre, amit Lengyelország pozitívan fogadott.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T17:38:26.000Z",
    "reports": [
     {
-     "outlet": "de-merkur",
-     "title": "35-Milliarden-Plan gegen Bedrohungen: Kanada rüstet vier strategische Arktis-Stützpunkte massiv auf",
-     "url": "https://www.merkur.de/politik/militaer-im-hohen-norden-kanada-investiert-milliarden-in-arktis-94653554.html",
-     "published": "2026-12-24T06:32:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f510c8cbea",
-   "latest": "2026-12-24T06:21:04.000Z",
-   "reports": [
-    {
-     "outlet": "de-frankfurterrundschau",
-     "title": "Musk bremst Starlink in der Ukraine aus: SpaceX nennt „nicht genehmigte“ Drohnen-Nutzung als Grund",
-     "url": "https://www.fr.de/politik/starlink-tempolimit-spacex-nennt-grund-fuer-die-ukraine-bremse-zr-94653550.html",
-     "published": "2026-12-24T06:21:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e037edc0f2",
-   "latest": "2026-12-24T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "de-wirtschaftswoche",
-     "title": "Weihnachtsgespräch: „Wir Deutschen sind beim Thema Zusammenhalt besser als unser Ruf“",
-     "url": "https://www.wiwo.de/politik/deutschland/ekd-chefin-kirsten-fehrs-im-interview-waffen-fuer-die-ukraine-sind-legitim/100272353.html",
-     "published": "2026-12-24T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-36aa07b102",
-   "latest": "2026-12-24T05:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "de-berlinerzeitung",
-     "title": "Torhüter und Abwehr: Wer hat bei Union überzeugt – und wer nicht?",
-     "url": "https://www.berliner-zeitung.de/article/torhueter-und-abwehr-wer-hat-bei-union-ueberzeugt-und-wer-nicht-10700071",
-     "published": "2026-12-24T05:30:00.000Z"
+     "outlet": "de-tagesschau",
+     "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+     "published": "2026-12-23T17:38:26.000Z"
     }
    ]
   }

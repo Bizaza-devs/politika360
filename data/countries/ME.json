@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "ME",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "me-vijesti",
@@ -27,194 +29,89 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-3e02a419a5",
-   "latest": "2026-12-23T21:18:32.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Novi trijumf Crvene zvezde, Baskonija pobijedila samu sebe",
-     "url": "https://www.aktuelno.me/clanak/novi-trijumf-crvene-zvezde-baskonija-pobijedila-samu-sebe",
-     "published": "2026-12-23T21:18:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0361431cff",
-   "latest": "2026-12-23T21:15:02.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Uprava carina Lješnjaku: Odbacujemo insinuacije o pogodovanju pojedinim špediterskim kućama",
-     "url": "https://www.aktuelno.me/clanak/uprava-carina-ljesnjaku-odbacujemo-insinuacije-o-namjernom-zadrzavanju-teretnih-vozila-na-granickim-prelazima-i-pogodovanju-pojedinim-spediterskim-kucama",
-     "published": "2026-12-23T21:15:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b767b9aebc",
-   "latest": "2026-12-23T21:09:07.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Goran Pandev besplatno na klupi Sjeverne Makedonije",
-     "url": "https://www.aktuelno.me/clanak/goran-pandev-besplatno-na-klupi-sjeverne-makedonije",
-     "published": "2026-12-23T21:09:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7c22cecbec",
-   "latest": "2026-12-23T21:03:04.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Ajzenkot: Prekid američke vojne pomoći bio bi ozbiljan problem za izraelsku vojsku",
-     "url": "https://mina.news/article/ajzenkot-prekid-ameri%C4%8Dke-vojne-pomo%C4%87i-2027.-bio-bi-ozbiljan-problem-za-izraelsku-vojsku",
-     "published": "2026-12-23T21:03:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-043ea3f82f",
-   "latest": "2026-12-23T21:00:03.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Djelovi više opština u petak bez struje",
-     "url": "https://www.aktuelno.me/clanak/djelovi-vise-opstina-u-petak-bez-struje-18",
-     "published": "2026-12-23T21:00:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a2a964fd9f",
-   "latest": "2026-12-23T20:58:00.000Z",
+   "id": "s-58d291ff4b",
+   "titleHu": "Vizsgálatot kérnek az Elektroprivreda és izraeli befektető adatközpont-szerződése miatt",
+   "summaryHu": "A Speciális Állami Ügyészséghez két beadvány is érkezett az Elektroprivreda és az izraeli befektető közti adatközpont-szerződés miatt. A feljelentők a tárgyalások és a jegyzőkönyvek nyilvánosságra hozatalát követelik.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T07:11:00.000Z",
    "reports": [
     {
      "outlet": "me-vijesti",
-     "title": "DPS Berane: Nerealno planirani prihodi dovode u pitanje redovnu...",
-     "url": "https://www.vijesti.me/vijesti/politika/842968/dps-berane-nerealno-planirani-prihodi-dovode-u-pitanje-redovnu-isplatu-plata-i-realizaciju-projekata",
-     "published": "2026-12-23T20:58:00.000Z"
+     "title": "SDT-u stigle dvije prijave o data centru",
+     "url": "https://www.vijesti.me/vijesti/ekonomija/842984/sdt-u-stigle-dvije-prijave-o-data-centru",
+     "published": "2026-12-24T07:11:00.000Z"
+    },
+    {
+     "outlet": "me-mina",
+     "title": "Stručnjaci upozoravaju da bi gradnja data centra mogla biti štetna",
+     "url": "https://mina.news/article/stru%C4%8Dnjaci-upozoravaju-da-bi-gradnja-data-centra-mogla-biti-%C5%A1tetna",
+     "published": "2026-12-24T07:10:17.000Z"
     }
    ]
   },
   {
-   "id": "s-b7a3562bd8",
-   "latest": "2026-12-23T20:53:02.000Z",
+   "id": "s-80204aa2d1",
+   "titleHu": "Kőomlás miatt leállt a közlekedés a Kolasin-Mojkovac útvonalon",
+   "summaryHu": "A Štitarička Rijeka településnél történt kőomlás miatt lezárták a Kolasin és Mojkovac közötti főutat.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:10:03.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Zbog odrona obustavljen saobraćaj na putu Kolašin – Mojkovac",
+     "url": "https://mina.news/article/zbog-odrona-obustavljen-saobra%C4%87aj-na-putu-kola%C5%A1in-%E2%80%93-mojkovacglc",
+     "published": "2026-12-24T06:31:00.000Z"
+    },
+    {
+     "outlet": "me-aktuelno",
+     "title": "Zbog odrona obustavljen saobraćaj na putu Kolašin -Mojkovac u mjestu Štitarička Rijeka",
+     "url": "https://www.aktuelno.me/clanak/zbog-odrona-obustavljen-saobracaj-na-putu-kolasin-mojkovac-u-mjestu-stitaricka-rijeka",
+     "published": "2026-12-24T07:10:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-697f7b85a4",
+   "titleHu": "Egy halálos áldozat és hat sérült közúti balesetekben",
+   "summaryHu": "Az elmúlt 24 órában 17 közlekedési baleset történt Montenegróban, amelyek során egy ember életét vesztette, ketten súlyosan, annyian pedig könnyebben megsérültek.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:06:00.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "U saobraćajnim nezgodama poginula jedna osoba, šest povrijeđeno",
+     "url": "https://mina.news/article/u-saobra%C4%87ajnim-nezgodama-poginula-jedna-osoba-%C5%A1est-povrije%C4%91eno",
+     "published": "2026-12-24T07:06:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f64adceaef",
+   "titleHu": "A kormány elfogadta a letartóztatott Slaven Radunović utazási platformját",
+   "summaryHu": "A kabinet jóváhagyta Slaven Radunović urbanisztikai miniszter utazását az Abu-Dzabi Fenntarthatósági Hétre, miközben a tárcavezető letartóztatásban volt.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T06:25:00.000Z",
    "reports": [
     {
      "outlet": "me-aktuelno",
-     "title": "Ćulafić: Novi model obračuna naknade za plastične kese za efikasnije i dugoročnije rezultate",
-     "url": "https://www.aktuelno.me/clanak/culafic-novi-model-obracuna-naknade-za-plasticne-kese-za-efikasnije-i-dugorocnije-rezultate",
-     "published": "2026-12-23T20:53:02.000Z"
+     "title": "PROPAO MU PUT U ABU DABI: Dok je Radunović bio u pritvoru Vlada usvojila njegovu platformu za posjetu Emiratima",
+     "url": "https://www.aktuelno.me/clanak/za-ujutro-propade-abu-dabi-vlada-na-dan-hapsenja-radunovica-usvojila-njegovu-platformu-za-posjetu-emiratima",
+     "published": "2026-12-24T06:25:00.000Z"
     }
    ]
   },
   {
-   "id": "s-92e2be329d",
-   "latest": "2026-12-23T20:44:02.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Održana centralna javna rasprava o budžetu Kotora za 2027držana centralna javna rasprava o budžetu Kotora za 2027.",
-     "url": "https://www.aktuelno.me/clanak/odrzana-centralna-javna-rasprava-o-budzetu-kotora-za-2027drzana-centralna-javna-rasprava-o-budzetu-kotora-za-2027",
-     "published": "2026-12-23T20:44:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d3685fc160",
-   "latest": "2026-12-23T20:38:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "TikTok otkriva šta će biti hit 2027. godine - vraćaju se stari...",
-     "url": "https://www.vijesti.me/vijesti/tehno/842814/tiktok-otkriva-sta-ce-biti-hit-2027-godine-vracaju-se-stari-hobiji-nostalgija-i-sporiji-nacin-zivota",
-     "published": "2026-12-23T20:38:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e0287a2767",
-   "latest": "2026-12-23T20:35:10.000Z",
+   "id": "s-5dcef537f6",
+   "titleHu": "Elfogadta a központi bank jövő évi pénzügyi tervét a tanács",
+   "summaryHu": "A Montenegrói Központi Bank tanácsa elfogadta a következő évi pénzügyi tervet és beruházási programot, amely az európai integrációt és a technológiai modernizációt helyezi előtérbe.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T16:18:03.000Z",
    "reports": [
     {
      "outlet": "me-mina",
-     "title": "U petak višesatna isključenja struje zbog radova na mreži",
-     "url": "https://mina.news/article/u-petak-vi%C5%A1esatna-isklju%C4%8Denja-struje-zbog-radova-na-mre%C5%BEi697",
-     "published": "2026-12-23T20:35:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b9edbba800",
-   "latest": "2026-12-23T20:32:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "Srbija: Vujku i još jednoj osobi određeno zadržavanje zbog radova...",
-     "url": "https://www.vijesti.me/svijet/balkan/842966/srbija-vujku-i-jos-jednoj-osobi-odredjeno-zadrzavanje-zbog-radova-na-lokaciji-nekadasnjeg-hotela-jugoslavija",
-     "published": "2026-12-23T20:32:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-255d677b7f",
-   "latest": "2026-12-23T20:23:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "Investitori iz UAE povlače svoj veliki udio iz kripto-kompanije...",
-     "url": "https://www.vijesti.me/svijet/globus/842964/investitori-iz-uae-povlace-svoj-veliki-udio-iz-kripto-kompanije-povezane-sa-porodicom-tramp",
-     "published": "2026-12-23T20:23:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-538f0f6191",
-   "latest": "2026-12-23T20:12:18.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "U izraelskim napadima u Gazi poginulo pet osoba",
-     "url": "https://mina.news/article/u-izraelskim-napadima-u-gazi-poginulo-pet-osoba",
-     "published": "2026-12-23T20:12:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4d034e36b9",
-   "latest": "2026-12-23T20:01:04.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Pregled vijesti do 21 sat",
-     "url": "https://mina.news/article/pregled-vijesti-do-21-satdwp",
-     "published": "2026-12-23T20:01:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ab4bb91c56",
-   "latest": "2026-12-23T19:54:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "SpejsEks prilagodio Starlink u Ukrajini da bi spriječio da ga...",
-     "url": "https://www.vijesti.me/svijet/globus/842960/spejseks-prilagodio-starlink-u-ukrajini-da-bi-sprijecio-da-ga-koristi-ruska-strana",
-     "published": "2026-12-23T19:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3d29132ace",
-   "latest": "2026-12-23T19:42:33.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Saobraćaj na putu Kolašin – Mojkovac obustavljen zbog odrona (AŽURIRANO)",
-     "url": "https://mina.news/article/saobra%C4%87aj-na-putu-kola%C5%A1in-%E2%80%93-mojkovac-obustavljen-zbog-odrona-a%C5%BEurirano",
-     "published": "2026-12-23T19:42:33.000Z"
+     "title": "Usvojen Finansijski plan CBCG za narednu godinu, fokus na evropskim integracijama i tehnološkoj modernizaciji",
+     "url": "https://mina.news/article/usvojen-finansijski-plan-cbcg-za-narednu-godinu-fokus-na-evropskim-integracijama-i-tehnolo%C5%A1koj-modernizaciji",
+     "published": "2026-12-23T16:18:03.000Z"
     }
    ]
   }

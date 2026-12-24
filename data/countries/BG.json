@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "bg-dnevnik",
@@ -64,194 +66,192 @@
  ],
  "stories": [
   {
-   "id": "s-991a96a076",
-   "latest": "2026-12-24T07:17:31.000Z",
-   "reports": [
-    {
-     "outlet": "bg-focus",
-     "title": "Аварирал автобус, сняг, мъгла и интензивен трафик блокираха движението на \"Петрохан\"",
-     "url": "https://www.focus-news.net/novini/Bylgaria/Avariral-avtobus-snyag-mugla-i-intenziven-trafik-blokiraha-dvizhenieto-na-Petrohan-3076775",
-     "published": "2026-12-24T07:17:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-659068f14c",
-   "latest": "2026-12-24T07:15:36.000Z",
-   "reports": [
-    {
-     "outlet": "bg-focus",
-     "title": "ТИР излезе извън платното на АМ \"Тракия\", екипи го изтеглят",
-     "url": "https://www.focus-news.net/novini/Bylgaria/TIR-izleze-izvun-platnoto-na-AM-Trakiya-ekipi-go-izteglyat-3076773",
-     "published": "2026-12-24T07:15:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a39605c0e8",
-   "latest": "2026-12-24T07:14:49.000Z",
-   "reports": [
-    {
-     "outlet": "bg-fakti",
-     "title": "Агути: гризачът, който скача близо 2 метра",
-     "url": "https://fakti.bg/life/1114445-aguti-grizachat-koito-skacha-blizo-2-metra",
-     "published": "2026-12-24T07:14:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-48b1f0c152",
-   "latest": "2026-12-24T07:14:00.000Z",
+   "id": "s-18eb29f25b",
+   "titleHu": "Feltételes bízonságot kapott egy ittas ukrán teherautó-sofőr",
+   "summaryHu": "A sofőr megállapodást kötött az ügyészséggel, és a bolgár bíróság jóváhagyta büntetését, emellett 14 400 eurót fizet a kamionért.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:06:00.000Z",
    "reports": [
     {
      "outlet": "bg-24chasa",
-     "title": "Ограничиха камионите над 12 тона през прохода Превала заради снеговалеж",
-     "url": "https://www.24chasa.bg/bulgaria/article/24156817",
-     "published": "2026-12-24T07:14:00.000Z"
+     "title": "Условна присъда за пиян украински тираджия, ще плати и 14 400 евро за камиона",
+     "url": "https://www.24chasa.bg/bulgaria/article/24156944",
+     "published": "2026-12-24T08:06:00.000Z"
     }
    ]
   },
   {
-   "id": "s-2db9565aab",
-   "latest": "2026-12-24T07:12:17.000Z",
+   "id": "s-7da0f5a658",
+   "titleHu": "Elítéltek egy embercsempészt a Trákia autópályán",
+   "summaryHu": "A gyanúsított gyorsított eljárásban vette el az ítéletet, miközben a rendőrség lefoglalta az illegális migránsok szállítására használt autóját és kétezer eurót.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:05:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-24chasa",
+     "title": "Само 3 дни зад решетките за каналджия, спипан да кара нелегални мигранти до Пловдив",
+     "url": "https://www.24chasa.bg/bulgaria/article/24156930",
+     "published": "2026-12-24T08:05:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-063dd2ddb7",
+   "titleHu": "Letartóztatták a fővárosi családi támadással gyanúsított férfit",
+   "summaryHu": "A rendőrség Pasarel falu közelében fogta el a harminchárom éves Stojan Sztojanovot, akit a szülei ellen elkövetett bántalmazással gyanúsítanak.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "20-Hour Search Ends With Arrest of Man Wanted in Brutal Family Attack",
+     "url": "https://www.novinite.com/view_news.php?id=242209",
+     "published": "2026-12-23T14:00:00.000Z"
+    },
+    {
+     "outlet": "bg-dnes",
+     "title": "Стоян Стоянов, който уби баща си, бил в психиатрията, но за кратко",
+     "url": "https://www.dnes.bg/a/1-bulgaria/747031-stoyan-stoyanov-koyto-ubi-bashta-si-bil-v-psihiatriyata-no-za-kratko",
+     "published": "2026-12-24T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-472032c667",
+   "titleHu": "Kifutott az úttestről egy teherautó a Trákia autópályán",
+   "summaryHu": "A jármű az ötvenötödik kilométernél, Burgasz irányában fordult keresztbe, személyi sérülésről nem érkezett hivatalos jelentés.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:52:15.000Z",
    "reports": [
     {
      "outlet": "bg-fakti",
-     "title": "Квантови вълни пренасят информация по-бързо през кубити",
-     "url": "https://fakti.bg/technozone/1114444-kvantovi-valni-prenasat-informacia-po-barzo-prez-kubiti",
-     "published": "2026-12-24T07:12:17.000Z"
+     "title": "Тир се завъртя и излезе от пътя на АМ „Тракия“",
+     "url": "https://fakti.bg/bulgaria/1114452-tir-se-zavarta-i-izleze-ot-pata-na-am-trakia",
+     "published": "2026-12-24T07:52:15.000Z"
     }
    ]
   },
   {
-   "id": "s-88a78e8571",
-   "latest": "2026-12-24T07:10:02.000Z",
-   "reports": [
-    {
-     "outlet": "bg-offnews",
-     "title": "Съзерцания на Господа на един монах на Източната църква",
-     "url": "https://offnews.bg/knigi/sazertcania-na-gospoda-na-edin-monah-na-iztochnata-tcarkva-881009.html",
-     "published": "2026-12-24T07:10:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f3c269d57a",
-   "latest": "2026-12-24T07:10:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-actualno",
-     "title": "45 пъти по-ниски плащания по застраховки заради украинските удари в Русия",
-     "url": "https://www.actualno.com/economy/45-pyti-po-niski-plashtanija-po-zastrahovki-zaradi-ukrainskite-udari-v-rusija-news_2679588.html",
-     "published": "2026-12-24T07:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-eba10b51e1",
-   "latest": "2026-12-24T07:10:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnes",
-     "title": "Трагедия: Мълния удари по време на мач в ЮАР, шестима загинали",
-     "url": "https://www.dnes.bg/a/2-svyat/747028-tragediya-malniya-udari-po-vreme-na-mach-v-yuar-shestima-zaginali",
-     "published": "2026-12-24T07:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-51a1f99a90",
-   "latest": "2026-12-24T07:09:00.000Z",
+   "id": "s-a2c1063cff",
+   "titleHu": "Lemondott az Információs Szolgáltatás vezérigazgatója",
+   "summaryHu": "Ivajlo Filipov lemondását Ivajlo Vasziljev innovációs és digitális transzformációs miniszter elfogadta, és elrendelte az igazgatóság megváltoztatását célzó közgyűlés összehívását.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T06:01:00.000Z",
    "reports": [
     {
      "outlet": "bg-kapital",
-     "title": "Коментар | Икономиката на подаряването: смисълът да го правим целогодишно",
-     "url": "https://www.capital.bg/politika_i_ikonomika/redakcionni_komentari/2026/12/24/4994502_komentar_ikonomikata_na_podariavaneto_smisulut_da_go/?ref=rss",
-     "published": "2026-12-24T07:09:00.000Z"
+     "title": "Важните новини през седмицата",
+     "url": "https://www.capital.bg/politika_i_ikonomika/sedmicata/2026/12/24/4994723_vajnite_novini_prez_sedmicata/?ref=rss",
+     "published": "2026-12-24T06:01:00.000Z"
     }
    ]
   },
   {
-   "id": "s-45271f05cd",
-   "latest": "2026-12-24T07:05:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-24chasa",
-     "title": "Наводнения и свлачища опустошават Южна Америка, десетки загинали и хиляди евакуирани",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24156795",
-     "published": "2026-12-24T07:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f78ab1974b",
-   "latest": "2026-12-24T07:03:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-vestibg",
-     "title": "Саудитска Арабия свали балистична ракета, хутите поеха отговорност за три атаки",
-     "url": "https://www.vesti.bg/sviat/sauditska-arabiia-svali-balistichna-raketa-hutite-poeha-otgovornost-za-tri-ataki-6279957",
-     "published": "2026-12-24T07:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-393386b3a3",
-   "latest": "2026-12-24T06:58:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnes",
-     "title": "Как да приготвите традиционната содена питка за Бъдни вечер",
-     "url": "https://www.dnes.bg/a/448-svobodno-vreme/746989-kak-da-prigotvite-traditsionnata-sodena-pitka-za-badni-vecher",
-     "published": "2026-12-24T06:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-027a8c4fcc",
-   "latest": "2026-12-24T06:55:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-actualno",
-     "title": "Путинова Русия се гаври дори с Коледа в опит да победи Украйна. Още 30 руски танка станаха на скрап (ОБЗОР – ВИДЕО)",
-     "url": "https://www.actualno.com/europe/putinova-rusija-se-gavri-dori-s-koleda-v-opit-da-pobedi-ukrajna-oshte-30-ruski-tanka-stanaha-na-skrap-obzor-video-news_2679582.html",
-     "published": "2026-12-24T06:55:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-730bc867cd",
-   "latest": "2026-12-24T06:30:12.000Z",
-   "reports": [
-    {
-     "outlet": "bg-offnews",
-     "title": "2027 година: Проблемите за Тръмп тепърва започват",
-     "url": "https://offnews.bg/sviat/2027-godina-problemite-za-tramp-teparva-zapochvat-881105.html",
-     "published": "2026-12-24T06:30:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e176859d26",
-   "latest": "2026-12-24T06:20:00.000Z",
+   "id": "s-c340a0628a",
+   "titleHu": "A Vámügynökség rekordösszegű, több mint 8 milliárd eurós bevételt jelentett",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T20:08:00.000Z",
    "reports": [
     {
      "outlet": "bg-dnevnik",
-     "title": "Книжарницата, в която деца и родители са добре дошли, а младостта побеждава",
-     "url": "https://www.dnevnik.bg/razvlechenie/2026/12/24/4991557_knijarnicata_v_koiato_deca_i_roditeli_sa_dobre_doshli/?ref=rss",
-     "published": "2026-12-24T06:20:00.000Z"
+     "title": "Агенция \"Митници\" обяви рекордни приходи от над 8 млрд. евро",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/23/4995579_agenciia_mitnici_obiavi_rekordni_prihodi_ot_nad_8_mlrd/?ref=rss",
+     "published": "2026-12-23T20:08:00.000Z"
     }
    ]
   },
   {
-   "id": "s-4e34aee62d",
-   "latest": "2026-12-23T17:15:07.000Z",
+   "id": "s-a881d0fd63",
+   "titleHu": "Egy magánbiztonsági őr számolt be a Dimitar Sztojanov újságíró ellen tervezett támadásról",
+   "summaryHu": "A gyanú szerint 2026 január végén egy megrendelő húszezer eurót kínált fel egy újságíró bántalmazásáért.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T19:15:00.000Z",
    "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "\"Тоя да мре\": Охранител разказа пред \"Дневник\" как получил поръчка за журналиста Димитър Стоянов",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/23/4995192_toia_da_mre_ohranitel_razkaza_pred_dnevnik_kak/?ref=rss",
+     "published": "2026-12-23T19:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-22412fc65d",
+   "titleHu": "2027 tavaszán kezdődik a metróépítés a Ljulin negyedben",
+   "summaryHu": "A beruházás keretében két új állomást építenek a Carica Joanna sugárút alatt, valamint egy buffoló parkolót a körgyűrűnél.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T17:35:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Строежът на метрото в \"Люлин\" започва през пролетта на 2027 г.",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/23/4995554_stroejut_na_metroto_v_ljulin_zapochva_prez_proletta_na/?ref=rss",
+     "published": "2026-12-23T17:35:00.000Z"
+    },
     {
      "outlet": "bg-novinite",
      "title": "Sofia Metro Plans New Stations and Extensions in 2027",
      "url": "https://www.novinite.com/view_news.php?id=242216",
      "published": "2026-12-23T17:15:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-71246a49ef",
+   "titleHu": "A kormány 3,7 millió eurót jóváhagyott az ukrajnai menekültek elszállásolására",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T15:05:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Bulgaria Approves €3.7 Million for Ukrainian Refugee Accommodation",
+     "url": "https://www.novinite.com/view_news.php?id=242210",
+     "published": "2026-12-23T15:05:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d715c4e772",
+   "titleHu": "Kiberbiztonsági incidens érte a Nemzeti Statisztikai Intézet honlapját",
+   "summaryHu": "Az intézmény öt nappal az eset után megerősítette a weboldalát ért hackertámadást.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T13:13:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Bulgaria’s Statistical Institute Was Hacked Despite Earlier Cybersecurity Warnings",
+     "url": "https://www.novinite.com/view_news.php?id=242208",
+     "published": "2026-12-23T13:13:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7c67565657",
+   "titleHu": "Új elsősegélycsomag-szabályok lépnek életbe Görögországba utazó sofőröknek",
+   "summaryHu": "Január 1-jétől a görög előírásoknak megfelelő gépjármű-elsősegélycsomagot kell tartani az autóban, ennek hiányában harminc eurós bírság szabható ki.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-23T12:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Bulgarian Drivers Face New First-Aid Kit Rules When Traveling to Greece",
+     "url": "https://www.novinite.com/view_news.php?id=242206",
+     "published": "2026-12-23T12:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-25f25f38ed",
+   "titleHu": "A Belügyminisztérium szerint Plovdivon túlra is kiterjedt a kórházak gyógyszerellátási hálózata",
+   "summaryHu": "Szervezett bűnözői hálózatok alakítottak ki kapcsolatokat szinte valamennyi egészségügyi intézményben, a hatóságok pedig fel akarják számolni a teljes hálózatot.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T11:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Bulgaria's Interior Ministry Says Hospital Medicine Diversion Extended Beyond Plovdiv",
+     "url": "https://www.novinite.com/view_news.php?id=242204",
+     "published": "2026-12-23T11:00:00.000Z"
     }
    ]
   }

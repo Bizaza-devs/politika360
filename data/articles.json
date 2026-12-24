@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T08:09:00.226Z",
+ "generatedAt": "2026-12-24T08:16:10.884Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -328,7 +328,7 @@
    "id": "s-0090f71171",
    "group": "hu",
    "title": "Tragédia a Bajcsy-Zsilinszky Kórházban - Közleményt adott ki a minisztérium, megszólalt Hegedűs Zsolt is",
-   "latest": "2026-12-24T07:28:15.000Z",
+   "latest": "2026-12-24T08:12:43.000Z",
    "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Magyarország",
    "reports": [
@@ -362,46 +362,58 @@
      "title": "Bajcsy-Zsilinszky Kórházban történt tragédia: megszólalt az egészségügyi miniszter",
      "url": "https://www.origo.hu/itthon/2026/12/bajcsy-zsilinszky-korhaz-edesanya-meghalt-vizsgalat",
      "published": "2026-12-24T07:28:15.000Z"
+    },
+    {
+     "outlet": "magyarnemzet",
+     "title": "Hegedűs Zsolt a Bajcsy-Zsilinszkyben történt halálesetről: Nem ígérhetem, hogy többé nem lesz tragédiához vezető hiba az egészségügyben",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/hegedus-zsolt-a-bajcsy-zsilinszkyben-tortent-halalesetrol-nem-igerhetem-hogy-tobbe-nem-lesz-tragediahoz-vezeto-hiba-az-egeszsegugyben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T08:12:43.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Magyarország",
-    "headline": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt haláleset miatt",
-    "lede": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt tragikus haláleset ügyében.",
+    "headline": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt haláleset ügyében",
+    "lede": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt tragikus haláleset tisztázására, amelyről az Egészségügyi Minisztérium és a miniszter is nyilatkozott.",
     "framing": "same",
     "terms": [
      {
       "term": "Egészségügyi Minisztérium",
       "surface": "Egészségügyi Minisztérium",
-      "explanation": "A kormánynak az egészségüggyel és az egészségügyi ellátórendszerrel foglalkozó hivatala.",
-      "inContext": "Az Egészségügyi Minisztérium közleményt adott ki a kórházi tragédiával kapcsolatban.",
-      "example": "A minisztérium határozza meg az egészségügyi intézmények működési szabályait."
+      "explanation": "A kormány egészségügyi politikáért felelős minisztériuma.",
+      "inContext": "Az Egészségügyi Minisztérium hivatalos közleményben tájékoztatott a vizsgálatról."
+     },
+     {
+      "term": "egészségügyi miniszter",
+      "surface": "egészségügyi miniszter",
+      "explanation": "Az egészségügyért felelős kormánya vezető tisztségviselő.",
+      "inContext": "Hegedűs Zsolt egészségügyi miniszter áttekintette a vizsgálat anyagait."
      }
     ],
     "background": [
      {
-      "text": "A Fővárosi Bajcsy-Zsilinszky Kórház Budapest egyik legnagyobb kórháza, amely a X. kerületben, Kőbányán található.",
+      "text": "A Bajcsy-Zsilinszky Kórház Budapest X. kerületében, Kőbányán található.",
       "kind": "wikipedia",
       "title": "Fővárosi Önkormányzat Bajcsy-Zsilinszky Kórháza",
       "url": "https://hu.wikipedia.org/wiki/F%C5%91v%C3%A1rosi_%C3%96nkorm%C3%A1nyzat_Bajcsy-Zsilinszky_K%C3%B3rh%C3%A1za"
      },
      {
-      "text": "Hegedűs Zsolt magyar orvos, ortopéd sebész, politikus és 2026-tól Magyarország egészségügyi minisztere.",
+      "text": "Hegedűs Zsolt orvos, ortopéd sebész és politikus, aki 2026-tól Magyarország egészségügyi minisztere.",
       "kind": "wikipedia",
       "title": "Hegedűs Zsolt",
       "url": "https://hu.wikipedia.org/wiki/Heged%C5%B1s_Zsolt"
      }
     ],
-    "body": [],
+    "body": [
+     "Minden részletre kiterjedő vizsgálat zajlik a Bajcsy-Zsilinszky Kórházban történt haláleset miatt. Hegedűs Zsolt egészségügyi miniszter áttekintette a kórház és a mentőszolgálat előzetes vizsgálatainak anyagait."
+    ],
     "views": [
      {
       "outlet": "portfolio",
       "title": "Tragédia a Bajcsy-Zsilinszky Kórházban - Közleményt adott ki a minisztérium, megszólalt Hegedűs Zsolt is",
       "url": "https://www.portfolio.hu/gazdasag/20261223/tragedia-a-bajcsy-zsilinszky-korhazban-kozlemenyt-adott-ki-a-miniszterium-megszolalt-hegedus-zsolt-is-885529",
       "sentences": [
-       "Az Egészségügyi Minisztérium közlése szerint minden részletre kiterjedő vizsgálat zajlik a történtek tisztázására.",
-       "Hegedűs Zsolt miniszter áttekintette a kórház és a mentőszolgálat előzetes vizsgálatainak anyagait."
+       "Az Egészségügyi Minisztérium közleményt adott ki az ügyben."
       ]
      },
      {
@@ -417,7 +429,8 @@
       "title": "Döbbenetes tragédia a magyar kórházban, megszólalt az egészségügyi miniszter: Hegedűs Zsolt nem ígéri, hogy az egészségügyben soha többé nem történik hiba – vizsgálat indult",
       "url": "https://www.vg.hu/kozelet/2026/12/korhaz-tragedia-egeszsegugyi-miniszter-hegedus-zsolt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
       "sentences": [
-       "A Világgazdaság úgy számol be, hogy a miniszter nem ígéri azt, hogy az egészségügyben soha többé nem történik hiba."
+       "A Világgazdaság arról ír, hogy a miniszter nem ígéri, hogy az egészségügyben soha többé nem történik hiba.",
+       "A cikk megemlíti a 47 éves édesanyát."
       ]
      },
      {
@@ -426,18 +439,34 @@
       "title": "Hegedűs: Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt tragikus haláleset ügyében",
       "url": "https://444.hu/2026/12/24/hegedus-vizsgalat-indult-a-bajcsy-zsilinszky-korhazban-tortent-tragikus-halaleset-ugyeben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
       "sentences": [
-       "Benics Márk cikke szerint a miniszter úgy fogalmazott, hogy a vizsgálat feltárja a beteg teljes ellátási útját és a tragédiához vezető valamennyi körülményt."
+       "A miniszter közlése szerint a vizsgálat a beteg teljes ellátási útját és a körülményeket is feltárja."
+      ]
+     },
+     {
+      "outlet": "origo",
+      "title": "Bajcsy-Zsilinszky Kórházban történt tragédia: megszólalt az egészségügyi miniszter",
+      "url": "https://www.origo.hu/itthon/2026/12/bajcsy-zsilinszky-korhaz-edesanya-meghalt-vizsgalat",
+      "sentences": [
+       "Az Origo a 47 éves, háromgyermekes édesanya haláláról számol be."
+      ]
+     },
+     {
+      "outlet": "magyarnemzet",
+      "title": "Hegedűs Zsolt a Bajcsy-Zsilinszkyben történt halálesetről: Nem ígérhetem, hogy többé nem lesz tragédiához vezető hiba az egészségügyben",
+      "url": "https://magyarnemzet.hu/belfold/2026/12/hegedus-zsolt-a-bajcsy-zsilinszkyben-tortent-halalesetrol-nem-igerhetem-hogy-tobbe-nem-lesz-tragediahoz-vezeto-hiba-az-egeszsegugyben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "sentences": [
+       "A Magyar Nemzet idézi a minisztert, aki kijelentette, hogy nem ígérheti meg a hibák megszűnését az egészségügyben."
       ]
      }
     ],
     "check": {
-     "sentences": 8,
-     "dropped": 0,
+     "sentences": 13,
+     "dropped": 1,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T07:20:11.244Z",
-    "basedOn": 4
+    "generatedAt": "2026-12-24T08:16:31.125Z",
+    "basedOn": 6
    }
   },
   {
@@ -1882,6 +1911,63 @@
    ]
   },
   {
+   "id": "s-b8158a88a5",
+   "group": "eu",
+   "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+   "latest": "2026-12-23T17:33:49.000Z",
+   "firstSeen": "2026-12-24T08:16:10.884Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "commission",
+     "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
+     "published": "2026-12-23T17:33:49.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Ünnepi tűzszünetet jelentett be Ukrajnában Donald Trump",
+    "lede": "Az Európai Bizottság, az Európai Tanács, valamint több európai ország vezetői nyilatkozatot adtak ki Brüsszelben az ünnepi tűzszünetekről.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "Európai Bizottság",
+      "surface": "Európai Bizottság",
+      "explanation": "Az Európai Unió végrehajtó szerve, amely javaslatokat dolgoz ki és felügyeli a közös szabályok betartását.",
+      "inContext": "Az Európai Bizottság hivatalos közleményt adott ki a fegyvernyugvásról.",
+      "example": "Új uniós környezetvédelmi szabályokról dönt."
+     }
+    ],
+    "background": [
+     {
+      "text": "December az év tizenkettedik, harmincegy napos hónapja a Gergely-naptárban.",
+      "kind": "wikipedia",
+      "title": "December",
+      "url": "https://hu.wikipedia.org/wiki/December"
+     },
+     {
+      "text": "Az Egyesült Királyság nyugat-európai szigetország, amely a Brit-sziget teljes területét és az Ír-sziget északkeleti részét foglalja magába.",
+      "kind": "wikipedia",
+      "title": "Egyesült Királyság",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Kir%C3%A1lys%C3%A1g"
+     }
+    ],
+    "body": [
+     "A felek üdvözölték az ukrajnai ünnepi tűzszüneteket. A bejelentést Donald Trump tette meg december 24-én. A fegyvernyugvás december 24. és 26. között, valamint december 31. és január 2. között lép életbe."
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:16:42.246Z",
+    "basedOn": 1
+   }
+  },
+  {
    "id": "s-9bfb38d9e5",
    "group": "eu",
    "title": "Daily News 23 / 12 / 2026",
@@ -2249,22 +2335,6 @@
    ]
   },
   {
-   "id": "s-8658d341a9",
-   "group": "eu",
-   "title": "Commission reports on partner countries' compliance with visa-free travel requirements",
-   "latest": "2026-12-22T23:00:00.000Z",
-   "firstSeen": "2026-12-23T14:50:31.180Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "commission",
-     "title": "Commission reports on partner countries' compliance with visa-free travel requirements",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2911",
-     "published": "2026-12-22T23:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-d8a9d66313",
    "group": "world",
    "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
@@ -2546,55 +2616,64 @@
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Esett az olaj ára Donald Trump Iránnal kapcsolatos nyilatkozata után",
-    "lede": "Donald Trump kijelentette, hogy nincsenek azonnali tervek az Egyesült Államok iráni katonai akcióira.",
-    "framing": "same",
+    "headline": "Trump és Eisenkot találkozott Mar-a-Lagóban",
+    "lede": "Donald Trump amerikai elnök találkozott az új izraeli miniszterelnökkel, Gadi Eisenkottal a floridai Mar-a-Lagóban.",
+    "framing": "differ",
     "terms": [
      {
-      "term": "Brent kőolaj",
-      "surface": "Brent kőolaj",
-      "explanation": "A nemzetközi olajpiac egyik legfontosabb ármeghatározó kőolajtípusa, amelynek áringadozásai az egész világon befolyásolják az üzemanyagárakat.",
-      "inContext": "A Brent kőolaj ára a nyilatkozat hatására esett.",
-      "example": "A benzinkutakon a hazai üzemanyagárak is gyakran a Brent típusú olaj világpiaci mozgása alapján alakulnak."
+      "term": "miniszterelnök",
+      "surface": "miniszterelnökkel",
+      "explanation": "A kormány vezetője egy parlamentáris rendszerben.",
+      "inContext": "Gadi Eisenkot az új izraeli miniszterelnökként tárgyalt az Amerikai Egyesült Államok elnökével.",
+      "example": "A miniszterelnök vezeti a miniszterek tanácsát."
      }
     ],
     "background": [
      {
-      "text": "Donald Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
+      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
       "kind": "wikipedia",
       "title": "Donald Trump",
       "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
      }
     ],
-    "body": [],
+    "body": [
+     "Donald Trump kijelentette, hogy nincs azonnali terv Iránnal kapcsolatban. A két vezető a megbeszélésen érintette az amerikai katonai segélyek ügyét is."
+    ],
     "views": [
      {
-      "outlet": "guardian",
-      "author": "Joanna Partridge",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "outlet": "cbs",
+      "title": "Eisenkot holds first face-to-face meeting with Trump",
+      "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
       "sentences": [
-       "A Brent kőolaj ára 91,01 dollárra esett hordónként.",
-       "Ez a csökkenés véget vetett egy ötnapos áremelkedési sorozatnak."
+       "A CBS News jelentése szerint a felek közös tájékoztatóján Trump arról beszélt, hogy Izrael tisztában van az amerikai katonai támogatás leállításával."
       ]
      },
      {
-      "outlet": "bbc",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "outlet": "haaretz",
+      "author": "Liza Rozovsky",
+      "title": "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel in meeting",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
       "sentences": [
-       "A BBC híradása szerint a bejelentés az amerikai elnök és az új izraeli miniszterelnök találkozóján hangzott el, amelyen a kormányfő az Egyesült Államok elnökét Izrael legjobb barátjának nevezte."
+       "A Haaretz arról ír, hogy Eisenkot cáfolta a katonai segélyek megvitatását, és közölte, hogy egyeztetőcsoportot hoznak létre Irán ügyében."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "US President: \"No immediate plan\" for more stikres on Iran",
+      "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+      "sentences": [
+       "A France 24 úgy számol be, hogy Eisenkot köszönetet mondott az elnöknek Izrael biztonságáért."
       ]
      }
     ],
     "check": {
      "sentences": 8,
-     "dropped": 2,
+     "dropped": 1,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T20:37:07.173Z",
-    "basedOn": 2
+    "generatedAt": "2026-12-24T08:17:24.076Z",
+    "basedOn": 11
    }
   },
   {
@@ -2953,44 +3032,58 @@
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Catherine Pollard lett az ENSZ ideiglenes vezetője",
-    "lede": "Az ENSZ-közgyűlés jóváhagyta Catherine Pollard ideiglenes főtitkári kinevezését.",
+    "headline": "Catherine Pollardot választották az ENSZ ügyvezető főtitkárává",
+    "lede": "Az ENSZ-közgyűlés január 1-jei hatállyal ideiglenes főtitkárrá választotta Catherine Pollardot.",
     "framing": "same",
     "terms": [
      {
       "term": "főtitkár",
-      "surface": "főtitkári",
-      "explanation": "Egy nemzetközi szervezet vagy intézmény legmagasabb rangú adminisztratív vezetője, aki irányítja a mindennapi munkát.",
-      "inContext": "Catherine Pollard az ENSZ ideiglenes főtitkáraként vezeti a világszervezetet két hónapon keresztül.",
-      "example": "A NATO vagy az ENSZ élén is főtitkár áll."
+      "surface": "főtitkár",
+      "explanation": "A nemzetközi szervezet legmagasabb rangú vezetője, aki irányítja a hivatalt.",
+      "inContext": "Catherine Pollard tölti be az ideiglenes ENSZ-főtitkári tisztséget.",
+      "example": "Egy nagy nemzetközi szervezet ügyvezető igazgatója."
      },
      {
-      "term": "közgyűlés",
-      "surface": "közgyűlés",
-      "explanation": "Valamennyi tagállam részvételével működő döntéshozó fórum egy nemzetközi szervezetben.",
-      "inContext": "Az ENSZ-közgyűlés hagyta jóvá a guyanai diplomata kinevezését.",
-      "example": "Az ENSZ-közgyűlés évente ülésezik, ahol minden tagállamnak egy szavazata van."
+      "term": "Biztonsági Tanács",
+      "surface": "Biztonsági Tanács",
+      "explanation": "Az ENSZ egyik legfontosabb szerve, amely a nemzetközi béke és biztonság fenntartásáért felel.",
+      "inContext": "A Biztonsági Tanács nem tudott megállapodni az új vezető személyéről.",
+      "example": "Egy döntéshozó testület, amely vitás kérdésekben határoz."
+     },
+     {
+      "term": "Közgyűlés",
+      "surface": "Közgyűlés",
+      "explanation": "Az ENSZ összes tagállamát tömörítő fórum, ahol minden országnak egy szavazata van.",
+      "inContext": "Az ENSZ-közgyűlés választotta meg ideiglenes főtitkárrá Catherine Pollardot.",
+      "example": "Egy szervezet összes tagjának éves gyűlése."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Egyesült Nemzetek Szervezete az államok közti együttműködést a világbéke érdekében elősegíteni hivatott nemzetközi szervezet.",
+      "kind": "wikipedia",
+      "title": "Egyesült Nemzetek Szervezete",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+     },
+     {
+      "text": "A szervezet a nemzetközi jog és biztonság, a gazdasági fejlődés, a szociális ügyek és az emberi jogok terén tevékenykedik.",
+      "kind": "wikipedia",
+      "title": "Egyesült Nemzetek Szervezete",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
      }
     ],
     "body": [
-     "António Guterres mandátuma december 31-én jár le. Catherine Pollard két hónapig, január 1. és február 28. között irányítja a szervezetet. Ő az első nő, aki az ENSZ élére került."
+     "Catherine Pollard kéthónapos időtartamra tölti be a tisztséget január 1. és február 28. között. A gyajanai diplomata az első nő, aki élére áll a világszervezetnek. A döntésre azért volt szükség, mert a Biztonsági Tanács nem tudott megállapodni az új vezető személyéről.",
+     "A jelöltet a Közgyűlés egyhangúlag hagyta jóvá. A diplomatát szerdán iktatták be a tisztségébe."
     ],
     "views": [
      {
-      "outlet": "mercopress",
-      "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-      "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "outlet": "elpais",
+      "author": "Luis Doncel",
+      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
       "sentences": [
-       "A MercoPress szerint a Biztonsági Tanács javasolta a guyanai diplomatát a tisztségre."
-      ]
-     },
-     {
-      "outlet": "bloomberg",
-      "author": "Magdalena Del Valle",
-      "title": "UN General Assembly Appoints Interim Chief as Guterres Departs",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/un-general-assembly-appoints-interim-chief-as-guterres-departs",
-      "sentences": [
-       "Magdalena Del Valle cikkéből kiderül, hogy a döntésre az új vezető keresése során kialakult patthelyzet miatt volt szükség."
+       "Az El País cikke szerint a Biztonsági Tanács javasolta a megoldást tíz nappal António Guterres mandátumának lejárta előtt."
       ]
      },
      {
@@ -2998,18 +3091,27 @@
       "title": "UN appoints Catherine Pollard as interim secretary-general",
       "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
       "sentences": [
-       "Az Euronews megjegyzi, hogy legutóbb 1961-ben fordult elő, hogy a tagállamok nem tudtak megegyezni az új főtitkárról Dag Hammarskjold halála után."
+       "Az Euronews úgy írja, hogy legutóbb 1961-ben fordult elő, hogy a szervezet nem tudott megegyezni az új főtitkárról Dag Hammarskjold halála után."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+      "sentences": [
+       "A Biztonsági Tanács tagjai eddig nem tudtak megállapodni az öt évre szóló rendes mandátumról.",
+       "A South China Morning Post beszámolója szerint Catherine Pollard nyilatkozatában említette a megbízatásának sajátos jellegét."
       ]
      }
     ],
     "check": {
-     "sentences": 7,
-     "dropped": 0,
+     "sentences": 13,
+     "dropped": 1,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T00:48:36.869Z",
-    "basedOn": 6
+    "generatedAt": "2026-12-24T08:17:49.292Z",
+    "basedOn": 8
    }
   },
   {
@@ -3152,127 +3254,6 @@
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-24T08:10:07.204Z",
     "basedOn": 6
-   }
-  },
-  {
-   "id": "s-8d5c627a8f",
-   "group": "world",
-   "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-   "latest": "2026-12-24T04:37:13.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "scmp",
-     "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
-     "published": "2026-12-23T19:34:49.000Z"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "Bangladesh ex-PM Hasina to return home by land on Saturday",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html",
-     "published": "2026-12-23T20:50:55.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T23:00:48.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-     "published": "2026-12-24T02:00:38.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-     "published": "2026-12-24T04:37:13.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Hazatér Bangladesbe Sheikh Hasina volt miniszterelnök",
-    "lede": "Szombaton hazatér Indiából Bangladesbe a halálra ítélt volt miniszterelnök, Sheikh Hasina.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "miniszterelnök",
-      "surface": "miniszterelnök",
-      "explanation": "A kormány vezetője, aki irányítja a kabinet munkáját és a végrehajtó hatalmat.",
-      "inContext": "Sheikh Hasina Banglades korábbi miniszterelnöke volt.",
-      "example": "A kormányfő törvényjavaslatokat terjeszt a parlament elé."
-     },
-     {
-      "term": "száműzetés",
-      "surface": "száműzetésben",
-      "explanation": "Olyan kényszerű vagy önkéntes helyzet, amikor valaki nem töltheti az idejét a saját hazájában.",
-      "inContext": "Sheikh Hasina száműzetésben élt Indiában, mielőtt bejelentette a visszatérését.",
-      "example": "A politikus évekig külföldön élt a hazájában kiadott elfogatóparancs miatt."
-     },
-     {
-      "term": "halálra ítélt",
-      "surface": "halálra ítélt",
-      "explanation": "Olyan személy, akire a bíróság kiszabta a legsúlyosabb büntetést, azaz a halálbüntetést.",
-      "inContext": "A volt miniszterelnök távollétében halálos ítélet született ellene.",
-      "example": "A bíróság utolsó fokon is helybenhagyta a legsúlyosabb büntetést."
-     }
-    ],
-    "background": [
-     {
-      "text": "India hivatalos neve Indiai Köztársaság, amely Dél-Ázsiában helyezkedik el.",
-      "kind": "wikipedia",
-      "title": "India",
-      "url": "https://hu.wikipedia.org/wiki/India"
-     },
-     {
-      "text": "Az ország keleten határos Bangladesstől.",
-      "kind": "wikipedia",
-      "title": "India",
-      "url": "https://hu.wikipedia.org/wiki/India"
-     }
-    ],
-    "body": [
-     "Sheikh Hasina szárazföldön, a Benapole-Petrapole határátkelőn keresztül lépi át a határt. A politikailag száműzetésben élő egykori kormányfő hazatérési terveiről a politikai segédje számolt be szerdán. A volt miniszterelnököt korábban távollétében ítélték halálra az emberiség elleni bűncselekmények miatt."
-    ],
-    "views": [
-     {
-      "outlet": "scmp",
-      "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
-      "sentences": [
-       "A South China Morning Post beszámolója szerint Abu Obaidha Arin arról is beszélt, hogy legkevesebb húszmillió ember várja majd a határon."
-      ]
-     },
-     {
-      "outlet": "bbc",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC cikke arra hívja fel a figyelmet, hogy a bejelentett visszatérés megosztja az országot."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-      "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-      "sentences": [
-       "A The Hindu írása megjegyzi, hogy a politikus a december 26-i éjszakára időzíti a megérkezését, és arra kérte a támogatóit, hogy gyűljenek össze a határnál."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:10:24.097Z",
-    "basedOn": 5
    }
   },
   {
@@ -3482,7 +3463,7 @@
    "group": "world",
    "title": "Why the US-China Trade Truce Was Extended by Six Months",
    "latest": "2026-12-24T06:33:05.000Z",
-   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "firstSeen": "2026-12-24T08:16:10.884Z",
    "category": "Világ",
    "reports": [
     {
@@ -3515,27 +3496,26 @@
     "v": 5,
     "category": "Világ",
     "headline": "Hat hónappal meghosszabbították az amerikai-kínai kereskedelmi fegyverszünetet",
-    "lede": "Az Egyesült Államok és Kína megegyezett a kereskedelmi fegyverszünet fél évvel történő meghosszabbításáról.",
+    "lede": "Az Egyesült Államok és Kína megegyezett a kereskedelmi fegyverszünet hat hónapos meghosszabbításáról szerdán, amellyel júliusig befagyasztották a vámokat.",
     "framing": "same",
-    "why": "A megállapodás megakadályozza a vámok emelkedését, és alacsonyan tartja a tarifákat a két gazdaság között.",
     "terms": [
      {
-      "term": "Tarifa",
-      "surface": "tarifák",
-      "explanation": "A termékek behozatalára vagy kivitelére kivetett állami adó, vagyis vám.",
-      "inContext": "Az Egyesült Államok és Kína a tarifák jelenlegi szinten tartásáról állapodott meg.",
-      "example": "Amikor egy ország vámot vet ki egy külföldi autóra, az drágábbá válik a hazai piacon."
+      "term": "Vám",
+      "surface": "vámok",
+      "explanation": "Az importált árukra kivetett adó, amelyet az országba belépő termékek után kell fizetni.",
+      "inContext": "Az Egyesült Államok és Kína a kereskedelmi fegyverszünet keretében befagyasztotta a vámokat.",
+      "example": "Ha egy külföldi autót hoznak be az országba, a vám megnövelheti az árát."
      },
      {
-      "term": "Ritkaföldfém",
-      "surface": "ritkaföldfémek",
-      "explanation": "Olyan elemek csoportja, amelyek nélkülözhetetlenek a modern elektronikai eszközök és akkumulátorok gyártásához.",
-      "inContext": "A felek megállapodtak a ritkaföldfémekre vonatkozó exportkorlátozások enyhítéséről.",
-      "example": "Okostelefonok és elektromos autók akkumulátorai is tartalmaznak ilyen anyagokat."
+      "term": "Exportkorlátozás",
+      "surface": "exportkorlátozások",
+      "explanation": "Egy állam által bevezetett intézkedés, amely korlátozza bizonyos termékek külföldre történő kiszállítását.",
+      "inContext": "A megállapodás értelmében az országok lazítottak az exportkorlátozásokon.",
+      "example": "Egy ország korlátozhatja a technológiai alkatrészek külföldi eladását."
      }
     ],
     "body": [
-     "A tarifák a jelenlegi szinten maradnak július 10-ig. A lépéssel a két ország elkerülte az újabb vámháborús eszkalációt."
+     "A megállapodás értelmében a vámok a jelenlegi szinten maradnak július 10-ig."
     ],
     "views": [
      {
@@ -3543,7 +3523,7 @@
       "title": "Why the US-China Trade Truce Was Extended by Six Months",
       "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
       "sentences": [
-       "A Bloomberg cikkében Jeff Moon volt amerikai kereskedelmi tisztségviselő arra hívja fel a figyelmet, hogy a megállapodás súlyos politikai gondot okozhat az amerikai elnöknek."
+       "A Bloomberg cikkében Jeff Moon, a China Moon Strategies elnöke és volt amerikai kereskedelmi képviselőhelyettes azt mondta, hogy a fegyverszünet meghosszabbítása komoly politikai problémát okozhat Donald Trump elnöknek."
       ]
      },
      {
@@ -3551,7 +3531,7 @@
       "title": "US and China extend trade truce by six months, freezing tariffs until July",
       "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
       "sentences": [
-       "Donald Trump amerikai elnök szerdán jelentette be a megállapodást."
+       "A France 24 beszámolója szerint a lépéssel sikerült elkerülni a két gazdaság közötti feszültség újabb eszkalációját, amit Donald Trump amerikai elnök jelentett be szerdán."
       ]
      },
      {
@@ -3559,7 +3539,7 @@
       "title": "U.S., China agree to extend their trade truce for 6 months until July",
       "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
       "sentences": [
-       "A The Hindu megjegyzi, hogy a fegyverszünet 2027 júliusáig tart, és azt Trump 2025 elején indított vámháborúja előzte meg a kínai importvámok emelésével."
+       "A The Hindu úgy írja, hogy a fegyverszünet 2027. július 10-ig tart, miután Trump kereskedelmi háborút indított Kína ellen 2025 elején, és megemelte a kínai import vámjait."
       ]
      },
      {
@@ -3568,17 +3548,17 @@
       "title": "U.S. and China agree to extend their trade truce for 6 months until July",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
       "sentences": [
-       "Az NPR beszámolója szerint a felek az alacsony vámszintek fenntartása mellett az exportkorlátozások ennyítéséről is megállapodtak, ami érinti a kínai ritkaföldfémeket is."
+       "A két ország megállapodott arról is, hogy alacsonyan tartják a vámtarifákat és lazítanak az exportkorlátozásokon."
       ]
      }
     ],
     "check": {
-     "sentences": 8,
-     "dropped": 0,
+     "sentences": 7,
+     "dropped": 1,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:10:46.072Z",
+    "generatedAt": "2026-12-24T08:17:09.838Z",
     "basedOn": 4
    }
   },
@@ -3681,6 +3661,121 @@
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-24T08:11:21.926Z",
     "basedOn": 4
+   }
+  },
+  {
+   "id": "s-8d5c627a8f",
+   "group": "world",
+   "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+   "latest": "2026-12-24T04:37:13.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "scmp",
+     "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+     "published": "2026-12-23T19:34:49.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:00:48.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+     "published": "2026-12-24T02:00:38.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+     "published": "2026-12-24T04:37:13.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hazatér Bangladesbe Sheikh Hasina volt miniszterelnök",
+    "lede": "Szombaton hazatér Indiából Bangladesbe a halálra ítélt volt miniszterelnök, Sheikh Hasina.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnök",
+      "explanation": "A kormány vezetője, aki irányítja a kabinet munkáját és a végrehajtó hatalmat.",
+      "inContext": "Sheikh Hasina Banglades korábbi miniszterelnöke volt.",
+      "example": "A kormányfő törvényjavaslatokat terjeszt a parlament elé."
+     },
+     {
+      "term": "száműzetés",
+      "surface": "száműzetésben",
+      "explanation": "Olyan kényszerű vagy önkéntes helyzet, amikor valaki nem töltheti az idejét a saját hazájában.",
+      "inContext": "Sheikh Hasina száműzetésben élt Indiában, mielőtt bejelentette a visszatérését.",
+      "example": "A politikus évekig külföldön élt a hazájában kiadott elfogatóparancs miatt."
+     },
+     {
+      "term": "halálra ítélt",
+      "surface": "halálra ítélt",
+      "explanation": "Olyan személy, akire a bíróság kiszabta a legsúlyosabb büntetést, azaz a halálbüntetést.",
+      "inContext": "A volt miniszterelnök távollétében halálos ítélet született ellene.",
+      "example": "A bíróság utolsó fokon is helybenhagyta a legsúlyosabb büntetést."
+     }
+    ],
+    "background": [
+     {
+      "text": "India hivatalos neve Indiai Köztársaság, amely Dél-Ázsiában helyezkedik el.",
+      "kind": "wikipedia",
+      "title": "India",
+      "url": "https://hu.wikipedia.org/wiki/India"
+     },
+     {
+      "text": "Az ország keleten határos Bangladesstől.",
+      "kind": "wikipedia",
+      "title": "India",
+      "url": "https://hu.wikipedia.org/wiki/India"
+     }
+    ],
+    "body": [
+     "Sheikh Hasina szárazföldön, a Benapole-Petrapole határátkelőn keresztül lépi át a határt. A politikailag száműzetésben élő egykori kormányfő hazatérési terveiről a politikai segédje számolt be szerdán. A volt miniszterelnököt korábban távollétében ítélték halálra az emberiség elleni bűncselekmények miatt."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint Abu Obaidha Arin arról is beszélt, hogy legkevesebb húszmillió ember várja majd a határon."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC cikke arra hívja fel a figyelmet, hogy a bejelentett visszatérés megosztja az országot."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+      "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+      "sentences": [
+       "A The Hindu írása megjegyzi, hogy a politikus a december 26-i éjszakára időzíti a megérkezését, és arra kérte a támogatóit, hogy gyűljenek össze a határnál."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:10:24.097Z",
+    "basedOn": 5
    }
   },
   {
@@ -4621,29 +4716,6 @@
    ]
   },
   {
-   "id": "s-a459231474",
-   "group": "world",
-   "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-   "latest": "2026-12-24T04:32:10.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "sky",
-     "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-     "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-     "published": "2026-12-23T22:56:00.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would ‘respond’ to violations",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html",
-     "published": "2026-12-24T04:32:10.000Z",
-     "author": "Harriette Boucher, Alisha Rahaman Sarkar"
-    }
-   ]
-  },
-  {
    "id": "s-1d1026ce33",
    "group": "world",
    "title": "The Through Lines of an Eventful Year in Southeast Asia",
@@ -4694,6 +4766,29 @@
      "url": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-23/ty-article/.highlight/eisenkot-is-a-man-of-few-words-netanyahu-of-too-many/000001a2-a30b-dce4-afa2-af4bfa540000",
      "published": "2026-12-23T19:23:29.000Z",
      "author": "Etan Nechin"
+    }
+   ]
+  },
+  {
+   "id": "s-302b03f619",
+   "group": "world",
+   "title": "Should Trump Invade, Cuba’s Limited Military Could Still Resist",
+   "latest": "2026-12-24T03:11:00.000Z",
+   "firstSeen": "2026-12-24T08:16:10.884Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bloomberg",
+     "title": "Should Trump Invade, Cuba’s Limited Military Could Still Resist",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/should-trump-invade-cuba-s-limited-military-could-still-resist",
+     "published": "2026-12-23T21:50:13.000Z",
+     "author": "Jim Wyss"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Cuba’s limited military still likely to resist in the event of a U.S. invasion",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/",
+     "published": "2026-12-24T03:11:00.000Z"
     }
    ]
   }

@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "MK",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "mk-mia",
@@ -94,199 +96,133 @@
    "url": "https://faktor.mk"
   }
  ],
- "failed": [
-  "mk-republikaen"
- ],
+ "failed": [],
  "stories": [
   {
-   "id": "s-741a885341",
-   "latest": "2026-12-24T00:15:09.000Z",
-   "reports": [
-    {
-     "outlet": "mk-szlobodenpecsat",
-     "title": "Талогот од кафе како ѓубриво за божиќната ѕвезда: кога смее да се користи, а кога не?",
-     "url": "https://www.slobodenpecat.mk/talogot-od-kafe-kako-gjubrivo-za-bozhikjnata-dzvezda-koga-smee-da-se-koristi-a-koga-ne/",
-     "published": "2026-12-24T00:15:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-58720315cf",
-   "latest": "2026-12-23T23:59:00.000Z",
+   "id": "s-c4ed6dedaa",
+   "titleHu": "Nyugdíjszolgálati idő vásárlása a törvényes minimumért",
+   "summaryHu": "Legfeljebb 24 hónapos nyugdíjszolgálati idő vásárlása válik lehetővé 2027. január 1-jétől a tizenöt éves törvényes minimum teljesítéséhez.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:50:00.000Z",
    "reports": [
     {
      "outlet": "mk-kanal5",
-     "title": "Инфлуенсер направил естетска операција во Турција, па доживеал шок: Ми вградија женски инпланти во градите (ВИДЕО)",
-     "url": "https://kanal5.com.mk/influenser-napravil-estetska-operacija-vo-turcija-pa-dozhiveal-shok-mi-vgradija-zhenski-inplanti-vo-gradite-video/a777809",
-     "published": "2026-12-23T23:59:00.000Z"
+     "title": "Се овозможува откуп на пензиски стаж до 24 месеци за исполнување на законскиот минимум од 15 години",
+     "url": "https://kanal5.com.mk/se-ovozmozhuva-otkup-na-penziski-stazh-do-24-meseci-za-ispolnuvanje-na-zakonskiot-minimum-od-15-godini/a777838",
+     "published": "2026-12-24T08:50:00.000Z"
     }
    ]
   },
   {
-   "id": "s-73b51eea8e",
-   "latest": "2026-12-23T23:07:00.000Z",
+   "id": "s-bfad4dfb76",
+   "titleHu": "Az SDSM az adatközpont-beruházás részleteinek nyilvánosságra hozatalát követeli",
+   "summaryHu": "Az ellenzéki párt felszólította a kormányt, hogy hozza nyilvánosságra a beruházó nevét, a helyszínt, az energetikai kapacitást és a villamosenergia-forrásokat.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T08:11:06.000Z",
    "reports": [
     {
-     "outlet": "mk-republika",
-     "title": "24.12.2026",
-     "url": "https://republika.mk/intima/republikanka-na-denot/24-12-2026/",
-     "published": "2026-12-23T23:07:00.000Z"
+     "outlet": "mk-makfax",
+     "title": "СДСМ: Мицкоски најавува дата-центар без да каже кој е инвеститор и без одговор од каде струја",
+     "url": "https://makfax.com.mk/makedonija/sdsm-mickoski-najavuva-data-centar-bez-da-kazhe-koj-e-investitor-i-bez-odgovor-od-kade-struja/",
+     "published": "2026-12-24T08:11:06.000Z"
     }
    ]
   },
   {
-   "id": "s-85af094416",
-   "latest": "2026-12-23T23:00:25.000Z",
+   "id": "s-65e3361b65",
+   "titleHu": "Monika Zajkova kritikája a parlamenti ülésen",
+   "summaryHu": "Monika Zajkova, az LDP elnöke kijelentette, hogy az állam nem pártközpont, a közigazgatás nem lehet pártgépészet, a költségvetés pedig nem pártkassza.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T08:10:00.000Z",
    "reports": [
     {
-     "outlet": "mk-360sztepeni",
-     "title": "Кетрин Полард е назначена за вршителка на должноста генерална секретарка на ОН",
-     "url": "https://360stepeni.mk/ketrin-polard-e-naznachena-za-vrshitelka-na-dolzhnosta-generalna-sekretarka-na-on/",
-     "published": "2026-12-23T23:00:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-44cecf8bb5",
-   "latest": "2026-12-23T22:54:14.000Z",
-   "reports": [
-    {
-     "outlet": "mk-netpress",
-     "title": "Гвајанката Кетрин Полард назначена за привремен генерална секретарка на ОН",
-     "url": "https://netpress.com.mk/gvajankata-ketrin-polard-naznachena-za-privremen-generalna-sekretarka-na-on/",
-     "published": "2026-12-23T22:54:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a15fa03824",
-   "latest": "2026-12-23T21:55:57.000Z",
-   "reports": [
-    {
-     "outlet": "mk-kurir",
-     "title": "Хакиран најголемиот малопродажен синџир во Данска",
-     "url": "https://kurir.mk/vesti/svet/hakiran-najgolemiot-maloprodazhen-sindhir-vo-danska/",
-     "published": "2026-12-23T21:55:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5c8e38fb2d",
-   "latest": "2026-12-23T21:53:47.000Z",
-   "reports": [
-    {
-     "outlet": "mk-plusinfo",
-     "title": "ПРЕМНОГУ ИСКРВАРИВМЕ КАКО ДРЖАВА И НАРОД Мицкоски најави внимателен пристап кон ЕУ",
-     "url": "https://plusinfo.mk/premnogu-iskrvarivme-kako-drzhava-i-narod-mickoski-najavi-vnimatelen-pristap-kon-eu/",
-     "published": "2026-12-23T21:53:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-51be841ab0",
-   "latest": "2026-12-23T21:49:09.000Z",
-   "reports": [
-    {
-     "outlet": "mk-mia",
-     "title": "Во Украина стапи на сила дводневно божиќно примирје; Ќе трае 48 часа",
-     "url": "https://mia.mk/story/%D0%B2%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0-%D1%81%D1%82%D0%B0%D0%BF%D0%B8-%D0%BD%D0%B0-%D1%81%D0%B8%D0%BB%D0%B0-%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE-%D0%B1%D0%BE%D0%B6%D0%B8%D1%9C%D0%BD%D0%BE-%D0%BF%D1%80%D0%B8%D0%BC%D0%B8%D1%80%D1%98%D0%B5-%D1%9C%D0%B5-%D1%82%D1%80%D0%B0%D0%B5-48-%D1%87%D0%B0%D1%81%D0%B0",
-     "published": "2026-12-23T21:49:09.000Z"
+     "outlet": "mk-racin",
+     "title": "Зајкова: Државата ви е партиски штаб, а буџетот партиска каса",
+     "url": "https://racin.mk/makedonija/zajkova-drzhavata-vi-e-partiski-shtab-a-budhetot-partiska-kasa/",
+     "published": "2026-12-24T08:10:00.000Z"
     }
    ]
   },
   {
    "id": "s-5735f05a52",
-   "latest": "2026-12-23T21:48:30.000Z",
+   "titleHu": "Olcsóbb lakások fiataloknak és egyszülős családoknak",
+   "summaryHu": "A képviselők elfogadták az első lakás vásárlását és a házépítési közműdíjak elengedését célzó törvényeket, amelyek huszasszázalékos árengedményt biztosítanak a lakásvásárlásnál.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T08:07:27.000Z",
    "reports": [
     {
      "outlet": "mk-novamakedonija",
      "title": "Од Нова година 20 проценти поевтини станови за младите и самохраните родители и нула комуналии за куќи, велат од Министерство за транспорт и врски",
      "url": "https://novamakedonija.com.mk/ekonomija/od-nova-godina-20-procenti-poevtini-stanovi-za-mladite-i-samohranite-roditeli-i-nula-komunalii-za-kukji-velat-od-ministerstvo-za-transport-i-vrski/",
      "published": "2026-12-23T21:48:30.000Z"
+    },
+    {
+     "outlet": "mk-mia",
+     "title": "ВМРО-ДПМНЕ: Три конкретни мерки за младите и студентите, поевтини станови, ослободување од комуналии за куќи и дополнителни студентски попусти",
+     "url": "https://mia.mk/story/%D0%B2%D0%BC%D1%80%D0%BE%D0%B4%D0%BF%D0%BC%D0%BD%D0%B5-%D1%82%D1%80%D0%B8-%D0%BA%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%B8-%D0%BC%D0%B5%D1%80%D0%BA%D0%B8-%D0%B7%D0%B0-%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D1%82%D0%B5-%D0%B8-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D0%B5%D0%B2%D1%82%D0%B8%D0%BD%D0%B8-%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8-%D0%BE%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BE%D0%B4-%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B0%D0%BB%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%BA%D1%83%D1%9C%D0%B8-%D0%B8-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B8-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8-%D0%BF%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8",
+     "published": "2026-12-24T08:07:27.000Z"
+    },
+    {
+     "outlet": "mk-kurir",
+     "title": "Три конкретни мерки за младите и студентите, поевтини станови, ослободување од комуналии за куќи и дополнителни студентски попусти",
+     "url": "https://kurir.mk/vesti/makedonija/tri-konkretni-merki-za-mladite-i-studentite-poevtini-stanovi-osloboduvane-od-komunalii-za-kuki-i-dopolnitelni-studentski-popusti/",
+     "published": "2026-12-24T08:01:13.000Z"
     }
    ]
   },
   {
-   "id": "s-5e7073629f",
-   "latest": "2026-12-23T21:31:00.000Z",
+   "id": "s-5a18438641",
+   "titleHu": "Új munkaerőt toboroz a földművelésügyi minisztérium",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T07:34:00.000Z",
    "reports": [
     {
      "outlet": "mk-faktor",
-     "title": "БиХ никогаш немала вакви златни резерви",
-     "url": "https://faktor.mk/bih-nikogash-nemala-vakvi-zlatni-rezervi",
-     "published": "2026-12-23T21:31:00.000Z"
+     "title": "Министерството за земјоделство вработува 107 лица, за пријавување само три дена",
+     "url": "https://faktor.mk/ministerstvoto-za-zemjodelstvo-vrabotuva-107-lica-za-prijavuvanje-samo-tri-dena",
+     "published": "2026-12-24T07:34:00.000Z"
     }
    ]
   },
   {
-   "id": "s-213a480e71",
-   "latest": "2026-12-23T21:21:00.000Z",
+   "id": "s-459595b1e4",
+   "titleHu": "Kétmilliárd eurós adatközpont épülhet",
+   "summaryHu": "Hrisztijan Mickoszki miniszterelnök bejelentése szerint 2027 közepén tehetik le a kétmilliárd euró értékű adatközpont alapkövét, amelyről a kormány öt céggel tárgyal.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-23T21:43:36.000Z",
    "reports": [
     {
-     "outlet": "mk-racin",
-     "title": "Њујорк тајмс: САД ги интензивираат припремите за воена или тајна операција во Куба",
-     "url": "https://racin.mk/svet/nujork-tajms-sad-gi-intenziviraat-pripremite-za-voena-ili-tajna-operaczija-vo-kuba/",
-     "published": "2026-12-23T21:21:00.000Z"
+     "outlet": "mk-novamakedonija",
+     "title": "На средината на следната година ќе се постави камен темелник на дата центарот, најави Мицкоски",
+     "url": "https://novamakedonija.com.mk/makedonija/na-sredinata-na-slednata-godina-kje-se-postavi-kamen-temelnik-na-data-centarot-najavi-mickoski/",
+     "published": "2026-12-23T21:43:36.000Z"
     }
    ]
   },
   {
-   "id": "s-3734b616ab",
-   "latest": "2026-12-23T21:15:13.000Z",
+   "id": "s-4dc6747851",
+   "titleHu": "Harmincnapos letartóztatásba helyezték Faton Azizi ügyészt",
+   "summaryHu": "A szervezett bűnözés elleni ügyészt harmincnapos letartóztatásba helyezték harmincezer eurós kenőpénz elfogadásának gyanúja miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T17:32:15.000Z",
    "reports": [
     {
-     "outlet": "mk-libertasz",
-     "title": "Мицкоски: Сѐ што побараа судиите и обвинителите добија – „не може некој да дојде како голтар, а да живее како селебрити“",
-     "url": "https://libertas.mk/mickoski-s-shto-pobaraa-sudiite-i-obvinitelite-dobija-ne-mozhe-nekoj-da-dojde-kako-goltar-a-da-zhivee-kako-selebriti/",
-     "published": "2026-12-23T21:15:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-565d05cd7e",
-   "latest": "2026-12-23T21:12:15.000Z",
-   "reports": [
-    {
-     "outlet": "mk-makfax",
-     "title": "Зајкова: Противуставно создавање децениска неправда, а не решавање – свесна дискриминација наместо еднакви можности",
-     "url": "https://makfax.com.mk/makedonija/zajkova-protivustavno-sozdavanje-deceniska-nepravda-a-ne-reshavanje-svesna-diskriminacija-namesto-ednakvi-mozhnosti/",
-     "published": "2026-12-23T21:12:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1ef325b63e",
-   "latest": "2026-12-23T21:04:35.000Z",
-   "reports": [
-    {
-     "outlet": "mk-telma",
-     "title": "Павловска-Данева: Уставниот суд не суди луѓе, туку им „суди“ на законите",
-     "url": "https://telma.com.mk/%d0%b2%d0%b5%d1%81%d1%82%d0%b8/makedonija/pavlovska-daneva-ustavniot-sud-ne-sudi-luge-tuku-im-sudi-na-zakonite/",
-     "published": "2026-12-23T21:04:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9f7baeb3ab",
-   "latest": "2026-12-23T20:40:50.000Z",
-   "reports": [
-    {
-     "outlet": "mk-a1on",
-     "title": "Трамп: Ајзенкот и Нетанјаху се како близнаци кога станува збор за Иран",
-     "url": "https://a1on.mk/world/tramp-ajzenkot-i-netanjahu-se-kako-bliznaci-koga-stanuva-zbor-za-iran/",
-     "published": "2026-12-23T20:40:50.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fa8659e4c4",
-   "latest": "2026-12-23T16:40:31.000Z",
-   "reports": [
+     "outlet": "mk-metamk",
+     "title": "Обвинителот Фатон Азизи доби 30 дена притвор под сомнение дека барал и зел 30.000 евра мито за две постапки",
+     "url": "https://meta.mk/obvinitelot-faton-azizi-dobi-30-dena-pritvor-pod-somnenie-deka-baral-i-zel-30-000-evra-mito-za-dve-postapki/",
+     "published": "2026-12-23T15:16:32.000Z"
+    },
     {
      "outlet": "mk-alszat",
-     "title": "Bullizmi në shkolla, Toshkovski paralajmëron hetime dhe masa konkrete",
-     "url": "https://alsat.mk/bullizmi-ne-shkolla-toshkovski-paralajmeron-hetime-dhe-masa-konkrete/",
-     "published": "2026-12-23T16:40:31.000Z"
+     "title": "Policia jep detajet se si u arrestua prokurori Faton Azizi",
+     "url": "https://alsat.mk/policia-jep-detajet-se-si-u-arrestua-prokurori-faton-azizi/",
+     "published": "2026-12-23T16:24:16.000Z"
+    },
+    {
+     "outlet": "mk-republikaen",
+     "title": "Toskovski: the Interior Ministry has solid evidence against corrupt prosecutor Azizi",
+     "url": "https://english.republika.mk/macedonia/toskovski-the-interior-ministry-has-solid-evidence-against-corrupt-prosecutor-azizi/",
+     "published": "2026-12-23T17:32:15.000Z"
     }
    ]
   }

@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "BY",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "by-belta",
@@ -27,194 +29,128 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-fa44daa534",
-   "latest": "2026-12-24T04:01:19.000Z",
-   "reports": [
-    {
-     "outlet": "by-belta",
-     "title": "Дожди и туман будут сегодня в Беларуси",
-     "url": "https://belta.by/society/view/dozhdi-i-tuman-budut-segodnja-v-belarusi-817089-2026/",
-     "published": "2026-12-24T04:01:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1ab35d848e",
-   "latest": "2026-12-24T04:00:01.000Z",
-   "reports": [
-    {
-     "outlet": "by-belta",
-     "title": "Лукашенко поздравил Президента Азербайджана Ильхама Алиева с 65-летием",
-     "url": "https://belta.by/president/view/lukashenko-pozdravil-prezidenta-azerbajdzhana-ilhama-alieva-s-65-letiem-816951-2026/",
-     "published": "2026-12-24T04:00:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b817b6a6f9",
-   "latest": "2026-12-24T04:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "by-belta",
-     "title": "Главные новости за 23 декабря",
-     "url": "https://belta.by/society/view/glavnye-novosti-za-23-dekabrja-817075-2026/",
-     "published": "2026-12-24T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bc2c7e19c5",
-   "latest": "2026-12-24T03:32:23.000Z",
-   "reports": [
-    {
-     "outlet": "by-charter97",
-     "title": "В России начался «кофейный» бунт",
-     "url": "https://charter97.org/ru/news/2026/12/24/709963/",
-     "published": "2026-12-24T03:32:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-67dc7c0b3b",
-   "latest": "2026-12-24T02:57:45.000Z",
-   "reports": [
-    {
-     "outlet": "by-charter97",
-     "title": "Президентские выборы во Франции перенесли на неделю раньше",
-     "url": "https://charter97.org/ru/news/2026/12/24/709962/",
-     "published": "2026-12-24T02:57:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9ce5593b78",
-   "latest": "2026-12-24T01:42:48.000Z",
-   "reports": [
-    {
-     "outlet": "by-charter97",
-     "title": "Экономика РФ уходит в пике",
-     "url": "https://charter97.org/ru/news/2026/12/24/709961/",
-     "published": "2026-12-24T01:42:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a2602c1fe4",
-   "latest": "2026-12-24T00:52:20.000Z",
-   "reports": [
-    {
-     "outlet": "by-charter97",
-     "title": "В Ливане протестуют сторонники «Хезболлы»",
-     "url": "https://charter97.org/ru/news/2026/12/24/709960/",
-     "published": "2026-12-24T00:52:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-50740565b7",
-   "latest": "2026-12-23T21:59:13.000Z",
-   "reports": [
-    {
-     "outlet": "by-belta",
-     "title": "Впервые за 70 лет тигры вернулись в Казахстан",
-     "url": "https://belta.by/kaleidoscope/view/vpervye-za-70-let-tigry-vernulis-v-817082-2026/",
-     "published": "2026-12-23T21:59:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f0535f9c07",
-   "latest": "2026-12-23T20:54:00.000Z",
-   "reports": [
-    {
-     "outlet": "by-zerkalo",
-     "title": "«Показательное зло». Зеленский рассказал о последствиях удара накануне перемирия",
-     "url": "https://news.zerkalo.io/world/143361.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-23T20:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bb2b7fb5db",
-   "latest": "2026-12-23T20:42:40.000Z",
+   "id": "s-e1bc8e51d2",
+   "titleHu": "Csökkent az átlagfizetés novemberben Belaruszban",
+   "summaryHu": "A Belstat jelentése szerint a novemberi átlagbér 36,4 rubbbal csökkent, így az adózás előtti összeg 3083,5 rubel lett.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T08:12:13.000Z",
    "reports": [
     {
      "outlet": "by-reformnews",
-     "title": "В Беларуси планируют ввести обязательную сертификацию гостиниц",
-     "url": "https://reform.news/v-belarusi-planirujut-vvesti-objazatelnuju-sertifikaciju-gostinic/",
-     "published": "2026-12-23T20:42:40.000Z"
+     "title": "Средняя зарплата в ноябре снизилась на 36,4 рубля",
+     "url": "https://reform.news/srednjaja-zarplata-v-nojabre-snizilas-na-36-4-rublja/",
+     "published": "2026-12-24T08:12:13.000Z"
     }
    ]
   },
   {
-   "id": "s-bc7cd5ad73",
-   "latest": "2026-12-23T20:37:00.000Z",
-   "reports": [
-    {
-     "outlet": "by-zerkalo",
-     "title": "В Ливане протестуют сторонники «Хезболлы». В Бейруте блокируют дороги и возводят баррикады",
-     "url": "https://news.zerkalo.io/world/143360.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-23T20:37:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e7515090ed",
-   "latest": "2026-12-23T20:10:55.000Z",
+   "id": "s-0e9a247a07",
+   "titleHu": "Milliókért adtak el hamis gyémántokat és aranyat Belaruszban",
+   "summaryHu": "A nyomozás adatai szerint egy 62 éves férfi által irányított csoport 1,66 millió rubelt csalt ki állampolgároktól afrikai drágakövek ürügyén.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T07:45:02.000Z",
    "reports": [
     {
      "outlet": "by-reformnews",
-     "title": "Nowi Ludzie Wschodu. Беларускі постпанк і андэграўнд у Польшчы – музыка нявыкруткі",
-     "url": "https://reform.news/nowi-ludzie-wschodu-belaruski-postpank-i-andegraund-u-polshchy-muzyka-nyavykrutki/",
-     "published": "2026-12-23T20:10:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5e768322b6",
-   "latest": "2026-12-23T19:44:00.000Z",
-   "reports": [
+     "title": "Группа мошенников продала беларусам африканских алмазов и золота на 1,66 млн рублей",
+     "url": "https://reform.news/gruppa-moshennikov-prodala-belarusam-afrikanskih-almazov-i-zolota-na-1-66-mln-rublej/",
+     "published": "2026-12-24T07:07:18.000Z"
+    },
+    {
+     "outlet": "by-belta",
+     "title": "Афера с \"африканскими алмазами\": подробности масштабной мошеннической схемы раскрыли следователи",
+     "url": "https://belta.by/incident/view/afera-s-afrikanskimi-almazami-podrobnosti-masshtabnoj-moshennicheskoj-shemy-raskryli-sledovateli-817117-2026/",
+     "published": "2026-12-24T07:45:02.000Z"
+    },
     {
      "outlet": "by-zerkalo",
-     "title": "Азаренок объяснил, к чему могут привести «голимые доколебки» до тех, кто говорит «Белоруссия»",
-     "url": "https://news.zerkalo.io/cellar/143358.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-23T19:44:00.000Z"
+     "title": "Алмазы из Индии выдавали за африканские, а инвесторам обещали золотые горы. В Беларуси раскрыли необычную аферу на миллионы",
+     "url": "https://news.zerkalo.io/accidents/143371.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
+     "published": "2026-12-24T06:55:00.000Z"
     }
    ]
   },
   {
-   "id": "s-0f6a49afa9",
-   "latest": "2026-12-23T19:41:00.000Z",
-   "reports": [
-    {
-     "outlet": "by-zerkalo",
-     "title": "Из-за удара беспилотника по офису Красного Креста в Киеве пострадал один человек",
-     "url": "https://news.zerkalo.io/world/143359.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-23T19:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4782111ab9",
-   "latest": "2026-12-23T19:38:59.000Z",
+   "id": "s-cb5bda6582",
+   "titleHu": "Vesztegetés miatt tartóztattak le három vezetőt egy mogilevi holdingnál",
+   "summaryHu": "A belarusz belügyminisztérium közlése szerint három, 40 és 44 év közötti vezető kenőpénzeket fogadott el építési szerződésekért és gépbérlésekért cserébe.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:14:23.000Z",
    "reports": [
     {
      "outlet": "by-reformnews",
-     "title": "Припятское Полесье намерены развивать как единый туристический регион",
-     "url": "https://reform.news/pripjatskoe-polese-namereny-razvivat-kak-edinyj-turisticheskij-region/",
-     "published": "2026-12-23T19:38:59.000Z"
+     "title": "Схема с откатами проработала в могилевском холдинге три года",
+     "url": "https://reform.news/shema-s-otkatami-prorabotala-v-mogilevskom-holdinge-tri-goda/",
+     "published": "2026-12-24T05:17:20.000Z"
+    },
+    {
+     "outlet": "by-belta",
+     "title": "Подряды за вознаграждение. В Могилевской области выявили системную деловую коррупцию в крупном холдинге",
+     "url": "https://belta.by/incident/view/podrjady-za-voznagrazhdenie-v-mogilevskoj-oblasti-vyjavili-sistemnuju-delovuju-korruptsiju-v-krupnom-817111-2026/",
+     "published": "2026-12-24T07:14:23.000Z"
+    },
+    {
+     "outlet": "by-zerkalo",
+     "title": "Трех работников госхолдинга задержали за взятки на 345 тысяч рублей",
+     "url": "https://news.zerkalo.io/accidents/143363.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
+     "published": "2026-12-24T05:34:00.000Z"
     }
    ]
   },
   {
-   "id": "s-53861c96dc",
-   "latest": "2026-12-23T19:30:45.000Z",
+   "id": "s-548c621fd3",
+   "titleHu": "Nőtt a lengyel társadalombiztosításnál regisztrált belaruszok száma",
+   "summaryHu": "November végén 147 797 belarusz állampolgár szerepelt a lengyel társadalombiztosítási rendszer nyilvántartásában.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T07:06:28.000Z",
    "reports": [
     {
      "outlet": "by-reformnews",
-     "title": "Финский истребитель сбил воздушный объект, нарушивший воздушное пространство страны",
-     "url": "https://reform.news/finskij-istrebitel-sbil-vozdushnyj-obekt-narushivshij-vozdushnoe-prostranstvo-strany/",
-     "published": "2026-12-23T19:30:45.000Z"
+     "title": "Число беларусов, зарегистрированных в польском соцстрахе, выросло в ноябре",
+     "url": "https://reform.news/chislo-belarusov-zaregistrirovannyh-v-polskom-socstrahe-vyroslo-v-nojabre/",
+     "published": "2026-12-24T07:06:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f959d60a5b",
+   "titleHu": "Újabb holttestcsere lesz Oroszország és Ukrajna között Belaruszban",
+   "summaryHu": "Belarusz területén eddig mintegy nyolcvan alkalommal hajtottak végre halott katonák cseréjét.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T06:55:14.000Z",
+   "reports": [
+    {
+     "outlet": "by-belta",
+     "title": "В Беларуси пройдет очередной обмен телами погибших военнослужащих между Россией и Украиной",
+     "url": "https://belta.by/society/view/v-belarusi-projdet-ocherednoj-obmen-telami-pogibshih-voennosluzhaschih-mezhdu-rossiej-i-ukrainoj-817107-2026/",
+     "published": "2026-12-24T06:55:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3b77579364",
+   "titleHu": "Ukrán külügyminiszter: Orosz rakéták repültek át Belarusz légterén",
+   "summaryHu": "Andrij Szibija ukrán külügyminiszter szerint az Ukrajna elleni masszív légitámadás során orosz rakéták haladtak át Belarusz felett.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T06:09:37.000Z",
+   "reports": [
+    {
+     "outlet": "by-reformnews",
+     "title": "Сибига: Российские ракеты пролетели через воздушное пространство Беларуси",
+     "url": "https://reform.news/sibiga-rossijskie-rakety-proleteli-cherez-vozdushnoe-prostranstvo-belarusi/",
+     "published": "2026-12-24T05:53:23.000Z"
+    },
+    {
+     "outlet": "by-zerkalo",
+     "title": "«Даже не утруждают себя тем, чтобы облетать ее воздушное пространство». Глава МИД Украины обвинил РФ в «неуважении» к Беларуси",
+     "url": "https://news.zerkalo.io/economics/143365.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
+     "published": "2026-12-24T05:59:00.000Z"
+    },
+    {
+     "outlet": "by-charter97",
+     "title": "Сибига: Лукашенко ответит за ракеты РФ над Беларусью",
+     "url": "https://charter97.org/ru/news/2026/12/24/709966/",
+     "published": "2026-12-24T06:09:37.000Z"
     }
    ]
   }

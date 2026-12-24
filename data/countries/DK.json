@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "DK",
- "generatedAt": "2026-12-24T07:23:10.243Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "dk-dr",
@@ -72,163 +74,69 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-ca3e264d2e",
-   "latest": "2026-12-24T07:21:04.000Z",
-   "reports": [
-    {
-     "outlet": "dk-bt",
-     "title": "Blev afbrudt i indbrud – tog flugten fra politiet",
-     "url": "https://www.bt.dk/krimi/blev-afbrudt-i-indbrud--tog-flugten-fra-politiet?referrer=RSS",
-     "published": "2026-12-24T07:21:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1cfd40c502",
-   "latest": "2026-12-24T07:11:35.000Z",
+   "id": "s-f760dcc90c",
+   "titleHu": "Adatszivárgás érte a Sunset Boulevard gyorsetteremlánc ügyfeleit",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T06:28:02.000Z",
    "reports": [
     {
      "outlet": "dk-cphpost",
-     "title": "Russia reports attacks after Christmas truce begins",
-     "url": "https://cphpost.dk/2026-12-24/global/russia-reports-attacks-after-christmas-truce-begins/",
-     "published": "2026-12-24T07:11:35.000Z"
+     "title": "IT vendor breach hits 32,000 Sunset Boulevard customers",
+     "url": "https://cphpost.dk/2026-12-24/news/round-up/it-vendor-breach-hits-32000-sunset-boulevard-customers/",
+     "published": "2026-12-24T06:28:02.000Z"
     }
    ]
   },
   {
-   "id": "s-aa71aae68c",
-   "latest": "2026-12-24T07:11:33.000Z",
-   "reports": [
-    {
-     "outlet": "dk-cphpost",
-     "title": "SpaceX admits speed limits on Ukraine’s Starlink",
-     "url": "https://cphpost.dk/2026-12-24/global/spacex-admits-speed-limits-on-ukraines-starlink/",
-     "published": "2026-12-24T07:11:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0ea2bb4294",
-   "latest": "2026-12-24T07:11:00.000Z",
-   "reports": [
-    {
-     "outlet": "dk-ekstrabladet",
-     "title": "Amerikansk fartøj ramt i Hormuzstrædet",
-     "url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/amerikansk-fartoej-ramt-i-hormuzstraedet/11393821",
-     "published": "2026-12-24T07:11:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cd7421a564",
-   "latest": "2026-12-24T07:07:38.000Z",
-   "reports": [
-    {
-     "outlet": "dk-bt",
-     "title": "Lyntog påkører træ: Forsinker juletrafikken",
-     "url": "https://www.bt.dk/trafik/lyntog-paakoerer-trae-forsinker-juletrafikken?referrer=RSS",
-     "published": "2026-12-24T07:07:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f04c192222",
-   "latest": "2026-12-24T07:04:40.000Z",
+   "id": "s-c5e2cbbc60",
+   "titleHu": "A pártok a legnagyobb termelőkhöz juttatták a mezőgazdasági támogatásokat",
+   "summaryHu": "Szinte az összes párt mögötte állt annak, hogy Dánia 2021-ben az EU-ban egyedüliként nem csoportosította át a mezőgazdasági támogatásokat a kisgazdaságokhoz, hanem a cukor- és burgonyaliszt-nagytermelőknek adta a zöld támogatásokat.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T05:55:31.000Z",
    "reports": [
     {
      "outlet": "dk-politiken",
-     "title": "Der er et før og et efter den dag, hendes søn blev syg",
-     "url": "https://politiken.dk/kultur/art11105880/Der-er-et-f%C3%B8r-og-et-efter-den-dag-hendes-s%C3%B8n-blev-syg",
-     "published": "2026-12-24T07:04:40.000Z"
+     "title": "Selv Enhedslisten var med: Sådan endte landbrugsstøtten med at gå til de største",
+     "url": "https://politiken.dk/danmark/art11076927/S%C3%A5dan-endte-landbrugsst%C3%B8tten-med-at-g%C3%A5-til-de-st%C3%B8rste",
+     "published": "2026-12-24T05:55:31.000Z"
     }
    ]
   },
   {
-   "id": "s-44262b48f2",
-   "latest": "2026-12-24T07:01:51.000Z",
-   "reports": [
-    {
-     "outlet": "dk-ekstrabladet",
-     "title": "Lyntog påkører træ: Skaber forsinkelser i togtrafikken",
-     "url": "https://ekstrabladet.dk/nyheder/trafikogvejr/lyntog-paakoerer-trae-skaber-forsinkelser-i-togtrafikken/11393815",
-     "published": "2026-12-24T07:01:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7d64947cfd",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "dk-version2",
-     "title": "Sådan blev open source hverdag for 16.000 ansatte i Østrigs militær: »Vi skal fungere, når intet andet gør«",
-     "url": "https://www.version2.dk/artikel/saadan-blev-open-source-hverdag-16000-ansatte-i-oestrigs-militaer-vi-skal-fungere-naar-intet-andet-0",
-     "published": "2026-12-24T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d1ee7fdeb0",
-   "latest": "2026-12-24T06:37:01.000Z",
-   "reports": [
-    {
-     "outlet": "dk-berlingske",
-     "title": "Morten Messerschmidt er vælgernes foretrukne blå statsministerkandidat: »Han er et politisk superbrand, og han har et kæmpe potentiale«",
-     "url": "https://www.berlingske.dk/politik/morten-messerschmidt-er-vaelgernes-foretrukne-blaa-statsministerkandidat-han-er-et-politisk-superbrand-og-han-har-et-kaempe-potentiale?referrer=RSS",
-     "published": "2026-12-24T06:37:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ce7886e3ab",
-   "latest": "2026-12-24T06:00:00.000Z",
+   "id": "s-f015680590",
+   "titleHu": "Hat hónappal meghosszabbítják a kereskedelmi fegyverszünetet",
+   "summaryHu": "Az Egyesült Államok és Kína megállapodott a kereskedelmi háborúban kötött fegyverszünet fél évvel történő meghosszabbításáról, július 10-ig.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-23T21:03:01.000Z",
    "reports": [
     {
      "outlet": "dk-borsen",
-     "title": "Ingen gider eje AL Sydbanks juletræer – heller ikke banken selv",
-     "url": "https://borsen.dk/nyheder/finans/ingen-gider-eje-al-sydbanks-juletraeer-heller-ikke-banken-selv",
-     "published": "2026-12-24T06:00:00.000Z"
+     "title": "USA og Kina enige om forlængelse af handelsvåbenhvile i seks måneder",
+     "url": "https://borsen.dk/nyheder/udland/usa-og-kina-enige-om-forlaengelse-af-handelsvabenhvile-i-seks-maneder",
+     "published": "2026-12-23T21:03:01.000Z"
     }
    ]
   },
   {
-   "id": "s-1cbf6b726d",
-   "latest": "2026-12-24T06:00:00.000Z",
+   "id": "s-9922d5489b",
+   "titleHu": "Új kormányalakítási kísérlet Szerbiában",
+   "summaryHu": "Két hónappal a választások után a volt jegybankelnök kap megbízást a kormányalakításra Szerbiában.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-23T19:26:59.000Z",
    "reports": [
     {
-     "outlet": "dk-arbejderen",
-     "title": "Det kurdiske spørgsmål dengang og nu",
-     "url": "https://arbejderen.dk/teori/det-kurdiske-spoergsmaal-dengang-og-nu/",
-     "published": "2026-12-24T06:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-47876d5abf",
-   "latest": "2026-12-24T05:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "dk-information",
-     "title": "I mit fyrretyvende år giver arkivnissen Pyrus mig stadig lyst til at danse",
-     "url": "https://www.information.dk/kultur/2026/12/fyrretyvende-aar-giver-arkivnissen-pyrus-stadig-lyst-danse",
-     "published": "2026-12-24T05:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-edca0837ce",
-   "latest": "2026-12-24T05:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "dk-altinget",
-     "title": "Juleprædiken fra Sørine Gotfredsen: Åndelig oprustning handler ikke om våben, men om troen på Gud",
-     "url": "https://www.altinget.dk/artikel/julepraediken-fra-soerine-gotfredsen-aandelig-oprustning-handler-ikke-om-vaaben-men-om-troen-paa-gud",
-     "published": "2026-12-24T05:00:00.000Z"
+     "outlet": "dk-borsen",
+     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+     "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
+     "published": "2026-12-23T19:26:59.000Z"
     }
    ]
   },
   {
    "id": "s-39a216b48c",
+   "titleHu": "A Fødevarestyrelsen figyelmeztetése szerint a sertéseladás törvénybe ütközhetett",
+   "summaryHu": "Folketingets formand elismeri, hogy sertéseket adott el magánszemélyeknek, amikor sertéstelepet vezetett Skærbækben. A Fødevarestyrelsen arra figyelmeztet, hogy a háztáji értékesítés gyakran jogellenes.",
+   "topic": "Belpolitika",
    "latest": "2026-12-23T15:37:31.000Z",
    "reports": [
     {
@@ -236,30 +144,6 @@
      "title": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
      "url": "https://www.dr.dk/nyheder/politik/i-vaerste-fald-en-strafferamme-paa-aars-faengsel-frandsens-grisesalg-kan-have-vaeret-i-strid-med",
      "published": "2026-12-23T15:37:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-06819e0299",
-   "latest": "2026-12-23T12:43:28.000Z",
-   "reports": [
-    {
-     "outlet": "dk-thelocaldenmark",
-     "title": "Danish word of the day: Lille juleaften",
-     "url": "https://www.thelocal.dk/20261223/danish-word-of-the-day-lille-juleaften",
-     "published": "2026-12-23T12:43:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bfb53e3367",
-   "latest": "2026-12-23T06:58:18.000Z",
-   "reports": [
-    {
-     "outlet": "dk-denkorteavis",
-     "title": "Clint Eastwood er død, 96 år – se ham i dette lange resumé af det bevægende kærlighedsdrama: “Broerne i Madison County”",
-     "url": "https://denkorteavis.dk/2026/clint-eastwood-er-doed-96-aar-se-ham-i-dette-lange-resume-af-det-bevaegende-kaerlighedsdrama-broerne-over-madison-county/",
-     "published": "2026-12-23T06:58:18.000Z"
     }
    ]
   }

@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "XK",
- "generatedAt": "2026-12-24T04:08:46.761Z",
+ "generatedAt": "2026-12-24T08:17:52.381Z",
+ "translatedAt": "2026-12-24T08:17:52.381Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "xk-koha",
@@ -59,67 +61,136 @@
  ],
  "stories": [
   {
-   "id": "s-13e0db1109",
-   "latest": "2026-12-24T03:54:41.000Z",
+   "id": "s-2299ab8e05",
+   "titleHu": "Illegális határátlépés miatt őrizetbe vett személyek",
+   "summaryHu": "Egy szerb és egy bolgár állampolgárt állított meg a rendőrség az illetéktelen határátlépés gyanúja miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:17:19.000Z",
    "reports": [
+    {
+     "outlet": "xk-kosovapress",
+     "title": "Kaluan kufirin ilegalisht, policia ndalon një serb dhe një bullgar",
+     "url": "https://kosovapress.com/article/kaluan-kufirin-ilegalisht-policia-ndalon-nje-serb-dhe-nje-bullgar",
+     "published": "2026-12-24T08:17:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4951a7e839",
+   "titleHu": "Holtan találtak egy nőt Mitrovicában",
+   "summaryHu": "Egy nőt holtan találtak otthonában Dél-Mitrovicában. Az esetet egy férfi jelentette a rendőrségen.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:10:27.000Z",
+   "reports": [
+    {
+     "outlet": "xk-koha",
+     "title": "Nis hetimi për vdekjen e një gruaje në Mitrovicë të Jugut",
+     "url": "https://www.koha.net/kronike/nis-hetimi-per-vdekjen-e-nje-gruaje-ne-mitrovice-te-jugut",
+     "published": "2026-12-24T08:10:27.000Z"
+    },
     {
      "outlet": "xk-dukagjini",
-     "title": "‘Divorci i shekullit’ në Korenë e Jugut përfundon me vendimin prej 706 milionë dollarësh",
-     "url": "https://www.dukagjini.com/sq/2026/12/divorci-shekullit-korene-jugut-perfundon-vendimin-706-milione-dollaresh/",
-     "published": "2026-12-24T03:54:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7e6eb720a0",
-   "latest": "2026-12-24T03:53:22.000Z",
-   "reports": [
-    {
-     "outlet": "xk-dukagjini",
-     "title": "Roma shqyrton mundësinë e përparësisë së Chelsea-t ndaj Koné në bisedimet për Jamie Gittens",
-     "url": "https://www.dukagjini.com/sq/2026/12/roma-shqyrton-mundesine-perparesise-chelsea-t-ndaj-kone-bisedimet-jamie-gittens/",
-     "published": "2026-12-24T03:53:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c1b947f05f",
-   "latest": "2026-12-24T02:30:09.000Z",
-   "reports": [
-    {
-     "outlet": "xk-reporteri",
-     "title": "Why Snow Is White While Ice Can Be Clear or Blue",
-     "url": "https://reporteri.net/science-tech/why-snow-white-ice-clear-blue/",
-     "published": "2026-12-24T02:30:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-186d4b59e3",
-   "latest": "2026-12-24T02:15:20.000Z",
-   "reports": [
-    {
-     "outlet": "xk-reporteri",
-     "title": "Taking Statins and Feeling Muscle Pain? When to See Your Doctor",
-     "url": "https://reporteri.net/health/statin-muscle-pain-doctor-visit/",
-     "published": "2026-12-24T02:15:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d717eedeb2",
-   "latest": "2026-12-23T23:50:02.000Z",
-   "reports": [
+     "title": "Gjendet pa shenja jete një grua në shtëpinë e saj në Mitrovicë",
+     "url": "https://www.dukagjini.com/sq/2026/12/gjendet-shenja-jete-grua-shtepine-mitrovice/",
+     "published": "2026-12-24T07:36:41.000Z"
+    },
     {
      "outlet": "xk-telegrafi",
-     "title": "SpaceX planifikon të blejë çipa të Nvidia-s në vlerë prej 250 miliardë dollarësh",
-     "url": "https://telegrafi.com/spacex-planifikon-te-bleje-cipa-te-nvidia-s-ne-vlere-prej-250-miliarde-dollaresh/",
-     "published": "2026-12-23T23:50:02.000Z"
+     "title": "Gjendet pa shenja jete një grua në Mitrovicë, trupi dërgohet për obduksion",
+     "url": "https://telegrafi.com/gjendet-pa-shenja-jete-nje-grua-ne-mitrovice-trupi-dergohet-per-obduksion/",
+     "published": "2026-12-24T08:00:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c4ab78dcb8",
+   "titleHu": "Házi őrizetben a prizreni önkormányzati tisztviselők",
+   "summaryHu": "A prizreni alapfokú bíróság egy hónap házi őrizetet rendelt el a hivatali helyzet visszaélése miatt letartóztatott négy önkormányzati tisztviselő számára.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T08:09:48.000Z",
+   "reports": [
+    {
+     "outlet": "xk-koha",
+     "title": "Ndërtimet me leje të kundërligjshme, 4 zyrtarët komunalë në Prizren në arrest shtëpiak",
+     "url": "https://www.koha.net/arberi/ndertimet-me-leje-te-kunderligjshme-4-zyrtaret-komunale-ne-prizren-ne-arrest-shtepiak",
+     "published": "2026-12-24T08:09:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c989b27baf",
+   "titleHu": "Meghalt egy elütött gyalogos Prizrenben",
+   "summaryHu": "Meghalt a prizreni Poslishte faluban elütött gyalogos, aki a sérüléseit a pristinai kórházban kezelte.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T08:07:52.000Z",
+   "reports": [
+    {
+     "outlet": "xk-koha",
+     "title": "Vdiq këmbësori që u godit nga një veturë në Poslishtë të Prizrenit",
+     "url": "https://www.koha.net/kronike/vdiq-kembesori-qe-u-godit-nga-nje-veture-ne-poslishte-te-prizrenit",
+     "published": "2026-12-24T08:07:52.000Z"
+    },
+    {
+     "outlet": "xk-dukagjini",
+     "title": "Vdes në QKUK këmbësori që u godit nga vetura në Poslishte",
+     "url": "https://www.dukagjini.com/sq/2026/12/vdes-qkuk-kembesori-u-godit-vetura-poslishte/",
+     "published": "2026-12-24T07:30:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2a03dc516c",
+   "titleHu": "A koszovói parlament ülésezik",
+   "summaryHu": "A koszovói parlamenti képviselők tizenkét napirendi pontot vitatnak meg a plenáris ülésen, köztük az ombudsman választását és a képviselői magatartási kódexet.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:45:50.000Z",
+   "reports": [
+    {
+     "outlet": "xk-kosovoonline",
+     "title": "Na dnevnom redu Skupštine Kosova izbor Ombudsmana i Kodeks ponašanja poslanika",
+     "url": "https://www.kosovo-online.com/vesti/politika/skupstina-kosova-danas-zaseda-na-dnevnom-redu-12-tacaka-ukljucujuci-izbor-ombudsmana",
+     "published": "2026-12-24T07:45:50.000Z"
+    },
+    {
+     "outlet": "xk-zeri",
+     "title": "Gjuha fyese dhe kërcënimet në Kuvend, sot shqyrtohet Kodi i Etikës",
+     "url": "https://zeri.info/aktuale/gjuha-fyese-dhe-kercenimet-ne-kuvend-sot-shqyrtohet-kodi-i-etikes/",
+     "published": "2026-12-24T07:15:35.000Z"
+    },
+    {
+     "outlet": "xk-koha",
+     "title": "Deputetët sot shqyrtojnë projektkodin për sjelljen e tyre",
+     "url": "https://www.koha.net/arberi/deputetet-sot-shqyrtojne-projektkodin-per-sjelljen-e-tyre",
+     "published": "2026-12-24T07:09:15.000Z"
+    },
+    {
+     "outlet": "xk-dukagjini",
+     "title": "Pas tensioneve në seancën e fundit, Kuvendi mblidhet sot me 12 pika të rendit të ditës",
+     "url": "https://www.dukagjini.com/sq/2026/12/pas-tensioneve-seancen-fundit-kuvendi-mblidhet-sot-12-pika-rendit-dites/",
+     "published": "2026-12-24T06:37:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b140323b56",
+   "titleHu": "Újoncok eskütétele a koszovói biztonsági erőknél",
+   "summaryHu": "A koszovói biztonsági erő megtartja a 2026/03-as generációhoz tartozó újoncok eskütételi ünnepségét.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T07:02:24.000Z",
+   "reports": [
+    {
+     "outlet": "xk-kosovapress",
+     "title": "FSK-së i shtohet një gjeneratë e re ushtarësh, sot ceremonia e betimit",
+     "url": "https://kosovapress.com/article/fsk-se-i-shtohet-nje-gjenerate-e-re-ushtaresh-sot-ceremonia-e-betimit",
+     "published": "2026-12-24T07:02:24.000Z"
     }
    ]
   },
   {
    "id": "s-3e2b0ada30",
+   "titleHu": "Újabb letartóztatások a Tišina nevű rendőrségi akcióban",
+   "summaryHu": "Hét embert tartóztattak szerdán a kábítószer-kereskedelem ellen november közepe óta zajló rendőrségi művelet folytatásaként.",
+   "topic": "Igazságügy",
    "latest": "2026-12-23T23:35:06.000Z",
    "reports": [
     {
@@ -131,91 +202,9 @@
    ]
   },
   {
-   "id": "s-2cfabca504",
-   "latest": "2026-12-23T22:54:29.000Z",
-   "reports": [
-    {
-     "outlet": "xk-zeri",
-     "title": "Të lënduarit nga therja me thikë në Prishtinë në gjendje stabile",
-     "url": "https://zeri.info/kronika/te-lenduarit-nga-therja-me-thike-ne-prishtine-ne-gjendje-stabile/",
-     "published": "2026-12-23T22:54:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6c618ff8e5",
-   "latest": "2026-12-23T22:53:24.000Z",
-   "reports": [
-    {
-     "outlet": "xk-telegrafi",
-     "title": "Ai ishte një nga luftëtarët më të mëdhenj në histori të UFC, tani jeton me dëmtime të përhershme në tru",
-     "url": "https://telegrafi.com/ai-ishte-nje-nga-luftetaret-me-te-medhenj-ne-histori-te-ufc-tani-ai-jeton-me-demtime-te-perhershme-ne-tru/",
-     "published": "2026-12-23T22:53:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6e7d2f712e",
-   "latest": "2026-12-23T22:52:08.000Z",
-   "reports": [
-    {
-     "outlet": "xk-koha",
-     "title": "Haziri: Vendimmarrja në LDK duhet të reformohet, këpucët e Rugovës nuk i bien tamam askujt",
-     "url": "https://www.koha.net/arberi/haziri-vendimmarrja-ne-ldk-duhet-te-reformohet-kepucet-e-rugoves-nuk-i-bien-tamam-askujt",
-     "published": "2026-12-23T22:52:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cca1ab02a0",
-   "latest": "2026-12-23T22:48:57.000Z",
-   "reports": [
-    {
-     "outlet": "xk-zeri",
-     "title": "KPK-ja mban takim, avancon katër prokurorë në Prokurorinë Speciale",
-     "url": "https://zeri.info/aktuale/kpk-ja-mban-takim-avancon-kater-prokurore-ne-prokurorine-speciale/",
-     "published": "2026-12-23T22:48:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a27d9c66c6",
-   "latest": "2026-12-23T22:28:59.000Z",
-   "reports": [
-    {
-     "outlet": "xk-koha",
-     "title": "Theren gjashtë persona në sheshin “Xhorxh Bush”",
-     "url": "https://www.koha.net/kronike/theren-gjashte-persona-ne-sheshin-xhorxh-bush",
-     "published": "2026-12-23T22:28:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e24b5795b7",
-   "latest": "2026-12-23T22:19:57.000Z",
-   "reports": [
-    {
-     "outlet": "xk-kosovoonline",
-     "title": "Gervala: Kosovo sada ima svoj trajni dom u Otavi, dokaz prijateljskih odnosa sa Kanadom",
-     "url": "https://www.kosovo-online.com/vesti/politika/gervala-kosovo-sada-ima-svoj-trajni-dom-u-otavi-u-kanadi-23-12-2026",
-     "published": "2026-12-23T22:19:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-85a8466509",
-   "latest": "2026-12-23T22:01:39.000Z",
-   "reports": [
-    {
-     "outlet": "xk-kosovoonline",
-     "title": "Bajćinovci: Glasanje za Građanski zakonik ostavljeno za sledeću godinu",
-     "url": "https://www.kosovo-online.com/vesti/politika/bajcinovci-glasanje-za-gradjanski-zakonik-odlozeno-za-sledecu-godinu-videcemo-kada",
-     "published": "2026-12-23T22:01:39.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-4518461bc1",
+   "titleHu": "Két embert letartóztattak uzsorázás gyanúja miatt Pristinában",
+   "topic": "Igazságügy",
    "latest": "2026-12-23T21:03:53.000Z",
    "reports": [
     {
@@ -227,26 +216,47 @@
    ]
   },
   {
-   "id": "s-c3c7a7957e",
-   "latest": "2026-12-23T20:56:00.000Z",
+   "id": "s-82827bb87e",
+   "titleHu": "Albin Kurti látogatást tett a zubin-potoki vízgyárban",
+   "summaryHu": "Albin Kurti koszovói miniszterelnök és Artane Rizvanoli gazdasági miniszter meglátogatta a Zubin Potok-i vízgyárat.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-23T17:48:40.000Z",
    "reports": [
     {
-     "outlet": "xk-kosovapress",
-     "title": "Ngjarjet e datës 24 dhjetor 2026",
-     "url": "https://kosovapress.com/article/ngjarjet-e-dates-24-dhjetor-2026",
-     "published": "2026-12-23T20:56:00.000Z"
+     "outlet": "xk-kossev",
+     "title": "Kurti obišao fabriku vode koju je izgradila Srbija, a preuzela Priština: „Okončano 25 godina snabdevanja izvan zakona“",
+     "url": "https://kossev.info/kurti-obisao-fabriku-vode-koju-je-izgradila-srbija-a-preuzela-pristina-okoncano-25-godina-snabdevanja-izvan-zakona/",
+     "published": "2026-12-23T17:48:40.000Z"
     }
    ]
   },
   {
-   "id": "s-688bb20f77",
-   "latest": "2026-12-23T14:20:47.000Z",
+   "id": "s-255429e844",
+   "titleHu": "Felfüggesztést javasolt a rendőrfelügyelemség egy őrnagy ellen",
+   "summaryHu": "A koszovói rendőrségi felügyelemség a kábítószer-kereskedelem elleni nyomozási igazgatóságon szolgáló őrnagy felfüggesztését javasolta hivatali visszaélés gyanúja miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T17:10:51.000Z",
    "reports": [
     {
-     "outlet": "xk-prishtinainsight",
-     "title": "Kallxo.com Journalist Awarded for Reporting on Child Protection",
-     "url": "https://prishtinainsight.com/kallxo-com-journalist-awarded-for-reporting-on-child-protection/",
-     "published": "2026-12-23T14:20:47.000Z"
+     "outlet": "xk-kossev",
+     "title": "Policijski inspektorat preporučio suspenziju majora KP, sumnjiči se za zloupotrebu službenog položaja",
+     "url": "https://kossev.info/policijski-inspektorat-preporucio-suspenziju-majora-kp-sumnjici-se-za-zloupotrebu-sluzbenog-polozaja/",
+     "published": "2026-12-23T17:10:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-33333ecf37",
+   "titleHu": "Vádemelés a KFOR és a rendőrség elleni zvečani támadások miatt",
+   "summaryHu": "A koszovói különleges ügyészség vádat emelt egy volt rendőr ellen a KFOR és a koszovói rendőrség 2023. májusi zvečani megtámadása miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-23T17:03:15.000Z",
+   "reports": [
+    {
+     "outlet": "xk-kossev",
+     "title": "Podignuta optužnica protiv bivšeg pripadnika KP zbog napada na KFOR i policiju u Zvečanu, tereti se za tri krivična dela",
+     "url": "https://kossev.info/podignuta-optuznica-protiv-bivseg-pripadnika-kp-zbog-napada-na-kfor-i-policiju-u-zvecanu-tereti-se-za-tri-krivicna-dela/",
+     "published": "2026-12-23T17:03:15.000Z"
     }
    ]
   }
