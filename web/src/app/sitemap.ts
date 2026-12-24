@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const stories = new Map([...getArchive(), ...(getFeed()?.stories ?? [])].filter((s) => writeUp(s)).map((s) => [s.id, s.latest]));
   return [
     ...["/", "/orszagok/", "/politikusok/", "/alapok/", "/eu/", "/kviz/", "/hogyan-dolgozunk/", "/iskolaknak/"].map((p) => ({ url: SITE + p })),
-    ...COUNTRY_INFO.map((c) => ({ url: `${SITE}/orszagok/${c.slug}/` })),
+    ...COUNTRY_INFO.flatMap((c) => [{ url: `${SITE}/orszagok/${c.slug}/` }, { url: `${SITE}/orszagok/${c.slug}/politikusok/` }]),
     ...(getPeopleIndex()?.people ?? []).map((p) => ({ url: `${SITE}/politikusok/${p.slug}/` })),
     ...getTopicIndex().map((t) => ({ url: `${SITE}/alapok/${t.slug}/` })),
     ...[...stories].map(([id, latest]) => ({ url: `${SITE}/hir/${id}/`, lastModified: latest })),

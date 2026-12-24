@@ -2,6 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { NewsReader } from "@/components/NewsReader";
 import { Waitlist } from "@/components/Waitlist";
+import { HomeRedirect } from "@/components/region/HomeRedirect";
 import { COUNTRY_INFO } from "@/lib/countries";
 import { frontFeed } from "@/lib/slim";
 import { getExplains, getFeed, getNews } from "@/lib/news";
@@ -14,6 +15,7 @@ export default function Home() {
 
   return (
     <>
+      <HomeRedirect />
       <Header />
       <main id="hirek" className="flex-1">
         <NewsReader news={news} explains={explains} feed={feed} countries={COUNTRY_INFO.map(({ name, slug }) => ({ name, slug }))} />

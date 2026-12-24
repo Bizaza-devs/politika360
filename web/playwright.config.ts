@@ -12,7 +12,8 @@ export default defineConfig({
   fullyParallel: true,
   retries: process.env.CI ? 1 : 0,
   reporter: [["list"]],
-  use: { baseURL: `http://localhost:${port}/politika360/`, trace: "retain-on-failure" },
+  // A reader in Hungary; e2e/region.spec.ts sets other places.
+  use: { locale: "hu-HU", timezoneId: "Europe/Budapest", baseURL: `http://localhost:${port}/politika360/`, trace: "retain-on-failure" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1360, height: 900 } } },
     { name: "mobile", use: { ...devices["Pixel 7"] } },

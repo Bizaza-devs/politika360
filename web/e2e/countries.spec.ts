@@ -25,7 +25,7 @@ test.describe("news per country", () => {
     await expect(page.getByRole("link", { name: "Dáil debates budget" })).toBeVisible();
     await expect(page.locator("main")).toContainText("még nem fordítottuk le");
     await page.goto("./orszagok/egyesult-kiralysag/");
-    await expect(page.locator("main")).toContainText("Innen még nincs hírünk");
+    await expect(page.locator("main")).toContainText("Hamarosan jönnek a hírek");
   });
 
   test("the picker works on the front page and on a country page; Hungary uses the main feed", async ({ page }) => {

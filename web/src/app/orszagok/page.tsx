@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { CountryMap } from "@/components/map/CountryMap";
 import { COUNTRY_INFO, getCountry, type CountryInfo } from "@/lib/countries";
 
 export const metadata: Metadata = {
@@ -37,6 +38,7 @@ export default function CountriesPage() {
           Válassz egy országot, és megmutatjuk, miről ír most a saját sajtója, magyarul.
           {sources > 0 && ` Összesen ${sources} lap és közmédium híreit figyeljük.`}
         </p>
+        <CountryMap />
         <h2 className="mt-12 border-b-2 border-ink pb-2 font-head text-[24px] font-extrabold tracking-[-0.02em]">Az EU 27 tagállama</h2>
         <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{members.map((c) => <Row key={c.code} c={c} />)}</ul>
         <h2 className="mt-12 border-b-2 border-ink pb-2 font-head text-[24px] font-extrabold tracking-[-0.02em]">Európa az EU-n kívül</h2>

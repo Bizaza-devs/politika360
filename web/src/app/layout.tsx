@@ -4,6 +4,7 @@ import "@fontsource-variable/schibsted-grotesk/wght.css";
 import "@fontsource-variable/newsreader/wght.css";
 import "@fontsource-variable/newsreader/wght-italic.css";
 import "./globals.css";
+import { Translator } from "@/components/region/Translator";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -39,7 +40,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME }} />
       </head>
-      <body className="flex min-h-full flex-col">{children}</body>
+      <body className="flex min-h-full flex-col">
+        <Translator />
+        {children}
+      </body>
     </html>
   );
 }
