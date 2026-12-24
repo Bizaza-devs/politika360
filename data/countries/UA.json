@@ -1,7 +1,9 @@
 {
  "version": 1,
  "code": "UA",
- "generatedAt": "2026-12-24T08:11:36.077Z",
+ "generatedAt": "2026-12-24T15:07:22.491Z",
+ "translatedAt": "2026-12-24T15:07:22.491Z",
+ "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
    "id": "ua-ukrainszkapravda",
@@ -107,194 +109,71 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-0b3c86c552",
-   "latest": "2026-12-24T08:10:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-lbua",
-     "title": "У Великій Британії понад 150 військових об’єктів оголосили зонами, забороненими для польотів дронів",
-     "url": "https://lb.ua/world/2026/12/24/790654_velikiy_britaniyi_ponad_150.html",
-     "published": "2026-12-24T08:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-585738b4cc",
-   "latest": "2026-12-24T08:08:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-europaipravda",
-     "title": "У Британії запровадили \"антидронову зону\" на 155 військових об’єктах",
-     "url": "https://www.eurointegration.com.ua/news/2026/12/24/7252775/",
-     "published": "2026-12-24T08:08:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b442bb3c4d",
-   "latest": "2026-12-24T08:08:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-karpataljama",
-     "title": "Oroszország 52 drónt indított Ukrajna ellen a tűzszünet kezdete előtt",
-     "url": "https://karpatalja.ma/haboru/orosz_drontamadas_ukrajna_krim_felsziget_legiero_jelentes_osszefogas_zaporizzsja/",
-     "published": "2026-12-24T08:08:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2896b507f3",
-   "latest": "2026-12-24T08:07:03.000Z",
-   "reports": [
-    {
-     "outlet": "ua-unian",
-     "title": "США запустили моніторинг дотримання перемирʼя між Україною та Росією, - Арахамія",
-     "url": "https://www.unian.ua/war/peremir-ya-mizh-ukrajinoyu-ta-rosiyeyu-ssha-zapustili-monitoring-dotrimannya-13601262.html",
-     "published": "2026-12-24T08:07:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c575c9746c",
-   "latest": "2026-12-24T08:07:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-ukrinform",
-     "title": "У Мумбаї відкрили першу «Українську книжкову поличку» в Індії",
-     "url": "https://www.ukrinform.ua/rubric-diaspora/4198478-u-mumbai-vidkrili-persu-ukrainsku-knizkovu-policku-v-indii.html",
-     "published": "2026-12-24T08:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2c440ea555",
-   "latest": "2026-12-24T08:07:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-rbkukrajina",
-     "title": "Який різдвяний фільм обрати за знаком Зодіаку: кінохіти від \"Поки ти спав\" до \"Грінча\"",
-     "url": "https://styler.rbc.ua/rus/trends/kiy-rizdvyaniy-film-obrati-znakom-zodiaku-1798064469.html",
-     "published": "2026-12-24T08:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-798de2dbaa",
-   "latest": "2026-12-24T08:05:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-dzerkalotizsnya",
-     "title": "Сенатор Блументаль засудив SpaceX за обмеження Starlink в Україні: вимагає від Пентагону пояснень",
-     "url": "https://zn.ua/ukr/war/senator-blumental-zasudiv-spacex-za-obmezhennja-starlink-v-ukrajini-vimahaje-vid-pentahonu-pojasnen.html",
-     "published": "2026-12-24T08:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-04458fc5f0",
-   "latest": "2026-12-24T08:02:12.000Z",
+   "id": "s-07bfb08856",
+   "titleHu": "Több mint száz alkalommal sértette meg a tűzszünetet Oroszország",
+   "summaryHu": "Az ukrán vezérkar szerint az orosz erők több mint száz alkalommal sértették meg a tűzszünetet. A támadásoknak halálos áldozatai és sebesültjei is vannak.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T15:03:13.000Z",
    "reports": [
     {
      "outlet": "ua-karpatiigazszo",
-     "title": "Karácsony két otthon között │ KISZó-interjú",
-     "url": "https://kiszo.net/2026/12/24/karacsony-ket-otthon-kozott-%e2%94%82-kiszo-interju/",
-     "published": "2026-12-24T08:02:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-55951b91e3",
-   "latest": "2026-12-24T08:01:46.000Z",
-   "reports": [
-    {
-     "outlet": "ua-interfaxukraine",
-     "title": "США запустили механізм моніторингу дотримання різдвяного перемир'я – Арахамія",
-     "url": "https://interfax.com.ua/news/general/1257395.html",
-     "published": "2026-12-24T08:01:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7372d8a4da",
-   "latest": "2026-12-24T08:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-nv",
-     "title": "Випередив Opportunity. Марсохід Curiosity встановив рекорд найдовшої місії на поверхні іншої планети",
-     "url": "https://techno.nv.ua/ukr/popscience/marsohid-curiosity-rekord-naydovshoji-misiji-na-marsi-ta-nove-selfi-50670612.html",
-     "published": "2026-12-24T08:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-aa08d7fb30",
-   "latest": "2026-12-24T08:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-zaxid",
-     "title": "Добрка українських фільмів до зимових свят",
-     "url": "https://zaxid.net/vid_klasiki_do_suchasnih_komediy_ukrayinski_filmi_do_zimovih_svyat_n1652862",
-     "published": "2026-12-24T08:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0d0ed03bcf",
-   "latest": "2026-12-24T08:00:00.000Z",
-   "reports": [
+     "title": "Több mint száz alkalommal sértette meg Oroszország a karácsonyi tűzszünetet",
+     "url": "https://kiszo.net/2026/12/24/tobb-mint-szaz-alkalommal-sertette-meg-oroszorszag-a-karacsonyi-tuzszunetet/",
+     "published": "2026-12-24T15:03:13.000Z"
+    },
     {
      "outlet": "ua-ukrinformen",
-     "title": "Trump hopes temporary Ukraine-Russia ceasefire will pave way for lasting peace",
-     "url": "https://www.ukrinform.net/rubric-polytics/4198455-trump-hopes-temporary-ukrainerussia-ceasefire-will-pave-way-for-lasting-peace.html",
-     "published": "2026-12-24T08:00:00.000Z"
+     "title": "AFU General Staff reports over 100 Russian ceasefire violations",
+     "url": "https://www.ukrinform.net/rubric-ato/4198633-afu-general-staff-reports-over-100-russian-ceasefire-violations.html",
+     "published": "2026-12-24T14:39:00.000Z"
+    },
+    {
+     "outlet": "ua-kyivindependent",
+     "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+     "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+     "published": "2026-12-24T13:59:03.000Z"
+    },
+    {
+     "outlet": "ua-dzerkalotizsnya",
+     "title": "Зеленський про перемир’я: ракетних ударів та авіабомб не було, але з російського боку є порушення",
+     "url": "https://zn.ua/ukr/war/zelenskij-pro-peremirja-raketnikh-udariv-ta-aviabomb-ne-bulo-ale-z-rosijskoho-boku-je-porushennja.html",
+     "published": "2026-12-24T14:41:00.000Z"
     }
    ]
   },
   {
-   "id": "s-69f98df6df",
-   "latest": "2026-12-24T08:00:00.000Z",
+   "id": "s-b361c48d44",
+   "titleHu": "Elindult a digitális e-Wallet a Gyijában",
+   "summaryHu": "A Gyija alkalmazásban tesztüzemmódban elindult az európai szabványoknak megfelelő e-Wallet digitális pénztárca.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T14:57:00.000Z",
    "reports": [
     {
-     "outlet": "ua-tszn",
-     "title": "Як взяти кота чи собаку з притулку: в Україні запрацював унікальний застосунок LAPA",
-     "url": "https://tsn.ua/ukrayina/v-ukrayini-mozna-prykhystyty-kota-chy-sobaku-za-dopomohoiu-spetsialnoho-zastosunku-3251135.html",
-     "published": "2026-12-24T08:00:00.000Z"
+     "outlet": "ua-lbua",
+     "title": "У «Дії» в тестовому режимі запрацював цифровий гаманець e-Wallet за стандартами ЄС",
+     "url": "https://lb.ua/economics/2026/12/24/790788_diyi_testovomu_rezhimi.html",
+     "published": "2026-12-24T14:57:00.000Z"
+    },
+    {
+     "outlet": "ua-interfaxukraine",
+     "title": "Корецький: Україна запускає цифрові документи, які визнаватимуть у ЄС",
+     "url": "https://interfax.com.ua/news/telecom/1257672.html",
+     "published": "2026-12-24T14:48:04.000Z"
     }
    ]
   },
   {
-   "id": "s-cabb7aa3ce",
-   "latest": "2026-12-24T07:58:00.000Z",
+   "id": "s-3344587940",
+   "titleHu": "Hazaszállították 251 esett katona holttestét",
+   "summaryHu": "Újabb 251 ukrán katona földi maradványait hozták vissza Ukrajnába, a hatóságok megkezdik az azonosításukat.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T13:32:00.000Z",
    "reports": [
     {
-     "outlet": "ua-ukrainszkapravda",
-     "title": "Американський конгресмен ініціюватиме законопроєкт про визнання Росії державою-спонсором тероризму",
-     "url": "https://www.pravda.com.ua/news/2026/12/24/8069236/",
-     "published": "2026-12-24T07:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cc67e09888",
-   "latest": "2026-12-24T07:51:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-kyivpost",
-     "title": "Russia Unlikely to Attack NATO at This Stage, Alliance Says It Is Learning From Ukraine",
-     "url": "https://www.kyivpost.com/post/93816",
-     "published": "2026-12-24T07:51:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b7610dc7f3",
-   "latest": "2026-12-24T07:46:19.000Z",
-   "reports": [
-    {
-     "outlet": "ua-radioszvoboda",
-     "title": "Арахамія заявив про запуск США механізму моніторингу дотримання перемир’я",
-     "url": "https://www.radiosvoboda.org/a/news-arakhamiya-ssha-monitorynh-peremyrya/33927007.html",
-     "published": "2026-12-24T07:46:19.000Z"
+     "outlet": "ua-karpatinfo",
+     "title": "Újabb 251 elesett katona holttestét szállították vissza Ukrajnába",
+     "url": "https://karpatinfo.net/kozelet/ukrajna-holttestcsere-elesett-katonak-holttestek-hazaszallitasa-200110756",
+     "published": "2026-12-24T13:32:00.000Z"
     }
    ]
   }
