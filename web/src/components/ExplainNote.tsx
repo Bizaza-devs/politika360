@@ -241,7 +241,7 @@ export function ExplainNote({ state, news, onOpenTerm, onOpenNews, onClose }: Pr
       <BasicsLink topic={topicFor(e.term, e.aliases?.join(" · "), e.short)} />
       <AskBox about={e.term} />
 
-      <div className="mt-6 flex items-center justify-between gap-3 border-t border-ink/15 pt-3">
+      <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-3">
         <p className="text-[12px] text-ink-soft">
           {e.ai ? "A hírről írt:" : "Forrás:"}{" "}
           {e.sources.map((s, i) => (
@@ -268,7 +268,7 @@ function BasicsLink({ topic }: { topic: TopicLink | null }) {
       <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-ink-soft" aria-hidden />
       <span>
         <span className="text-ink-soft">Alapok: </span>
-        <Link href={`/alapok/${topic.slug}/`} className="font-semibold underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+        <Link href={`/alapok/${topic.slug}/`} className="font-semibold underline decoration-ink/30 underline-offset-[3px] hover:text-sky hover:decoration-sky">
           {topic.title}
         </Link>
       </span>
@@ -289,8 +289,8 @@ function SaveButton({ id, term }: { id: string; term: string }) {
       type="button"
       onClick={() => toggleSaved(id, term)}
       aria-pressed={saved}
-      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border-[1.5px] border-ink px-3 py-1 font-head text-[13px] font-bold ${
-        saved ? "bg-marker" : "bg-paper hover:bg-marker"
+      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border border-line px-3 py-1 font-head text-[13px] font-bold ${
+        saved ? "bg-marker" : "bg-paper hover:text-sky"
       }`}
     >
       {saved ? <BookmarkCheck className="h-4 w-4" aria-hidden /> : <Bookmark className="h-4 w-4" aria-hidden />}
@@ -359,7 +359,7 @@ function LiveAnswer({ answer, underCard }: { answer: LiveExplanation; underCard:
 
 function Sources({ label, sources }: { label: string; sources: { publisher: string; url: string }[] }) {
   return (
-    <p className="mt-6 border-t border-ink/15 pt-3 text-[12px] text-ink-soft">
+    <p className="mt-6 border-t border-line pt-3 text-[12px] text-ink-soft">
       {label}{" "}
       {sources.map((s, i) => (
         <span key={s.url}>
@@ -410,7 +410,7 @@ function WikiBlock({ wiki }: { wiki: WikiSummary }) {
     />
   );
   return (
-    <section className="mt-4 overflow-hidden rounded-xl border-[1.5px] border-ink/20 bg-paper" aria-label={box ? "Adatlap" : "Wikipédia"}>
+    <section className="mt-4 overflow-hidden rounded-xl border border-line bg-surface" aria-label={box ? "Adatlap" : "Wikipédia"}>
       {box ? (
         <div className="p-4">
           <div className="flex gap-4">
@@ -420,7 +420,7 @@ function WikiBlock({ wiki }: { wiki: WikiSummary }) {
               {wiki.description && <p className="mt-1 font-head text-[13px] leading-snug text-ink-soft">{wiki.description}</p>}
             </div>
           </div>
-          <dl className="mt-3 divide-y divide-ink/10 border-y border-ink/10 font-head text-[13px]">
+          <dl className="mt-3 divide-y divide-line border-y border-line font-head text-[13px]">
             {wiki.facts.map((f) => (
               <div key={f.label} className="grid grid-cols-[92px_minmax(0,1fr)] gap-3 py-1.5">
                 <dt className="text-ink-soft">{f.label}</dt>
@@ -446,12 +446,12 @@ function WikiBlock({ wiki }: { wiki: WikiSummary }) {
         <Link
           href={`/politikusok/${ours.slug}/`}
           data-person-link={ours.slug}
-          className="block border-t border-ink/10 bg-note px-4 py-2 font-head text-[13.5px] font-bold underline underline-offset-[3px] hover:bg-marker"
+          className="block border-t border-line bg-note px-4 py-2 font-head text-[13.5px] font-bold underline underline-offset-[3px] hover:text-sky"
         >
           {ours.name} életútja időrendben, forrásokkal (Politikusok)
         </Link>
       )}
-      <div className="border-t border-ink/10 bg-mist/40 px-4 py-2">
+      <div className="border-t border-line bg-mist/40 px-4 py-2">
         <a href={wiki.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-head text-[13px] font-bold underline underline-offset-[3px] hover:text-ink-soft">
           Wikipédia{wiki.lang === "en" ? " (angol)" : ""}: {wiki.title}
           <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
@@ -494,9 +494,9 @@ function AskBox({ about }: { about: string }) {
           autoComplete="off"
           placeholder={`Mit kérdeznél? (${about.length > 30 ? about.slice(0, 28) + "…" : about})`}
           onChange={() => setAsked(false)}
-          className="min-w-0 flex-1 rounded-lg border-[1.5px] border-ink/30 bg-paper px-3 py-2 font-text text-[16px] placeholder:text-ink-soft/70 focus:border-ink"
+          className="min-w-0 flex-1 rounded-lg border border-line bg-paper px-3 py-2 font-text text-[16px] placeholder:text-ink-soft/70 focus:border-ink"
         />
-        <button type="submit" aria-label="Kérdés elküldése (bemutató)" className="shrink-0 rounded-lg border-[1.5px] border-ink bg-paper px-3 hover:bg-mist">
+        <button type="submit" aria-label="Kérdés elküldése (bemutató)" className="shrink-0 rounded-lg border border-line bg-paper px-3 hover:bg-mist">
           <Send className="h-4 w-4" aria-hidden />
         </button>
       </div>

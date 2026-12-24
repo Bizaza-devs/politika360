@@ -166,7 +166,7 @@ test.describe("pages load cleanly", () => {
       await page.goto(path);
       await page.waitForLoadState("networkidle");
       // Hovering internal links triggers Next's prefetch, which used to 404 on the static export.
-      for (const link of await page.locator('a[href^="/politika360"]').all()) {
+      for (const link of await page.locator("a[href^='/politika360']:not([data-hero-pin])").all()) {
         if (await link.isVisible()) await link.hover();
       }
       await page.waitForLoadState("networkidle");
@@ -478,7 +478,7 @@ test.describe("written-out stories (pipeline output)", () => {
     await page.goto("./");
     const link = page.getByRole("link", { name: "Olvasd el, elmagyarázva" });
     if ((await link.count()) === 0) test.skip(true, "the lead story is not written out in this data");
-    const hrefs = await page.getByRole("region", { name: "Mai kiemelések" }).locator('ol a[href*="/hir/"]').evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+    const hrefs = await page.getByRole("region", { name: "Mai kiemelések" }).locator("[data-top] a[href*='/hir/']").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
     expect(hrefs.length).toBeGreaterThanOrEqual(3);
     await link.click();
     await expect(page).toHaveURL(/\/hir\/s-[0-9a-f]+\/$/);
@@ -505,7 +505,7 @@ test.describe("landing: today's highlights and Joey", () => {
   test("shows today's top written stories, numbered, with tappable terms", async ({ page }) => {
     await page.goto("./");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ma ennyit érdemes tudni.");
-    const items = hero(page).locator("ol > li");
+    const items = hero(page).locator("[data-top]");
     await expect(items).toHaveCount(5);
     await items.first().locator("button.term-mark").first().click();
     await expect(note(page).getByText("Ebben a hírben:", { exact: true })).toBeVisible();

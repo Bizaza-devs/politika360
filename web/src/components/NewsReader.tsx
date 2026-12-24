@@ -75,9 +75,11 @@ type Props = {
   countries?: { name: string; slug: string }[];
   /** On a story page: other stories on the same subject. */
   related?: RelatedStory[];
+  /** The living Earth beside the lead story. */
+  globe?: ReactNode;
 };
 
-export function NewsReader({ news, explains: given, feed, storyId, countries = [], related = [] }: Props) {
+export function NewsReader({ news, explains: given, feed, storyId, countries = [], related = [], globe }: Props) {
   // Story pages arrive with only the explanations they refer to; the rest are fetched once the page is shown.
   const [loaded, setLoaded] = useState<Record<string, Explain> | null>(null);
   useEffect(() => {
@@ -400,87 +402,91 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
       ),
     );
 
+  const leadStory = (s: FeedStory, first: boolean) => {
+    const ai = writeUp(s);
+    return (
+      <div key={s.id} data-top data-story={s.id} onMouseEnter={() => setHoverStory(true)} onMouseLeave={() => setHoverStory(false)} className={first ? "mt-6" : "card flex min-w-0 flex-col p-5"}>
+        <h2 className={`font-head font-extrabold ${first ? "text-[38px] leading-[1.01] tracking-[-0.045em] sm:text-[58px] lg:text-[62px]" : "text-[20px] leading-[1.16] tracking-[-0.025em]"}`}>
+          {ai ? (
+            <Link href={`/hir/${s.id}/`} className={first ? "decoration-[3px] underline-offset-[6px] hover:underline" : "hover:text-sky"}>
+              {ai.headline}
+            </Link>
+          ) : (
+            renderSegs(markTerms(s.title, explains))
+          )}
+        </h2>
+        {ai && !saysTheSame(ai.headline, ai.lede) && (
+          <p className={`font-text ${first ? "mt-4 max-w-[54ch] text-[19px] leading-[1.45] sm:text-[21px]" : "mt-2 line-clamp-4 text-[16.5px] leading-[1.45]"}`}>
+            {first ? renderSegs(markAiTerms(ai.lede, s.id, ai.terms, new Set())) : ai.lede}
+          </p>
+        )}
+        {ai && ai.terms.length > 0 && (
+          <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1.5 font-head text-[14px]">
+            <span className="text-ink-soft">Benne:</span>
+            {ai.terms.slice(0, first ? 4 : 2).map((t, n) => (
+              <button key={t.term} type="button" className="term-mark font-semibold" onClick={(ev) => openTerm(aiTermId(s.id, n), ev.currentTarget)}>
+                {t.term}
+              </button>
+            ))}
+          </p>
+        )}
+        <div className={`flex flex-wrap items-center gap-x-3 gap-y-1.5 font-head text-[13px] text-ink-soft ${first ? "mt-4" : "mt-auto pt-4"}`}>
+          <span className="font-semibold text-ink">{ai?.category ?? s.category}</span>
+          <span>{at(s.latest)}</span>
+          <Coverage outlets={outlets.filter((o) => o.group === s.group)} reported={s.reports.map((r) => r.outlet)} failed={failed} />
+        </div>
+        {first && ai && (
+          <Link href={`/hir/${s.id}/`} className="mt-6 inline-flex items-center rounded-full bg-white px-6 py-3 font-head text-[16px] font-bold text-[#10172c] hover:bg-sky">
+            Olvasd el, elmagyarázva
+          </Link>
+        )}
+      </div>
+    );
+  };
+
   return (
     <div ref={rootRef}>
       {!pageAi && (
       <>
-      {/* The front page as a marked-up sheet: the lead story with its terms highlighted in place, the next two under
-          it, and the whole day in a few lines beside it. */}
-      <div className="border-b-2 border-ink">
-        <div className="mx-auto grid max-w-[1240px] px-5 lg:grid-cols-[minmax(0,1fr)_372px] lg:gap-x-12">
-          <section aria-label="Mai kiemelések" className="min-w-0 pb-9 pt-6 lg:pb-12">
-            <div className="flex items-center justify-between gap-4 border-b-2 border-ink pb-4">
-              <div>
-                <h1 className="font-head text-[27px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">Ma ennyit érdemes tudni.</h1>
-                <p className="mt-1 font-head text-[13.5px] text-ink-soft">
-                  <span className="inline-block first-letter:uppercase">{longDay.format(new Date(ref))}</span>, frissítve <time dateTime={ref}>{timeFmt.format(new Date(ref))}</time>
-                </p>
-              </div>
-              <div className="flex items-center gap-3">
-                <p className="hidden max-w-[24ch] text-right font-text text-[16px] leading-snug md:block">
-                  Nem értesz valamit? <span className="hero-mark">Jelöld ki</span>, és elmagyarázom.
-                </p>
-                <Joey3D state={heroMood} fallbackSize={isNarrow ? 60 : 76} label="Joey, a Politika360 kabalája" className="joey-disc h-[72px] w-[72px] shrink-0 rounded-full bg-mist sm:h-[92px] sm:w-[92px]" />
-              </div>
+      {/* The lead story under the night sky with the living Earth beside it; the day itself starts below the horizon. */}
+      <section aria-label="Mai kiemelések">
+        <div className="night horizon">
+          <div className="relative z-10 mx-auto grid max-w-[1240px] items-center gap-x-10 px-5 pb-24 pt-6 sm:pb-32 lg:grid-cols-[minmax(0,1fr)_470px]">
+            <div className="min-w-0">
+              <h1 className="font-head text-[17px] font-bold sm:text-[19px]">Ma ennyit érdemes tudni.</h1>
+              <p className="mt-0.5 font-head text-[13.5px] text-ink-soft">
+                <span className="inline-block first-letter:uppercase">{longDay.format(new Date(ref))}</span>, frissítve <time dateTime={ref}>{timeFmt.format(new Date(ref))}</time>
+              </p>
+              {top.slice(0, 1).map((s) => leadStory(s, true))}
             </div>
-            <ol className="grid sm:grid-cols-2 sm:gap-x-10">
-              {top.map((s, i) => {
-                const ai = writeUp(s);
-                const first = i === 0;
-                return (
-                  <li
-                    key={s.id}
-                    onMouseEnter={() => setHoverStory(true)}
-                    onMouseLeave={() => setHoverStory(false)}
-                    className={first ? "pb-8 pt-7 sm:col-span-2" : "border-t border-ink/25 pb-6 pt-5"}
-                  >
-                    <div className="min-w-0" data-story={s.id}>
-                      <h2 className={`font-head font-extrabold ${first ? "text-[36px] leading-[1.02] tracking-[-0.04em] sm:text-[56px] lg:text-[64px]" : "text-[22px] leading-[1.14] tracking-[-0.025em] sm:text-[25px]"}`}>
-                        {ai ? (
-                          <Link href={`/hir/${s.id}/`} className="decoration-[3px] underline-offset-[6px] hover:underline">
-                            {ai.headline}
-                          </Link>
-                        ) : (
-                          renderSegs(markTerms(s.title, explains))
-                        )}
-                      </h2>
-                      {ai && !saysTheSame(ai.headline, ai.lede) && (
-                        <p className={`font-text ${first ? "mt-4 max-w-[58ch] text-[20px] leading-[1.45] sm:text-[23px]" : "mt-2 line-clamp-3 text-[17px] leading-[1.45]"}`}>
-                          {first ? renderSegs(markAiTerms(ai.lede, s.id, ai.terms, new Set())) : ai.lede}
-                        </p>
-                      )}
-                      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-head text-[13px] text-ink-soft">
-                        <span className="font-semibold text-ink">{ai?.category ?? s.category}</span>
-                        <span>{at(s.latest)}</span>
-                        <Coverage outlets={outlets.filter((o) => o.group === s.group)} reported={s.reports.map((r) => r.outlet)} failed={failed} />
-                      </div>
-                      {ai && ai.terms.length > 0 && (
-                        <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1.5 font-head text-[14px]">
-                          <span className="text-ink-soft">Benne:</span>
-                          {ai.terms.slice(0, first ? 4 : 2).map((t, n) => (
-                            <button key={t.term} type="button" className="term-mark font-semibold" onClick={(ev) => openTerm(aiTermId(s.id, n), ev.currentTarget)}>
-                              {t.term}
-                            </button>
-                          ))}
-                        </p>
-                      )}
-                      {first && ai && (
-                        <Link href={`/hir/${s.id}/`} className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-head text-[15px] font-bold text-paper hover:bg-ink/85">
-                          Olvasd el, elmagyarázva
-                        </Link>
-                      )}
-                    </div>
-                  </li>
-                );
-              })}
-            </ol>
-          </section>
-          {dailyIsFresh(feed?.daily, ref) && <DailyBrief daily={feed!.daily!} stories={stories} />}
+            <div className="max-lg:-mb-6 max-lg:mt-4">
+              {globe}
+              <p className="text-center font-head text-[14px]">
+                <Link href="/terkep/" className="font-bold underline underline-offset-[4px] hover:text-sky">
+                  Háborúk és szövetségek a térképen
+                </Link>
+              </p>
+            </div>
+          </div>
         </div>
-      </div>
+        <div className="mx-auto max-w-[1240px] px-5">
+          <div className="flex items-center gap-4 pb-6 pt-1">
+            <Joey3D state={heroMood} fallbackSize={isNarrow ? 48 : 56} label="Joey, a Politika360 kabalája" className="joey-disc h-[64px] w-[64px] shrink-0 rounded-full bg-mist" />
+            <p className="font-text text-[18px] leading-snug">
+              Nem értesz valamit? <span className="hero-mark">Jelöld ki</span>, és elmagyarázom.
+            </p>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{top.slice(1).map((s) => leadStory(s, false))}</div>
+        </div>
+      </section>
+      {dailyIsFresh(feed?.daily, ref) && (
+        <div className="mx-auto max-w-[1240px] px-5 pt-4">
+          <DailyBrief daily={feed!.daily!} stories={stories} />
+        </div>
+      )}
 
       {/* FOR YOU: stories matching the reader's outlets, authors, categories and topics; a prompt when none are set. */}
-      <section aria-labelledby="neked" data-section="neked" className="border-b-2 border-ink">
+      <section aria-labelledby="neked" data-section="neked">
         <div className={`mx-auto max-w-[1240px] px-5 ${mine.length ? "py-8" : "py-4"}`}>
           {mine.length > 0 ? (
             <>
@@ -488,7 +494,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
                 <h2 id="neked" className="font-head text-[30px] font-extrabold tracking-[-0.03em] sm:text-[34px]">
                   Neked
                 </h2>
-                <button type="button" onClick={openPrefs} className="font-head text-[13px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+                <button type="button" onClick={openPrefs} className="font-head text-[13px] font-semibold underline underline-offset-[3px] hover:text-sky">
                   Mi érdekel? Beállítás
                 </button>
               </div>
@@ -499,7 +505,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
                 {mine.map(({ story: s, reasons }) => {
                   const ai = writeUp(s);
                   return (
-                    <li key={s.id} id={s.id} data-story={s.id} data-foryou={s.id} className="scroll-mt-24 border-t border-ink/12 py-4 first:border-t-0">
+                    <li key={s.id} id={s.id} data-story={s.id} data-foryou={s.id} className="scroll-mt-24 border-t border-line py-4 first:border-t-0">
                       <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[12.5px] text-ink-soft">
                         <span className="font-semibold text-ink">{ai?.category ?? s.category}</span>
                         <span aria-hidden>/</span>
@@ -534,7 +540,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
               <span className="text-ink-soft">
                 {hasPrefs(prefs) ? "Most nincs a beállításaidnak megfelelő hír." : "Válaszd ki, mely lapok, szerzők és témák érdekelnek, és ezek hírei kerülnek előre."}
               </span>
-              <button type="button" onClick={openPrefs} className="rounded-full border-2 border-ink px-4 py-1 font-bold hover:bg-marker">
+              <button type="button" onClick={openPrefs} className="btn font-bold">
                 {hasPrefs(prefs) ? "Beállítások" : "Beállítom"}
               </button>
             </p>
@@ -543,7 +549,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
       </section>
 
       {/* Category filter: applies to every list below. */}
-      <nav aria-label="Rovatok" className="sticky top-0 z-30 border-b-2 border-ink bg-paper/95 backdrop-blur">
+      <nav aria-label="Rovatok" className="sticky top-0 z-30 border-b border-line bg-paper/95 backdrop-blur">
         <div className="mx-auto flex max-w-[1240px] gap-1 overflow-x-auto px-5 py-2.5">
           {(["Mind", ...CATEGORIES] as Tab[]).map((t) => (
             <button
@@ -564,13 +570,13 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
             </button>
           ))}
           {countries.length > 0 && <CountryPicker countries={countries} className="ml-2" />}
-          {/* A quiet way into the EU map, right after the EU tab. */}
+          {/* A quiet way into the map of Europe. */}
           <Link
-            href="/eu/"
-            data-eu-map-link
+            href="/terkep/europa/"
+            data-map-link
             className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 font-head text-[13.5px] font-semibold text-ink-soft underline underline-offset-[3px] hover:bg-mist hover:text-ink"
           >
-            <MapIcon className="h-4 w-4" aria-hidden /> EU-térkép
+            <MapIcon className="h-4 w-4" aria-hidden /> Térkép
           </Link>
         </div>
       </nav>
@@ -609,7 +615,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
               </div>
               <p className="mt-2 max-w-[62ch] font-text text-[17px] leading-snug text-ink-soft">
                 Az AI írta több lap alapján, és minden mondatot összevetettünk a forrásokkal.{" "}
-                <Link href="/hogyan-dolgozunk/" className="underline underline-offset-[3px] hover:bg-marker">
+                <Link href="/hogyan-dolgozunk/" className="underline underline-offset-[3px] hover:text-sky">
                   Hogyan dolgozunk
                 </Link>
               </p>
@@ -626,7 +632,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
                 <button
                   type="button"
                   onClick={() => setStoryLimit((n) => n + STORIES_STEP)}
-                  className="mt-2 rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker"
+                  className="mt-2 btn font-head text-[14px] font-bold"
                 >
                   Továbbiak <span className="font-semibold text-ink-soft">({writtenInTab.length - storyLimit})</span>
                 </button>
@@ -635,7 +641,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
           )}
 
           {/* 2. LATEST: every other story as a headline row, newest first. */}
-          <section aria-labelledby="friss" className={`pb-14 ${written.length > 0 ? "border-t-2 border-ink pt-8 lg:border-t-0 lg:pt-0" : "lg:col-span-2"}`}>
+          <section aria-labelledby="friss" className={`pb-14 ${written.length > 0 ? "border-t border-line pt-8 lg:border-t-0 lg:pt-0" : "lg:col-span-2"}`}>
             <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
               <h2 id="friss" className="scroll-mt-20 font-head text-[30px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">
                 {written.length > 0 ? "Legújabb címek" : "Friss hírek"}
@@ -674,12 +680,12 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
               <button
                 type="button"
                 onClick={() => setRowLimit((n) => n + ROWS_STEP)}
-                className="mt-4 rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker"
+                className="mt-4 btn font-head text-[14px] font-bold"
               >
                 Továbbiak <span className="font-semibold text-ink-soft">({rowsInTab.length - rowLimit})</span>
               </button>
             )}
-            <details className="mt-6 border-t border-ink/12 pt-4 font-head text-[13px]">
+            <details className="mt-6 border-t border-line pt-4 font-head text-[13px]">
               <summary className="cursor-pointer font-semibold">Honnan jönnek a címek?</summary>
               <dl className="mt-3 grid max-w-[70ch] grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1 font-head text-[13px] leading-snug">
               {[
@@ -698,7 +704,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
 
           {/* 3. OUR OWN: short reports from official sources with every key term explained. */}
           {newsShown.length > 0 && (
-            <section aria-labelledby="elmagyarazva" className="border-t-2 border-ink pb-10 pt-8 lg:col-span-2">
+            <section aria-labelledby="elmagyarazva" className="border-t border-line pb-10 pt-8 lg:col-span-2">
               <h2 id="elmagyarazva" className="scroll-mt-20 font-head text-[30px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[34px]">
                 Kézzel írt hírek, hivatalos forrásból
               </h2>
@@ -708,7 +714,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
               </p>
               <div className="grid gap-x-14 lg:grid-cols-2">
               {newsShown.map((n) => (
-                <article key={n.slug} id={n.slug} data-news={n.slug} className="scroll-mt-20 border-t border-ink/20 py-8">
+                <article key={n.slug} id={n.slug} data-news={n.slug} className="scroll-mt-20 border-t border-line py-8">
                   <p className="font-head text-[13px] text-ink-soft">
                     <span className="font-semibold text-ink">{n.category}</span>
                     <span className="mx-2" aria-hidden>
@@ -749,7 +755,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
               ))}
               </div>
               {newsInTab.length > newsLimit && (
-                <button type="button" onClick={() => setNewsLimit(newsInTab.length)} className="rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker">
+                <button type="button" onClick={() => setNewsLimit(newsInTab.length)} className="btn font-head text-[14px] font-bold">
                   Mind mutatása <span className="font-semibold text-ink-soft">({newsInTab.length - newsLimit})</span>
                 </button>
               )}
@@ -765,7 +771,7 @@ export function NewsReader({ news, explains: given, feed, storyId, countries = [
           className={`note-panel fixed inset-x-0 bottom-0 z-40 max-h-[78vh] ${
             pageAi
               ? `lg:sticky lg:inset-auto lg:top-20 lg:z-auto lg:block lg:max-h-[calc(100vh-6rem)] lg:self-start ${sheetOpen ? "translate-y-0" : "translate-y-full lg:translate-y-0"}`
-              : `note-float lg:left-auto lg:right-6 lg:bottom-6 lg:w-[400px] ${sheetOpen ? "translate-y-0" : "translate-y-[110%]"}`
+              : `note-float lg:left-auto lg:right-6 lg:bottom-6 lg:w-[400px] ${sheetOpen ? "translate-y-0" : "translate-y-[130%]"}`
           }`}
         >
           <div ref={noteRef} className="note-paper max-h-[78vh] overflow-y-auto lg:max-h-[calc(100vh-6rem)]">

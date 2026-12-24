@@ -37,7 +37,7 @@ export function MixedQuiz({ pool }: { pool: QuizPool }) {
       <ul className="mt-3 space-y-2">
         {picked.map(({ topic }) => (
           <li key={topic.slug} className="font-head text-[16px] font-semibold">
-            <Link href={`/alapok/${topic.slug}/`} className="underline decoration-ink/40 underline-offset-[4px] hover:bg-marker">
+            <Link href={`/alapok/${topic.slug}/`} className="underline decoration-ink/40 underline-offset-[4px] hover:text-sky">
               {topic.title}
             </Link>
           </li>

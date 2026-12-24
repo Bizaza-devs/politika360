@@ -37,7 +37,7 @@ export function Waitlist() {
         required
         autoComplete="email"
         placeholder="te@email.hu"
-        className="-mt-1 h-12 w-full min-w-0 border-2 border-ink bg-paper px-4 font-head text-[16px] placeholder:text-ink-soft/70 focus:outline-none focus:ring-4 focus:ring-marker"
+        className="-mt-1 h-12 w-full min-w-0 border border-line bg-paper px-4 font-head text-[16px] placeholder:text-ink-soft/70 focus:outline-none focus:ring-4 focus:ring-marker"
       />
       <label className="flex items-start gap-2.5 font-head text-[13px] leading-snug text-ink-soft">
         <input type="checkbox" required className="mt-0.5 h-4 w-4 shrink-0 accent-ink" />
@@ -45,7 +45,7 @@ export function Waitlist() {
       </label>
       <button
         type="submit"
-        className="mt-1 h-12 w-full whitespace-nowrap border-2 border-ink bg-marker px-6 font-head text-[15px] font-bold shadow-[3px_3px_0_var(--color-ink)] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0_var(--color-ink)]"
+        className="mt-1 h-12 w-full whitespace-nowrap border border-line bg-marker px-6 font-head text-[15px] font-bold shadow-xl shadow-ink/10 active:translate-x-0.5 active:translate-y-0.5 active:shadow-sm"
       >
         Szóljatok, ha indul
       </button>

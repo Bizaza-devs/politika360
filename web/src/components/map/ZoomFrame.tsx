@@ -21,9 +21,9 @@ export function ZoomFrame({ children }: { children: ReactNode }) {
       el.scrollTop = y * el.scrollHeight - el.clientHeight / 2;
     });
   };
-  const btn = "grid size-11 place-items-center rounded-full border-2 border-ink bg-paper hover:bg-marker disabled:opacity-40";
+  const btn = "grid size-11 place-items-center rounded-full border border-line bg-paper hover:text-sky disabled:opacity-40";
   return (
-    <div className="relative overflow-hidden rounded-2xl border-[1.5px] border-ink bg-mist/40">
+    <div className="relative overflow-hidden rounded-2xl border border-line bg-mist/40">
       <div ref={box} data-map-scroll className="aspect-[1000/943] w-full overflow-auto overscroll-contain">
         <div style={{ width: `${LEVELS[level] * 100}%` }}>{children}</div>
       </div>

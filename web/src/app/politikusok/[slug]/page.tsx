@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
+import { Hero } from "@/components/shell/Hero";
 import { Footer } from "@/components/Footer";
 import { PersonTimeline, type PeriodStory, type TimelinePeriod } from "@/components/PersonTimeline";
 import { getFeed } from "@/lib/news";
@@ -63,14 +64,14 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
   const currentParties = entry.showParties === false ? [] : parties.filter((p) => !p.until && (p.since || parties.length === 1));
   const current = (f?.positions ?? []).filter((p) => !p.until);
   const earlier = person.timeline.length ? [] : (f?.positions ?? []).filter((p) => p.until).slice(0, 6);
-  const fact = "grid grid-cols-[120px_minmax(0,1fr)] gap-3 border-t border-ink/15 py-2";
+  const fact = "grid grid-cols-[120px_minmax(0,1fr)] gap-3 border-t border-line py-2";
 
   return (
     <>
-      <Header />
+      <Header hero />
       <main className="flex-1">
-        <article className="mx-auto max-w-[1080px] px-5 pb-20 pt-10">
-          <Link href="/politikusok/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+        <Hero width="max-w-[1080px]">
+          <Link href="/politikusok/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:text-sky">
             Összes politikus
           </Link>
 
@@ -83,7 +84,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
                   alt={`${person.name} portréja`}
                   width={person.photo.width ?? 180}
                   height={person.photo.height ?? 220}
-                  className="aspect-[4/5] w-full rounded-xl border-2 border-ink object-cover object-top"
+                  className="aspect-[4/5] w-full rounded-xl border border-line bg-surface object-cover object-top"
                 />
                 <figcaption className="mt-1.5 font-head text-[11px] leading-snug text-ink-soft">
                   Fotó:{" "}
@@ -102,7 +103,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
                 </figcaption>
               </figure>
             ) : (
-              <span aria-hidden="true" className="grid size-[120px] place-items-center rounded-full border-2 border-ink bg-mist font-head text-[40px] font-extrabold">
+              <span aria-hidden="true" className="grid size-[120px] place-items-center rounded-full border border-line bg-mist font-head text-[40px] font-extrabold">
                 {person.name
                   .split(" ")
                   .map((w) => w[0])
@@ -154,7 +155,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
                       </dd>
                     </div>
                   )}
-                  <p className="border-t border-ink/15 pt-2 text-[12.5px] text-ink-soft">
+                  <p className="border-t border-line pt-2 text-[12.5px] text-ink-soft">
                     Adatok:{" "}
                     <a href={f.source.url} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
                       {f.source.publisher}
@@ -173,10 +174,12 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
               )}
             </div>
           </header>
+        </Hero>
+        <article className="mx-auto max-w-[1080px] px-5 pb-20">
 
           {periods.length > 0 && (
             <section aria-labelledby="eletut" className="mt-14">
-              <h2 id="eletut" className="border-b-2 border-ink pb-2 font-head text-[26px] font-extrabold tracking-[-0.02em]">
+              <h2 id="eletut" className="border-b border-line pb-2 font-head text-[26px] font-extrabold tracking-[-0.02em]">
                 Életút
               </h2>
               <p className="mt-3 max-w-[64ch] font-head text-[14px] leading-snug text-ink-soft">
@@ -188,10 +191,10 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
 
           {recent.length > 0 && (
             <section aria-labelledby="cikkek-rola" className="mt-14">
-              <h2 id="cikkek-rola" className="border-b-2 border-ink pb-2 font-head text-[26px] font-extrabold tracking-[-0.02em]">
+              <h2 id="cikkek-rola" className="border-b border-line pb-2 font-head text-[26px] font-extrabold tracking-[-0.02em]">
                 Legutóbbi cikkek róla
               </h2>
-              <ul className="mt-4 divide-y divide-ink/15">
+              <ul className="mt-4 divide-y divide-line">
                 {recent.map((s) => (
                   <li key={s.id} className="py-3 font-head">
                     {s.external ? (

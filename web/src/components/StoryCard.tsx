@@ -20,7 +20,7 @@ export function summary(ai: StoryAi): string {
 export function StoryCard({ story, ai, outlets, failed, when }: Props) {
   const href = `/hir/${story.id}/`;
   return (
-    <article id={story.id} data-story={story.id} className="scroll-mt-24 border-t border-ink/12 py-6 first:border-t-0 first:pt-2">
+    <article id={story.id} data-story={story.id} className="card mb-4 scroll-mt-24 p-5 sm:p-6">
       <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[13px] text-ink-soft">
         <span className="font-semibold text-ink">{ai.category}</span>
         <span aria-hidden>/</span>
@@ -37,7 +37,7 @@ export function StoryCard({ story, ai, outlets, failed, when }: Props) {
         <Link
           href={href}
           aria-label={`Olvasd el: ${ai.headline}`}
-          className="font-head text-[14px] font-bold underline decoration-2 underline-offset-[4px] hover:bg-marker"
+          className="font-head text-[14px] font-bold underline decoration-2 underline-offset-[4px] hover:text-sky"
         >
           Olvasd el
         </Link>

@@ -26,7 +26,7 @@ export function CountryStories({ stories, outlets, code }: Props) {
   const topics = [...new Set(stories.map((s) => s.topic).filter((t): t is string => !!t))];
   const inTopic = topic ? stories.filter((s) => s.topic === topic) : stories;
   const nameOf = (id: string) => outlets.find((o) => o.id === id)?.name ?? id;
-  const linkCls = "underline decoration-ink/40 underline-offset-[3px] hover:bg-marker hover:decoration-ink";
+  const linkCls = "underline decoration-ink/40 underline-offset-[3px] hover:text-sky hover:decoration-sky";
 
   return (
     <>
@@ -55,7 +55,7 @@ export function CountryStories({ stories, outlets, code }: Props) {
           const titleLang = translated || hungarian ? "hu" : press;
           const showOriginal = translated && !hungarian;
           return (
-            <li key={s.id} data-country-story={s.id} className="border-t border-ink/15 py-6 first:border-t-0">
+            <li key={s.id} data-country-story={s.id} className="border-t border-line py-6 first:border-t-0">
               <p className="font-head text-[13px] text-ink-soft">
                 {s.topic && <span className="mr-2.5 font-semibold text-ink">{s.topic}</span>}
                 <time dateTime={s.latest}>{fmt.format(new Date(s.latest))}</time>
@@ -90,7 +90,7 @@ export function CountryStories({ stories, outlets, code }: Props) {
         })}
       </ol>
       {inTopic.length > limit && (
-        <button type="button" onClick={() => setLimit((n) => n + STEP)} className="rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker">
+        <button type="button" onClick={() => setLimit((n) => n + STEP)} className="btn font-head text-[14px] font-bold">
           Továbbiak <span className="font-semibold text-ink-soft">({inTopic.length - limit})</span>
         </button>
       )}

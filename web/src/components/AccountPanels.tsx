@@ -21,7 +21,7 @@ function Chip({ on, onClick, children, label }: { on: boolean; onClick: () => vo
       aria-pressed={on}
       aria-label={label}
       onClick={onClick}
-      className={`rounded-full border-[1.5px] border-ink px-2.5 py-0.5 font-head text-[13px] font-semibold ${on ? "bg-ink text-paper" : "bg-paper hover:bg-marker"}`}
+      className={`rounded-full border border-line px-2.5 py-0.5 font-head text-[13px] font-semibold ${on ? "bg-ink text-paper" : "bg-paper hover:text-sky"}`}
     >
       {children}
     </button>
@@ -45,7 +45,7 @@ export function SavedPanel({ saved, onClose }: { saved: Saved[]; onClose: () => 
   return (
     <ul className="mt-1 flex flex-wrap gap-1.5">
       {saved.map((s) => (
-        <li key={`${s.kind ?? "term"}:${s.id}`} className="flex items-center rounded-full border-[1.5px] border-ink bg-paper">
+        <li key={`${s.kind ?? "term"}:${s.id}`} className="flex items-center rounded-full border border-line bg-paper">
           {s.kind === "story" ? (
             <Link href={`/hir/${s.id}/`} onClick={onClose} className="py-1 pl-3 pr-1 font-head text-[13px] font-semibold hover:underline">
               {s.term}
@@ -137,7 +137,7 @@ export function PrefsPanel({ signedIn }: { signedIn: boolean }) {
               value={filter}
               onChange={(e) => setFilter(e.target.value)}
               placeholder="pl. költségvetés"
-              className="mt-1 w-full rounded-lg border-2 border-ink bg-paper px-3 py-1.5 font-text text-[15px]"
+              className="mt-1 w-full rounded-lg border border-line bg-paper px-3 py-1.5 font-text text-[15px]"
             />
           </label>
           <Group title="Szerzők" hint={opts.authors.length ? undefined : "A mai cikkeknél egyik lap sem adott meg szerzőt."}>
@@ -196,7 +196,7 @@ function SignedIn({ account, state }: { account: Account; state: Extract<Account
         A mentéseid és a beállításaid a fiókodban is megvannak, és ebben a böngészőben is. Kilépés után itt maradnak.
       </p>
       {state.syncError && <p className="mt-2 font-text text-[14px] text-ink">{state.syncError}</p>}
-      <button type="button" onClick={() => void account.signOut()} className="mt-3 rounded-full border-2 border-ink px-4 py-1.5 font-head text-[14px] font-bold hover:bg-marker">
+      <button type="button" onClick={() => void account.signOut()} className="mt-3 btn font-head text-[14px] font-bold">
         Kilépés
       </button>
     </div>
@@ -221,7 +221,7 @@ function SignInForm({ account }: { account: Account }) {
     else setPassword("");
   };
 
-  const field = "mt-1 w-full rounded-lg border-2 border-ink bg-paper px-3 py-1.5 font-text text-[15px]";
+  const field = "mt-1 w-full rounded-lg border border-line bg-paper px-3 py-1.5 font-text text-[15px]";
   return (
     <form onSubmit={submit} noValidate>
       <div role="group" aria-label="Belépés vagy regisztráció" className="flex gap-1">

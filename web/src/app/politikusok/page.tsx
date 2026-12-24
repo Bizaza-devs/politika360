@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
+import { Hero, HERO_LEAD, HERO_TITLE } from "@/components/shell/Hero";
 import { Footer } from "@/components/Footer";
 import { PeopleList, type PersonCard } from "@/components/PeopleList";
 import { CountryPicker } from "@/components/countries/CountryPicker";
@@ -31,22 +32,24 @@ export default function PoliticiansPage() {
 
   return (
     <>
-      <Header />
-      <main className="flex-1">
-        <div className="mx-auto max-w-[1080px] px-5 pb-20 pt-10">
+      <Header hero />
+      <Hero width="max-w-[1080px]">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <Link href="/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+            <Link href="/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:text-sky">
               Vissza a hírekhez
             </Link>
             <CountryPicker countries={COUNTRY_INFO} people />
           </div>
-          <h1 className="mt-6 font-head text-[40px] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-[52px]">Politikusok</h1>
-          <p className="mt-4 max-w-[62ch] font-text text-[21px] leading-[1.5] text-ink-soft">
+          <h1 className={`mt-6 ${HERO_TITLE}`}>Politikusok</h1>
+          <p className={HERO_LEAD}>
             Ki honnan jött, és milyen tisztségeken át jutott oda, ahol most van. Minden életszakasz mellett ott a forrás, alatta a róla szóló
             híreink abból az időből.
           </p>
+      </Hero>
+      <main className="flex-1">
+        <div className="mx-auto max-w-[1080px] px-5 pb-20 pt-2">
           {index && (
-            <details className="mt-5 max-w-[70ch] rounded-xl border-[1.5px] border-ink/20 px-4 py-3">
+            <details className="mt-5 max-w-[70ch] rounded-xl border border-line bg-surface px-4 py-3">
               <summary className="cursor-pointer font-head text-[15px] font-bold">Kik vannak a listán, és miért ők?</summary>
               <p className="mt-2 font-text text-[17px] leading-[1.55]">{index.criterion}</p>
               <p className="mt-2 font-head text-[13px] text-ink-soft">
@@ -65,7 +68,7 @@ export default function PoliticiansPage() {
           <OfficeTimeline />
           <PeopleList people={people} groups={index?.groups ?? []} />
           <p className="mt-10 font-head text-[15px]">
-            <Link href="/orszagok/magyarorszag/politikusok/" className="font-bold underline underline-offset-[3px] hover:bg-marker">
+            <Link href="/orszagok/magyarorszag/politikusok/" className="font-bold underline underline-offset-[3px] hover:text-sky">
               Mind a 20 magyar EP-képviselő
             </Link>
           </p>

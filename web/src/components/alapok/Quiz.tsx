@@ -21,7 +21,7 @@ export function Quiz({ questions, id }: { questions: Question[]; id: string }) {
           const choice = picked[i];
           const done = choice !== null;
           return (
-            <li key={i} className="rounded-xl border-[1.5px] border-ink p-4">
+            <li key={i} className="rounded-xl border border-line bg-surface p-4">
               <fieldset>
                 <legend className="font-head text-[17px] font-bold leading-snug">
                   <span className="mr-1.5 tabular-nums text-ink-soft">{i + 1}.</span>
@@ -45,7 +45,7 @@ export function Quiz({ questions, id }: { questions: Question[]; id: string }) {
                               ? "border-ink bg-marker font-semibold"
                               : isPick
                                 ? "border-ink/60 bg-mist line-through decoration-ink/50"
-                                : "border-ink/15 text-ink-soft"
+                                : "border-line text-ink-soft"
                             : "border-ink/30 hover:border-ink hover:bg-mist"
                         }`}
                       >
@@ -77,7 +77,7 @@ export function Quiz({ questions, id }: { questions: Question[]; id: string }) {
           <button
             type="button"
             onClick={() => setPicked(questions.map(() => null))}
-            className="inline-flex items-center gap-1.5 rounded-full border-2 border-ink px-4 py-1.5 font-bold hover:bg-mist"
+            className="inline-flex items-center gap-1.5 rounded-full border border-line px-4 py-1.5 font-bold hover:bg-mist"
           >
             <RotateCcw className="h-4 w-4" aria-hidden /> Újrakezdem
           </button>

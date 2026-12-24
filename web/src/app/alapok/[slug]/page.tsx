@@ -52,7 +52,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
       <main className="flex-1">
         <div className="mx-auto grid max-w-[1240px] gap-x-14 px-5 pt-10 lg:grid-cols-[minmax(0,1fr)_380px]">
           <article data-topic={slug} className="min-w-0 pb-14 pt-2">
-            <Link href="/alapok/" className="inline-flex items-center gap-1.5 font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+            <Link href="/alapok/" className="inline-flex items-center gap-1.5 font-head text-[14px] font-semibold underline underline-offset-[3px] hover:text-sky">
               <ArrowLeft className="h-4 w-4" aria-hidden /> Vissza az Alapokhoz
             </Link>
             <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[13px] text-ink-soft">
@@ -79,7 +79,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
               </p>
             </div>
 
-            <section aria-labelledby="neked" className="mt-8 max-w-[64ch] rounded-xl border-[1.5px] border-ink p-4">
+            <section aria-labelledby="neked" className="mt-8 max-w-[64ch] rounded-xl border border-line bg-surface p-4">
               <h2 id="neked" className="font-head text-[14px] font-bold">
                 Miért számít neked?
               </h2>
@@ -90,12 +90,12 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
               </ul>
             </section>
 
-            <nav aria-label="Tartalom" className="mt-8 max-w-[64ch] border-l-2 border-ink pl-4">
+            <nav aria-label="Tartalom" className="mt-8 max-w-[64ch] border-l border-line pl-4">
               <p className={H}>Tartalom</p>
               <ol className="mt-2 space-y-1 font-head text-[15px]">
                 {toc.map(({ h, href, sub }) => (
                   <li key={href} className={sub ? "pl-4" : ""}>
-                    <a href={`#${href}`} className="underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+                    <a href={`#${href}`} className="underline decoration-ink/30 underline-offset-[3px] hover:text-sky hover:decoration-sky">
                       {h}
                     </a>
                   </li>
@@ -112,7 +112,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
               ))}
             </div>
 
-            <h2 id="reszletesen" className="mt-12 max-w-[64ch] scroll-mt-20 border-t-2 border-ink pt-6 font-head text-[26px] font-extrabold tracking-[-0.02em]">
+            <h2 id="reszletesen" className="mt-12 max-w-[64ch] scroll-mt-20 border-t border-line pt-6 font-head text-[26px] font-extrabold tracking-[-0.02em]">
               Részletesen
             </h2>
             <div className="mt-2 max-w-[64ch]">
@@ -120,7 +120,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
             </div>
 
             {perspectives.length > 0 && (
-              <section aria-labelledby="nezopontok" data-perspectives className="mt-12 border-t-2 border-ink pt-6">
+              <section aria-labelledby="nezopontok" data-perspectives className="mt-12 border-t border-line pt-6">
                 <h2 id="nezopontok" className="scroll-mt-20 font-head text-[26px] font-extrabold tracking-[-0.02em]">
                   Nézőpontok
                 </h2>
@@ -130,7 +130,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
                 </p>
                 <ul className={`mt-5 grid gap-4 ${perspectives.length > 1 ? "md:grid-cols-2" : "max-w-[64ch]"} ${perspectives.length > 2 ? "xl:grid-cols-3" : ""}`}>
                   {perspectives.map((p) => (
-                    <li key={p.label} className="rounded-xl border-[1.5px] border-ink p-4">
+                    <li key={p.label} className="rounded-xl border border-line bg-surface p-4">
                       <p className="font-head text-[16px] font-extrabold leading-snug">{p.label}</p>
                       <p className="mt-2 font-text text-[17px] leading-[1.5]">{p.summary}</p>
                     </li>
@@ -140,7 +140,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
             )}
 
             {quiz.length > 0 && (
-              <section aria-labelledby="kviz" className="mt-12 max-w-[64ch] border-t-2 border-ink pt-6">
+              <section aria-labelledby="kviz" className="mt-12 max-w-[64ch] border-t border-line pt-6">
                 <h2 id="kviz" className="scroll-mt-20 font-head text-[26px] font-extrabold tracking-[-0.02em]">
                   Kvíz
                 </h2>
@@ -149,7 +149,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
               </section>
             )}
 
-            <section aria-labelledby="forrasok" className="mt-12 max-w-[64ch] border-t-2 border-ink pt-5">
+            <section aria-labelledby="forrasok" className="mt-12 max-w-[64ch] border-t border-line pt-5">
               <h2 id="forrasok" className={`${H} scroll-mt-20`}>
                 Források
               </h2>
@@ -159,7 +159,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
                     <span className="font-head text-[14px] font-bold">{s.publisher}</span>
                     <span className="font-head text-[13px] text-ink-soft"> · megnyitva: {day(s.accessed)}</span>
                     <br />
-                    <a href={s.url} target="_blank" rel="noopener" className="inline-flex items-start gap-1 underline underline-offset-[3px] hover:bg-marker">
+                    <a href={s.url} target="_blank" rel="noopener" className="inline-flex items-start gap-1 underline underline-offset-[3px] hover:text-sky">
                       <span>{s.title}</span>
                       <ArrowUpRight className="mt-1 h-3.5 w-3.5 shrink-0" aria-hidden />
                     </a>
@@ -168,7 +168,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
               </ul>
             </section>
 
-            <footer className="mt-8 max-w-[64ch] space-y-3 border-t border-ink/15 pt-4 font-head text-[13px] text-ink-soft">
+            <footer className="mt-8 max-w-[64ch] space-y-3 border-t border-line pt-4 font-head text-[13px] text-ink-soft">
               <p className="text-[12.5px] leading-snug">
                 Ezt a témát mi írtuk a fenti hivatalos forrásokból, és kézzel ellenőriztük ({day(t.updated)}).{" "}
                 <Link href="/hogyan-dolgozunk/" className="underline underline-offset-2 hover:text-ink">
@@ -199,7 +199,7 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
                   <ul className="mt-2 space-y-1.5 font-head text-[14px]">
                     {others.map((o) => (
                       <li key={o.slug}>
-                        <Link href={`/alapok/${o.slug}/`} className="underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+                        <Link href={`/alapok/${o.slug}/`} className="underline decoration-ink/30 underline-offset-[3px] hover:text-sky hover:decoration-sky">
                           {o.title}
                         </Link>
                       </li>
@@ -209,8 +209,8 @@ export default async function TopicRoute({ params }: { params: Promise<{ slug: s
               )}
               {group === "EU" && (
                 <p className="mt-5 font-head text-[14px]">
-                  <Link href="/eu/" className="font-bold underline underline-offset-[3px] hover:bg-marker">
-                    EU-térkép: a 27 tagállam adatai
+                  <Link href="/terkep/europa/" className="font-bold underline underline-offset-[3px] hover:text-sky">
+                    Térkép: a 27 tagállam adatai
                   </Link>
                 </p>
               )}

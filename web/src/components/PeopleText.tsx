@@ -17,7 +17,7 @@ export function linkNames(text: string, seen: Set<string>): ReactNode {
         href={`/politikusok/${p.slug}/`}
         data-person-link={p.slug}
         title="Életút a Politikusok rovatban"
-        className="underline decoration-ink/40 decoration-dotted decoration-2 underline-offset-[3px] hover:bg-marker hover:decoration-ink"
+        className="underline decoration-ink/40 decoration-dotted decoration-2 underline-offset-[3px] hover:text-sky hover:decoration-sky"
       >
         {p.text}
       </Link>

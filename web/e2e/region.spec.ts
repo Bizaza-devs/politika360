@@ -9,7 +9,7 @@ test.describe("a reader in Italy", () => {
     await expect(page).toHaveURL(/\/orszagok\/olaszorszag\/$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Italia");
     await expect(page.locator("html")).toHaveAttribute("lang", "it");
-    await expect(page.locator("header").getByRole("link", { name: "Politici", exact: true }).filter({ visible: true })).toBeVisible();
+    await expect(page.getByRole("navigation").getByRole("link", { name: "Politici", exact: true }).filter({ visible: true }).first()).toBeVisible();
 
     await page.locator("[data-region-button]").click();
     await page.locator("[data-region-country]").selectOption("LU");
@@ -38,16 +38,25 @@ test.describe("a reader in Italy", () => {
   });
 });
 
-test("the map of Europe works on every screen: zoom, then a country opens", async ({ page }) => {
-  await page.goto("./orszagok/");
-  const map = page.locator("[data-country-map]");
-  await expect(map.locator("[data-map-country]")).toHaveCount(42);
-  await map.getByRole("button", { name: "Térkép nagyítása" }).click();
-  const box = map.locator("[data-map-scroll]");
-  expect(await box.evaluate((e) => e.scrollWidth > e.clientWidth)).toBe(true);
+test("the one map of Europe works on every screen: zoom, choose, open the news", async ({ page }) => {
+  await page.goto("./terkep/europa/");
+  await expect(page.locator("svg [data-country]")).toHaveCount(42);
+  await page.getByRole("button", { name: "Térkép nagyítása" }).click();
+  expect(await page.locator("[data-map-scroll]").evaluate((e) => e.scrollWidth > e.clientWidth)).toBe(true);
   expect(await noSideScroll(page)).toBe(true);
-  await map.locator('[data-map-country="PL"]').click();
+  await page.locator('svg [data-country="PL"]').click();
+  const panel = page.locator("[data-country-panel]");
+  await expect(panel).toContainText("Donald Tusk");
+  await panel.locator("[data-country-news]").click();
   await expect(page).toHaveURL(/\/orszagok\/lengyelorszag\/$/);
+});
+
+test("the old map addresses lead to the new one and keep the chosen country", async ({ page }) => {
+  await page.goto("./eu/#AT");
+  await expect(page).toHaveURL(/\/terkep\/europa\/#AT$/);
+  await expect(page.locator("[data-country-panel]")).toContainText("Ausztria");
+  await page.goto("./foldgomb/");
+  await expect(page).toHaveURL(/\/terkep\/$/);
 });
 
 test("the header fits the screen with every button in it", async ({ page }) => {
@@ -57,14 +66,6 @@ test("the header fits the screen with every button in it", async ({ page }) => {
     const right = await page.locator("header button, header > div a").evaluateAll((els) => Math.max(...els.map((e) => e.getBoundingClientRect().right)));
     expect(right, `${width}px`).toBeLessThanOrEqual(width);
   }
-});
-
-test("the EU map is there on phones too", async ({ page }) => {
-  await page.goto("./eu/");
-  const poland = page.locator('[data-country="PL"]');
-  await expect(poland).toBeVisible();
-  await poland.click();
-  await expect(page.locator("[data-country-panel]")).toContainText("Donald Tusk");
 });
 
 test("politicians of any country, searchable, with sources", async ({ page }) => {

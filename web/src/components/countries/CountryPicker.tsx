@@ -23,7 +23,7 @@ export function CountryPicker({ countries, current = "", className = "", people 
         key={current}
         data-country-picker
         onChange={(e) => e.target.value && router.push(`/orszagok/${e.target.value}/${tail}`)}
-        className="cursor-pointer appearance-none rounded-full border-2 border-ink bg-paper py-1.5 pl-4 pr-9 font-head text-[14px] font-bold hover:bg-marker"
+        className="cursor-pointer appearance-none rounded-full border border-line bg-paper py-1.5 pl-4 pr-9 font-head text-[14px] font-bold hover:text-sky"
       >
         {!current && <option value="">{people ? "Másik ország politikusai" : "Hírek egy országból"}</option>}
         {countries.map((c) => (

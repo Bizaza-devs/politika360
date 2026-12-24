@@ -24,6 +24,8 @@ type Options = {
   base: string;
   pins: { id: string; lat: number; lng: number }[];
   still: boolean;
+  /** On the front page: no own sky, no zoom, and the page still scrolls under a finger. */
+  hero?: boolean;
   onPins: (p: PinPlace[]) => void;
   onCountry: (code: string) => void;
   onReady: () => void;
@@ -54,18 +56,23 @@ void main(){ vec3 view=normalize(cameraPosition-vP); vec3 n=normalize(vN);
   float a=pow(clamp(dot(n,-view)*1.9,0.,1.),2.6); float l=smoothstep(-.45,.5,dot(n,sun));
   gl_FragColor=vec4(mix(vec3(.12,.25,.6),vec3(.32,.65,1.),l),a*(.18+.95*l)); }`;
 
-export function mountGlobe({ canvas, data, base, pins, still, onPins, onCountry, onReady }: Options): GlobeHandle {
+export function mountGlobe({ canvas, data, base, pins, still, hero, onPins, onCountry, onReady }: Options): GlobeHandle {
   const small = matchMedia("(max-width: 767px)").matches;
-  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: false });
+  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   const scene = new Scene();
-  scene.background = new Color("#05070f");
+  if (!hero) scene.background = new Color("#05070f");
   const camera = new PerspectiveCamera(38, 1, 0.01, 60);
-  const start = toXyz(28, 32, small ? 5 : 3.3);
+  const start = toXyz(28, 32, hero ? 3.35 : small ? 5 : 3.3);
   camera.position.set(...start);
 
   const controls = new OrbitControls(camera, canvas);
   Object.assign(controls, { enablePan: false, enableDamping: !still, dampingFactor: 0.07, minDistance: 1.22, maxDistance: 6.5, rotateSpeed: 0.55, zoomSpeed: 0.7, autoRotate: !still, autoRotateSpeed: 0.22 });
+
+  if (hero) {
+    controls.enableZoom = false;
+    canvas.style.touchAction = "pan-y";
+  }
 
   let alive = true;
   let dirty = true;
@@ -112,7 +119,7 @@ export function mountGlobe({ canvas, data, base, pins, still, onPins, onCountry,
   let seed = 7;
   const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
   for (let i = 0; i < 1400; i++) stars.push(...toXyz((Math.asin(rnd() * 2 - 1) * 180) / Math.PI, rnd() * 360 - 180, 30));
-  scene.add(new Points(new BufferGeometry().setAttribute("position", new BufferAttribute(new Float32Array(stars), 3)), new PointsMaterial({ color: "#cfd8f0", size: 0.05, transparent: true, opacity: 0.75 })));
+  if (!hero) scene.add(new Points(new BufferGeometry().setAttribute("position", new BufferAttribute(new Float32Array(stars), 3)), new PointsMaterial({ color: "#cfd8f0", size: 0.05, transparent: true, opacity: 0.75 })));
 
   let hour = 0;
   const setSun = () => {
