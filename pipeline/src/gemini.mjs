@@ -585,7 +585,10 @@ export async function generate({
     }
     const retryable = res.status === 429 || res.status >= 500;
     // Only the status and the API's own message are surfaced; the request (and key) never is.
-    const detail = (await res.text().catch(() => "")).slice(0, 300).replace(/\s+/g, " ");
+    const raw = await res.text().catch(() => "");
+    // Which quota ran out (per minute or per day) is at the end of a long answer, so it goes in front.
+    const quota = [...new Set([...raw.matchAll(/"quota(?:Id|Value)":\s*"([^"]+)"/g)].map((m) => m[1]))].join(" ");
+    const detail = (quota ? `[${quota}] ` : "") + raw.slice(0, 300).replace(/\s+/g, " ");
     if (res.status === 400 && !schemaInPrompt && /responseJsonSchema|response_json_schema|Unknown name/i.test(detail)) {
       schemaInPrompt = true;
       continue;

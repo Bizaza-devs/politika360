@@ -187,11 +187,16 @@ export function mergeStories(fresh, prev, now = Date.now()) {
   return [...fresh, ...old].sort((a, b) => b.latest.localeCompare(a.latest)).slice(0, MAX_STORIES);
 }
 
-/** Countries to translate now: older than the minimum age, never-translated and longest-waiting first. */
+/**
+ * Countries to update now: those without a page first, then never-translated ones, then the longest waiting.
+ * Among the never-translated the last attempt decides; otherwise a run without AI quota would retry the same countries
+ * forever and the rest would never get a page.
+ */
 export function dueCountries(docs, { max, minAgeMs, now = Date.now() }) {
   const at = (c) => Date.parse(docs.get(c.code)?.translatedAt ?? 0) || 0;
+  const tried = (c) => Date.parse(docs.get(c.code)?.generatedAt ?? 0) || 0;
   return COUNTRIES.filter((c) => now - at(c) >= minAgeMs)
-    .sort((a, b) => at(a) - at(b))
+    .sort((a, b) => docs.has(a.code) - docs.has(b.code) || at(a) - at(b) || tried(a) - tried(b))
     .slice(0, max);
 }
 
