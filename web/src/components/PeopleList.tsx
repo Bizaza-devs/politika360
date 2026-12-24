@@ -38,7 +38,7 @@ export function PeopleList({ people, groups }: { people: PersonCard[]; groups: s
         value={q}
         onChange={(e) => setQ(e.target.value)}
         placeholder="pl. Vitézy, miniszter, frakcióvezető"
-        className="mt-2 block w-full max-w-[460px] rounded-xl border-2 border-ink bg-paper px-4 py-2.5 font-head text-[16px] placeholder:text-ink-soft/70"
+        className="mt-2 block w-full max-w-[460px] rounded-xl border border-line bg-surface px-4 py-2.5 font-head text-[16px] placeholder:text-ink-soft/70"
       />
       <p className="mt-2 font-head text-[13px] text-ink-soft" aria-live="polite">
         {q ? `${shown.length} találat` : `${people.length} politikus`}
@@ -51,7 +51,7 @@ export function PeopleList({ people, groups }: { people: PersonCard[]; groups: s
         if (!list.length) return null;
         return (
           <section key={g} aria-labelledby={`csoport-${fold(g).replace(/\W+/g, "-")}`} className="mt-10">
-            <h2 id={`csoport-${fold(g).replace(/\W+/g, "-")}`} className="border-b-2 border-ink pb-2 font-head text-[22px] font-extrabold tracking-[-0.02em]">
+            <h2 id={`csoport-${fold(g).replace(/\W+/g, "-")}`} className="border-b border-line pb-2 font-head text-[22px] font-extrabold tracking-[-0.02em]">
               {g}
             </h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -60,13 +60,13 @@ export function PeopleList({ people, groups }: { people: PersonCard[]; groups: s
                   <Link
                     href={`/politikusok/${p.slug}/`}
                     data-person={p.slug}
-                    className="group flex items-center gap-4 rounded-xl border-[1.5px] border-ink/20 p-3 transition-colors hover:border-ink hover:bg-note"
+                    className="group flex items-center gap-4 rounded-xl border border-line bg-surface p-3 transition-colors hover:border-ink hover:bg-note"
                   >
                     {p.photo ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={p.photo} alt="" width={56} height={56} loading="lazy" className="size-14 shrink-0 rounded-full border-2 border-ink object-cover object-top" />
+                      <img src={p.photo} alt="" width={56} height={56} loading="lazy" className="size-14 shrink-0 rounded-full border border-line object-cover object-top" />
                     ) : (
-                      <span aria-hidden="true" className="grid size-14 shrink-0 place-items-center rounded-full border-2 border-ink bg-mist font-head text-[18px] font-extrabold">
+                      <span aria-hidden="true" className="grid size-14 shrink-0 place-items-center rounded-full border border-line bg-mist font-head text-[18px] font-extrabold">
                         {p.name
                           .split(" ")
                           .map((w) => w[0])

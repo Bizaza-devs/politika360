@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, Link2, Share2, Square, Volume2 } from "lucide-react";
 
-const btn = "inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink px-3.5 py-1.5 font-head text-[13.5px] font-bold hover:bg-marker";
+const btn = "inline-flex items-center gap-1.5 rounded-full border border-line px-3.5 py-1.5 font-head text-[13.5px] font-bold hover:text-sky";
 
 /** Read aloud (only when the device has a Hungarian voice) and share. Nothing is sent anywhere by us. */
 export function StoryTools({ title, text }: { title: string; text: string }) {

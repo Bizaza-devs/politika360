@@ -72,7 +72,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
 
   return (
     <article id={story.id} data-story={story.id} className="pb-14 pt-2">
-      <Link href="/" className="inline-flex items-center gap-1.5 font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+      <Link href="/" className="inline-flex items-center gap-1.5 font-head text-[14px] font-semibold underline underline-offset-[3px] hover:text-sky">
         <ArrowLeft className="h-4 w-4" aria-hidden /> Vissza a hírekhez
       </Link>
       <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 font-head text-[13px] text-ink-soft">
@@ -104,12 +104,12 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
       </div>
 
       {toc.length > 1 && (
-        <nav aria-label="Tartalom" className="mt-7 max-w-[64ch] border-l-2 border-ink pl-4">
+        <nav aria-label="Tartalom" className="mt-7 max-w-[64ch] border-l border-line pl-4">
           <p className={H}>Tartalom</p>
           <ol className="mt-2 space-y-1 font-head text-[15px]">
             {toc.map(({ h, href, sub }) => (
               <li key={href} className={sub ? "pl-4" : ""}>
-                <a href={`#${href}`} className="underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+                <a href={`#${href}`} className="underline decoration-ink/30 underline-offset-[3px] hover:text-sky hover:decoration-sky">
                   {h}
                 </a>
               </li>
@@ -153,7 +153,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
       </div>
 
       {views.length > 0 && (
-        <section aria-labelledby={sections.views} data-views className="mt-10 border-t-2 border-ink pt-6">
+        <section aria-labelledby={sections.views} data-views className="mt-10 border-t border-line pt-6">
           <h2 id={sections.views} className="scroll-mt-20 font-head text-[26px] font-extrabold tracking-[-0.02em]">
             Ki mit ír
           </h2>
@@ -168,7 +168,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
             {views.map((v) => {
               const r = reportOf(v.url);
               return (
-                <li key={v.url} data-view={v.outlet} className="flex flex-col rounded-xl border-[1.5px] border-ink p-4">
+                <li key={v.url} data-view={v.outlet} className="flex flex-col rounded-xl border border-line bg-surface p-4">
                   <p className="font-head text-[16px] font-extrabold">{outletName(v.outlet)}</p>
                   {(v.author ?? r?.author) && <p className="font-head text-[13px] text-ink-soft">Szerző: {v.author ?? r?.author}</p>}
                   <ul className="mt-2.5 flex-1 space-y-2 font-text text-[17px] leading-[1.5]">
@@ -182,7 +182,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
                     href={v.url}
                     target="_blank"
                     rel="noopener"
-                    className="mt-3 inline-flex items-start gap-1 font-head text-[13.5px] font-semibold underline underline-offset-[3px] hover:bg-marker"
+                    className="mt-3 inline-flex items-start gap-1 font-head text-[13.5px] font-semibold underline underline-offset-[3px] hover:text-sky"
                   >
                     <span>Az eredeti cikk: {v.title}</span>
                     <ArrowUpRight className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
@@ -195,7 +195,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
       )}
 
       {ai.why && (
-        <section aria-labelledby={`${story.id}-why`} className="mt-8 max-w-[64ch] rounded-xl border-[1.5px] border-ink p-4">
+        <section aria-labelledby={`${story.id}-why`} className="mt-8 max-w-[64ch] rounded-xl border border-line bg-surface p-4">
           <h2 id={`${story.id}-why`} className="font-head text-[14px] font-bold">
             Miért fontos?
           </h2>
@@ -204,7 +204,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
       )}
 
       {ai.background && ai.background.length > 0 && (
-        <section aria-labelledby={sections.background} data-background className="mt-8 max-w-[64ch] border-t-2 border-ink pt-5">
+        <section aria-labelledby={sections.background} data-background className="mt-8 max-w-[64ch] border-t border-line pt-5">
           <h2 id={sections.background} className={`${H} scroll-mt-20`}>
             Háttér
           </h2>
@@ -256,7 +256,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
               <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-ink-soft" aria-hidden />
               <span>
                 <span className="text-ink-soft">Alapok: </span>
-                <Link href={`/alapok/${t.slug}/`} className="font-semibold underline decoration-ink/30 underline-offset-[3px] hover:bg-marker hover:decoration-ink">
+                <Link href={`/alapok/${t.slug}/`} className="font-semibold underline decoration-ink/30 underline-offset-[3px] hover:text-sky hover:decoration-sky">
                   {t.title}
                 </Link>
               </span>
@@ -265,7 +265,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
         </nav>
       )}
 
-      <section aria-labelledby={`${story.id}-forrasok`} className="mt-8 max-w-[64ch] border-t-2 border-ink pt-5">
+      <section aria-labelledby={`${story.id}-forrasok`} className="mt-8 max-w-[64ch] border-t border-line pt-5">
         <h2 id={`${story.id}-forrasok`} className={H}>
           Források
         </h2>
@@ -276,7 +276,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
               {r.author && <span className="font-head text-[13px] text-ink-soft"> · {r.author}</span>}
               <span className="font-head text-[13px] text-ink-soft"> · {when(r.published)}</span>
               <br />
-              <a href={r.url} target="_blank" rel="noopener" className="underline underline-offset-[3px] hover:bg-marker">
+              <a href={r.url} target="_blank" rel="noopener" className="underline underline-offset-[3px] hover:text-sky">
                 {r.title}
               </a>
             </li>
@@ -285,13 +285,13 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
       </section>
 
       {related.length > 0 && (
-        <nav aria-labelledby={`${story.id}-kapcsolodo`} data-related className="mt-10 max-w-[64ch] border-t-2 border-ink pt-5">
+        <nav aria-labelledby={`${story.id}-kapcsolodo`} data-related className="mt-10 max-w-[64ch] border-t border-line pt-5">
           <h2 id={`${story.id}-kapcsolodo`} className={H}>
             Kapcsolódó hírek
           </h2>
           <ul className="mt-2">
             {related.map((r) => (
-              <li key={r.id} className="border-b border-ink/15 py-3 last:border-b-0">
+              <li key={r.id} className="border-b border-line py-3 last:border-b-0">
                 <Link href={`/hir/${r.id}/`} className="font-head text-[18px] font-bold leading-snug decoration-2 underline-offset-[4px] hover:underline">
                   {r.headline}
                 </Link>
@@ -304,7 +304,7 @@ export function StoryPage({ story, ai, outlets, failed, outletName, when, render
         </nav>
       )}
 
-      <footer className="mt-8 max-w-[64ch] space-y-3 border-t border-ink/15 pt-4 font-head text-[13px] text-ink-soft">
+      <footer className="mt-8 max-w-[64ch] space-y-3 border-t border-line pt-4 font-head text-[13px] text-ink-soft">
         <p className="flex items-start gap-1.5 text-[12.5px] leading-snug">
           <Sparkles className="mt-px h-3.5 w-3.5 shrink-0" aria-hidden />
           <span>

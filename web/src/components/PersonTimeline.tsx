@@ -57,13 +57,13 @@ export function PersonTimeline({ periods }: { periods: TimelinePeriod[] }) {
             key={`${p.from}-${i}`}
             data-period={i}
             data-shown={off ? "false" : "true"}
-            className="relative grid gap-x-8 border-l-2 border-ink pb-10 pl-6 last:pb-2 sm:grid-cols-[200px_minmax(0,1fr)] sm:border-l-0 sm:pl-0"
+            className="relative grid gap-x-8 border-l border-line pb-10 pl-6 last:pb-2 sm:grid-cols-[200px_minmax(0,1fr)] sm:border-l-0 sm:pl-0"
           >
             {/* Years and title: beside the text on wide screens (with the line between), above it on phones. */}
             <div className="sm:border-r-2 sm:border-ink sm:pr-6 sm:text-right">
               <span
                 aria-hidden="true"
-                className={`absolute top-1.5 -left-[9px] size-4 rounded-full border-2 border-ink transition-colors duration-500 sm:left-[193px] ${off ? "bg-paper" : "bg-marker"}`}
+                className={`absolute top-1.5 -left-[9px] size-4 rounded-full border border-line transition-colors duration-500 sm:left-[193px] ${off ? "bg-paper" : "bg-marker"}`}
               />
               <p className="font-head text-[13px] font-bold text-ink-soft">{span(p)}</p>
               <h3 lang="hu" className="mt-1 hyphens-auto font-head text-[18px] font-extrabold leading-[1.2] tracking-[-0.01em] [overflow-wrap:anywhere]">
@@ -111,11 +111,11 @@ export function PersonTimeline({ periods }: { periods: TimelinePeriod[] }) {
                     {p.stories.map((s) => (
                       <li key={s.id} className="font-head text-[15px] leading-snug">
                         {s.external ? (
-                          <a href={s.href} target="_blank" rel="noopener" className="font-semibold underline underline-offset-2 hover:bg-marker">
+                          <a href={s.href} target="_blank" rel="noopener" className="font-semibold underline underline-offset-2 hover:text-sky">
                             {s.title}
                           </a>
                         ) : (
-                          <Link href={s.href} className="font-semibold underline underline-offset-2 hover:bg-marker">
+                          <Link href={s.href} className="font-semibold underline underline-offset-2 hover:text-sky">
                             {s.title}
                           </Link>
                         )}{" "}

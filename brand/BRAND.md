@@ -1,4 +1,4 @@
-# Politika360 – arculat v3 (2026-11-30)
+# Politika360 – arculat v7 (2026-12-24)
 
 **Mi ez:** hírgyűjtő 16–25 éveseknek. Röviden közli, mi történt; ha valamit nem értesz, kijelölöd, és elmagyarázza (példa, ábra, összefüggés).
 **Szlogen:** „Nem mondjuk meg, kire szavazz. Megmutatjuk, miről szól.”
@@ -12,7 +12,7 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 |---|---|---|
 | Tinta | `#141a2e` | szöveg, logó, vonalak |
 | Halvány tinta | `#4b5368` | másodlagos szöveg |
-| Papír | `#ffffff` | oldal |
+| Papír | `#f5f7fc` | oldal (a kártyák fehérek) |
 | Köd | `#edeff3` | csendes felületek |
 | Filc | `#ffe14a` | kijelölés, jelölt szöveg, fókusz, a logó pontja |
 | Jegyzet | `#fff8d6` | a magyarázat-jegyzet háttere |
@@ -28,10 +28,19 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 ## Logó
 - Három egyforma ív (három nézőpont) + a résben egy filcsárga pont tinta körvonallal (te, aki kijelölöd). `logo-mark.svg`.
 
+## v7: éjszaka és nappal (2026-12-24)
+- **Az ötlet:** minden oldal teteje éjszakai égbolt, amelyet a Föld megvilágított íve zár le; alatta kezdődik a világos olvasófelület. A főoldalon ott forog az élő földgömb, az országoldalakon az ország saját rajza világít.
+- Kód: `.night` (saját színkészlet, bármi olvasható benne), `.horizon` (a Föld íve), `.dawn-line` (hajnalcsík a cikkek fölött), `.card`, `.btn` a `globals.css`-ben; `Hero.tsx`, `CountryPortrait.tsx`.
+- **Égkék** (`#1f63d6`, éjszaka `#8fbcff`): link, aktuális menüpont, kiválasztott ország. **Hajnalnarancs** (`#ff8a57`) csak a hajnalcsíkban. A háborús tűk színe `#ff5a36`, csak a térképen.
+- A filcsárga továbbra is csak magyarázható szöveget jelöl; a sima linkek már nem sárgulnak be.
+- Vastag fekete keretek helyett hajszálvonal, 18 px-es lekerekítés, puha árnyék.
+- Telefonon a teljes menü alul van, hat ikonnal. Semmi nem tűnik el kis képernyőn.
+- Papír: `#f5f7fc`, sötét módban `#0b1122`.
+
 ## v6: a főoldal szerkezete (2026-12-24)
 - **Megjelölt újságoldal:** a vezető hír óriási Schibsted címmel, a bevezetőjében ott helyben kiemelt fogalmakkal; alatta négy hír, mellette a „3 perc alatt a nap” hasáb. Egy történet csak egyszer szerepel.
 - Alatta két hasáb: kiírt hírek és a legújabb címek. A magyarázat jobb alul úszik be, telefonon alulról.
-- Nincs hírszalag, nincs éjkék hero, nincs „pirula” gomb minden kártyán: egy sötét gomb van, a vezető híré.
+- Nincs hírszalag, nincs „pirula”-rengeteg, nincs „pirula” gomb minden kártyán: egy sötét gomb van, a vezető híré.
 - A lapokat soha nem címkézzük politikailag; a pontsor mutatja, ki írt róla. A hivatali idővonalon minden sáv egyforma színű.
 
 ## Sötét mód
@@ -39,7 +48,7 @@ Amit egy diák egy cikkel csinál, az a kiemelés. Ezért az egyetlen kiemelősz
 |---|---|
 | Tinta (szöveg) | `#e8ebf3` |
 | Halvány tinta | `#a7afc2` |
-| Papír | `#111624` |
+| Papír | `#0b1122` |
 | Köd | `#20283a` |
 | Jegyzet | `#2c2a1b` |
 

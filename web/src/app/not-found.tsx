@@ -7,7 +7,7 @@ import { Joey } from "@/components/Joey";
 export const metadata: Metadata = { title: "Nincs ilyen oldal – Politika360" };
 
 export default function NotFound() {
-  const link = "font-bold underline decoration-2 underline-offset-[4px] hover:bg-marker";
+  const link = "font-bold underline decoration-2 underline-offset-[4px] hover:text-sky";
   return (
     <>
       <Header />

@@ -25,7 +25,7 @@ test("the theme button switches to dark and the choice stays", async ({ page }) 
   expect(await theme()).toBe("dark");
   await page.goto("./alapok/");
   expect(await theme()).toBe("dark");
-  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(17, 22, 36)");
+  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(11, 17, 34)");
 });
 
 test("quiz: five questions from five topics, a score, and a new set", async ({ page }) => {

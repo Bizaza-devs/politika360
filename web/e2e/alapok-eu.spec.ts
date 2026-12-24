@@ -108,13 +108,13 @@ test.describe("Alapok", () => {
   });
 });
 
-test.describe("EU-térkép", () => {
+test.describe("map of Europe", () => {
   test("desktop: clicking a country on the map shows its data, source and check date", async ({ page, isMobile }) => {
-    test.skip(isMobile, "the map is replaced by a list on phones");
+    test.skip(isMobile, "covered by the phone test");
     const errors = watchErrors(page);
-    await page.goto("./eu/");
+    await page.goto("./terkep/europa/");
     const members = page.locator("svg [data-country]");
-    await expect(members).toHaveCount(27);
+    await expect(members).toHaveCount(42);
     const panel = page.getByRole("complementary", { name: "A kiválasztott ország" });
     await expect(panel).toContainText("Válassz egy országot.");
     const hu = eu.countries.find((c) => c.code === "HU")!;
@@ -129,8 +129,8 @@ test.describe("EU-térkép", () => {
   });
 
   test("desktop: the map works with the keyboard and the selection is linkable", async ({ page, isMobile }) => {
-    test.skip(isMobile, "the map is replaced by a list on phones");
-    await page.goto("./eu/#AT");
+    test.skip(isMobile, "covered by the phone test");
+    await page.goto("./terkep/europa/#AT");
     const panel = page.getByRole("complementary", { name: "A kiválasztott ország" });
     await expect(panel.getByRole("heading", { level: 2 })).toHaveText("Ausztria");
     const fi = eu.countries.find((c) => c.code === "FI")!;
@@ -147,9 +147,11 @@ test.describe("EU-térkép", () => {
   test("phones: the map and the list of the 27 countries are both there, and a tap shows the panel", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile only");
     const errors = watchErrors(page);
-    await page.goto("./eu/");
+    await page.goto("./terkep/europa/");
     await expect(page.locator("figure svg[role=group]")).toBeVisible();
     const buttons = page.locator("[data-country-button]");
+    await expect(buttons).toHaveCount(42);
+    await page.getByRole("button", { name: "Az EU 27 tagállama" }).click();
     await expect(buttons).toHaveCount(27);
     const mt = eu.countries.find((c) => c.code === "MT")!;
     await page.locator('[data-country-button="MT"]').click();
@@ -164,20 +166,20 @@ test.describe("EU-térkép", () => {
 
   test("the front page links to the map next to the category tabs", async ({ page }) => {
     await page.goto("./");
-    await page.getByRole("navigation", { name: "Rovatok" }).locator("[data-eu-map-link]").click();
-    await expect(page).toHaveURL(/\/eu\/$/);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Az Európai Unió 27 tagállama");
+    await page.getByRole("navigation", { name: "Rovatok" }).locator("[data-map-link]").click();
+    await expect(page).toHaveURL(/\/terkep\/europa\/$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Európa térképe");
   });
 });
 
 test.describe("menu", () => {
-  test("the header menu reaches Alapok and EU-térkép (desktop nav, phone row)", async ({ page, isMobile }) => {
+  test("the header menu reaches Alapok and Térkép (desktop nav, phone bar)", async ({ page, isMobile }) => {
     await page.goto("./");
     const nav = page.getByRole("navigation", { name: isMobile ? "Menü" : "Fő navigáció", exact: true });
     await nav.getByRole("link", { name: "Alapok" }).click();
     await expect(page).toHaveURL(/\/alapok\/$/);
-    await page.getByRole("navigation", { name: isMobile ? "Menü" : "Fő navigáció", exact: true }).getByRole("link", { name: "EU-térkép" }).click();
-    await expect(page).toHaveURL(/\/eu\/$/);
+    await page.getByRole("navigation", { name: isMobile ? "Menü" : "Fő navigáció", exact: true }).getByRole("link", { name: "Térkép" }).click();
+    await expect(page).toHaveURL(/\/terkep\/$/);
     if (isMobile) expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   });
 });

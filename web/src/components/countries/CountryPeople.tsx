@@ -39,7 +39,7 @@ export function CountryPeople({ people }: { people: EuropePerson[] }) {
             type="search"
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            className="mt-2 block w-full rounded-xl border-2 border-ink bg-paper px-4 py-2.5 text-[16px] font-normal"
+            className="mt-2 block w-full rounded-xl border border-line bg-surface px-4 py-2.5 text-[16px] font-normal"
           />
         </label>
       )}
@@ -49,12 +49,12 @@ export function CountryPeople({ people }: { people: EuropePerson[] }) {
         if (!list.length) return null;
         return (
           <section key={title} className="mt-10">
-            <h2 className="border-b-2 border-ink pb-2 font-head text-[22px] font-extrabold tracking-[-0.02em]">{title}</h2>
+            <h2 className="border-b border-line pb-2 font-head text-[22px] font-extrabold tracking-[-0.02em]">{title}</h2>
             <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((p) => (
-                <li key={p.office + p.name + (p.sources[0]?.url ?? "")} data-politician={p.office} className="border-b border-ink/15 py-4 font-head">
+                <li key={p.office + p.name + (p.sources[0]?.url ?? "")} data-politician={p.office} className="border-b border-line py-4 font-head">
                   {p.slug ? (
-                    <Link href={`/politikusok/${p.slug}/`} data-keep-text className="text-[18px] font-bold leading-tight underline underline-offset-[3px] hover:bg-marker">
+                    <Link href={`/politikusok/${p.slug}/`} data-keep-text className="text-[18px] font-bold leading-tight underline underline-offset-[3px] hover:text-sky">
                       {nameOf(p)}
                     </Link>
                   ) : (

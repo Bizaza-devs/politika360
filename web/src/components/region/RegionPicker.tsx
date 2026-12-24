@@ -19,7 +19,7 @@ export function RegionPicker() {
     const names = new Intl.DisplayNames([region.lang], { type: "region" });
     return REGION_COUNTRIES.map((c) => ({ ...c, name: names.of(c.code) ?? c.name })).sort((a, b) => a.name.localeCompare(b.name, region.lang));
   }, [region.lang]);
-  const selectCls = "mt-1.5 block w-full cursor-pointer rounded-xl border-2 border-ink bg-paper px-3 py-2.5 font-head text-[16px] font-semibold";
+  const selectCls = "mt-1.5 block w-full cursor-pointer rounded-xl border border-line bg-surface px-3 py-2.5 font-head text-[16px] font-semibold";
 
   return (
     <>
@@ -38,7 +38,7 @@ export function RegionPicker() {
         ref={ref}
         aria-labelledby="regio-cim"
         onClick={(e) => e.target === ref.current && ref.current?.close()}
-        className="m-auto w-[min(92vw,400px)] rounded-2xl border-2 border-ink bg-paper p-0 text-ink backdrop:bg-black/40"
+        className="m-auto w-[min(92vw,400px)] rounded-2xl border border-line bg-paper p-0 text-ink backdrop:bg-black/40"
       >
         <div className="p-6">
           <div className="flex items-start justify-between gap-4">

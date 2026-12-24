@@ -41,14 +41,14 @@ export function Translator() {
 
   if (lang === "hu" || bar?.lang !== lang) return null;
   return (
-    <p lang={lang} data-translate-bar className="border-b border-ink/15 bg-mist px-5 py-2 text-center font-head text-[14px]">
+    <p lang={lang} data-translate-bar className="border-b border-line bg-mist px-5 py-2 text-center font-head text-[14px]">
       {bar.text}{" "}
       <a
         key={path}
         href="https://translate.google.com/"
         rel="noopener nofollow"
         onClick={(e) => (e.currentTarget.href = googleTranslateUrl(location.href, lang))}
-        className="font-bold underline underline-offset-[3px] hover:bg-marker"
+        className="font-bold underline underline-offset-[3px] hover:text-sky"
       >
         {bar.link}
       </a>

@@ -14,7 +14,7 @@ export const dailyIsFresh = (daily: DailySummary | undefined, ref: string): dail
 export function DailyBrief({ daily, stories }: { daily: DailySummary; stories: FeedStory[] }) {
   const byId = new Map(stories.map((s) => [s.id, s]));
   return (
-    <section id="napi-osszefoglalo" aria-labelledby="harom-perc" className="border-t-2 border-ink pb-10 pt-6 lg:border-l-2 lg:border-t-0 lg:pl-8">
+    <section id="napi-osszefoglalo" aria-labelledby="harom-perc" className="card p-6 sm:p-8">
       <h2 id="harom-perc" className="font-head text-[27px] font-extrabold leading-[1.1] tracking-[-0.03em]">
         3 perc alatt a nap
       </h2>
@@ -22,13 +22,13 @@ export function DailyBrief({ daily, stories }: { daily: DailySummary; stories: F
         kb. {daily.minutes || 3} perc, írta az AI{" "}
         <time dateTime={daily.generatedAt}>{timeFmt.format(new Date(daily.generatedAt))}-kor</time>
       </p>
-      <ol className="mt-3">
+      <ol className="mt-3 gap-x-10 sm:columns-2">
         {daily.items.map((it, i) => {
           const story = byId.get(it.storyId);
           const internal = story && writeUp(story);
-          const cls = "font-head text-[13.5px] font-bold underline underline-offset-[3px] hover:bg-marker";
+          const cls = "font-head text-[13.5px] font-bold underline underline-offset-[3px] hover:text-sky";
           return (
-            <li key={`${it.storyId}-${i}`} data-daily-item={it.storyId} className="border-t border-ink/20 py-3.5 first:border-t-0">
+            <li key={`${it.storyId}-${i}`} data-daily-item={it.storyId} className="break-inside-avoid border-t border-line py-3.5">
               <p className="font-text text-[17px] leading-[1.42]">
                 {it.text}{" "}
                 {internal ? (
@@ -47,7 +47,7 @@ export function DailyBrief({ daily, stories }: { daily: DailySummary; stories: F
       </ol>
       <p className="mt-2 font-head text-[13px] leading-snug text-ink-soft">
         Minden mondatot összevetettünk a forrásával.{" "}
-        <Link href="/hogyan-dolgozunk/" className="underline underline-offset-[3px] hover:bg-marker">
+        <Link href="/hogyan-dolgozunk/" className="underline underline-offset-[3px] hover:text-sky">
           Hogyan dolgozunk
         </Link>
       </p>

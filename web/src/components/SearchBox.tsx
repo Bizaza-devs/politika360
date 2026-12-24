@@ -52,7 +52,7 @@ export function SearchBox() {
         value={q}
         onChange={(e) => type(e.target.value)}
         placeholder="pl. költségvetés, Vitézy, Bulgária"
-        className="block h-14 w-full rounded-xl border-2 border-ink bg-paper px-5 font-head text-[19px] placeholder:text-ink-soft/80"
+        className="block h-14 w-full rounded-xl border border-line bg-surface px-5 font-head text-[19px] placeholder:text-ink-soft/80"
       />
       <p className="mt-3 font-head text-[14px] text-ink-soft" role="status">
         {items === "error"
@@ -71,12 +71,12 @@ export function SearchBox() {
         const shown = open.has(k) ? list : list.slice(0, STEP);
         return (
           <section key={k} aria-labelledby={`talalat-${k}`} data-results={k} className="mt-9">
-            <h2 id={`talalat-${k}`} className="border-b-2 border-ink pb-1.5 font-head text-[20px] font-extrabold tracking-[-0.015em]">
+            <h2 id={`talalat-${k}`} className="border-b border-line pb-1.5 font-head text-[20px] font-extrabold tracking-[-0.015em]">
               {title}
             </h2>
             <ul>
               {shown.map((i, n) => (
-                <li key={`${i.u}-${n}`} className="border-b border-ink/15 py-3.5">
+                <li key={`${i.u}-${n}`} className="border-b border-line py-3.5">
                   {k === "fogalom" ? (
                     <h3 className="font-head text-[18px] font-bold">{i.t}</h3>
                   ) : (
@@ -94,7 +94,7 @@ export function SearchBox() {
               ))}
             </ul>
             {list.length > shown.length && (
-              <button type="button" onClick={() => setOpen((s) => new Set(s).add(k))} className="mt-3 rounded-full border-2 border-ink px-5 py-2 font-head text-[14px] font-bold hover:bg-marker">
+              <button type="button" onClick={() => setOpen((s) => new Set(s).add(k))} className="mt-3 btn font-head text-[14px] font-bold">
                 Mind mutatása <span className="font-semibold text-ink-soft">({list.length - shown.length})</span>
               </button>
             )}

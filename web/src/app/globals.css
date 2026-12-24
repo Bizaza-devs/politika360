@@ -2,15 +2,19 @@
 
 /* Politika360 v2 tokens (source of truth: /brand/tokens.css). One idea: the highlighter. */
 @theme {
-  --color-ink: #141a2e;
-  --color-ink-soft: #4b5368;
-  --color-paper: #ffffff;
-  --color-mist: #edeff3;
+  --color-ink: #10172c;
+  --color-ink-soft: #515c78;
+  --color-paper: #f5f7fc;
+  --color-mist: #e8edf7;
   --color-marker: #ffe14a;
   --color-marker-deep: #e3b800;
   --color-note: #fff8d6;
   --color-on-marker: #141a2e; /* text on the marker: ink in both themes */
   --color-land: #dfe3ea; /* the map's countries outside the EU */
+  --color-surface: #ffffff; /* cards */
+  --color-line: #d8deea; /* hairlines and card edges */
+  --color-sky: #1f63d6; /* links, the current page, a chosen country: the blue rim of the Earth */
+  --color-dawn: #ff8a57; /* only in the dawn line between night and day */
 
   --font-head: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
   --font-text: "Newsreader Variable", ui-serif, Georgia, serif;
@@ -21,10 +25,84 @@
   color-scheme: dark;
   --color-ink: #e8ebf3;
   --color-ink-soft: #a7afc2;
-  --color-paper: #111624;
-  --color-mist: #20283a;
+  --color-paper: #0b1122;
+  --color-mist: #1b2440;
   --color-note: #2c2a1b;
   --color-land: #28314a;
+  --color-surface: #131b33;
+  --color-line: #2a3557;
+  --color-sky: #86b6ff;
+}
+
+/* Night: the sky at the top of every page. It carries its own colours, so anything placed in it stays readable in both
+   themes. */
+.night {
+  color-scheme: dark;
+  --color-ink: #f1f4ff;
+  --color-ink-soft: #aab6d8;
+  --color-paper: #060a18;
+  --color-mist: #18213f;
+  --color-surface: #101831;
+  --color-line: #2b3763;
+  --color-sky: #8fbcff;
+  color: var(--color-ink);
+  background-color: #060a18;
+  background-image:
+    radial-gradient(1.2px 1.2px at 12% 22%, #fff9, transparent 100%), radial-gradient(1px 1px at 27% 64%, #fff7, transparent 100%),
+    radial-gradient(1.4px 1.4px at 41% 12%, #fffb, transparent 100%), radial-gradient(1px 1px at 58% 47%, #fff6, transparent 100%),
+    radial-gradient(1.3px 1.3px at 73% 18%, #fffa, transparent 100%), radial-gradient(1px 1px at 88% 58%, #fff8, transparent 100%),
+    radial-gradient(1px 1px at 96% 9%, #fff7, transparent 100%);
+  background-size: 460px 300px;
+}
+/* The horizon: the page is the Earth, its edge lit by the rising sun. */
+.horizon {
+  position: relative;
+  overflow: hidden;
+}
+.horizon {
+  --page: #f5f7fc;
+  --r: 210vw; /* radius of the Earth; its edge leaves the screen exactly at the bottom corners */
+  --rise: 6vw;
+}
+.horizon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% calc(100% + var(--r) - var(--rise)), var(--page) calc(var(--r) - 1px), #fff var(--r), #a9d5ff calc(var(--r) + 3px), #4f9dff99 calc(var(--r) + 14px), #3f7dff33 calc(var(--r) + 44px), transparent calc(var(--r) + 90px)),
+    radial-gradient(circle at 50% calc(100% + var(--r) - var(--rise)), transparent var(--r), #ff8a5752 calc(var(--r) + 20px), #ff8a5714 calc(var(--r) + 110px), transparent calc(var(--r) + 190px));
+}
+@media (min-width: 1024px) {
+  .horizon { --r: 350vw; --rise: 3.6vw; }
+}
+[data-theme="dark"] .horizon { --page: #0b1122; }
+/* Pages that start with text instead of a sky: the same light as a thin line under the menu. */
+.dawn-line {
+  height: 3px;
+  background: linear-gradient(90deg, #17306f, #4f9dff 38%, #ffc79f 66%, #ff8a57);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  box-shadow: 0 1px 2px #10172c0a, 0 10px 28px -18px #10172c40;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  padding: 0.55rem 1.15rem;
+  font-weight: 700;
+  transition: border-color 140ms, color 140ms;
+}
+.btn:hover {
+  border-color: var(--color-sky);
+  color: var(--color-sky);
 }
 /* Whatever sits on the marker keeps dark text. */
 .bg-marker,
@@ -118,12 +196,12 @@ body {
 
 .note-paper {
   background: var(--color-note);
-  border-top: 2px solid var(--color-ink);
+  border-top: 1px solid var(--color-marker-deep);
 }
 @media (min-width: 1024px) {
   .note-paper {
-    border: 2px solid var(--color-ink);
-    border-radius: 2px 2px 14px 2px;
+    border: 1px solid var(--color-marker-deep);
+    border-radius: 18px;
   }
 }
 .note-panel {
@@ -131,19 +209,20 @@ body {
 }
 /* Front page, wide screens: the note is a card that slides in at the bottom right when you ask something. */
 @media (min-width: 1024px) {
-  .note-float .note-paper { box-shadow: 6px 6px 0 var(--color-ink); }
+  .note-float .note-paper { box-shadow: 0 24px 60px -20px #10172c80; }
 }
 /* Joey's outline is ink: in the dark theme he gets a light disc behind him. */
-[data-theme="dark"] .joey-disc { background: #dfe3ee; }
+[data-theme="dark"] .joey-disc,
+.night .joey-disc { background: #dfe3ee; }
 
 .chip {
   font-family: var(--font-head);
   font-size: 13px;
   font-weight: 600;
   padding: 0.3rem 0.7rem;
-  border: 1.5px solid var(--color-ink);
+  border: 1px solid var(--color-line);
   border-radius: 999px;
-  background: var(--color-paper);
+  background: var(--color-surface);
 }
 .chip:hover {
   color: var(--color-on-marker);
@@ -166,9 +245,9 @@ body {
   font-weight: 700;
   color: var(--color-on-marker);
   background: var(--color-marker);
-  border: 2px solid var(--color-on-marker);
+  border: 0;
   border-radius: 999px;
-  box-shadow: 3px 3px 0 var(--color-on-marker);
+  box-shadow: 0 10px 26px -8px #10172c99;
 }
 .explain-btn:active {
   box-shadow: 1px 1px 0 var(--color-ink);
@@ -198,7 +277,8 @@ body {
 }
 
 /* Dark theme: light text cannot sit on a slanted yellow stroke, so the marks are thinner or fully filled. */
-[data-theme="dark"] .term-mark:not([data-active]) {
+[data-theme="dark"] .term-mark:not([data-active]),
+.night .term-mark:not([data-active]) {
   background-image: linear-gradient(177deg, transparent 0 86%, var(--color-marker) 86% 98%, transparent 98%);
 }
 [data-theme="dark"] .hero-mark {

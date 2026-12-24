@@ -37,8 +37,8 @@ test.describe("news per country", () => {
     expect(await page.locator("[data-country-story]").count()).toBeGreaterThan(0);
   });
 
-  test("the EU map panel links to the country's news", async ({ page }) => {
-    await page.goto("./eu/#BG");
+  test("the map panel links to the country's news", async ({ page }) => {
+    await page.goto("./terkep/europa/#BG");
     await page.locator("[data-country-news]").click();
     await expect(page).toHaveURL(/\/orszagok\/bulgaria\/$/);
   });

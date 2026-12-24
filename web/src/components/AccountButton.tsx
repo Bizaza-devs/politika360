@@ -86,9 +86,9 @@ export function AccountButton() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-haspopup="dialog"
-        className="flex items-center gap-2 rounded-full border-2 border-ink bg-paper p-0.5 font-head min-[480px]:pr-3 text-[14px] font-bold shadow-[2px_2px_0_var(--color-ink)] transition-transform active:translate-x-px active:translate-y-px"
+        className="flex items-center gap-2 rounded-full border border-line bg-paper p-0.5 font-head min-[480px]:pr-3 text-[14px] font-bold shadow-sm transition-transform active:translate-x-px active:translate-y-px"
       >
-        <span className="flex h-9 w-9 items-center justify-center overflow-visible rounded-full bg-mist">
+        <span className="flex h-9 w-9 items-center justify-center joey-disc overflow-visible rounded-full bg-mist">
           <Joey state={mood} size={34} followPointer label="Joey, a fiókod" />
         </span>
         {/* On narrow phones Joey alone is the button; the name stays for screen readers. */}
@@ -107,7 +107,7 @@ export function AccountButton() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -6, scale: 0.98 }}
             transition={{ type: "spring", stiffness: 420, damping: 32 }}
-            className="absolute right-0 top-[calc(100%+10px)] z-50 flex max-h-[min(78vh,680px)] w-[min(calc(100vw-24px),380px)] origin-top-right flex-col rounded-2xl border-2 border-ink bg-paper shadow-[5px_5px_0_var(--color-ink)]"
+            className="absolute right-0 top-[calc(100%+10px)] z-50 flex max-h-[min(78vh,680px)] w-[min(calc(100vw-24px),380px)] origin-top-right flex-col rounded-2xl border border-line bg-paper shadow-xl shadow-ink/10"
           >
             <div className="flex items-start justify-between px-5 pt-4">
               <div className="flex items-center gap-3">
@@ -121,7 +121,7 @@ export function AccountButton() {
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <div role="tablist" aria-label="Fiókom részei" className="mt-3 flex gap-1 border-b-2 border-ink px-4">
+            <div role="tablist" aria-label="Fiókom részei" className="mt-3 flex gap-1 border-b border-line px-4">
               {TABS.map((t) => (
                 <button
                   key={t.id}

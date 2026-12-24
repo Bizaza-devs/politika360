@@ -4,7 +4,7 @@ test.describe("globe", () => {
   test("wars, alliances and countries, on desktop and phone", async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
-    await page.goto("./foldgomb/");
+    await page.goto("./terkep/");
     await expect(page.locator("[data-globe]")).toHaveAttribute("data-globe", "ready", { timeout: 40_000 });
     const panel = page.locator("[data-globe-panel]");
     await page.locator('[data-pin="ukrajna"]').focus();
@@ -20,7 +20,7 @@ test.describe("globe", () => {
 
   test("the list under the globe says the same without 3D", async ({ page }) => {
     await page.route("**/globe/**", (r) => r.abort());
-    await page.goto("./foldgomb/");
+    await page.goto("./terkep/");
     await expect(page.locator("[data-globe]")).toHaveAttribute("data-globe", "off");
     await expect(page.locator("[data-conflict]")).toHaveCount(21);
     await page.locator('[data-conflict="szudan"] summary').click();

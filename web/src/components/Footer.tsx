@@ -3,13 +3,13 @@ import { asset } from "@/lib/asset";
 import { Logo } from "./Logo";
 
 const COLS: { title: string; links: [string, string][] }[] = [
-  { title: "Olvasnivaló", links: [["/orszagok/", "Hírek országonként"], ["/politikusok/", "Politikusok"], ["/alapok/", "Alapok"], ["/foldgomb/", "Földgömb"], ["/eu/", "EU-térkép"], ["/kviz/", "Kvíz"], ["/kereses/", "Keresés"]] },
+  { title: "Olvasnivaló", links: [["/orszagok/", "Hírek országonként"], ["/politikusok/", "Politikusok"], ["/alapok/", "Alapok"], ["/terkep/", "Térkép"], ["/kviz/", "Kvíz"], ["/kereses/", "Keresés"]] },
   { title: "Rólunk", links: [["/#mi-ez", "Mi ez?"], ["/hogyan-dolgozunk/", "Hogyan dolgozunk"], ["/iskolaknak/", "Iskoláknak"]] },
 ];
 
 export function Footer() {
   return (
-    <footer className="mt-auto border-t-2 border-ink">
+    <footer className="night mt-auto max-lg:pb-[70px]">
       <div className="mx-auto grid max-w-[1240px] gap-10 px-5 py-12 sm:grid-cols-[minmax(0,1.6fr)_1fr_1fr]">
         <div className="max-w-sm">
           <Logo />

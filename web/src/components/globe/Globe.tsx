@@ -114,6 +114,17 @@ export function Globe({ conflicts, alliances }: { conflicts: Conflict[]; allianc
     };
   }, [conflicts]);
 
+  // A link to one conflict (/terkep/?haboru=ukrajna, from the globe on the front page).
+  useEffect(() => {
+    const c = conflicts.find((x) => x.id === new URLSearchParams(location.search).get("haboru"));
+    if (state !== "ready" || !c) return;
+    const t = window.setTimeout(() => {
+      setPicked({ kind: "conflict", id: c.id });
+      handle.current?.flyTo(c.lat, c.lng);
+    }, 0);
+    return () => window.clearTimeout(t);
+  }, [state, conflicts]);
+
   const conflict = picked?.kind === "conflict" ? conflicts.find((c) => c.id === picked.id) : undefined;
   const country = picked?.kind === "country" ? picked.code : undefined;
   const group = alliances.find((a) => a.id === alliance);
@@ -138,7 +149,7 @@ export function Globe({ conflicts, alliances }: { conflicts: Conflict[]; allianc
 
   return (
     <section aria-label="Földgömb" data-globe={state} className="relative overflow-hidden bg-[#05070f] text-[#eef1fa]">
-      <div className="relative h-[72svh] min-h-[460px] md:h-[calc(100svh-120px)]">
+      <div className="relative h-[72svh] min-h-[460px] md:h-[calc(100svh-150px)]">
         <canvas ref={canvasRef} aria-hidden className={`absolute inset-0 h-full w-full cursor-grab touch-none transition-opacity duration-700 active:cursor-grabbing ${state === "ready" ? "opacity-100" : "opacity-0"}`} />
         {state !== "ready" && (
           <p role="status" className="absolute inset-0 grid place-items-center px-8 text-center font-head text-[16px]">

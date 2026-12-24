@@ -4,6 +4,8 @@ import { NewsReader } from "@/components/NewsReader";
 import { Waitlist } from "@/components/Waitlist";
 import { HomeRedirect } from "@/components/region/HomeRedirect";
 import { COUNTRY_INFO } from "@/lib/countries";
+import { GlobeHero } from "@/components/globe/GlobeHero";
+import conflicts from "@/content/conflicts.json";
 import { frontFeed } from "@/lib/slim";
 import { getExplains, getFeed, getNews } from "@/lib/news";
 
@@ -11,16 +13,17 @@ export default function Home() {
   const news = getNews();
   const explains = getExplains();
   const feed = frontFeed(getFeed());
+  const pins = conflicts.conflicts.map(({ id, name, lat, lng, level }) => ({ id, name, lat, lng, major: level === "major" }));
   if (news.length === 0) throw new Error("No news in content/news – run `npm run sync` after the content is written.");
 
   return (
     <>
       <HomeRedirect />
-      <Header />
+      <Header hero />
       <main id="hirek" className="flex-1">
-        <NewsReader news={news} explains={explains} feed={feed} countries={COUNTRY_INFO.map(({ name, slug }) => ({ name, slug }))} />
+        <NewsReader globe={<GlobeHero pins={pins} />} news={news} explains={explains} feed={feed} countries={COUNTRY_INFO.map(({ name, slug }) => ({ name, slug }))} />
 
-        <section id="mi-ez" className="mt-16 border-t-2 border-ink">
+        <section id="mi-ez" className="mt-16 border-t border-line">
           <div className="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-x-14">
             <div className="max-w-[64ch]">
               <h2 className="font-head text-[34px] font-extrabold leading-tight tracking-[-0.03em]">Mi ez?</h2>
@@ -59,7 +62,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div id="varolista" className="self-start rounded-2xl border-2 border-ink p-6 shadow-[5px_5px_0_var(--color-ink)]">
+            <div id="varolista" className="self-start rounded-2xl border border-line bg-surface p-6 shadow-xl shadow-ink/10">
               <h2 className="font-head text-[22px] font-extrabold tracking-[-0.02em]">Az app még készül</h2>
               <p className="mt-2 font-text text-[17px] leading-snug">
                 Így néz majd ki a várólista. Ez még csak minta: a címed nem megy el sehova, és nem is mentjük.

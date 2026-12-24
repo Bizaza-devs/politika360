@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
+import { Hero, HERO_LEAD, HERO_TITLE } from "@/components/shell/Hero";
 import { Footer } from "@/components/Footer";
 import { reportUrl } from "@/components/ReportError";
 import { getFeed } from "@/lib/news";
@@ -24,17 +25,19 @@ export default function HowWeWork() {
 
   return (
     <>
-      <Header />
+      <Header hero />
       <main className="flex-1">
-        <div className="mx-auto max-w-[760px] px-5 pb-20 pt-10">
-          <Link href="/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:bg-marker">
+        <Hero width="max-w-[760px]">
+          <Link href="/" className="font-head text-[14px] font-semibold underline underline-offset-[3px] hover:text-sky">
             Vissza a hírekhez
           </Link>
-          <h1 className="mt-6 font-head text-[40px] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-[52px]">Hogyan dolgozunk</h1>
-          <p className="mt-4 font-text text-[21px] leading-[1.5] text-ink-soft">
+          <h1 className={`mt-6 ${HERO_TITLE}`}>Hogyan dolgozunk</h1>
+          <p className={HERO_LEAD}>
             Mit veszünk át, mit ír az AI, mit ellenőrzünk és hogyan, és mit nem csinálunk soha.
           </p>
 
+        </Hero>
+        <div className="mx-auto max-w-[760px] px-5 pb-20">
           <h2 className={H2}>Honnan jönnek a hírek?</h2>
           <p className={P}>
             Naponta többször letöltjük a lapok nyilvános hírcsatornáit (RSS), és összevonjuk a címeket, amelyek ugyanarról szólnak. Csak a címet és a
@@ -57,7 +60,7 @@ export default function HowWeWork() {
           </p>
 
           <p className={P}>
-            Az <Link href="/orszagok/" className="underline underline-offset-[3px] hover:bg-marker">országoldalakon</Link> Európa többi országának
+            Az <Link href="/orszagok/" className="underline underline-offset-[3px] hover:text-sky">országoldalakon</Link> Európa többi országának
             saját lapjait figyeljük, országonként legfeljebb húszat. Ezeknek a címét az AI magyarra fordítja, és legfeljebb két mondatban összefoglalja, amit a lap
             bevezetője közöl. Egy második ellenőrzés kiveszi, amit a forrás nem támaszt alá. Az eredeti címet mindig odaírjuk, a cikkre linkelve.
             Vannak lapok, amelyek nem engedik be a gépi letöltést: ezeket nem kerüljük meg, így egy-egy országból hiányozhat fontos lap. Néhány országban a sajtó egy része állami irányítás alatt áll; az állami hírügynökségeknél ezt a névnél jelezzük.
@@ -122,7 +125,7 @@ export default function HowWeWork() {
           <h2 className={H2}>Kapcsolat és hibajelentés</h2>
           <p className={P}>
             A Politika360 iskolai projekt. A kód, a lapok listája és minden saját magyarázat nyilvános a{" "}
-            <a href="https://github.com/Bizaza-devs/politika360" target="_blank" rel="noopener" className="underline underline-offset-[3px] hover:bg-marker">
+            <a href="https://github.com/Bizaza-devs/politika360" target="_blank" rel="noopener" className="underline underline-offset-[3px] hover:text-sky">
               GitHubon
             </a>
             . Ha hibát találsz, a hír vagy a magyarázat alatti „Hibát találtam” gombbal jelezd, vagy{" "}
@@ -130,7 +133,7 @@ export default function HowWeWork() {
               href={reportUrl("általános", "/hogyan-dolgozunk/")}
               target="_blank"
               rel="noopener"
-              className="underline underline-offset-[3px] hover:bg-marker"
+              className="underline underline-offset-[3px] hover:text-sky"
             >
               írj nekünk itt
             </a>

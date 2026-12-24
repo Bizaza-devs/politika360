@@ -31,13 +31,13 @@ export function OfficeTimeline() {
                   const text = `${t.name}: ${huDate(t.from)}–${t.to ? huDate(t.to) : "hivatalban"}${t.note ? ` (${t.note})` : ""}`;
                   // A short term has room for the family name written upwards, not for more.
                   const narrow = width < 9;
-                  const cls = `absolute top-0 flex h-full items-center justify-center overflow-hidden rounded-[4px] border-[1.5px] border-ink bg-mist font-head font-bold leading-tight ${narrow ? "text-[10px]" : "px-2 text-[14px]"}`;
+                  const cls = `absolute top-0 flex h-full items-center justify-center overflow-hidden rounded-[4px] border border-line bg-mist font-head font-bold leading-tight ${narrow ? "text-[10px]" : "px-2 text-[14px]"}`;
                   const style = { left: `${left}%`, width: `calc(${width}% - 2px)`, minWidth: 14 };
                   const label = narrow ? <span className="rotate-180 [writing-mode:vertical-rl]">{t.name.split(" ")[0]}</span> : t.name;
                   return (
                     <li key={t.name + t.from}>
                       {pages.has(t.slug) ? (
-                        <Link href={`/politikusok/${t.slug}/`} title={text} aria-label={text} className={`${cls} hover:bg-marker`} style={style}>
+                        <Link href={`/politikusok/${t.slug}/`} title={text} aria-label={text} className={`${cls} hover:text-sky`} style={style}>
                           {label}
                         </Link>
                       ) : (
@@ -51,7 +51,7 @@ export function OfficeTimeline() {
               </ul>
             </div>
           ))}
-          <div aria-hidden className="relative h-6 border-t-2 border-ink font-head text-[12px] tabular-nums text-ink-soft">
+          <div aria-hidden className="relative h-6 border-t border-line font-head text-[12px] tabular-nums text-ink-soft">
             {YEARS.map((y) => (
               <span key={y} className="absolute top-1.5" style={{ left: `${at(`${y}-01-01`) * 100}%` }}>
                 {y}
