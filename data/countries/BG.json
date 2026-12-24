@@ -1,7 +1,7 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-24T00:39:48.540Z",
+ "generatedAt": "2026-12-24T00:50:21.963Z",
  "outlets": [
   {
    "id": "bg-dnevnik",
@@ -60,9 +60,22 @@
   }
  ],
  "failed": [
+  "bg-24chasa",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-3b0381f332",
+   "latest": "2026-12-24T00:40:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnes",
+     "title": "Неочаквано: Бритни Спиърс защити бившия си Джъстин Тимбърлейк",
+     "url": "https://www.dnes.bg/a/448-svobodno-vreme/746891-neochakvano-britni-spiars-zashtiti-bivshiya-si-dzhastin-timbarleyk",
+     "published": "2026-12-24T00:40:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-123d0551d7",
    "latest": "2026-12-24T00:14:37.000Z",
@@ -76,18 +89,6 @@
    ]
   },
   {
-   "id": "s-f24313650d",
-   "latest": "2026-12-24T00:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-24chasa",
-     "title": "Филмът „Изкуствен\" разказва за раждането на AI и изпускането му от бутилката",
-     "url": "https://www.24chasa.bg/ozhivlenie/article/24122079",
-     "published": "2026-12-24T00:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-ade8a64296",
    "latest": "2026-12-24T00:00:00.000Z",
    "reports": [
@@ -96,18 +97,6 @@
      "title": "За първи път: Шимпанзе получи животоспасяващ пейсмейкър",
      "url": "https://www.dnes.bg/a/2-svyat/746926-za-parvi-pat-shimpanze-poluchi-zhivotospasyavasht-peysmeykar",
      "published": "2026-12-24T00:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-99e2a6c593",
-   "latest": "2026-12-23T23:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnes",
-     "title": "Приказна студена луна на Бъдни вечер променя живота на част от зодиите",
-     "url": "https://www.dnes.bg/a/448-svobodno-vreme/746895-prikazna-studena-luna-na-badni-vecher-promenya-zhivota-na-chast-ot-zodiite",
-     "published": "2026-12-23T23:30:00.000Z"
     }
    ]
   },
@@ -160,18 +149,6 @@
    ]
   },
   {
-   "id": "s-7b85bf1411",
-   "latest": "2026-12-23T22:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-24chasa",
-     "title": "Bugatti Tourbillon получи първата в света аудиосистема без високоговорители",
-     "url": "https://www.24chasa.bg/biznes/article/24153699",
-     "published": "2026-12-23T22:01:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-eecf7a461f",
    "latest": "2026-12-23T21:11:22.000Z",
    "reports": [
@@ -220,6 +197,18 @@
    ]
   },
   {
+   "id": "s-c595ab0cfe",
+   "latest": "2026-12-23T19:57:27.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "След победата на студентите над партията на Вучич те получиха мандат за правителство",
+     "url": "https://offnews.bg/sviat/sled-pobedata-na-studentite-nad-partiata-na-vuchich-te-poluchiha-manda-881114.html",
+     "published": "2026-12-23T19:57:27.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-e028cf552d",
    "latest": "2026-12-23T19:50:00.000Z",
    "reports": [
@@ -228,6 +217,18 @@
      "title": "Кремъл заплаши с незабавна и мащабна реакция, Зеленски: Ще отвърнем със същото",
      "url": "https://www.vesti.bg/sviat/kremyl-zaplashi-s-nezabavna-i-mashtabna-reakciia-zelenski-shte-otvyrnem-sys-syshtoto-6279941",
      "published": "2026-12-23T19:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a881d0fd63",
+   "latest": "2026-12-23T19:15:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "\"Тоя да мре\": Охранител разказа пред \"Дневник\" как получил поръчка за журналиста Димитър Стоянов",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/23/4995192_toia_da_mre_ohranitel_razkaza_pred_dnevnik_kak/?ref=rss",
+     "published": "2026-12-23T19:15:00.000Z"
     }
    ]
   },

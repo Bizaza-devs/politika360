@@ -1,7 +1,7 @@
 {
  "version": 1,
  "code": "HR",
- "generatedAt": "2026-12-24T00:39:48.540Z",
+ "generatedAt": "2026-12-24T00:50:21.963Z",
  "outlets": [
   {
    "id": "hr-index",
@@ -84,8 +84,34 @@
    "url": "https://h-alter.org"
   }
  ],
- "failed": [],
+ "failed": [
+  "hr-halter"
+ ],
  "stories": [
+  {
+   "id": "s-816c4dc1e8",
+   "latest": "2026-12-24T00:49:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-vecernji",
+     "title": "Misteriozan prasak uznemirio zapad Zagreba: 'Prvo sam osjetio zvuk, onda eksploziju i podrhtavanje'",
+     "url": "https://www.vecernji.hr/vijesti/misteriozan-prasak-uznemirio-zapad-zagreba-prvo-sam-osjetio-zvuk-onda-eksploziju-i-podrhtavanje-2025429",
+     "published": "2026-12-24T00:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0549750854",
+   "latest": "2026-12-24T00:41:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-index",
+     "title": "VIDEO Ide u kontrasmjeru kod Arene u Zagrebu, blica autu da mu se makne",
+     "url": "https://www.index.hr/vijesti/clanak/video-ide-u-kontrasmjeru-kod-arene-u-zagrebu-blica-autu-da-mu-se-makne/2872246.aspx",
+     "published": "2026-12-24T00:41:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-b7849fed25",
    "latest": "2026-12-24T00:00:00.000Z",
@@ -251,30 +277,6 @@
      "title": "CIJENE NEKRETNINA Očekuje se pad cijena starije gradnje, a onda će i novi stanovi biti pod drugačijom lupom",
      "url": "https://www.nacional.hr/cijene-nekretnina-ocekuje-se-pad-cijena-starije-gradnje-a-onda-ce-i-novi-stanovi-biti-pod-drugacijom-lupom/",
      "published": "2026-12-23T20:59:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b72b56822c",
-   "latest": "2026-12-23T20:10:00.000Z",
-   "reports": [
-    {
-     "outlet": "hr-index",
-     "title": "Krstulović Opara: Badnjak neka bude neradni, a 22. lipnja radni dan",
-     "url": "https://www.index.hr/vijesti/clanak/krstulovic-opara-badnjak-neka-bude-neradni-a-dan-antifasisticke-borbe-radni-dan/2872202.aspx",
-     "published": "2026-12-23T20:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-722731b4c3",
-   "latest": "2026-12-23T13:40:04.000Z",
-   "reports": [
-    {
-     "outlet": "hr-halter",
-     "title": "Nevidljive pod vedrim nebom",
-     "url": "https://h-alter.org/ljudska-prava/nevidljive-pod-vedrim-nebom/",
-     "published": "2026-12-23T13:40:04.000Z"
     }
    ]
   }

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "code": "BE",
- "generatedAt": "2026-12-24T00:39:48.540Z",
+ "generatedAt": "2026-12-24T00:50:21.963Z",
  "outlets": [
   {
    "id": "be-vrt",
@@ -69,7 +69,9 @@
    "url": "https://www.lavenir.net"
   }
  ],
- "failed": [],
+ "failed": [
+  "be-lecho"
+ ],
  "stories": [
   {
    "id": "s-43d3b3cc8a",
@@ -92,18 +94,6 @@
      "title": "Deux Belges sur trois sont pour une hausse de l'imposition des grandes fortunes",
      "url": "https://www.dhnet.be/actu/2026/12/23/deux-belges-sur-trois-sont-pour-une-hausse-de-limposition-des-grandes-fortunes-T6YSGWWCX5D7JLTPG7J6XRXQSA/",
      "published": "2026-12-23T22:38:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f32e02f6fb",
-   "latest": "2026-12-23T22:03:40.000Z",
-   "reports": [
-    {
-     "outlet": "be-lecho",
-     "title": "Pékin et Washington prolongent la trêve concernant les droits de douane",
-     "url": "https://www.lecho.be/r/t/1/id/10710549",
-     "published": "2026-12-23T22:03:40.000Z"
     }
    ]
   },
@@ -132,18 +122,6 @@
    ]
   },
   {
-   "id": "s-accf91ee38",
-   "latest": "2026-12-23T21:22:12.000Z",
-   "reports": [
-    {
-     "outlet": "be-lecho",
-     "title": "DAZN envisage une vente ou une introduction en bourse",
-     "url": "https://www.lecho.be/r/t/1/id/10710547",
-     "published": "2026-12-23T21:22:12.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-e6082402fb",
    "latest": "2026-12-23T21:22:09.000Z",
    "reports": [
@@ -156,6 +134,18 @@
    ]
   },
   {
+   "id": "s-356ed8e061",
+   "latest": "2026-12-23T21:21:39.000Z",
+   "reports": [
+    {
+     "outlet": "be-rtbf",
+     "title": "Guerre en Ukraine : la trêve de Noël entre la Russie et l'Ukraine a débuté",
+     "url": "https://www.rtbf.be/article/guerre-en-ukraine-la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-11834449",
+     "published": "2026-12-23T21:21:39.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-dd1210241a",
    "latest": "2026-12-23T20:54:00.000Z",
    "reports": [
@@ -164,6 +154,18 @@
      "title": "67% des Belges favorables à une hausse des impôts sur les grandes fortunes: les électeurs MR sont les plus sceptiques",
      "url": "https://www.7sur7.be/belgique/67-des-belges-favorables-a-une-hausse-des-impots-sur-les-grandes-fortunes-les-electeurs-mr-sont-les-plus-sceptiques~ac4ff76e/",
      "published": "2026-12-23T20:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f4e28abc19",
+   "latest": "2026-12-23T20:46:38.000Z",
+   "reports": [
+    {
+     "outlet": "be-vrt",
+     "title": "SpaceX erkent inperking satellietverkeer van Oekraïne wegens \"contractbreuk\"",
+     "url": "https://vrtnws.be/p.0Yp3LLQBm",
+     "published": "2026-12-23T20:46:38.000Z"
     }
    ]
   },

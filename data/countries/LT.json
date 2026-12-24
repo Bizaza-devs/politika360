@@ -1,7 +1,7 @@
 {
  "version": 1,
  "code": "LT",
- "generatedAt": "2026-12-24T00:39:48.540Z",
+ "generatedAt": "2026-12-24T00:50:21.963Z",
  "outlets": [
   {
    "id": "lt-lrt",
@@ -39,7 +39,10 @@
    "url": "https://madeinvilnius.lt"
   }
  ],
- "failed": [],
+ "failed": [
+  "lt-lrt",
+  "lt-lrten"
+ ],
  "stories": [
   {
    "id": "s-31e5bf032b",
@@ -102,18 +105,6 @@
    ]
   },
   {
-   "id": "s-b8de961d89",
-   "latest": "2026-12-23T21:35:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrt",
-     "title": "Kupiškio iššūkiai: nuo infrastruktūros problemų iki mažėjančio gyventojų skaičiaus",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3153438/kupiskio-issukiai-nuo-infrastrukturos-problemu-iki-mazejancio-gyventoju-skaiciaus",
-     "published": "2026-12-23T21:35:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-d4cd06fe23",
    "latest": "2026-12-23T21:27:23.000Z",
    "reports": [
@@ -138,14 +129,14 @@
    ]
   },
   {
-   "id": "s-a63dc00d5c",
-   "latest": "2026-12-23T21:22:00.000Z",
+   "id": "s-4fd4e99761",
+   "latest": "2026-12-23T21:20:04.000Z",
    "reports": [
     {
-     "outlet": "lt-lrt",
-     "title": "Gyvūnų gynėjai kritikuoja Bernardinų bažnyčios prakartėlę: ar avys patiria stresą?",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3153466/gyvunu-gynejai-kritikuoja-bernardinu-baznycios-prakartele-ar-avys-patiria-stresa",
-     "published": "2026-12-23T21:22:00.000Z"
+     "outlet": "lt-15min",
+     "title": "Prasidėjo Rusijos ir Ukrainos Kalėdų paliaubos",
+     "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/prasidejo-rusijos-ir-ukrainos-kaledu-paliaubos-57-2836016?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "published": "2026-12-23T21:20:04.000Z"
     }
    ]
   },
@@ -174,6 +165,30 @@
    ]
   },
   {
+   "id": "s-88b489c4e5",
+   "latest": "2026-12-23T18:26:22.000Z",
+   "reports": [
+    {
+     "outlet": "lt-vz",
+     "title": "Rusijos ataka sukėlė gaisrą Tarptautinio Raudonojo Kryžiaus būstinėje Kyjive",
+     "url": "https://www.vz.lt/verslo-aplinka/2026/12/23/rusijos-ataka-sukele-gaisra-tarptautinio-raudonojo-kryziaus-bustineje-kyjive-594645",
+     "published": "2026-12-23T18:26:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9c2a71adeb",
+   "latest": "2026-12-23T17:43:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-madeinvilnius",
+     "title": "Šventinis horoskopas: kam Kalėdos atneš didžiausią sėkmę, o kam teks pasisaugoti?",
+     "url": "https://madeinvilnius.lt/horoskopai/sventinis-horoskopas-kam-kaledos-atnes-didziausia-sekme-o-kam-teks-pasisaugoti/",
+     "published": "2026-12-23T17:43:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-764a6d7721",
    "latest": "2026-12-23T15:00:37.000Z",
    "reports": [
@@ -182,18 +197,6 @@
      "title": "„Berniukas, kuris išgyveno, atėjo mirti“: krikščioniškas žvilgsnis į Harį Poterį",
      "url": "https://www.bernardinai.lt/berniukas-kuris-isgyveno-atejo-mirti-krikscioniskas-zvilgsnis-i-hari-poteri/",
      "published": "2026-12-23T15:00:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-48f0dcef87",
-   "latest": "2026-12-23T15:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
-     "published": "2026-12-23T15:00:00.000Z"
     }
    ]
   },
@@ -222,14 +225,14 @@
    ]
   },
   {
-   "id": "s-c3683b813a",
-   "latest": "2026-12-23T13:12:00.000Z",
+   "id": "s-fa179746e0",
+   "latest": "2026-12-23T13:10:00.000Z",
    "reports": [
     {
-     "outlet": "lt-lrten",
-     "title": "Lithuanian court says authorities must register same-sex marriages performed abroad",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3153315/lithuanian-court-says-authorities-must-register-same-sex-marriages-performed-abroad",
-     "published": "2026-12-23T13:12:00.000Z"
+     "outlet": "lt-alkas",
+     "title": "Daugiau galimybių įrengti žaliąsias rodykles ir aiškesnės taisyklės saugesniam eismui",
+     "url": "https://alkas.lt/2026/12/23/daugiau-galimybiu-irengti-zaliasias-rodykles-ir-aiskesnes-taisykles-saugesniam-eismui/",
+     "published": "2026-12-23T13:10:00.000Z"
     }
    ]
   }

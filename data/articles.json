@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T00:36:25.686Z",
+ "generatedAt": "2026-12-24T00:46:42.524Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -326,27 +326,99 @@
   {
    "id": "telex",
    "error": "HTTP 403"
+  },
+  {
+   "id": "klubradio",
+   "error": "HTTP 403"
   }
  ],
  "stories": [
   {
+   "id": "s-0641bb5b67",
+   "group": "hu",
+   "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
+   "latest": "2026-12-23T21:24:00.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
+     "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
+     "published": "2026-12-23T20:12:00.000Z"
+    },
+    {
+     "outlet": "444",
+     "title": "Akár 400 autót is gyárthattak engedély nélkül a szegedi BYD-gyárban",
+     "url": "https://444.hu/2026/12/23/akar-400-autot-is-gyarthattak-engedely-nelkul-a-szegedi-byd-gyarbaj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-23T20:34:30.000Z",
+     "author": "Mohos Máté"
+    },
+    {
+     "outlet": "portfolio",
+     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+     "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
+     "published": "2026-12-23T21:24:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+    "lede": "A Csongrád-Csanád Megyei Kormányhivatal tájékoztatása szerint a szegedi BYD-gyárnak nincsenek meg a szükséges engedélyei a termeléshez.",
+    "framing": "same",
+    "terms": [],
+    "background": [
+     {
+      "text": "Az RTL Híradó az RTL saját gyártású hírműsora, amelyet a nap különböző időpontjaiban sugároznak.",
+      "kind": "wikipedia",
+      "title": "RTL Híradó",
+      "url": "https://hu.wikipedia.org/wiki/RTL_H%C3%ADrad%C3%B3"
+     }
+    ],
+    "body": [
+     "A hatóság megerősítette, hogy a létesítmény nem rendelkezik próbaüzemre vagy egyéb gyártási tevékenységre vonatkozó hatósági engedéllyel. A félkész gyár területén látványos munka zajlik, és a helyszínen autókat tesztelhetnek, illetve gyárthattak."
+    ],
+    "views": [
+     {
+      "outlet": "index",
+      "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
+      "url": "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
+      "sentences": [
+       "Az Index arról számol be, hogy a gyárban akár több száz autót is tesztelhetnek."
+      ]
+     },
+     {
+      "outlet": "portfolio",
+      "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+      "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
+      "sentences": [
+       "A Portfolio beszámolója szerint a kormányhivatal az RTL Híradónak adott tájékoztatást az ügyben."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T00:46:54.923Z",
+    "basedOn": 3
+   }
+  },
+  {
    "id": "s-09f5023065",
    "group": "hu",
-   "title": "Aláírta Baka a GVH-elnök elmozdítását lehetővé tévő törvényt",
+   "title": "Baka András aláírta a GVH vezetőinek leváltását lehetővé tevő törvényt",
    "latest": "2026-12-23T20:57:53.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "klubradio",
-     "title": "Aláírta Baka a GVH-elnök elmozdítását lehetővé tévő törvényt",
-     "url": "http://www.klubradio.hu/hirek/alairta-baka-a-gvh-elnok-elmozditasat-lehetove-tevo-torvenyt-166678",
-     "published": "2026-12-23T19:08:00.000Z"
-    },
-    {
      "outlet": "index",
      "title": "Baka András aláírta a GVH vezetőinek leváltását lehetővé tevő törvényt",
-     "url": "http://index.hu/belfold/2026/12/23/gazdasagi-versenyhivatal-gvh-vezeto-levaltas-baka-andras/",
+     "url": "https://index.hu/belfold/2026/12/23/gazdasagi-versenyhivatal-gvh-vezeto-levaltas-baka-andras/",
      "published": "2026-12-23T19:31:00.000Z",
      "author": "Molnár Gergő"
     },
@@ -363,36 +435,84 @@
      "url": "https://www.origo.hu/belpol/2026/12/gvh-elnok-torveny-baka-andras",
      "published": "2026-12-23T20:57:53.000Z"
     }
-   ]
-  },
-  {
-   "id": "s-0641bb5b67",
-   "group": "hu",
-   "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
-   "latest": "2026-12-23T21:24:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak, mégis több száz autót tesztelhetnek",
-     "url": "http://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/",
-     "published": "2026-12-23T20:12:00.000Z"
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Baka András aláírta a GVH vezetőinek leváltását lehetővé tevő törvényt",
+    "lede": "Baka András aláírta a Gazdasági Versenyhivatal vezetőinek leváltásáról szóló törvényt.",
+    "framing": "same",
+    "why": "A döntés következtében távozik a Gazdasági Versenyhivatal elnöke és elnökhelyettese, és az intézmény irányítása átalakul egy háromtagú elnökség kezébe.",
+    "terms": [
+     {
+      "term": "Gazdasági Versenyhivatal",
+      "surface": "Gazdasági Versenyhivatal",
+      "explanation": "A piaci verseny tisztaságán őrködő autonóm államigazgatási szerv.",
+      "inContext": "A Gazdasági Versenyhivatal irányítása a jövőben háromtagú elnökség kezébe kerül.",
+      "example": "A cégek piaci magatartását ellenőrzi."
+     },
+     {
+      "term": "elnökhelyettes",
+      "surface": "elnökhelyettes",
+      "explanation": "Egy intézmény vagy szervezet vezetőjét helyettesítő tisztségviselő.",
+      "inContext": "Távoznia kell hivatalából Rigó Csaba elnöknek és Tóth András elnökhelyettesnek.",
+      "example": "Az igazgatót távollétében helyettesíti."
+     }
+    ],
+    "background": [
+     {
+      "text": "Baka András jogtudós, volt országgyűlési képviselő, valamint korábban a Legfelsőbb Bíróság elnöke volt.",
+      "kind": "wikipedia",
+      "title": "Baka András",
+      "url": "https://hu.wikipedia.org/wiki/Baka_Andr%C3%A1s"
+     },
+     {
+      "text": "A Gazdasági Versenyhivatal a piaci verseny tisztaságán őrködő autonóm államigazgatási szerv Magyarországon.",
+      "kind": "wikipedia",
+      "title": "Gazdasági Versenyhivatal",
+      "url": "https://hu.wikipedia.org/wiki/Gazdas%C3%A1gi_Versenyhivatal"
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "index",
+      "author": "Molnár Gergő",
+      "title": "Baka András aláírta a GVH vezetőinek leváltását lehetővé tevő törvényt",
+      "url": "https://index.hu/belfold/2026/12/23/gazdasagi-versenyhivatal-gvh-vezeto-levaltas-baka-andras/",
+      "sentences": [
+       "A jogszabály nyomán távoznia kell hivatalából Rigó Csaba elnöknek és Tóth András elnökhelyettesnek.",
+       "Az Index cikke Molnár Gergő szerzőtől részletezi a távozó vezetőket."
+      ]
+     },
+     {
+      "outlet": "24hu",
+      "author": "Kerner Zsolt",
+      "title": "Baka András aláírta a GVH vezetőinek elmozdításáról szóló törvényt",
+      "url": "https://24.hu/belfold/2026/12/23/baka-andras-gvh/",
+      "sentences": [
+       "A törvény érinti a jövő évi költségvetést is.",
+       "A 24.hu írása Kerner Zsolttól megemlíti a jövő évi költségvetés aláírását is."
+      ]
+     },
+     {
+      "outlet": "origo",
+      "title": "Aláírta Baka András a törvényt, januártól távozik a GVH elnöke",
+      "url": "https://www.origo.hu/belpol/2026/12/gvh-elnok-torveny-baka-andras",
+      "sentences": [
+       "A Gazdasági Versenyhivatal irányítása a jövőben háromtagú elnökség kezébe kerül."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
     },
-    {
-     "outlet": "444",
-     "title": "Akár 400 autót is gyárthattak engedély nélkül a szegedi BYD-gyárban",
-     "url": "https://444.hu/2026/12/23/akar-400-autot-is-gyarthattak-engedely-nelkul-a-szegedi-byd-gyarbaj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-23T20:34:30.000Z",
-     "author": "Mohos Máté"
-    },
-    {
-     "outlet": "portfolio",
-     "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
-     "url": "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523",
-     "published": "2026-12-23T21:24:00.000Z"
-    }
-   ]
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T00:47:14.182Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-cbfa98a4ea",
@@ -418,7 +538,7 @@
     {
      "outlet": "index",
      "title": "Magyar Péter: Egy év után érdemes számvetést készíteni a kormány munkájáról, és levonni a tanulságokat",
-     "url": "http://index.hu/belfold/2026/12/23/magyar-peter-kontroll-interju-evertekelo/",
+     "url": "https://index.hu/belfold/2026/12/23/magyar-peter-kontroll-interju-evertekelo/",
      "published": "2026-12-23T20:20:00.000Z",
      "author": "Fehér András"
     }
@@ -480,7 +600,7 @@
     {
      "outlet": "index",
      "title": "42 és fél óra a parlamentben: Magyar Péter lekörözte Orbán Viktort",
-     "url": "http://index.hu/belfold/2026/12/23/orszaggyules-parlament-magyar-peter-felszolalas-kapviselo-tisza-fidesz-kdnp-mi-hazank-orban-viktor/",
+     "url": "https://index.hu/belfold/2026/12/23/orszaggyules-parlament-magyar-peter-felszolalas-kapviselo-tisza-fidesz-kdnp-mi-hazank-orban-viktor/",
      "published": "2026-12-23T12:38:00.000Z",
      "author": "Mucsi Viktor, Gerák Zoltán"
     },
@@ -567,29 +687,6 @@
    }
   },
   {
-   "id": "s-6b204e9eca",
-   "group": "hu",
-   "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
-   "latest": "2026-12-23T20:03:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
-     "url": "http://index.hu/belfold/2026/12/23/karacsony-gergely-egypartrendszer-parlament-fidesz-tisza-part-rendszervaltas/",
-     "published": "2026-12-23T17:45:00.000Z",
-     "author": "Fehér András"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Karácsony szerint demokratikus egypártrendszer van, a Fidesz összeomlott",
-     "url": "http://www.klubradio.hu/hirek/karacsony-szerint-demokratikus-egypartrendszer-van-a-fidesz-osszeomlott-166679",
-     "published": "2026-12-23T20:03:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-e307d30bcb",
    "group": "hu",
    "title": "A jegybank volt elnökét jelölik miniszterelnöknek Szerbiában",
@@ -629,7 +726,7 @@
     {
      "outlet": "index",
      "title": "Gulyás Gergely elárulta, milyen feltételekkel ülne le kávézni Magyar Péterrel",
-     "url": "http://index.hu/belfold/2026/12/23/gulyas-gergely-interju-magyar-peter-orban-viktor/",
+     "url": "https://index.hu/belfold/2026/12/23/gulyas-gergely-interju-magyar-peter-orban-viktor/",
      "published": "2026-12-23T19:38:00.000Z",
      "author": "Balogh Gábor"
     }
@@ -688,18 +785,18 @@
    }
   },
   {
-   "id": "s-047833b008",
+   "id": "s-c7530dfe4d",
    "group": "hu",
-   "title": "Németh Balázs szerint Magyar Péter retteg",
+   "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
    "latest": "2026-12-23T19:07:05.000Z",
    "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Világ",
+   "category": "Magyarország",
    "reports": [
     {
-     "outlet": "klubradio",
-     "title": "Németh Balázs szerint Magyar Péter retteg",
-     "url": "http://www.klubradio.hu/hirek/nemeth-balazs-szerint-magyar-peter-retteg-166650",
-     "published": "2026-12-22T16:22:00.000Z"
+     "outlet": "magyarnemzet",
+     "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
+     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-gyarbezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-23T18:45:47.000Z"
     },
     {
      "outlet": "origo",
@@ -732,28 +829,6 @@
    ]
   },
   {
-   "id": "s-28d291f531",
-   "group": "hu",
-   "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
-   "latest": "2026-12-23T18:01:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "portfolio",
-     "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
-     "url": "https://www.portfolio.hu/gazdasag/20261223/bejelentette-vitezy-david-meg-iden-12-milliard-forintot-kap-budapest-885501",
-     "published": "2026-12-23T17:01:00.000Z"
-    },
-    {
-     "outlet": "klubradio",
-     "title": "Vitézy: Budapest még idén megkapja a 12 milliárd forint állami támogatást a közösségi közlekedésre",
-     "url": "http://www.klubradio.hu/hirek/vitezy-budapest-meg-iden-megkapja-a-12-milliard-forint-allami-tamogatast-a-kozossegi-kozlekedesre-166677",
-     "published": "2026-12-23T18:01:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-dfcc535120",
    "group": "hu",
    "title": "Hadházy Ákos ezúttal Vitézy Dávidnak és Magyar Péternek üzeni: A lónak a f*szát",
@@ -764,7 +839,7 @@
     {
      "outlet": "index",
      "title": "Hadházy Ákos ezúttal Vitézy Dávidnak és Magyar Péternek üzeni: A lónak a f*szát",
-     "url": "http://index.hu/belfold/2026/12/23/hadhazy-akos-vitezy-david-magyar-peter-beef-vita-vasut-beruhazas-poszt/",
+     "url": "https://index.hu/belfold/2026/12/23/hadhazy-akos-vitezy-david-magyar-peter-beef-vita-vasut-beruhazas-poszt/",
      "published": "2026-12-23T15:36:00.000Z",
      "author": "Lendvai András"
     },
@@ -1008,17 +1083,17 @@
    ]
   },
   {
-   "id": "s-d7b27ae765",
+   "id": "s-da67480171",
    "group": "hu",
    "title": "Az ENSZ-ben kapott munkát Pálinkás Szilveszter",
    "latest": "2026-12-23T19:43:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "index",
      "title": "Az ENSZ-ben kapott munkát Pálinkás Szilveszter",
-     "url": "http://index.hu/belfold/2026/12/23/palinkas-szilveszter-uj-munka-ensz-allando-magyar-kepviselet/",
+     "url": "https://index.hu/belfold/2026/12/23/palinkas-szilveszter-uj-munka-ensz-allando-magyar-kepviselet/",
      "published": "2026-12-23T19:43:00.000Z",
      "author": "Lendvai András"
     }
@@ -1039,182 +1114,6 @@
      "published": "2026-12-23T19:39:45.000Z"
     }
    ]
-  },
-  {
-   "id": "s-861b3a5601",
-   "group": "hu",
-   "title": "Soproni: Terézvárosban nincs helyük a Wolt ételszállító robotjainak",
-   "latest": "2026-12-23T11:36:41.000Z",
-   "firstSeen": "2026-12-23T14:50:31.180Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Soproni: Terézvárosban nincs helyük a Wolt ételszállító robotjainak",
-     "url": "http://www.klubradio.hu/hirek/soproni-terezvarosban-nincs-helyuk-a-wolt-etelszallito-robotjainak-166667",
-     "published": "2026-12-23T10:37:00.000Z"
-    },
-    {
-     "outlet": "hvg",
-     "title": "Soproni Tamás nem engedi be Terézvárosba a Wolt robotfutárjait",
-     "url": "https://hvg.hu/itthon/20261223_soproni-tamas-terezvaros-wolt-robotfutar",
-     "published": "2026-12-23T11:36:41.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Soproni Tamás visszautasította a Wolt robotfutárjait Terézvárosban",
-    "lede": "Soproni Tamás terézvárosi polgármester nem engedélyezte a Wolt ételszállító robotjainak megjelenését a kerületben.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "polgármester",
-      "surface": "polgármester",
-      "explanation": "Egy település vezetője, akit közvetlenül a helyi lakosok választanak. Ő vezeti a képviselő-testület munkáját és képviseli a települést.",
-      "inContext": "Soproni Tamás terézvárosi polgármesterként utasította vissza a robotfutárok érkezését.",
-      "example": "A polgármester dönt a helyi ügyekről és irányítja a polgármesteri hivatalt."
-     }
-    ],
-    "background": [
-     {
-      "text": "Soproni Tamás István magyar szakfordító, a Momentum Mozgalom politikusa, valamint Budapest VI. kerületének polgármestere.",
-      "kind": "wikipedia",
-      "title": "Soproni Tamás",
-      "url": "https://hu.wikipedia.org/wiki/Soproni_Tam%C3%A1s"
-     },
-     {
-      "text": "A VI. kerület Terézváros néven a főváros Pesti oldalán helyezkedik el.",
-      "kind": "wikipedia",
-      "title": "Budapest VI. kerülete",
-      "url": "https://hu.wikipedia.org/wiki/Budapest_VI._ker%C3%BClete"
-     }
-    ],
-    "body": [
-     "A polgármester elutasította a cég megkeresését."
-    ],
-    "views": [
-     {
-      "outlet": "hvg",
-      "title": "Soproni Tamás nem engedi be Terézvárosba a Wolt robotfutárjait",
-      "url": "https://hvg.hu/itthon/20261223_soproni-tamas-terezvaros-wolt-robotfutar",
-      "sentences": [
-       "A HVG beszámolója szerint a polgármester hét éve tölti be tisztségét, de eddig senki sem panaszkodott arra, hogy kevés lenne az önvezető kézbesítő robot a járdákon."
-      ]
-     },
-     {
-      "outlet": "telex",
-      "author": "Dévai László",
-      "title": "Soproni Tamás szerint a Wolt robotfutárokat hozna Terézvárosba",
-      "url": "https://telex.hu/belfold/2026/12/23/soproni-tamas-wolt-robotfutar-terezvaros-budapest",
-      "sentences": [
-       "Terézváros a közép-európai bevezetés egyik első helyszíne lett volna."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T20:36:30.970Z",
-    "basedOn": 3
-   }
-  },
-  {
-   "id": "s-ce37494950",
-   "group": "hu",
-   "title": "Ma 3700 milliárd forint érkezik Magyarország számlájára az Európai Uniótól – jelentette Magyar Péter",
-   "latest": "2026-12-23T11:32:43.000Z",
-   "firstSeen": "2026-12-23T14:50:31.180Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Ma 3700 milliárd forint érkezik Magyarország számlájára az Európai Uniótól – jelentette Magyar Péter",
-     "url": "http://www.klubradio.hu/hirek/ma-3700-milliard-forint-erkezik-magyarorszag-szamlajara-az-europai-uniotol-jelentette-magyar-peter-166666",
-     "published": "2026-12-23T09:35:00.000Z"
-    },
-    {
-     "outlet": "444",
-     "title": "Az Európai Bizottság 9 milliárd eurót folyósított Magyarországnak",
-     "url": "https://444.hu/2026/12/23/az-europai-bizottsag-9-milliard-eurot-folyositott-magyarorszagnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-     "published": "2026-12-23T11:32:43.000Z",
-     "author": "Inkei Bence"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "EU",
-    "headline": "Uniós források érkezéséről számoltak be a hírforrások",
-    "lede": "Uniós források érkezéséről számoltak be a hírforrások Magyarországn.",
-    "framing": "differ",
-    "terms": [
-     {
-      "term": "Európai Bizottság",
-      "surface": "Európai Bizottság",
-      "explanation": "Az Európai Unió végrehajtó szerve, amely az uniós jogszabályok betartásáért és a döntések végrehajtásáért felel.",
-      "inContext": "Az Európai Bizottság folyósított pénzt Magyarországnak."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Európai Unió 27 európai ország gazdasági és politikai egyesülése.",
-      "kind": "wikipedia",
-      "title": "Európai Unió",
-      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
-     },
-     {
-      "text": "Az Európai Bizottság az unió végrehajtó és döntéshozó szerve, amely jogszabályokat kezdeményez.",
-      "kind": "wikipedia",
-      "title": "Európai Bizottság",
-      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Bizotts%C3%A1g"
-     },
-     {
-      "text": "Magyarország Közép-Európában, a Kárpát-medencében helyezkedik el.",
-      "kind": "wikipedia",
-      "title": "Magyarország",
-      "url": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g"
-     }
-    ],
-    "body": [],
-    "views": [
-     {
-      "outlet": "klubradio",
-      "title": "Ma 3700 milliárd forint érkezik Magyarország számlájára az Európai Uniótól – jelentette Magyar Péter",
-      "url": "http://www.klubradio.hu/hirek/ma-3700-milliard-forint-erkezik-magyarorszag-szamlajara-az-europai-uniotol-jelentette-magyar-peter-166666",
-      "sentences": [
-       "A Klubrádió szerint Magyar Péter jelentette be, hogy ma 3700 milliárd forint, azaz 10 milliárd euró érkezik Magyarország számlájára az Európai Uniótól."
-      ]
-     },
-     {
-      "outlet": "magyarhirlap",
-      "title": "Magyar Péter: Ma tízmilliárd euró érkezik az EU-tól",
-      "url": "https://magyarhirlap.hu/gazdasag/20261223-magyar-peter-ma-tizmilliard-euro-erkezik-az-eu-tol",
-      "sentences": [
-       "A Magyar Hírlap arról ír, hogy a miniszterelnök karácsony előtt egy nappal jelentette be a tízmilliárd eurós, vagyis 3700 milliárd forintos uniós utalást."
-      ]
-     },
-     {
-      "outlet": "444",
-      "author": "Inkei Bence",
-      "title": "Az Európai Bizottság 9 milliárd eurót folyósított Magyarországnak",
-      "url": "https://444.hu/2026/12/23/az-europai-bizottsag-9-milliard-eurot-folyositott-magyarorszagnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "sentences": [
-       "Az Európai Bizottság pénzt folyósított Magyarországnak."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T14:51:59.214Z",
-    "basedOn": 3
-   }
   },
   {
    "id": "s-16045fd84d",
@@ -1314,35 +1213,19 @@
    ]
   },
   {
-   "id": "s-38f7c7cec6",
+   "id": "s-7eb028be67",
    "group": "hu",
    "title": "Élesen bírálja Kátai-Németh Vilmost a mozgáskorlátozottak érdekvédelmi szövetsége",
    "latest": "2026-12-23T18:47:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "index",
      "title": "Élesen bírálja Kátai-Németh Vilmost a mozgáskorlátozottak érdekvédelmi szövetsége",
-     "url": "http://index.hu/belfold/2026/12/23/meosz-mozgaskorlatozottak-katai-nemeth-vilmos/",
+     "url": "https://index.hu/belfold/2026/12/23/meosz-mozgaskorlatozottak-katai-nemeth-vilmos/",
      "published": "2026-12-23T18:47:00.000Z",
      "author": "Balogh Gábor"
-    }
-   ]
-  },
-  {
-   "id": "s-c7530dfe4d",
-   "group": "hu",
-   "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
-   "latest": "2026-12-23T18:45:47.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-gyarbezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-23T18:45:47.000Z"
     }
    ]
   },
@@ -1424,6 +1307,23 @@
      "title": "Kötöttfogás 428. – Női bakancsot vizionált a Fidesz Magyar Péter lábára",
      "url": "https://hang.hu/kotottfogas/kotottfogas-428-noi-bakancsot-vizionalt-a-fidesz-magyar-peter-labara-194895",
      "published": "2026-12-23T18:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6b204e9eca",
+   "group": "hu",
+   "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
+   "latest": "2026-12-23T17:45:00.000Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Karácsony Gergely: A demokratikus egypártrendszer korszakában élünk",
+     "url": "https://index.hu/belfold/2026/12/23/karacsony-gergely-egypartrendszer-parlament-fidesz-tisza-part-rendszervaltas/",
+     "published": "2026-12-23T17:45:00.000Z",
+     "author": "Fehér András"
     }
    ]
   },
@@ -1556,6 +1456,22 @@
    ]
   },
   {
+   "id": "s-28d291f531",
+   "group": "hu",
+   "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
+   "latest": "2026-12-23T17:01:00.000Z",
+   "firstSeen": "2026-12-23T20:35:35.368Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "portfolio",
+     "title": "Bejelentette Vitézy Dávid, még idén 12 milliárd forintot kap Budapest",
+     "url": "https://www.portfolio.hu/gazdasag/20261223/bejelentette-vitezy-david-meg-iden-12-milliard-forintot-kap-budapest-885501",
+     "published": "2026-12-23T17:01:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-f08de6d381",
    "group": "hu",
    "title": "Háromszáz méternél is hosszabb levelet küldtek szlovén gyerekek a lappföldi Mikulásnak",
@@ -1572,17 +1488,17 @@
    ]
   },
   {
-   "id": "s-76deef4104",
+   "id": "s-ee94526888",
    "group": "hu",
    "title": "A kommentelők nagy többsége kudarcnak látja a vizsgálóbizottságokat, és elégedetlen a tiszás képviselőkkel",
    "latest": "2026-12-23T16:30:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "A kommentelők nagy többsége kudarcnak látja a vizsgálóbizottságokat, és elégedetlen a tiszás képviselőkkel",
-     "url": "http://index.hu/belfold/2026/12/23/vizsgalobizottsagok-meghallgatasok-kozvelemenykutatasok/",
+     "url": "https://index.hu/belfold/2026/12/23/vizsgalobizottsagok-meghallgatasok-kozvelemenykutatasok/",
      "published": "2026-12-23T16:30:00.000Z",
      "author": "Balogh Gábor"
     }
@@ -1686,17 +1602,17 @@
    ]
   },
   {
-   "id": "s-9475dfdb06",
+   "id": "s-cc06cc761f",
    "group": "hu",
    "title": "Bóka János: A Fidesz frakciója fokozatosan nyeri vissza az önbizalmát",
    "latest": "2026-12-23T15:53:00.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Bóka János: A Fidesz frakciója fokozatosan nyeri vissza az önbizalmát",
-     "url": "http://index.hu/belfold/2026/12/23/boka-janos-interju-mti-fidesz-parlament-alkotmanyozas-hanko-balazs/",
+     "url": "https://index.hu/belfold/2026/12/23/boka-janos-interju-mti-fidesz-parlament-alkotmanyozas-hanko-balazs/",
      "published": "2026-12-23T15:53:00.000Z",
      "author": "Fehér András"
     }
@@ -1715,6 +1631,55 @@
      "title": "Egy hét múlva életbe lépnek a Tisza által elfogadott adóemelések – összesen 26 közteher mértéke emelkedhet",
      "url": "https://www.origo.hu/belpol/2026/12/ado-adoemeles-tisza-uj-ev-2027-magyar-peter",
      "published": "2026-12-23T15:49:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-261e274403",
+   "group": "hu",
+   "title": "Orbán Krisztián: Elkezdődött a kijózanodás az illiberalizmusból [ingyenes verzió]",
+   "latest": "2026-12-23T15:38:27.000Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "444",
+     "title": "Orbán Krisztián: Elkezdődött a kijózanodás az illiberalizmusból [ingyenes verzió]",
+     "url": "https://444.hu/2026/12/23/orban-krisztian-elkezdodott-a-kijozanodas-az-illiberalizmusbol-ingyenes-verzio?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-23T15:38:27.000Z",
+     "author": "Uj Péter"
+    }
+   ]
+  },
+  {
+   "id": "s-282288a5d8",
+   "group": "hu",
+   "title": "Magyarország uniós pénzei, a BMW hatalmas végkielégítése és az Aldi Coca-Cola-vitája – a legolvasottabb külgazdasági hírek 2026 októberében",
+   "latest": "2026-12-23T15:35:00.000Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
+   "category": "EU",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Magyarország uniós pénzei, a BMW hatalmas végkielégítése és az Aldi Coca-Cola-vitája – a legolvasottabb külgazdasági hírek 2026 októberében",
+     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/vilaggazdasag-legolvasottabb-hir-unios-penzek-bmw-aldi?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-23T15:35:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-eafdbd5874",
+   "group": "hu",
+   "title": "Merzet is kritizálta, és a többi párt AfD-hez való viszonyát is a volt német szövetségi elnök",
+   "latest": "2026-12-23T15:32:19.000Z",
+   "firstSeen": "2026-12-24T00:46:42.524Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Merzet is kritizálta, és a többi párt AfD-hez való viszonyát is a volt német szövetségi elnök",
+     "url": "https://magyarnemzet.hu/kulfold/2026/12/afd-gauck-merz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-23T15:32:19.000Z"
     }
    ]
   },
@@ -2205,7 +2170,63 @@
      "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
      "published": "2026-12-24T00:29:21.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz rakétatámadások Ukrajna ellen a karácsonyi tűzszünet előtt",
+    "lede": "Orosz rakéta- és dróntámadások érték Ukrajna fővárosát és más városait szerdán, órákkal a karácsonyi tűzszünet kezdete előtt.",
+    "framing": "same",
+    "why": "A lakosságot érintő rakétacsapások és az áramkimaradások nehezítik a mindennapi életet Ukrajnában.",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A harcoló felek közötti fegyveres küzdelem ideiglenes felfüggesztése.",
+      "inContext": "A karácsonyi ünnepek idejére tervezett fegyvernyugvás, amelynek kezdetét megelőzték a támadások.",
+      "example": "A felek kétnapos tűzszünetben állapodnak meg a fronton."
+     }
+    ],
+    "body": [
+     "Az ukrajnai támdések következtében legalább tizenkilenc ember életét vesztette. A csapások elérték Kijevet és Zaporizzsját. A támadások áramkimaradásokat okoztak a fővárosban.",
+     "A felek megállapodása szerint a karácsonyi időszakra vonatkozó tűzszünetek sorozata kezdődik meg. Az első fegyvernyugvás szerda este lépett hatályba."
+    ],
+    "views": [
+     {
+      "outlet": "axios",
+      "author": "Barak Ravid",
+      "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+      "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+      "sentences": [
+       "Az Axios cikke szerint Volodimir Zelenszkij ukrán elnök egy interjúban elmondta, hogy kedden telefonon figyelmeztette Donald Trumpot a készülő orosz támadásra, és közbeavatkozást kért."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera jelentése szerint Kanada bekérette Moszkva nagykövetét, miután egy orosz drón eltalált egy kanadai diplomáciai lakóépületet Kijevben."
+      ]
+     },
+     {
+      "outlet": "cbs",
+      "title": "Russian missiles slam Ukraine before Christmas ceasefire",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+      "sentences": [
+       "A CBS News úgy írja, hogy a támadások egy kijevi Vöröskereszt-létesítményt is elértek."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T00:47:47.660Z",
+    "basedOn": 15
+   }
   },
   {
    "id": "s-8945cd791f",
@@ -2567,7 +2588,159 @@
      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
      "published": "2026-12-23T21:43:40.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Catherine Pollard lett az ENSZ ideiglenes vezetője",
+    "lede": "Az ENSZ-közgyűlés jóváhagyta Catherine Pollard ideiglenes főtitkári kinevezését.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "főtitkár",
+      "surface": "főtitkári",
+      "explanation": "Egy nemzetközi szervezet vagy intézmény legmagasabb rangú adminisztratív vezetője, aki irányítja a mindennapi munkát.",
+      "inContext": "Catherine Pollard az ENSZ ideiglenes főtitkáraként vezeti a világszervezetet két hónapon keresztül.",
+      "example": "A NATO vagy az ENSZ élén is főtitkár áll."
+     },
+     {
+      "term": "közgyűlés",
+      "surface": "közgyűlés",
+      "explanation": "Valamennyi tagállam részvételével működő döntéshozó fórum egy nemzetközi szervezetben.",
+      "inContext": "Az ENSZ-közgyűlés hagyta jóvá a guyanai diplomata kinevezését.",
+      "example": "Az ENSZ-közgyűlés évente ülésezik, ahol minden tagállamnak egy szavazata van."
+     }
+    ],
+    "body": [
+     "António Guterres mandátuma december 31-én jár le. Catherine Pollard két hónapig, január 1. és február 28. között irányítja a szervezetet. Ő az első nő, aki az ENSZ élére került."
+    ],
+    "views": [
+     {
+      "outlet": "mercopress",
+      "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+      "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "sentences": [
+       "A MercoPress szerint a Biztonsági Tanács javasolta a guyanai diplomatát a tisztségre."
+      ]
+     },
+     {
+      "outlet": "bloomberg",
+      "author": "Magdalena Del Valle",
+      "title": "UN General Assembly Appoints Interim Chief as Guterres Departs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/un-general-assembly-appoints-interim-chief-as-guterres-departs",
+      "sentences": [
+       "Magdalena Del Valle cikkéből kiderül, hogy a döntésre az új vezető keresése során kialakult patthelyzet miatt volt szükség."
+      ]
+     },
+     {
+      "outlet": "euronewsen",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "sentences": [
+       "Az Euronews megjegyzi, hogy legutóbb 1961-ben fordult elő, hogy a tagállamok nem tudtak megegyezni az új főtitkárról Dag Hammarskjold halála után."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T00:48:36.869Z",
+    "basedOn": 6
+   }
+  },
+  {
+   "id": "s-af5ddbcad4",
+   "group": "world",
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+   "latest": "2026-12-23T20:45:07.000Z",
+   "firstSeen": "2026-12-23T07:06:18.703Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "abcnews",
+     "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+     "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
+     "published": "2026-12-22T14:40:56.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+     "published": "2026-12-22T16:49:21.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+     "published": "2026-12-22T17:59:16.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Russia strikes Ukraine ahead of truce",
+     "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+     "published": "2026-12-23T09:22:55.000Z"
+    },
+    {
+     "outlet": "ft",
+     "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+     "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+     "published": "2026-12-23T14:37:33.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+     "published": "2026-12-23T20:45:07.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz légicsapások érték Ukrajnát a karácsonyi tűzszünet előtt",
+    "lede": "Oroszország rakéta- és dróntámadásokat hajtott végre Ukrajnában szerdán, a tervezett karácsonyi tűzszünet előtt.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A harcokban részt vevő felek ideiglenes megállapodása a harci cselekmények szüneteltetéséről.",
+      "inContext": "A támadások órákkal a bejelentett karácsonyi tűzszünet előtt történtek.",
+      "example": "A felek a karácsonyi ünnepek idejére hirdettek tűzszünetet."
+     }
+    ],
+    "body": [
+     "A csapások elérték Kijevet és Zaporizzsját is az elmúlt huszonnégy órában. A támadások következtében polgári személyek vesztették életüket és sérültek meg. Kijevben áramkimaradások léptek fel a becsapódások miatt."
+    ],
+    "views": [
+     {
+      "outlet": "france24",
+      "title": "Russia strikes Ukraine ahead of truce",
+      "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+      "sentences": [
+       "A France 24 szerint Ukrajna saját gyártású ballisztikus rakétával mért csapást egy orosz katonai célpontra."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC jelentése alapján a zaporizzsjai áldozatok között egy édesanya és két lánya is szerepel, és a halálos áldozatok száma legalább tizennégy."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-23T14:51:36.349Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-b9c60a2441",
@@ -2661,91 +2834,6 @@
      "published": "2026-12-23T23:07:50.000Z"
     }
    ]
-  },
-  {
-   "id": "s-af5ddbcad4",
-   "group": "world",
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "latest": "2026-12-23T20:45:07.000Z",
-   "firstSeen": "2026-12-23T07:06:18.703Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "cbs",
-     "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-     "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
-     "published": "2026-12-22T00:41:01.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Russia strikes Ukraine ahead of truce",
-     "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-     "published": "2026-12-23T09:22:55.000Z"
-    },
-    {
-     "outlet": "dw",
-     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-23T13:17:00.000Z"
-    },
-    {
-     "outlet": "ft",
-     "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-     "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-     "published": "2026-12-23T14:37:33.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-     "published": "2026-12-23T20:45:07.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Orosz légicsapások érték Ukrajnát a karácsonyi tűzszünet előtt",
-    "lede": "Oroszország rakéta- és dróntámadásokat hajtott végre Ukrajnában szerdán, a tervezett karácsonyi tűzszünet előtt.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "A harcokban részt vevő felek ideiglenes megállapodása a harci cselekmények szüneteltetéséről.",
-      "inContext": "A támadások órákkal a bejelentett karácsonyi tűzszünet előtt történtek.",
-      "example": "A felek a karácsonyi ünnepek idejére hirdettek tűzszünetet."
-     }
-    ],
-    "body": [
-     "A csapások elérték Kijevet és Zaporizzsját is az elmúlt huszonnégy órában. A támadások következtében polgári személyek vesztették életüket és sérültek meg. Kijevben áramkimaradások léptek fel a becsapódások miatt."
-    ],
-    "views": [
-     {
-      "outlet": "france24",
-      "title": "Russia strikes Ukraine ahead of truce",
-      "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-      "sentences": [
-       "A France 24 szerint Ukrajna saját gyártású ballisztikus rakétával mért csapást egy orosz katonai célpontra."
-      ]
-     },
-     {
-      "outlet": "bbc",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC jelentése alapján a zaporizzsjai áldozatok között egy édesanya és két lánya is szerepel, és a halálos áldozatok száma legalább tizennégy."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T14:51:36.349Z",
-    "basedOn": 3
-   }
   },
   {
    "id": "s-39ec98a997",

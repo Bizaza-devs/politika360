@@ -1,7 +1,7 @@
 {
  "version": 1,
  "code": "MT",
- "generatedAt": "2026-12-24T00:39:48.540Z",
+ "generatedAt": "2026-12-24T00:50:21.963Z",
  "outlets": [
   {
    "id": "mt-times",
@@ -59,7 +59,12 @@
    "url": "https://www.illum.com.mt"
   }
  ],
- "failed": [],
+ "failed": [
+  "mt-newsbook",
+  "mt-shift",
+  "mt-gozo",
+  "mt-newsbook2"
+ ],
  "stories": [
   {
    "id": "s-9444c12c02",
@@ -86,30 +91,6 @@
    ]
   },
   {
-   "id": "s-4b45c68865",
-   "latest": "2026-12-23T19:47:26.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook2",
-     "title": "Il-Finlandja twaqqa’ oġġett suspettat li kien drone jew missila",
-     "url": "https://newsbook.com.mt/il-finlandja-twaqqa-oggett-suspettat-li-kien-drone-jew-missila/",
-     "published": "2026-12-23T19:47:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f1a63600c6",
-   "latest": "2026-12-23T19:16:44.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook2",
-     "title": "Kien il-moħħ wara serqa ta’ muturi minn żewġ żgħażagħ ta’ 16-il sena",
-     "url": "https://newsbook.com.mt/kien-il-mohh-wara-serqa-ta-muturi-minn-zewg-zghazagh-ta-16-il-sena/",
-     "published": "2026-12-23T19:16:44.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-e0b931f84c",
    "latest": "2026-12-23T18:46:00.000Z",
    "reports": [
@@ -118,18 +99,6 @@
      "title": "L-Istrina minn Ta’ Qali din is-sena: il-President iżżur l-aħħar tħejjijiet",
      "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76908/listrina_minn_ta_qali_din_issena_ilpresident_iur_laar_tejjijiet",
      "published": "2026-12-23T18:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7d462f1101",
-   "latest": "2026-12-23T18:12:52.000Z",
-   "reports": [
-    {
-     "outlet": "mt-gozo",
-     "title": "Gozo: Franco Mercieca must reverse eco-tax measure – PN",
-     "url": "https://gozo.news/129614/gozo-franco-mercieca-must-reverse-eco-tax-measure-pn/",
-     "published": "2026-12-23T18:12:52.000Z"
     }
    ]
   },
@@ -146,38 +115,26 @@
    ]
   },
   {
-   "id": "s-2d3d6a2523",
-   "latest": "2026-12-23T17:37:46.000Z",
+   "id": "s-335b5e8641",
+   "latest": "2026-12-23T17:16:00.000Z",
    "reports": [
     {
-     "outlet": "mt-newsbook",
-     "title": "Keep some cash, but no need for panic – Malta bankers",
-     "url": "https://newsbook.com.mt/en/keep-some-cash-but-no-need-for-panic-malta-bankers/",
-     "published": "2026-12-23T17:37:46.000Z"
+     "outlet": "mt-illum",
+     "title": "Pulizija għall-Komunità jqassmu rigali tal-Milied lit-tfal fiċ-ċentru tal-AWAS f’Ħal Far",
+     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76906/pulizija_gallkomunit_jqassmu_rigali_talmilied_littfal_fientru_talawas_fal_far",
+     "published": "2026-12-23T17:16:00.000Z"
     }
    ]
   },
   {
-   "id": "s-8636330e55",
-   "latest": "2026-12-23T17:10:10.000Z",
+   "id": "s-8c227b0073",
+   "latest": "2026-12-23T16:32:00.000Z",
    "reports": [
     {
-     "outlet": "mt-shift",
-     "title": "Clyde Caruana widens cash deficit by 32 per cent in a year",
-     "url": "https://theshiftnews.com/2026/12/23/clyde-caruana-widens-cash-deficit-by-32-per-cent-in-a-year/",
-     "published": "2026-12-23T17:10:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1f06280702",
-   "latest": "2026-12-23T16:34:31.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook",
-     "title": "Woman jailed for defrauding elderly man of €38,000",
-     "url": "https://newsbook.com.mt/en/woman-jailed-for-defrauding-elderly-man-of-e38000/",
-     "published": "2026-12-23T16:34:31.000Z"
+     "outlet": "mt-times",
+     "title": "Keep some cash, but no need to worry about bank safety, association says",
+     "url": "https://timesofmalta.com/article/keep-cash-no-need-worry-bank-safety-association-says.1139011",
+     "published": "2026-12-23T16:32:00.000Z"
     }
    ]
   },
@@ -194,18 +151,6 @@
    ]
   },
   {
-   "id": "s-55725eb7d7",
-   "latest": "2026-12-23T14:34:01.000Z",
-   "reports": [
-    {
-     "outlet": "mt-gozo",
-     "title": "Sunny spells, cool temperatures, showers and strong winds for Christmas",
-     "url": "https://gozo.news/129611/sunny-spells-cool-temperatures-showers-and-strong-winds-for-christmas/",
-     "published": "2026-12-23T14:34:01.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-c61fbae1e7",
    "latest": "2026-12-23T14:04:36.000Z",
    "reports": [
@@ -218,6 +163,30 @@
    ]
   },
   {
+   "id": "s-a7fdea0aca",
+   "latest": "2026-12-23T13:52:59.000Z",
+   "reports": [
+    {
+     "outlet": "mt-lovin",
+     "title": "Tourism Minister Franco Mercieca To Put Medical Career On Hold While In Office",
+     "url": "https://lovinmalta.com/news/local/tourism-minister-franco-mercieca-to-put-medical-career-on-hold-while-in-office/",
+     "published": "2026-12-23T13:52:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e1bcc794bb",
+   "latest": "2026-12-23T13:36:56.000Z",
+   "reports": [
+    {
+     "outlet": "mt-lovin",
+     "title": "Man Accused Of Assaulting Police Officers In Valletta Brawl Granted Bail",
+     "url": "https://lovinmalta.com/court/man-accused-of-assaulting-police-officers-in-valletta-brawl-granted-bail/",
+     "published": "2026-12-23T13:36:56.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-a80d013515",
    "latest": "2026-12-23T13:29:00.000Z",
    "reports": [
@@ -226,6 +195,30 @@
      "title": "Europe bets on factory know-how in AI robot race against US, China",
      "url": "https://cde.news/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china/",
      "published": "2026-12-23T13:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8285c063e0",
+   "latest": "2026-12-23T13:13:19.000Z",
+   "reports": [
+    {
+     "outlet": "mt-businessnow",
+     "title": "Malta records EU’s lowest share of electricity from renewable sources in Q3 of 2026",
+     "url": "https://businessnow.mt/malta-records-eus-lowest-share-of-electricity-from-renewable-sources-in-q3-of-2026/",
+     "published": "2026-12-23T13:13:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-598ab09111",
+   "latest": "2026-12-23T12:29:02.000Z",
+   "reports": [
+    {
+     "outlet": "mt-cde",
+     "title": "Spain boycotts 2027 Eurovision contest over Israel’s presence",
+     "url": "https://cde.news/spain-boycotts-2027-eurovision-contest-over-israels-presence/",
+     "published": "2026-12-23T12:29:02.000Z"
     }
    ]
   },
@@ -250,6 +243,18 @@
      "title": "Gozo’s GDP surpasses €1 billion as employment on the island continues to grow",
      "url": "https://maltabusinessweekly.com/gozos-gdp-surpasses-e1-billion-as-employment-on-the-island-continues-to-grow/31443/",
      "published": "2026-12-22T15:12:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5dca0f6dd5",
+   "latest": "2026-12-22T13:02:20.000Z",
+   "reports": [
+    {
+     "outlet": "mt-maltaceos",
+     "title": "‘An achievement of which we can all be proud’ – David Curmi as KM Malta Airlines ranks 19th globally",
+     "url": "https://maltaceos.mt/an-achievement-of-which-we-can-all-be-proud-david-curmi-as-km-malta-airlines-ranks-19th-globally/",
+     "published": "2026-12-22T13:02:20.000Z"
     }
    ]
   }
