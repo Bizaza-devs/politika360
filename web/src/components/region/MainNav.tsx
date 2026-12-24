@@ -12,6 +12,7 @@ export function NavLinks({ className }: { className: string }) {
     [country === "HU" ? "/#friss" : newsPath(country), "Hírek"],
     ["/orszagok/", "Országok"],
     [peoplePath(country, lang), "Politikusok"],
+    ["/foldgomb/", "Földgömb"],
     ["/alapok/", "Alapok"],
     ["/eu/", "EU-térkép"],
     ["/kviz/", "Kvíz"],
