@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "MK",
- "generatedAt": "2026-12-24T08:17:52.381Z",
- "translatedAt": "2026-12-24T08:17:52.381Z",
+ "generatedAt": "2026-12-25T15:12:44.632Z",
+ "translatedAt": "2026-12-25T15:12:44.632Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -96,8 +96,130 @@
    "url": "https://faktor.mk"
   }
  ],
- "failed": [],
+ "failed": [
+  "mk-netpress",
+  "mk-faktor"
+ ],
  "stories": [
+  {
+   "id": "s-81faf1a239",
+   "titleHu": "Felfüggesztették a korrupcióval gyanúsított Faton Azizi ügyészt",
+   "summaryHu": "Nenad Szaveski köztársasági főügyész határozatot hozott Faton Azizi felfüggesztéséről az Organizált Bűnözés és Korrupció Elleni Ügyészségről.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T14:59:19.000Z",
+   "reports": [
+    {
+     "outlet": "mk-republikaen",
+     "title": "Chief prosecutor Saveski suspends corrupt prosecutor Azizi",
+     "url": "https://english.republika.mk/macedonia/chief-prosecutor-saveski-suspends-corrupt-prosecutor-azizi/",
+     "published": "2026-12-24T23:54:13.000Z"
+    },
+    {
+     "outlet": "mk-alszat",
+     "title": "Azizi suspendohet, por ende nuk ka iniciativë për shkarkimin e tij",
+     "url": "https://alsat.mk/azizi-suspendohet-por-ende-nuk-ka-iniciative-per-shkarkimin-e-tij/",
+     "published": "2026-12-25T14:59:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5e36d7a82b",
+   "titleHu": "Óránkénti húsz kilométeres sebességkorlátozást vezettek be a Gradsko és Prilep közötti hídon",
+   "summaryHu": "A Makedonija Pat közvállalat tájékoztatása szerint az A1-es útvonalon, a Troszaci falu melletti hídon korlátozták a járművek sebességét, és a helyszínen megfelelő jelzést helyeztek el.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T14:57:10.000Z",
+   "reports": [
+    {
+     "outlet": "mk-kurir",
+     "title": "Ограничена брзината на 20 километри на час на мостот кај Тројаци на патот Градско-Прилеп",
+     "url": "https://kurir.mk/vesti/makedonija/ogranichena-brzinata-na-20-kilometri-na-chas-na-mostot-kaj-trojatsi-na-patot-gradsko-prilep/",
+     "published": "2026-12-25T14:57:10.000Z"
+    },
+    {
+     "outlet": "mk-mia",
+     "title": "Ограничена брзината на 20 километри на час на мостот кај Тројаци на патот Градско – Прилеп",
+     "url": "https://mia.mk/story/%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B0-%D0%B1%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-20-%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8-%D0%BD%D0%B0-%D1%87%D0%B0%D1%81-%D0%BD%D0%B0-%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%82-%D0%BA%D0%B0%D1%98-%D1%82%D1%80%D0%BE%D1%98%D0%B0%D1%86%D0%B8-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%82%D0%BE%D1%82-%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE-%E2%80%93-%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D0%BFBai",
+     "published": "2026-12-25T14:48:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-40387058d6",
+   "titleHu": "Hatvanhat millió euró áll rendelkezésre a mezőgazdászok számára az IPARD 3 programból",
+   "summaryHu": "Megnyílt az IPARD 3 program idei első felhívása, amelyen keresztül a pénzek a mezőgazdászok, élelmiszer-termelők és -feldolgozók számára érhetők el a vidéki térségek fejlesztésére.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T14:49:22.000Z",
+   "reports": [
+    {
+     "outlet": "mk-telma",
+     "title": "Видео | Достапни 66 милиони евра за земјоделците – отворен првиот повик на ИПАРД 3 програмата",
+     "url": "https://telma.com.mk/%d0%b2%d0%b5%d1%81%d1%82%d0%b8/makedonija/dostapni-66-milioni-evra-za-zemjodelczite-otvoren-prviot-povik-na-ipard-3-programata/",
+     "published": "2026-12-25T14:49:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-61583a591b",
+   "titleHu": "Építkezési balesetben meghalt egy huszonnyolc éves munkás Batinci faluban",
+   "summaryHu": "Egy huszonnyolc éves férfi építési munkák közben egy ház emeletéről egy törmelékkel megrakott teherautóra zuhant, és a helyszínen életét vesztette.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T14:42:53.000Z",
+   "reports": [
+    {
+     "outlet": "mk-kurir",
+     "title": "Трагедија: Почина млад скопјанец, паднал од спрат од куќа во камион",
+     "url": "https://kurir.mk/vesti/hronika/tragedija-pochina-mlad-skopjanets-padnal-od-sprat-od-kuka-vo-kamion/",
+     "published": "2026-12-25T14:29:59.000Z"
+    },
+    {
+     "outlet": "mk-libertasz",
+     "title": "Трагедија во Батинци: 28-годишен работник паднал од куќа во камион со шут и починал",
+     "url": "https://libertas.mk/%d1%82%d1%80%d0%b0%d0%b3%d0%b5%d0%b4%d0%b8%d1%98%d0%b0-%d0%b2%d0%be-%d0%b1%d0%b0%d1%82%d0%b8%d0%bd%d1%86%d0%b8-28-%d0%b3%d0%be%d0%b4%d0%b8%d1%88%d0%b5%d0%bd-%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%bd%d0%b8/",
+     "published": "2026-12-25T14:18:13.000Z"
+    },
+    {
+     "outlet": "mk-szlobodenpecsat",
+     "title": "Трагедија во Батинци: 28-годишен работник падна од куќа во камион со шут и почина",
+     "url": "https://www.slobodenpecat.mk/tragedija-vo-batinci-28-godishen-rabotnik-padna-od-kukja-vo-kamion-so-shut-i-pochina/",
+     "published": "2026-12-25T14:42:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d0932b1946",
+   "titleHu": "Új szenzorokat és olvasókat biztosítottak a cukorbetegek számára",
+   "summaryHu": "Az Endokrinológiai, Anyagcsere- és Anyagcsere-betegségek Klinikáján 350 szenzort és 60 FreeStyle Libre olvasót biztosítottak a glükózszint folyamatos nyomon követésére.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T14:23:12.000Z",
+   "reports": [
+    {
+     "outlet": "mk-makfax",
+     "title": "Клековски: Обезбедени нови сензори и читачи за следење гликоза за пациентите со дијабетес",
+     "url": "https://makfax.com.mk/makedonija/klekovski-obezbedeni-novi-senzori-i-chitachi-za-sledenje-glikoza-za-pacientite-so-dijabetes/",
+     "published": "2026-12-25T14:21:16.000Z"
+    },
+    {
+     "outlet": "mk-kurir",
+     "title": "Обезбедени нови сензори и читачи за континуирано следење гликоза за пациентите со дијабетес",
+     "url": "https://kurir.mk/vesti/makedonija/obezbedeni-novi-senzori-i-chitachi-za-kontinuirano-sledene-glikoza-za-patsientite-so-dijabetes/",
+     "published": "2026-12-25T14:23:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-65967397e0",
+   "titleHu": "Teljesen fedezte a hazai bruttó fogyasztást az októberi hazai áramtermelés",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T12:55:39.000Z",
+   "reports": [
+    {
+     "outlet": "mk-novamakedonija",
+     "title": "Домашното производство на струја во октомври ја покрило целата бруто-домашна потрошувачка",
+     "url": "https://novamakedonija.com.mk/ekonomija/domashnoto-proizvodstvo-na-struja-vo-oktomvri-ja-pokrilo-celata-bruto-domashna-potroshuvachka/",
+     "published": "2026-12-25T12:55:39.000Z"
+    }
+   ]
+  },
   {
    "id": "s-c4ed6dedaa",
    "titleHu": "Nyugdíjszolgálati idő vásárlása a törvényes minimumért",

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-24T08:17:52.381Z",
- "translatedAt": "2026-12-24T08:17:52.381Z",
+ "generatedAt": "2026-12-25T15:12:44.632Z",
+ "translatedAt": "2026-12-25T15:12:44.632Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,9 +62,85 @@
   }
  ],
  "failed": [
+  "bg-24chasa",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-2a716cfdbf",
+   "titleHu": "Kínai hajók áthaladását engedélyezték az Ormuzi-szorosban",
+   "summaryHu": "Az amerikai tengeri blokád ellenére kínai hajók haladhatnak át az Ormuzi-szoroson a parlament elnöke szerint.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-25T15:10:45.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Иран пусна китайски кораби през Ормузкия проток въпреки американската блокада",
+     "url": "https://offnews.bg/sviat/iran-pusna-kitajski-korabi-prez-ormuzkia-protok-vapreki-amerikanskata-881156.html",
+     "published": "2026-12-25T14:32:00.000Z"
+    },
+    {
+     "outlet": "bg-fakti",
+     "title": "Войната с Иран пренарежда световния енергиен пазар",
+     "url": "https://fakti.bg/biznes/1114771-voinata-s-iran-prenarejda-svetovnia-energien-pazar",
+     "published": "2026-12-25T15:10:45.000Z"
+    },
+    {
+     "outlet": "bg-vestibg",
+     "title": "Иран отвори специален коридор за Китай в Ормузкия проток, въпреки блокадата на САЩ",
+     "url": "https://www.vesti.bg/sviat/iran-otvori-specialen-koridor-za-kitaj-v-ormuzkiia-protok-vypreki-blokadata-na-sasht-6280030",
+     "published": "2026-12-25T13:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-79eb6acbf7",
+   "titleHu": "Rakétamaradványokat találtak Romániában",
+   "summaryHu": "Mehedinți megyében, egy temetőben talált fém maradványokat vizsgálnak a katonai hatóságok.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-25T14:39:04.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "Откриха предполагаеми останки от ракета в Румъния",
+     "url": "https://www.vesti.bg/sviat/otkriha-predpolagaemi-ostanki-ot-raketa-v-rumyniia-6280029",
+     "published": "2026-12-25T12:43:00.000Z"
+    },
+    {
+     "outlet": "bg-focus",
+     "title": "Oткриха предполагаеми отломки от ракета в Румъния",
+     "url": "https://www.focus-news.net/novini/mejdunarodni/Otkriha-predpolagaemi-otlomki-ot-raketa-v-Rumuniya-3077348",
+     "published": "2026-12-25T14:39:04.000Z"
+    },
+    {
+     "outlet": "bg-dnes",
+     "title": "Откриха останки от ракета, изстреляна от F-16, в гробище в Румъния",
+     "url": "https://www.dnes.bg/a/2-svyat/747117-otkriha-ostanki-ot-raketa-izstrelyana-ot-f-16-v-grobishte-v-rumaniya",
+     "published": "2026-12-25T14:02:00.000Z"
+    },
+    {
+     "outlet": "bg-actualno",
+     "title": "В румънския окръг Мехединц са открити предполагаеми отломки от ракета",
+     "url": "https://www.actualno.com/europe/v-rumynskija-okryg-mehedinc-sa-otkriti-predpolagaemi-otlomki-ot-raketa-news_2679698.html",
+     "published": "2026-12-25T12:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9db8f5e7c5",
+   "titleHu": "Harmincöt ittas vagy drogos sofőrt szűrt ki a rendőrség",
+   "summaryHu": "Országos rendőrségi akcióban huszonnégy ittasan és tizenegy kábítószer hatása alatt volán mögé ülő sofőrt igazoltattak a rendőrök.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T13:23:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "24 пияни и 11 дрогирани шофьори хвана полицията при спецакция в страната",
+     "url": "https://offnews.bg/112/24-piani-i-11-drogirani-shofiori-hvana-politciata-pri-spetcaktcia-v-st-881153.html",
+     "published": "2026-12-25T13:23:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-18eb29f25b",
    "titleHu": "Feltételes bízonságot kapott egy ittas ukrán teherautó-sofőr",

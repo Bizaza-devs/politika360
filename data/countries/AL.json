@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "AL",
- "generatedAt": "2026-12-24T08:17:52.381Z",
- "translatedAt": "2026-12-24T08:17:52.381Z",
+ "generatedAt": "2026-12-25T15:12:44.632Z",
+ "translatedAt": "2026-12-25T15:12:44.632Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -32,9 +32,84 @@
   }
  ],
  "failed": [
-  "al-reporteral"
+  "al-tiranatimes"
  ],
  "stories": [
+  {
+   "id": "s-3658a596e6",
+   "titleHu": "Albánia kifejezte szolidaritását Finnországgal a légtérsértés miatt",
+   "summaryHu": "Az Európai és Külügyminisztérium teljes körű szolidaritását fejezte ki a NATO-szövetséges Finnországgal.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-25T12:25:33.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "Shqipëria shpreh solidaritetin me Finlandën pas shkeljes së hapësirës së saj ajrore",
+     "url": "https://ata.gov.al/2026/12/25/shqiperia-shpreh-solidaritetin-me-finlanden-pas-shkeljes-se-hapesires-se-saj-ajrore/",
+     "published": "2026-12-25T12:25:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-48833d2ce0",
+   "titleHu": "Január 7-én hallgatja meg a KLP a legfőbb ügyész jelöltjeit",
+   "summaryHu": "A Legfelsőbb Ügyészségi Tanács négy jelölttel készít interjút.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T12:14:56.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "KLP zhvillon më 7 janar intervistat me katër kandidatët për Prokuror të Përgjithshëm",
+     "url": "https://ata.gov.al/2026/12/25/klp-zhvillon-me-7-janar-intervistat-me-kater-kandidatet-per-prokuror-te-pergjithshem/",
+     "published": "2026-12-25T12:14:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2eafb07980",
+   "titleHu": "A Alkotmánybíróság kötelezte a parlamentet az IPARD-alapok vizsgálóbizottságának felállítására",
+   "summaryHu": "Az Alkotmánybíróság csütörtökön elfogadta a Demokrata Párt 48 képviselőjének kérelmét.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T18:18:51.000Z",
+   "reports": [
+    {
+     "outlet": "al-reporteral",
+     "title": "Kushtetuesja urdhëron Kuvendin që të ngrejë komision hetimor për fondet IPARD",
+     "url": "https://www.reporter.al/2026/12/24/kushtetuesja-urdheron-kuvendin-qe-te-ngreje-komision-hetimor-per-fondet-ipard/",
+     "published": "2026-12-24T18:18:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-84e3a6c34c",
+   "titleHu": "A különleges bíróság elfogadta a SPAK bizonyítékait Ilir Meta ügyében",
+   "summaryHu": "A GJKKO csütörtökön közzétette közbenső döntését, de elutasította Edi Rama tanúkénti meghallgatását.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T17:56:47.000Z",
+   "reports": [
+    {
+     "outlet": "al-reporteral",
+     "title": "Gjyqi i Metës: GJKKO pranon provat e SPAK, por refuzon Ramën si dëshmitar",
+     "url": "https://www.reporter.al/2026/12/24/gjyqi-i-metes-gjkko-pranon-provat-e-spak-por-refuzon-ramen-si-deshmitar/",
+     "published": "2026-12-24T17:56:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9fc966fadc",
+   "titleHu": "Földet foglalt le a vlorai ügyészség Dhermi térségében",
+   "summaryHu": "A vlorai ügyészség 38,36 hektár földet foglalt le Dhermiben egy 2024-ben indult nyomozás keretében.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T15:08:01.000Z",
+   "reports": [
+    {
+     "outlet": "al-reporteral",
+     "title": "Sekuestrohet në Dhërmi toka që përplasi biznesmenët e resorteve",
+     "url": "https://www.reporter.al/2026/12/24/sekuestrohet-ne-dhermi-toka-qe-perplasi-biznesmenet-e-resorteve/",
+     "published": "2026-12-24T15:08:01.000Z"
+    }
+   ]
+  },
   {
    "id": "s-f81b712242",
    "titleHu": "Erion Veliaj bemutatta Tirana 2027-es költségvetését",

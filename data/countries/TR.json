@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "TR",
- "generatedAt": "2026-12-24T08:17:52.381Z",
- "translatedAt": "2026-12-24T08:17:52.381Z",
+ "generatedAt": "2026-12-25T15:12:44.632Z",
+ "translatedAt": "2026-12-25T15:12:44.632Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,145 @@
    "url": "https://medyascope.tv"
   }
  ],
- "failed": [],
+ "failed": [
+  "tr-dailysabah"
+ ],
  "stories": [
+  {
+   "id": "s-2b7716a827",
+   "titleHu": "Nem engedték szabadon a leváltott beykozi polgármestert",
+   "summaryHu": "A bíróság a 9. tárgyaláson is meghosszabbította Alaattin Köseler letartóztatását, és az igazságügyi szakértői jelentésre várva február 8-ára halasztotta a tárgyalást.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T15:04:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-cumhuriyet",
+     "title": "Beykoz Belediyesi davası: Başkan Alaattin Köseler’e yine tahliye çıkmadı",
+     "url": "https://www.cumhuriyet.com.tr/siyaset/beykoz-belediyesi-davasi-baskan-alaattin-koseler-e-yine-tahliye-cikmadi-2568094",
+     "published": "2026-12-25T15:04:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0cfdee7ab7",
+   "titleHu": "Leállították a hajóforgalmat a Boszporuszon",
+   "summaryHu": "A Fekete-tengeren megtámadott teherhajó miatt két irányban felfüggesztették a hajóforgalmat az Isztambuli-szorosban.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T14:59:28.000Z",
+   "reports": [
+    {
+     "outlet": "tr-diken",
+     "title": "Saldırıya uğrayan gemi nedeniyle İstanbul Boğazı'nda trafik askıda",
+     "url": "https://www.diken.com.tr/saldiriya-ugrayan-gemi-nedeniyle-istanbul-bogazinda-trafik-askida/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saldiriya-ugrayan-gemi-nedeniyle-istanbul-bogazinda-trafik-askida",
+     "published": "2026-12-25T14:59:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1ac74d6858",
+   "titleHu": "Első próbarepülését teljesítette a KAAN vadászgép",
+   "summaryHu": "A KAAN lopakodó vadászgép második prototípusa végrehajtotta első, 15 perces repülését, amelyet Recep Tayyip Erdoğan is méltatott.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T14:28:25.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Landmark flight for Turkey’s homemade fighter jet",
+     "url": "https://www.turkishminute.com/2026/12/25/landmark-flight-for-turkeys-homemade-fighter-jet/",
+     "published": "2026-12-25T03:57:21.000Z"
+    },
+    {
+     "outlet": "tr-hurriyet",
+     "title": "AK Parti'li Zorlu: KAAN Türk milletinin aklının gök kubbedeki zaferi olmuştur",
+     "url": "https://www.hurriyet.com.tr/gundem/ak-partili-zorlu-kaan-turk-milletinin-aklinin-gok-kubbedeki-zaferi-olmustur-43427109",
+     "published": "2026-12-25T14:28:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-859031f814",
+   "titleHu": "Elhalasztották Ekrem İmamoğlu tárgyalását",
+   "summaryHu": "Ekrem İmamoğlu bíróság elé állt a YÖK tagjai személyes adatainak közzététele miatt indult per első tárgyalásán. A bíróság a pert május 28-ára halasztotta.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T14:10:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-evrensel",
+     "title": "İmamoğlu'nun yeni davasının ilk duruşması görüldü: \"Ben şikayetçi oldum ama onlar mağdur, ben sanığım\"",
+     "url": "https://www.evrensel.net/haber/6015578/imamoglu-nun-yeni-davasinin-ilk-durusmasi-goruldu-ben-sikayetci-oldum-ama-onlar-magdur-ben-sanigim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-25T14:10:00.000Z"
+    },
+    {
+     "outlet": "tr-sabah",
+     "title": "İmamoğlu'nun 'YDK üyelerini hedef gösterme' davası ertelendi!",
+     "url": "https://www.sabah.com.tr/gundem/2026/12/25/imamoglunun-ydk-uyelerini-hedef-gosterme-davasi-ertelendi",
+     "published": "2026-12-25T13:06:15.000Z"
+    },
+    {
+     "outlet": "tr-medyascope",
+     "title": "Ekrem İmamoğlu’na “KVKK” davası: “Bu düzeni değiştireceğiz, kurumlara yeniden liyakati getireceğiz”",
+     "url": "https://medyascope.tv/2026/12/25/kvkk-davasi-ekrem-imamoglu-savunma-yapti-durusma-ertelendi/",
+     "published": "2026-12-25T12:53:46.000Z"
+    },
+    {
+     "outlet": "tr-hurriyet",
+     "title": "İmamoğlu'nun 'kişisel veri' davası ertelendi",
+     "url": "https://www.hurriyet.com.tr/gundem/imamoglunun-kisisel-veri-davasi-ertelendi-43426985",
+     "published": "2026-12-25T13:06:32.000Z"
+    },
+    {
+     "outlet": "tr-trthaber",
+     "title": "İmamoğlu'nun kişisel verileri hukuka aykırı olarak yaymak suçundan yargılanmasına başlandı",
+     "url": "https://www.trthaber.com/haber/gundem/imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi-967880.html",
+     "published": "2026-12-25T11:32:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8c8d251d30",
+   "titleHu": "A Diyanet bírálta az újévi ünnepségeket",
+   "summaryHu": "A vallási ügyek igazgatósága által kiadott pénteki imában az szerepel, hogy az újév előtti díszítéseknek és ünnepségeknek nincs helyük az iszlám hitben és a török kultúrában.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T13:52:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-cumhuriyet",
+     "title": "Yılbaşı kutlamaları Diyanet'in hedefinde: 'İnancımızda ve kültürümüzde yeri olmayan semboller, kimliğimizle bağdaşmayan eğlenceler'",
+     "url": "https://www.cumhuriyet.com.tr/siyaset/yilbasi-kutlamalari-diyanet-in-hedefinde-inancimizda-ve-kulturumuzde-yeri-olmayan-semboller-kimligimizle-bagdasmayan-eglenceler-2568077",
+     "published": "2026-12-25T13:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c30df14375",
+   "titleHu": "Változtak a szabályok a használt autók piacán",
+   "summaryHu": "A hivatalos közlönyben megjelent rendelet értelmében a hat hónapos értékesítési korlátozást négy hónapra csökkentették, a hatezer kilométeres feltételt pedig teljesen eltörölték.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T13:26:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-haberturk",
+     "title": "İkinci el otomobilde kurallar değişti",
+     "url": "https://www.haberturk.com/ekonomi/ikinci-el-otomobil-satisinda-6-ay-6-bin-kilometre-sarti-degisti-3937673",
+     "published": "2026-12-25T13:26:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d52341d6fe",
+   "titleHu": "Cselekvési tervet írt alá Törökország és Üzbegisztán",
+   "summaryHu": "Törökország és Üzbegisztán egy 83 pontos cselekvési tervet írt alá Ankarában azzal a céllal, hogy a két ország közötti kereskedelmi volumen tízmilliárd dollárra növekedjen.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T14:17:56.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Turkey, Uzbekistan sign 83-point action plan targeting $10 billion in trade",
+     "url": "https://www.turkishminute.com/2026/12/24/turkey-uzbekistan-sign-83-point-action-plan-targeting-10-billion-in-trade/",
+     "published": "2026-12-24T14:17:56.000Z"
+    }
+   ]
+  },
   {
    "id": "s-ecd2ae2452",
    "titleHu": "Adalet Bakanı Gürlek'ten Yargıda Birlik Derneği'ne ziyaret",

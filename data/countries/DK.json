@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DK",
- "generatedAt": "2026-12-24T08:17:52.381Z",
- "translatedAt": "2026-12-24T08:17:52.381Z",
+ "generatedAt": "2026-12-25T15:12:44.632Z",
+ "translatedAt": "2026-12-25T15:12:44.632Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,139 @@
    "url": "https://www.version2.dk"
   }
  ],
- "failed": [],
+ "failed": [
+  "dk-cphpost",
+  "dk-arbejderen",
+  "dk-denkorteavis",
+  "dk-thelocaldenmark"
+ ],
  "stories": [
+  {
+   "id": "s-2b15c8b64d",
+   "titleHu": "Lopott holmival teli házat talált a rendőrség",
+   "summaryHu": "Négy embert letartóztattak egy északnyugat-jütlandi faluban, miután egy kulcs elvezette a nyomozókat a lopott áruk raktárához.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T14:52:32.000Z",
+   "reports": [
+    {
+     "outlet": "dk-politiken",
+     "title": "Hus i landsby var proppet med tyvekoster",
+     "url": "https://politiken.dk/danmark/art11112496/Hus-i-landsby-var-proppet-med-tyvekoster",
+     "published": "2026-12-25T14:52:32.000Z"
+    },
+    {
+     "outlet": "dk-berlingske",
+     "title": "Hus i landsby var proppet med tyvekoster",
+     "url": "https://www.berlingske.dk/indland/hus-i-landsby-var-proppet-med-tyvekoster?referrer=RSS",
+     "published": "2026-12-25T14:18:46.000Z"
+    },
+    {
+     "outlet": "dk-bt",
+     "title": "Hus i landsby var proppet med tyvekoster",
+     "url": "https://www.bt.dk/krimi/hus-i-landsby-var-proppet-med-tyvekoster?referrer=RSS",
+     "published": "2026-12-25T14:18:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1434bba486",
+   "titleHu": "Dánia is képes lenne lelőni egy orosz rakétát",
+   "summaryHu": "Jeppe Bruus forsvarsminiszter hangsúlyozta, hogy Dánia rendelkezik a megfelelő kapacitással és felszereléssel egy finnországihoz hasonló rakéta lelövésére.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-25T14:46:51.000Z",
+   "reports": [
+    {
+     "outlet": "dk-borsen",
+     "title": "Formodet russisk missil skudt ned i Finland – få overblikket og reaktionerne her",
+     "url": "https://borsen.dk/nyheder/udland/formodet-russisk-missil-skudt-ned-i-finland-fa-overblikket-og-reaktionerne-her",
+     "published": "2026-12-25T14:46:51.000Z"
+    },
+    {
+     "outlet": "dk-berlingske",
+     "title": "Finland: Nedskudt objekt var formentlig russisk missil",
+     "url": "https://www.berlingske.dk/internationalt/finland-nedskudt-objekt-var-formentlig-russisk-missil?referrer=RSS",
+     "published": "2026-12-25T14:12:45.000Z"
+    },
+    {
+     "outlet": "dk-bt",
+     "title": "Finland: Nedskudt objekt var formentlig russisk missil",
+     "url": "https://www.bt.dk/udland/finland-nedskudt-objekt-var-formentlig-russisk-missil-1?referrer=RSS",
+     "published": "2026-12-25T14:12:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ece0cf1c06",
+   "titleHu": "Másodfokon folytatódik a sofőrök peres ügye",
+   "summaryHu": "Fellebbezést nyújtottak be a teherautók platóján megsérült diákok ügyében felmentett sofőrök perében.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T13:21:33.000Z",
+   "reports": [
+    {
+     "outlet": "dk-ekstrabladet",
+     "title": "Ny straffesag mod chauffører for vanvidskørsel med studenter",
+     "url": "https://ekstrabladet.dk/krimi/ny-straffesag-mod-chauffoerer-for-vanvidskoersel-med-studenter/11394351",
+     "published": "2026-12-25T13:10:26.000Z"
+    },
+    {
+     "outlet": "dk-politiken",
+     "title": "Ny straffesag mod chauffører for vanvidskørsel med studenter",
+     "url": "https://politiken.dk/danmark/art11112473/Ny-straffesag-mod-chauff%C3%B8rer-for-vanvidsk%C3%B8rsel-med-studenter",
+     "published": "2026-12-25T13:21:33.000Z"
+    },
+    {
+     "outlet": "dk-berlingske",
+     "title": "Ny straffesag mod chauffører for vanvidskørsel med studenter",
+     "url": "https://www.berlingske.dk/indland/ny-straffesag-mod-chauffoerer-for-vanvidskoersel-med-studenter?referrer=RSS",
+     "published": "2026-12-25T13:04:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-76394eddc7",
+   "titleHu": "Médiaszombat: törvény született a médiaombudsmanról",
+   "summaryHu": "A dán parlament törvényt fogadott el egy médiaombudsman intézményéről.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T13:00:41.000Z",
+   "reports": [
+    {
+     "outlet": "dk-berlingske",
+     "title": "Kan medieombudsmanden få politikerne til at holde sig til fakta?",
+     "url": "https://www.berlingske.dk/kommentatorer/kan-medieombudsmanden-faa-politikerne-til-at-holde-sig-til-fakta?referrer=RSS",
+     "published": "2026-12-25T13:00:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c00e07a5c7",
+   "titleHu": "Csendben leállították a Microsoft-függetlenségi projektet",
+   "summaryHu": "A kormány digitális függetlenségért indított projektjét megfelelő értékelés nélkül félbeszakították.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T07:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "dk-version2",
+     "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
+     "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
+     "published": "2026-12-25T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-14d4ddca6a",
+   "titleHu": "A zöld átállás nem akasztja meg a gazdaságot",
+   "summaryHu": "Lars Aagaard klíminiszter szerint a dán klímacélok nem vetették vissza a dán gazdaságot.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T18:35:11.000Z",
+   "reports": [
+    {
+     "outlet": "dk-dr",
+     "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
+     "url": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
+     "published": "2026-12-24T18:35:11.000Z"
+    }
+   ]
+  },
   {
    "id": "s-f760dcc90c",
    "titleHu": "Adatszivárgás érte a Sunset Boulevard gyorsetteremlánc ügyfeleit",
