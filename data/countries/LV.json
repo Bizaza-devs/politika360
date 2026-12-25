@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LV",
- "generatedAt": "2026-12-24T08:23:50.282Z",
- "translatedAt": "2026-12-24T08:23:50.282Z",
+ "generatedAt": "2026-12-25T20:52:25.180Z",
+ "translatedAt": "2026-12-25T20:52:25.180Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -75,22 +75,97 @@
  "stories": [
   {
    "id": "s-f16f727fb9",
-   "titleHu": "A Főügyészség vizsgálatot indított a Rail Baltica projekttel kapcsolatban",
-   "summaryHu": "A lett Főügyészség vizsgálatot kezdett az állam nevében felvett lehetséges jogellenes pénzügyi kötelezettségvállalások miatt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-24T08:24:03.000Z",
+   "titleHu": "A főügyészség vizsgálatot indított a Rail Baltica ügyében",
+   "summaryHu": "A Főügyészség vizsgálatot indított az állam nevében felvett lehetséges jogellenes pénzügyi kötelezettségek miatt a Rail Baltica projekttel kapcsolatban.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T20:52:34.000Z",
    "reports": [
     {
      "outlet": "lv-pietiek",
      "title": "„Rail Baltica”. Vai „Progresīvajiem” beidzot pienācis ilgi gaidītais brīdis?",
      "url": "https://pietiek.com/raksti/",
-     "published": "2026-12-24T08:24:03.000Z"
+     "published": "2026-12-25T20:52:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-315d3251a4",
+   "titleHu": "Közel egymilliárd eurónyi külföldi befektetést vonzott a LIAA",
+   "summaryHu": "November végéig a LIAA közvetítésével 928 millió euró összegű tervezett külföldi befektetési projektet vonzottak be Lettországba.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T20:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-apollo",
+     "title": "LIAA investīciju piesaistes projektu apjoms sasniedzis teju miljardu eiro",
+     "url": "https://www.apollo.lv/8607461/liaa-investiciju-piesaistes-projektu-apjoms-sasniedzis-teju-miljardu-eiro",
+     "published": "2026-12-25T20:03:00.000Z"
     },
     {
-     "outlet": "lv-bnn",
-     "title": "Latvia’s Prosecutor General’s Office to examine possible unlawful conduct by officials in Rail Baltica project",
-     "url": "https://bnn-news.com/money/latvia-s-prosecutor-general-s-office-to-examine-possible-unlawful-conduct-by-officials-in-rail-baltica-project-2yzwr63",
-     "published": "2026-12-23T13:14:32.000Z"
+     "outlet": "lv-jauns",
+     "title": "Latvija tuvojas miljarda eiro atzīmei: šogad piesaistītie ārvalstu investīciju projekti sola simtiem jaunu darbvietu",
+     "url": "https://jauns.lv/raksts/bizness/744055-latvija-tuvojas-miljarda-eiro-atzimei-sogad-piesaistitie-arvalstu-investiciju-projekti-sola-simtiem-jaunu-darbvietu",
+     "published": "2026-12-25T16:11:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-43f669ff4a",
+   "titleHu": "Fáradtsággal és alvászavarokkal küzd a legtöbb lettországi fiatal",
+   "summaryHu": "A lettországi fiatalok nagy része naponta szembesül fáradtsággal, alvászavarokkal és különböző érzelmi nehézségekkel a 2026-os ifjúságpolitikai monitoring adatai szerint.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T19:39:55.000Z",
+   "reports": [
+    {
+     "outlet": "lv-apollo",
+     "title": "Aptaujā noskaidrots, ar kādām problēmām visbiežāk saskaras Latvijas jaunieši",
+     "url": "https://www.apollo.lv/8607459/aptauja-noskaidrots-ar-kadam-problemam-visbiezak-saskaras-latvijas-jauniesi",
+     "published": "2026-12-25T19:39:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-937f05ac07",
+   "titleHu": "Januárban folytatódik Oskars Zeiza bűnügyének tárgyalása",
+   "summaryHu": "A Rigai Városi Bíróság január 20-án folytatja Oskars Zeiza vállalkozó büntetőügyének tárgyalását, akit szexuális erőszakkal és pornográf anyagok terjesztésével vádolnak.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T18:05:50.000Z",
+   "reports": [
+    {
+     "outlet": "lv-apollo",
+     "title": "Tiesa pēc mēneša turpinās skatīt krimināllietu pret uzņēmēju Oskaru Zeizu",
+     "url": "https://www.apollo.lv/8607442/tiesa-pec-menesa-turpinas-skatit-kriminallietu-pret-uznemeju-oskaru-zeizu",
+     "published": "2026-12-25T18:05:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fe5f103aaf",
+   "titleHu": "Technológiai eszközök karbantartására írt ki közbeszerzést az LSM",
+   "summaryHu": "A Lett Közszolgálati Média technológiai berendezések javítására és karbantartására vonatkozó szolgáltatások biztosítására hirdetett közbeszerzést 117 550 euró értékben.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T17:36:37.000Z",
+   "reports": [
+    {
+     "outlet": "lv-apollo",
+     "title": "LSM par tehnoloģisko iekārtu remonta un apkopes pakalpojumiem tērēs 117 550 eiro",
+     "url": "https://www.apollo.lv/8607435/lsm-par-tehnologisko-iekartu-remonta-un-apkopes-pakalpojumiem-teres-117-550-eiro",
+     "published": "2026-12-25T17:36:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-db556ff017",
+   "titleHu": "Filmmarketing-pályázatot hirdetett a Nemzeti Filmközpont",
+   "summaryHu": "A Nemzeti Filmközpont 2027-es projektpályázatán 300 000 euró áll rendelkezésre a lett filmek marketingjére, a szakemberek továbbképzésére és az iparági rendezvényekre.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T17:03:21.000Z",
+   "reports": [
+    {
+     "outlet": "lv-tvnet",
+     "title": "Nacionālais kino centrs izsludinājis konkursu filmu mārketingam un citiem nozares projektiem",
+     "url": "https://sejas.tvnet.lv/8607428/nacionalais-kino-centrs-izsludinajis-konkursu-filmu-marketingam-un-citiem-nozares-projektiem",
+     "published": "2026-12-25T17:03:21.000Z"
     }
    ]
   },

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "MT",
- "generatedAt": "2026-12-24T08:23:50.282Z",
- "translatedAt": "2026-12-24T08:23:50.282Z",
+ "generatedAt": "2026-12-25T20:52:25.180Z",
+ "translatedAt": "2026-12-25T20:52:25.180Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,10 +62,69 @@
   }
  ],
  "failed": [
-  "mt-shift",
   "mt-gozo"
  ],
  "stories": [
+  {
+   "id": "s-8763643040",
+   "titleHu": "Letartóztattak egy börtönőrt Máltán",
+   "summaryHu": "A rendőrség korrekciós tisztet hallgatott ki annak gyanúja miatt, hogy információkat és üzeneteket továbbított kiemelt kockázatú fogvatartottaknak.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T13:21:25.000Z",
+   "reports": [
+    {
+     "outlet": "mt-illum",
+     "title": "Gwardjan tal-ħabs arrestat fuq suspett li kien jgħaddi informazzjoni lil priġunieri ta’ profil għoli",
+     "url": "https://www.illum.com.mt/ahbarijiet/qrati_u_pulizija/76919/gwardjan_talabs_arrestat_fuq_suspett_li_kien_jgaddi_informazzjoni_lil_priunieri_ta_profil_goli",
+     "published": "2026-12-24T13:21:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-093b12239e",
+   "titleHu": "Málta vezeti az EU-s online vásárlási rangsort",
+   "summaryHu": "Az Eurostat adatai szerint Máltán a legmagasabb a gyakori online vásárlók aránya az Európai Unió huszonhét tagállama közül, amely harminchárom százalékot ér el.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T10:42:41.000Z",
+   "reports": [
+    {
+     "outlet": "mt-lovin",
+     "title": "Malta Tops EU Rankings For Frequent Online Shopping | Lovin Malta",
+     "url": "https://lovinmalta.com/news/local/malta-tops-eu-rankings-for-frequent-online-shopping/",
+     "published": "2026-12-24T10:42:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-87c1430353",
+   "titleHu": "Mérsékelt készpénztartalékot javasol a máltai bankmtszövetség",
+   "summaryHu": "A Máltai Bankárok Szövetsége azt kérte a háztartásoktól és a vállalkozásoktól, hogy tartsanak fenn mérsékelt készpénztartalékot az elektronikus fizetési rendszerek esetleges átmeneti zavarai miatt.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T09:56:03.000Z",
+   "reports": [
+    {
+     "outlet": "mt-themaltabusinessweek",
+     "title": "Malta’s banks urge sensible cash preparedness but reassure public there is no cause for alarm",
+     "url": "https://maltabusinessweekly.com/maltas-banks-urge-sensible-cash-preparedness-but-reassure-public-there-is-no-cause-for-alarm/31468/",
+     "published": "2026-12-24T09:56:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b1089a51ea",
+   "titleHu": "Több mint háromezer új állampolgár Máltán",
+   "summaryHu": "Háromezer-hatszáznegyvenhét új állampolgárral bővült Málta lakossága 2025-ben az útlevél- és egyéb programokon keresztül.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T09:18:50.000Z",
+   "reports": [
+    {
+     "outlet": "mt-shift",
+     "title": "3,647 citizenship entries in year EU court struck down Malta’s golden passport scheme",
+     "url": "https://theshiftnews.com/2026/12/24/3647-citizenship-entries-in-year-eu-court-struck-down-maltas-golden-passport-scheme/",
+     "published": "2026-12-24T09:18:50.000Z"
+    }
+   ]
+  },
   {
    "id": "s-6f8a171928",
    "titleHu": "Óvadék ellenében szabadlábra helyezték a bántalmazással vádolt férfit",

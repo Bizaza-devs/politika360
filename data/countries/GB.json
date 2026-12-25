@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "GB",
- "generatedAt": "2026-12-24T08:23:50.282Z",
- "translatedAt": "2026-12-24T08:23:50.282Z",
+ "generatedAt": "2026-12-25T20:52:25.180Z",
+ "translatedAt": "2026-12-25T20:52:25.180Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,8 +106,117 @@
    "url": "https://unherd.com"
   }
  ],
- "failed": [],
+ "failed": [
+  "gb-thescotsman"
+ ],
  "stories": [
+  {
+   "id": "s-d42a1d292f",
+   "titleHu": "Huszonhét milliárd font elmaradt adót követelt az adóhivatal",
+   "summaryHu": "A társasági adó, az áfa és a munkáltatói adók hátralékai azt mutatják, hogy az Egyesült Királyság nagyon szűkös keretek között működik.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T08:00:47.000Z",
+   "reports": [
+    {
+     "outlet": "gb-guardian",
+     "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+     "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+     "published": "2026-12-25T08:00:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ceb8e2a76b",
+   "titleHu": "Másfél millió fontot költöttek a képviselők rokonai alkalmazására",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T05:00:03.000Z",
+   "reports": [
+    {
+     "outlet": "gb-gbnews",
+     "title": "Taxpayers fork out £1.5million for MPs to hire family members despite crackdown",
+     "url": "https://www.gbnews.com/politics/taxpayers-mps-hire-family-members-crackdown",
+     "published": "2026-12-25T05:00:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7c3b2f0c7a",
+   "titleHu": "Új hatásköröket kaptak a brit katonák a drónok elleni védekezésre",
+   "summaryHu": "A brit katonák szabadabban lőhetnek le drónokat a korlátozott övezetek felett, miután három amerikai erők által is használt RAF-bázis felett repüléstilalmi zónát hirdettek.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T16:07:42.000Z",
+   "reports": [
+    {
+     "outlet": "gb-channel4news",
+     "title": "UK government approves new powers for military drone defence",
+     "url": "https://www.channel4.com/news/uk-government-approves-new-powers-for-military-drone-defence",
+     "published": "2026-12-24T16:07:42.000Z"
+    },
+    {
+     "outlet": "gb-bbc",
+     "title": "Drone restrictions introduced at over 150 UK defence sites",
+     "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T09:11:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1c0242ce1b",
+   "titleHu": "Feketelistára tette a Reform UK a gyermekbiztost és több jótékonysági szervezetet",
+   "summaryHu": "A Reform UK olyan szervezeteket tiltott le, mint az Oxfam, a Shelter és a gyermekbiztos hivatala egy esetleges kormányra kerülés esetére.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T16:00:27.000Z",
+   "reports": [
+    {
+     "outlet": "gb-guardian",
+     "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+     "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+     "published": "2026-12-24T16:00:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c0c07ac768",
+   "titleHu": "Ötvenezer fontos nyomravezetői díjat tűztek ki az ellopott katonai érmekért",
+   "summaryHu": "Al Carns volt fegyveres erökért felelős miniszter reméli, hogy a jutalom hatására a tolvajok feladják egymást.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T14:44:00.000Z",
+   "reports": [
+    {
+     "outlet": "gb-bbc",
+     "title": "Medal thieves are scum of the earth, MP Carns says",
+     "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T12:32:28.000Z"
+    },
+    {
+     "outlet": "gb-express",
+     "title": "Al Carns issues heartbreaking update on the theft of his war medals days before Xmas",
+     "url": "https://www.express.co.uk/news/politics/2276901/Al-Carns-war-medals-Labour-thieves-Dorset-military-cross",
+     "published": "2026-12-24T14:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-af31f52a87",
+   "titleHu": "Terrorizmussal vádolta meg Ben Wallace volt brit védelmi minisztert egy orosz katonai bíróság",
+   "summaryHu": "Sir Ben Wallacet távollétében terrortámogatással vádolja egy orosz bíróság.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-24T13:15:02.000Z",
+   "reports": [
+    {
+     "outlet": "gb-ft",
+     "title": "Ben Wallace charged with terrorism by Russian military court",
+     "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+     "published": "2026-12-24T13:15:02.000Z"
+    },
+    {
+     "outlet": "gb-mirror",
+     "title": "Putin blasted as ex-UK minister summoned to Russian court on terrorism charge",
+     "url": "https://www.mirror.co.uk/news/politics/vladimir-putin-ben-wallace-terrorism-38009852",
+     "published": "2026-12-24T10:33:36.000Z"
+    }
+   ]
+  },
   {
    "id": "s-c0be90c3a0",
    "titleHu": "Több gyermek vállalására szólított fel Bridget Phillipson",
