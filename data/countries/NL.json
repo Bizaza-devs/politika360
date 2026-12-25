@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NL",
- "generatedAt": "2026-12-24T08:11:36.077Z",
- "translatedAt": "2026-12-24T08:11:36.077Z",
+ "generatedAt": "2026-12-25T07:37:20.612Z",
+ "translatedAt": "2026-12-25T07:37:20.612Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -79,18 +79,75 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-dca7dd0352",
-   "titleHu": "Tizenöt milliárd euróra nőtt a holland államháztartási hiány",
-   "summaryHu": "A holland kormány tizenöt milliárd euróval költött többet, mint amennyit bevételezett az év első három negyedévében a Központi Statisztikai Hivatal jelentése szerint.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T08:53:01.000Z",
+   "id": "s-24c1f327ea",
+   "titleHu": "A rendőrség ellenreakcióra számít a tűzijátéktilalom miatt",
+   "summaryHu": "A rendőrség számol azzal, hogy a tilalom ellenére sokan fognak tűzijátékot használni.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T07:15:21.000Z",
    "reports": [
     {
      "outlet": "nl-nederlandsdagblad",
-     "title": "Overheidstekort loopt op tot 15 miljard in eerste drie kwartalen",
-     "url": "https://www.nd.nl/varia/varia/1343776/overheidstekort-loopt-op-tot-15-miljard-in-eerste-drie-kwartalen",
-     "published": "2026-12-24T08:53:01.000Z"
+     "title": "Politie houdt rekening met ‘tegenreactie’ vanwege vuurwerkverbod",
+     "url": "https://www.nd.nl/varia/varia/1343850/politie-houdt-rekening-met-tegenreactie-vanwege-vuurwerkverbod",
+     "published": "2026-12-25T07:15:21.000Z"
     },
+    {
+     "outlet": "nl-telegraaf",
+     "title": "Politie verwacht veel vuurwerk ondanks verbod: ’Er wordt mensen iets afgepakt’",
+     "url": "https://www.telegraaf.nl/misdaad/politie-verwacht-veel-vuurwerk-ondanks-verbod-er-wordt-mensen-iets-afgepakt/166737328.html",
+     "published": "2026-12-25T06:20:42.000Z"
+    },
+    {
+     "outlet": "nl-rtlnieuws",
+     "title": "Politie rekent op 'tegenactie' vanwege vuurwerkverbod, maar 'is goed voorbereid'",
+     "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5672510/vuurwerkverbod-politie-tegenreactie-jaarwisseling",
+     "published": "2026-12-25T06:37:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a41a1e26f6",
+   "titleHu": "Új tárolóhelyet keres a Tata Steel a felhalmozódó salak számára",
+   "summaryHu": "A környezetvédelmi kockázatok miatt elrendelt állami tilalom miatt torlódnak fel a termelési melléktermékek.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T14:34:08.000Z",
+   "reports": [
+    {
+     "outlet": "nl-fd",
+     "title": "Berg staalslakken groeit, Tata Steel wil nieuwe opslagplek",
+     "url": "https://fd.nl/bedrijfsleven/1623731/berg-staalslakken-groeit-tata-steel-wil-nieuwe-opslagplek",
+     "published": "2026-12-24T14:34:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f9a3b5e8fb",
+   "titleHu": "A bíróság ítéletet hozott a Meta mesterséges intelligenciával felszerelt szemüvegéről",
+   "summaryHu": "A holland bíróság határozata értelmében a Meta okosszemüvegét le kell venni a holland piacról.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-24T13:35:00.000Z",
+   "reports": [
+    {
+     "outlet": "nl-hetparool",
+     "title": "Klap voor Meta: AI-bril moet van de Nederlandse markt, oordeelt rechter",
+     "url": "https://www.parool.nl/nederland/klap-voor-meta-ai-bril-moet-van-de-nederlandse-markt-oordeelt-rechter~b1fed2ed/",
+     "published": "2026-12-24T13:35:00.000Z"
+    },
+    {
+     "outlet": "nl-ew",
+     "title": "LIVE | Nederland verbiedt verkoop Meta brillen",
+     "url": "https://www.ewmagazine.nl/politiek/2026/04/politiek-nederland-live-1558739/",
+     "published": "2026-12-24T11:25:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5004eee2ac",
+   "titleHu": "Nőtt az államháztartási hiány Hollandiában",
+   "summaryHu": "Az államháztartási hiány 15 milliárd euróra emelkedett az első három negyedévben.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T07:18:43.000Z",
+   "reports": [
     {
      "outlet": "nl-trouw",
      "title": "Overheidstekort loopt op tot 15 miljard in eerste drie kwartalen",
@@ -144,26 +201,6 @@
      "title": "Nederlandse economie groeit met 0,7 procent in derde kwartaal",
      "url": "https://www.nd.nl/varia/varia/1343766/nederlandse-economie-groeit-met-0-7-procent-in-derde-kwartaal",
      "published": "2026-12-24T06:54:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c8050fb56e",
-   "titleHu": "Az egészségügyi kiadások csökkentését szorgalmazza Jetten",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T06:38:43.000Z",
-   "reports": [
-    {
-     "outlet": "nl-metro",
-     "title": "Jetten in interview: volgend jaar moet het mes in zorguitgaven",
-     "url": "https://www.metronieuws.nl/in-het-nieuws/binnenland/2026/12/jetten-zorguitgaven-bezuinigingen-samenwerking-partijen-br/",
-     "published": "2026-12-24T01:58:16.000Z"
-    },
-    {
-     "outlet": "nl-ew",
-     "title": "LIVE | Jetten: het mes moet in de zorguitgaven",
-     "url": "https://www.ewmagazine.nl/politiek/2026/04/politiek-nederland-live-1558739/",
-     "published": "2026-12-24T06:38:43.000Z"
     }
    ]
   },

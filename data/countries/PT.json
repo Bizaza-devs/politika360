@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2026-12-24T08:11:36.077Z",
- "translatedAt": "2026-12-24T08:11:36.077Z",
+ "generatedAt": "2026-12-25T07:37:20.612Z",
+ "translatedAt": "2026-12-25T07:37:20.612Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -81,8 +81,91 @@
    "url": "https://zap.aeiou.pt"
   }
  ],
- "failed": [],
+ "failed": [
+  "pt-dn"
+ ],
  "stories": [
+  {
+   "id": "s-fa56a1c805",
+   "titleHu": "António José Seguro kihirdette a költségvetést, de három norma felülvizsgálatát kérte",
+   "summaryHu": "António José Seguro köztársasági elnök kihirdette a 2027-es állami költségvetést, ugyanakkor az Alkotmánybírósághoz fordult három norma ellenőrzését kérve.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T21:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "Seguro promulga Orçamento. E Harry Potter regressa a Hogwarts",
+     "url": "https://www.publico.pt/2026/12/24/politica/podcast/seguro-promulga-orcamento-harry-potter-regressa-hogwarts-2199378",
+     "published": "2026-12-24T05:30:00.000Z"
+    },
+    {
+     "outlet": "pt-publico",
+     "title": "Mais leve, Marcelo elogia previsibilidade do Orçamento: “Já basta o mundo como está”",
+     "url": "https://www.publico.pt/2026/12/24/politica/reportagem/leve-marcelo-elogia-previsibilidade-orcamento-ja-basta-mundo-2199426",
+     "published": "2026-12-24T21:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1bf5ba8f23",
+   "titleHu": "Az elnök kihirdette az iskolák és kórházak közelében engedélyezett vadászatról szóló törvényt",
+   "summaryHu": "António José Seguro köztársasági elnök kihirdette a vadászati tevékenység jogi keretét módosító diplomát, amely iskolák és kórházak 250 méteres körzetében engedélyezi a vadászatot a vaddisznók állományának ellenőrzésére.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-24T20:14:52.000Z",
+   "reports": [
+    {
+     "outlet": "pt-zap",
+     "title": "Caça passa a ser permitida a 250 metros de escolas e hospitais para controlar javalis",
+     "url": "https://zap.aeiou.pt/caca-passa-a-ser-permitida-a-250-metros-de-escolas-e-hospitais-para-controlar-javalis-782340",
+     "published": "2026-12-24T20:14:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5b568e6181",
+   "titleHu": "A Mistral AI számítástechnikai infrastruktúra kiépítését vizsgálja Portugáliában",
+   "summaryHu": "A francia Mistral AI vállalat érdeklődést mutatott számítástechnikai infrastruktúra portugáliai telepítése iránt, valamint arra, hogy csatlakozzon az európai mesterségesintelligencia-gigagyár pályázatához.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T18:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-theportugalnews",
+     "title": "Mistral AI evaluates investment in computing infrastructure in Portugal",
+     "url": "https://www.theportugalnews.com/news/2026-12-24/mistral-ai-evaluates-investment-in-computing-infrastructure-in-portugal/1136202",
+     "published": "2026-12-24T18:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-712f93bd62",
+   "titleHu": "A kormány 550 igazságügyi tisztviselő felvételét hagyta jóvá",
+   "summaryHu": "A pénzügyminiszter jóváhagyta az 550 igazságügyi tisztviselő felvételét, és az igazságügyi tárca tájékoztatása szerint megkezdődtek a pályázatok előkészületei.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T14:38:40.000Z",
+   "reports": [
+    {
+     "outlet": "pt-eco",
+     "title": "Governo autoriza recrutamento de 550 oficiais de justiça",
+     "url": "https://eco.sapo.pt/2026/12/24/governo-autoriza-recrutamento-de-550-oficiais-de-justica/",
+     "published": "2026-12-24T14:38:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0067fb6bd6",
+   "titleHu": "Helyreállt a Caixa Geral de Depositos online banki szolgáltatása kibertámadás után",
+   "summaryHu": "A Caixa Geral de Depositos helyreállította a hozzáférést a mobilalkalmazásához és a Caixadirecta online banki platformjához csütörtök reggel, miután egy kibertámadás zavart okozott.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T09:56:18.000Z",
+   "reports": [
+    {
+     "outlet": "pt-portugalresident",
+     "title": "Update: CGD restores online banking following cyberattack",
+     "url": "https://www.portugalresident.com/caixa-geral-de-depositos-cyberattack-online-banking-christmas-eve/",
+     "published": "2026-12-24T09:56:18.000Z"
+    }
+   ]
+  },
   {
    "id": "s-8cfc039b04",
    "titleHu": "Új aranyvízumot vezet be Portugália a bevándorlók integrációjának támogatására",

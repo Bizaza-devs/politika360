@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "AT",
- "generatedAt": "2026-12-24T08:17:52.381Z",
- "translatedAt": "2026-12-24T08:17:52.381Z",
+ "generatedAt": "2026-12-25T07:37:20.612Z",
+ "translatedAt": "2026-12-25T07:37:20.612Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -64,12 +64,84 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-ff0e766f70",
-   "titleHu": "Szolidaritási hozzájárulást vizsgálnak az orvostanhallgatók számára",
-   "summaryHu": "Külső szakértői vélemény vizsgálja, hogy jogilag lehetséges-e előnyben részesíteni a felvételi vizsgán azokat, akik ideiglenesen a közegészségügyi rendszerben vállalnak munkát.",
+   "id": "s-4c8fbd4712",
+   "titleHu": "Bővítenék a napközis iskolai szünidei felügyeletet",
+   "summaryHu": "A szövetség, a tartományok és az önkormányzatok abban maradtak, hogy jelentősen kibővítik a napközis iskolákat, és 2031-től ingyenessé teszik a felügyeletet.",
    "topic": "Társadalom",
-   "latest": "2026-12-24T08:05:17.000Z",
+   "latest": "2026-12-25T07:25:26.000Z",
    "reports": [
+    {
+     "outlet": "at-kleine",
+     "title": "Reformpartner wollen mehr Ferienbetreuung an Ganztagsschulen",
+     "url": "https://www.kleinezeitung.at/artikel/41577184/reformpartner-wollen-mehr-ferienbetreuung-an-ganztagsschulen",
+     "published": "2026-12-25T04:04:46.000Z"
+    },
+    {
+     "outlet": "at-orf",
+     "title": "Ganztagsschule: Plan auch für mehr Ferienbetreuung",
+     "url": "https://orf.at/stories/3451981/",
+     "published": "2026-12-25T07:25:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e6214537f8",
+   "titleHu": "Új részvételi kártyát tervez a kormány",
+   "summaryHu": "A kormány pénzügyi támogatást akar nyújtani az alacsony jövedelmű, de szociális segélyt nem kapó családokban élő gyermekeknek.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T05:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "at-kleine",
+     "title": "Was die neue Teilhabekarte ist und wer sie bekommt",
+     "url": "https://www.kleinezeitung.at/artikel/41576409/was-die-neue-teilhabekarte-ist-und-wer-sie-bekommt",
+     "published": "2026-12-25T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0548895e64",
+   "titleHu": "Csökkentek a közvetlen szövetségi támogatások",
+   "summaryHu": "A 2025-ös évben összesen 10,5 milliárd euró közvetlen támogatást fizettek ki, ami 2,1 milliárd euróval kevesebb a 2024-es összegnél.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-24T13:15:00.000Z",
+   "reports": [
+    {
+     "outlet": "at-oonachrichten",
+     "title": "2,1 Milliarden weniger: Direkte Bundesf�rderungen gingen 2025 zur�ck",
+     "url": "https://www.nachrichten.at/politik/innenpolitik/21-milliarden-weniger-direkte-bundesfoerderungen-gingen-2025-zurueck;art385,4244417#ref=rss",
+     "published": "2026-12-24T13:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1d0ea9a0e0",
+   "titleHu": "Óvodareformot tervez a szövetségi kormány",
+   "summaryHu": "A törvényjavaslat értelmében 2027 szeptemberétől kötelezővé válna a második óvodai év, valamint kisebb csoportokat és jobb ellátási arányokat vezetnének be.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T10:13:32.000Z",
+   "reports": [
+    {
+     "outlet": "at-oonachrichten",
+     "title": "Kindergarten-Reform: Was sich ab September 2027 �ndern soll",
+     "url": "https://www.nachrichten.at/politik/innenpolitik/kindergarten-reform-was-sich-ab-september-2027-aendern-soll;art385,4244589#ref=rss",
+     "published": "2026-12-24T10:13:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dcac13b30b",
+   "titleHu": "Változhatnak az orvosi képzés felvételi szabályai",
+   "summaryHu": "Külső szakértők vizsgálják meg, hogy összeegyeztethető-e az uniós joggal az a terv, amely előnyben részesítené a felvételin azokat, akik a kötegészségügyben való munkát vállalnak.",
+   "topic": "Társadalom",
+   "latest": "2026-12-24T09:29:26.000Z",
+   "reports": [
+    {
+     "outlet": "at-presse",
+     "title": "Ärzte für die Kassenmedizin: Sollen sie es beim Medizin-Aufnahmetest leichter haben?",
+     "url": "https://www.diepresse.com/41576892/aerzte-fuer-die-kassenmedizin-sollen-sie-es-beim-medizin-aufnahmetest-leichter-haben",
+     "published": "2026-12-24T08:29:46.000Z"
+    },
     {
      "outlet": "at-standard",
      "title": "Reformpartnerschaft: Prüfung von \"Solidarbeitrag\" nach Medizinstudium",
@@ -77,22 +149,16 @@
      "published": "2026-12-24T08:05:17.000Z"
     },
     {
+     "outlet": "at-kurier",
+     "title": "Reformpartnerschaft: Prüfung von „Solidarbeitrag“ nach Medizinstudium",
+     "url": "https://kurier.at/politik/inland/reformpartnerschaft-pruefung-von-solidarbeitrag-nach-medizinstudium/403215387",
+     "published": "2026-12-24T09:29:26.000Z"
+    },
+    {
      "outlet": "at-oonachrichten",
      "title": "�sterreich plant �nderungen beim Aufnahmetest f�r Mediziner",
      "url": "https://www.nachrichten.at/politik/innenpolitik/oesterreich-plant-aenderungen-beim-aufnahmetest-fuer-mediziner;art385,4244569#ref=rss",
      "published": "2026-12-24T06:41:00.000Z"
-    },
-    {
-     "outlet": "at-kleine",
-     "title": "Reformpartner prüfen \"Solidarbeitrag\" von Medizin-Studenten",
-     "url": "https://www.kleinezeitung.at/artikel/41576856/reformpartner-pruefen-solidarbeitrag-von-medizin-studenten",
-     "published": "2026-12-24T05:04:41.000Z"
-    },
-    {
-     "outlet": "at-sn",
-     "title": "Reformpartner prüfen \"Solidarbeitrag\" von Medizin-Studenten",
-     "url": "https://www.sn.at/politik/innenpolitik/reformpartner-pruefen-solidarbeitrag-von-medizin-studenten-art-691032",
-     "published": "2026-12-24T05:02:00.000Z"
     }
    ]
   },
