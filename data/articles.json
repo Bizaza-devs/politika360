@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T20:35:46.332Z",
+ "generatedAt": "2026-12-25T00:42:18.586Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -322,12 +322,7 @@
    "group": "world"
   }
  ],
- "failed": [
-  {
-   "id": "telex",
-   "error": "HTTP 403"
-  }
- ],
+ "failed": [],
  "stories": [
   {
    "id": "s-0090f71171",
@@ -359,8 +354,15 @@
     {
      "outlet": "index",
      "title": "Hegedűs Zsolt újabb részleteket közölt a Bajcsy-Zsilinszky Kórházban történt tragédiáról",
-     "url": "http://index.hu/belfold/2026/12/24/hegedus-zsolt-bajcsy-zsilinszkiy-korhaz-tragedia-vizsgalat-egeszsegugy/",
+     "url": "https://index.hu/belfold/2026/12/24/hegedus-zsolt-bajcsy-zsilinszkiy-korhaz-tragedia-vizsgalat-egeszsegugy/",
      "published": "2026-12-24T15:22:00.000Z"
+    },
+    {
+     "outlet": "telex",
+     "title": "Hegedűs Zsolt a Bajcsy-Zsilinszky Kórházban történt halálesetről: Egyértelműen voltak egyéni szakmai hibák és mulasztások",
+     "url": "https://telex.hu/belfold/2026/12/24/hegedus-zsolt-egeszsegugyi-miniszter-bajcsy-zsilinszky-korhaz-surgossegi-halaleset-47-eves-no-vizsgalat",
+     "published": "2026-12-24T15:25:56.000Z",
+     "author": "Pál Tamás"
     },
     {
      "outlet": "magyarnemzet",
@@ -486,8 +488,15 @@
     {
      "outlet": "index",
      "title": "Megjelent a rendelet, így emelkednek a nyugdíjak januártól",
-     "url": "http://index.hu/belfold/2026/12/24/magyar-kozlony-januar-nyugdijemeles-harom-szazalek/",
+     "url": "https://index.hu/belfold/2026/12/24/magyar-kozlony-januar-nyugdijemeles-harom-szazalek/",
      "published": "2026-12-24T07:38:00.000Z"
+    },
+    {
+     "outlet": "telex",
+     "title": "Megjelent a nyugdíjemelésről szóló rendelet",
+     "url": "https://telex.hu/gazdasag/2026/12/24/nyugdijemeles-rendelet-magyar-kozlony-2027",
+     "published": "2026-12-24T09:52:46.000Z",
+     "author": "Szántó-Nagy Bálint"
     },
     {
      "outlet": "444",
@@ -654,7 +663,7 @@
     {
      "outlet": "index",
      "title": "Még nem ért véget a harc Havasi Bertalan illetményéért, a Miniszterelnökség nem adta fel",
-     "url": "http://index.hu/belfold/2026/12/24/havasi-bertalan-illetmeny-miniszterelnokseg/",
+     "url": "https://index.hu/belfold/2026/12/24/havasi-bertalan-illetmeny-miniszterelnokseg/",
      "published": "2026-12-24T14:49:00.000Z"
     }
    ],
@@ -720,6 +729,96 @@
    }
   },
   {
+   "id": "s-5fd71531e8",
+   "group": "hu",
+   "title": "Van, ami nem változik – Gulyás Gergely posztolta A karácsonyi fotót",
+   "latest": "2026-12-24T13:31:17.000Z",
+   "firstSeen": "2026-12-24T15:04:23.932Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Van, ami nem változik – Gulyás Gergely posztolta A karácsonyi fotót",
+     "url": "https://telex.hu/zacc/2026/12/24/van-ami-nem-valtozik-gulyas-gergely-es-a-karacsonyfaja",
+     "published": "2026-12-24T12:39:52.000Z",
+     "author": "Vida Benjámin"
+    },
+    {
+     "outlet": "index",
+     "title": "Gulyás Gergely ismét ledobta az atomot, újra posztolta a legendás karácsonyi fotóját",
+     "url": "https://index.hu/belfold/2026/12/24/gulyas-gergely-karacsony-karacsonyfa-fenyofa/",
+     "published": "2026-12-24T13:02:00.000Z",
+     "author": "Szántó Dávid István"
+    },
+    {
+     "outlet": "hvg",
+     "title": "Gulyás Gergely idén is kiposztolta a karácsonyi fenyőfáját",
+     "url": "https://hvg.hu/itthon/20261224_gulyas-gergely-karacsonyi-szelfi-fenyofa-karacsonyfa",
+     "published": "2026-12-24T13:31:17.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Gulyás Gergely idén is posztolta a karácsonyi fotóját",
+    "lede": "Gulyás Gergely az ünnepek alatt közzétette a karácsonyi fenyőfájáról készült fényképét.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "frakcióvezető",
+      "surface": "frakcióvezetője",
+      "explanation": "A parlamenti pártok képviselőcsoportjának vezetője, aki irányítja a politikai csoport munkáját a törvényhozásban.",
+      "inContext": "Gulyás Gergely a Fidesz volt frakcióvezetője.",
+      "example": "A frakcióvezető egyeztet a többi párt vezetőivel a törvénytervezetekről."
+     }
+    ],
+    "background": [
+     {
+      "text": "Gulyás Gergely magyar jogász és politikus.",
+      "kind": "wikipedia",
+      "title": "Gulyás Gergely",
+      "url": "https://hu.wikipedia.org/wiki/Guly%C3%A1s_Gergely"
+     },
+     {
+      "text": "A Fidesz – Magyar Polgári Szövetség egy magyarországi párt, amelynek elnöke Orbán Viktor.",
+      "kind": "wikipedia",
+      "title": "Fidesz – Magyar Polgári Szövetség",
+      "url": "https://hu.wikipedia.org/wiki/Fidesz_%E2%80%93_Magyar_Polg%C3%A1ri_Sz%C3%B6vets%C3%A9g"
+     }
+    ],
+    "body": [
+     "A volt politikus a közösségi oldalán osztotta meg a képet a fenyőfáról. A bejegyzéshez a „Van, ami nem változik!” szöveget írta."
+    ],
+    "views": [
+     {
+      "outlet": "telex",
+      "author": "Vida Benjámin",
+      "title": "Van, ami nem változik – Gulyás Gergely posztolta A karácsonyi fotót",
+      "url": "https://telex.hu/zacc/2026/12/24/van-ami-nem-valtozik-gulyas-gergely-es-a-karacsonyfaja",
+      "sentences": [
+       "A Telex cikkében megjegyzi, hogy Gulyás a Fidesz volt frakcióvezetője."
+      ]
+     },
+     {
+      "outlet": "hvg",
+      "title": "Gulyás Gergely idén is kiposztolta a karácsonyi fenyőfáját",
+      "url": "https://hvg.hu/itthon/20261224_gulyas-gergely-karacsonyi-szelfi-fenyofa-karacsonyfa",
+      "sentences": [
+       "A HVG beszámolója szerint a fa a hagyományokhoz hűen még a hálóból sincs kibontva, és nincs feldíszítve, de a korábbi frakcióvezető mosolyog a képen."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T15:06:06.411Z",
+    "basedOn": 3
+   }
+  },
+  {
    "id": "s-8d38324de8",
    "group": "hu",
    "title": "Gondatlan veszélyeztetés miatt indult nyomozás a Bajcsy kórházban meghalt háromgyermekes anya ügyében",
@@ -780,7 +879,7 @@
     {
      "outlet": "index",
      "title": "Nyilvánosságra került Krasznahorkai László és Orbán Viktor levélváltása",
-     "url": "http://index.hu/belfold/2026/12/24/krasznahorkai-laszlo-nobel-dij-orban-viktor-gratulacio-levelezes/",
+     "url": "https://index.hu/belfold/2026/12/24/krasznahorkai-laszlo-nobel-dij-orban-viktor-gratulacio-levelezes/",
      "published": "2026-12-24T17:37:00.000Z"
     }
    ]
@@ -796,7 +895,7 @@
     {
      "outlet": "index",
      "title": "„Zárul az olló” – Orbán Viktor hosszú karácsonyi posztban elemezte a politikai helyzetet",
-     "url": "http://index.hu/belfold/2026/12/24/orban-viktor-fidesz-evertekelo-tisza-kormany-hazugsag-kozvelemeny-kutatas/",
+     "url": "https://index.hu/belfold/2026/12/24/orban-viktor-fidesz-evertekelo-tisza-kormany-hazugsag-kozvelemeny-kutatas/",
      "published": "2026-12-24T08:17:00.000Z",
      "author": "Szántó Dávid István"
     },
@@ -908,87 +1007,100 @@
    ]
   },
   {
-   "id": "s-5fd71531e8",
+   "id": "s-6f38947277",
    "group": "hu",
-   "title": "Gulyás Gergely ismét ledobta az atomot, újra posztolta a legendás karácsonyi fotóját",
-   "latest": "2026-12-24T13:31:17.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
+   "title": "Könyv alakú személyik: nincs újabb határidő-hosszabbítás, akár több ezer nyugdíjas is érvényes igazolvány nélkül maradhat az év elején",
+   "latest": "2026-12-24T23:06:00.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "magyarnemzet",
+     "title": "Könyv alakú személyik: nincs újabb határidő-hosszabbítás, akár több ezer nyugdíjas is érvényes igazolvány nélkül maradhat az év elején",
+     "url": "https://magyarnemzet.hu/gazdasag/2026/12/konyv-alaku-szemelyi-nincs-ujabb-hatarido-hosszabbitas-tobb-ezer-nyugdijas-igazolvany-nelkul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T23:06:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2cee2768de",
+   "group": "hu",
+   "title": "Baka András aláírta a GVH átalakításáról szóló törvényt, januárban távozik a hivatal vezetése",
+   "latest": "2026-12-24T14:50:00.000Z",
+   "firstSeen": "2026-12-24T07:19:41.759Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Baka András aláírta a GVH átalakításáról szóló törvényt, januárban távozik a hivatal vezetése",
+     "url": "https://telex.hu/belfold/2026/12/23/baka-andras-alairta-gvh-atalakitas-torveny-januar",
+     "published": "2026-12-23T19:53:23.000Z",
+     "author": "Dévai László"
+    },
+    {
+     "outlet": "magyarnemzet",
+     "title": "Aláírta az államfő a GVH vezetését átalakító törvényt – az alkotmányossági aggályok ellenére",
+     "url": "https://magyarnemzet.hu/gazdasag/2026/12/alairta-az-allamfo-a-gvh-vezeteset-atalakito-torvenyt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T14:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8565b9cbdd",
+   "group": "hu",
+   "title": "A demokrácia erejét méltatta beszédében a német államfő",
+   "latest": "2026-12-24T22:33:00.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "A demokrácia erejét méltatta beszédében a német államfő",
+     "url": "https://magyarhirlap.hu/kulfold/20261224-a-demokracia-erejet-meltatta-beszedeben-a-nemet-allamfo",
+     "published": "2026-12-24T22:33:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c2cf5f6134",
+   "group": "hu",
+   "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
+   "latest": "2026-12-24T13:55:32.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
-     "title": "Gulyás Gergely ismét ledobta az atomot, újra posztolta a legendás karácsonyi fotóját",
-     "url": "http://index.hu/belfold/2026/12/24/gulyas-gergely-karacsony-karacsonyfa-fenyofa/",
-     "published": "2026-12-24T13:02:00.000Z",
+     "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
+     "url": "https://index.hu/belfold/2026/12/24/kapitany-istvan-orban-viktor-reakcio-karacsony/",
+     "published": "2026-12-24T11:05:00.000Z",
      "author": "Szántó Dávid István"
     },
     {
-     "outlet": "hvg",
-     "title": "Gulyás Gergely idén is kiposztolta a karácsonyi fenyőfáját",
-     "url": "https://hvg.hu/itthon/20261224_gulyas-gergely-karacsonyi-szelfi-fenyofa-karacsonyfa",
-     "published": "2026-12-24T13:31:17.000Z"
+     "outlet": "telex",
+     "title": "Kapitány István szerint a volt miniszterelnök erősen indította a szentesti készülődést",
+     "url": "https://telex.hu/belfold/2026/12/24/kapitany-istvan-a-volt-miniszterelnok-erosen-inditotta-a-szentesti-keszulodest",
+     "published": "2026-12-24T13:55:32.000Z",
+     "author": "Vida Benjámin"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Magyarország",
-    "headline": "Gulyás Gergely idén is posztolta a karácsonyi fotóját",
-    "lede": "Gulyás Gergely az ünnepek alatt közzétette a karácsonyi fenyőfájáról készült fényképét.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "frakcióvezető",
-      "surface": "frakcióvezetője",
-      "explanation": "A parlamenti pártok képviselőcsoportjának vezetője, aki irányítja a politikai csoport munkáját a törvényhozásban.",
-      "inContext": "Gulyás Gergely a Fidesz volt frakcióvezetője.",
-      "example": "A frakcióvezető egyeztet a többi párt vezetőivel a törvénytervezetekről."
-     }
-    ],
-    "background": [
-     {
-      "text": "Gulyás Gergely magyar jogász és politikus.",
-      "kind": "wikipedia",
-      "title": "Gulyás Gergely",
-      "url": "https://hu.wikipedia.org/wiki/Guly%C3%A1s_Gergely"
-     },
-     {
-      "text": "A Fidesz – Magyar Polgári Szövetség egy magyarországi párt, amelynek elnöke Orbán Viktor.",
-      "kind": "wikipedia",
-      "title": "Fidesz – Magyar Polgári Szövetség",
-      "url": "https://hu.wikipedia.org/wiki/Fidesz_%E2%80%93_Magyar_Polg%C3%A1ri_Sz%C3%B6vets%C3%A9g"
-     }
-    ],
-    "body": [
-     "A volt politikus a közösségi oldalán osztotta meg a képet a fenyőfáról. A bejegyzéshez a „Van, ami nem változik!” szöveget írta."
-    ],
-    "views": [
-     {
-      "outlet": "telex",
-      "author": "Vida Benjámin",
-      "title": "Van, ami nem változik – Gulyás Gergely posztolta A karácsonyi fotót",
-      "url": "https://telex.hu/zacc/2026/12/24/van-ami-nem-valtozik-gulyas-gergely-es-a-karacsonyfaja",
-      "sentences": [
-       "A Telex cikkében megjegyzi, hogy Gulyás a Fidesz volt frakcióvezetője."
-      ]
-     },
-     {
-      "outlet": "hvg",
-      "title": "Gulyás Gergely idén is kiposztolta a karácsonyi fenyőfáját",
-      "url": "https://hvg.hu/itthon/20261224_gulyas-gergely-karacsonyi-szelfi-fenyofa-karacsonyfa",
-      "sentences": [
-       "A HVG beszámolója szerint a fa a hagyományokhoz hűen még a hálóból sincs kibontva, és nincs feldíszítve, de a korábbi frakcióvezető mosolyog a képen."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T15:06:06.411Z",
-    "basedOn": 3
-   }
+   ]
+  },
+  {
+   "id": "s-6c7dabced6",
+   "group": "hu",
+   "title": "Trump kijelentette, hogy a következő hetekben dönt a Kuba elleni katonai beavatkozásról",
+   "latest": "2026-12-24T21:15:47.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Trump kijelentette, hogy a következő hetekben dönt a Kuba elleni katonai beavatkozásról",
+     "url": "https://telex.hu/kulfold/2026/12/24/donald-trump-amerikai-elnok-usa-egyesult-allamok-kuba-katonai-beavatkozas-lehetoseg",
+     "published": "2026-12-24T21:15:47.000Z",
+     "author": "Pál Tamás"
+    }
+   ]
   },
   {
    "id": "s-14664f9eac",
@@ -1009,6 +1121,39 @@
      "title": "Baka András köztársasági elnök és Katalin asszony áldott ünnepeket kívánt",
      "url": "https://hang.hu/belfold/baka-andras-koztarsasagi-elnok-es-katalin-asszony-aldott-unnepeket-kivant-194913",
      "published": "2026-12-24T12:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f68b665345",
+   "group": "hu",
+   "title": "Az ország nélkül maradt volt elnök összepakolt, és a díszes teáscsészére nézett. Az már üres volt",
+   "latest": "2026-12-24T20:13:58.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Az ország nélkül maradt volt elnök összepakolt, és a díszes teáscsészére nézett. Az már üres volt",
+     "url": "https://telex.hu/kulfold/2026/12/24/szovjetunio-megszunese-35-eve-1991",
+     "published": "2026-12-24T20:13:58.000Z",
+     "author": "Nyilas Gergely"
+    }
+   ]
+  },
+  {
+   "id": "s-4d2fa1c1e9",
+   "group": "hu",
+   "title": "Most már Putyin is felfoghatta, miért kell leválni az orosz gázról Európának és benne Magyarországnak: brutális üzlet áll a háttérben – 45 milliárd dollár a kassza",
+   "latest": "2026-12-24T20:12:29.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Most már Putyin is felfoghatta, miért kell leválni az orosz gázról Európának és benne Magyarországnak: brutális üzlet áll a háttérben – 45 milliárd dollár a kassza",
+     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/orosz-gaz-lng-levalas-europa-magyarorszag-amerika-eu?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-24T20:12:29.000Z"
     }
    ]
   },
@@ -1229,6 +1374,30 @@
    }
   },
   {
+   "id": "s-ae0ad705c7",
+   "group": "hu",
+   "title": "Szigorít a kormány, jelentősen csökkentik a vendégmunkás engedélyek 2027-es keretét",
+   "latest": "2026-12-24T11:15:00.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Szigorít a kormány, jelentősen csökkentik a vendégmunkás engedélyek 2027-es keretét",
+     "url": "https://telex.hu/gazdasag/2026/12/24/vendegmunkasok-2027-es-keret-csokkentes-szigoritas-uj-szabalyok",
+     "published": "2026-12-24T08:58:38.000Z",
+     "author": "Szántó-Nagy Bálint"
+    },
+    {
+     "outlet": "index",
+     "title": "Tovább szigorít a kormány, kevesebb mint harmadára csökkentik a vendégmunkás-engedélyek keretét 2027-ben",
+     "url": "https://index.hu/belfold/2026/12/24/szocialis-es-csaladugyi-miniszterium-tisza-kormany-magyar-kozlony-szigoritas-vendegmunkasok/",
+     "published": "2026-12-24T11:15:00.000Z",
+     "author": "Földesi Ádám"
+    }
+   ]
+  },
+  {
    "id": "s-71c3904541",
    "group": "hu",
    "title": "Ennyi volt 2026-ra, éppen karácsonyra megválasztották az ENSZ új főtitkárát: de januártól Orbán Viktor a legnagyobb kérdés – a következő két hónapot sose felejtik el a magyarok",
@@ -1287,7 +1456,7 @@
     {
      "outlet": "index",
      "title": "Fidesz: Magyar Péter egy „útonálló tolvaj”, ki kell fizetni Havasi Bertalan visszatartott illetményét",
-     "url": "http://index.hu/belfold/2026/12/24/fidesz-vedvonal-magyar-peter-havasi-bertalan-illetmeny-kozszolgalati-dontobizottsag/",
+     "url": "https://index.hu/belfold/2026/12/24/fidesz-vedvonal-magyar-peter-havasi-bertalan-illetmeny-kozszolgalati-dontobizottsag/",
      "published": "2026-12-24T09:35:00.000Z",
      "author": "Szántó Dávid István"
     },
@@ -1421,6 +1590,47 @@
    ]
   },
   {
+   "id": "s-15ee2d901f",
+   "group": "hu",
+   "title": "Magyar Péter karácsonyi üzenete: Váljon újra természetessé, hogy különböző véleménnyel is lehetünk szerető családtagok",
+   "latest": "2026-12-24T09:26:17.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Magyar Péter karácsonyi üzenete: Váljon újra természetessé, hogy különböző véleménnyel is lehetünk szerető családtagok",
+     "url": "https://telex.hu/belfold/2026/12/24/magyar-peter-miniszterelnok-karacsonyi-udvozlet",
+     "published": "2026-12-24T09:18:51.000Z",
+     "author": "Szántó-Nagy Bálint"
+    },
+    {
+     "outlet": "444",
+     "title": "Magyar Péter: Különböző véleménnyel is lehetünk egymást szerető családtagok",
+     "url": "https://444.hu/2026/12/24/magyar-peter-kulonbozo-velemennyel-is-lehetunk-egymast-szereto-csaladtagok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2026-12-24T09:26:17.000Z",
+     "author": "Benics Márk"
+    }
+   ]
+  },
+  {
+   "id": "s-e1e6cb98db",
+   "group": "hu",
+   "title": "„Korábban nem is gondoltam, hogy majd világhírű zenekarban zenélhetek, most így alakult”",
+   "latest": "2026-12-24T17:26:10.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "„Korábban nem is gondoltam, hogy majd világhírű zenekarban zenélhetek, most így alakult”",
+     "url": "https://telex.hu/video/2026/12/24/tambura-zenekar-sugo-sukosd-parlament-nebl-zsolt",
+     "published": "2026-12-24T17:26:10.000Z",
+     "author": "Strbka Anna"
+    }
+   ]
+  },
+  {
    "id": "s-fa211c8ded",
    "group": "hu",
    "title": "Alkohol volt, áram és fűtés kevésbé – így telt a karácsony 1956-ban Magyarországon",
@@ -1471,7 +1681,7 @@
     {
      "outlet": "index",
      "title": "Kijött a rendelet az Országos Gyermekvédelmi Támogató Központ megalakításáról",
-     "url": "http://index.hu/belfold/2026/12/24/magyar-kozlony-gyermekvedelem-tamogato-kozpont-kormanyrendelet-jovatetel/",
+     "url": "https://index.hu/belfold/2026/12/24/magyar-kozlony-gyermekvedelem-tamogato-kozpont-kormanyrendelet-jovatetel/",
      "published": "2026-12-24T08:50:00.000Z",
      "author": "Szántó Dávid István"
     }
@@ -1594,17 +1804,17 @@
    ]
   },
   {
-   "id": "s-a976b4cb05",
+   "id": "s-1cc6a458b6",
    "group": "hu",
    "title": "Magyar Péter zavarba ejtő videóban ígéri meg Keira Knightley-nak, hogy többet fog aludni",
    "latest": "2026-12-24T15:52:00.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Magyar Péter zavarba ejtő videóban ígéri meg Keira Knightley-nak, hogy többet fog aludni",
-     "url": "http://index.hu/belfold/2026/12/24/magyar-peter-karacsony-video-keira-knightley-igazabol-szerelem/",
+     "url": "https://index.hu/belfold/2026/12/24/magyar-peter-karacsony-video-keira-knightley-igazabol-szerelem/",
      "published": "2026-12-24T15:52:00.000Z"
     }
    ]
@@ -1676,22 +1886,6 @@
    ]
   },
   {
-   "id": "s-2cee2768de",
-   "group": "hu",
-   "title": "Aláírta az államfő a GVH vezetését átalakító törvényt – az alkotmányossági aggályok ellenére",
-   "latest": "2026-12-24T14:50:00.000Z",
-   "firstSeen": "2026-12-24T07:19:41.759Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Aláírta az államfő a GVH vezetését átalakító törvényt – az alkotmányossági aggályok ellenére",
-     "url": "https://magyarnemzet.hu/gazdasag/2026/12/alairta-az-allamfo-a-gvh-vezeteset-atalakito-torvenyt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-24T14:50:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-b6d33add66",
    "group": "hu",
    "title": "Fél milliárdért épülhet lombkoronasétány egy néhány tucat fős faluban",
@@ -1704,6 +1898,23 @@
      "title": "Fél milliárdért épülhet lombkoronasétány egy néhány tucat fős faluban",
      "url": "https://www.portfolio.hu/gazdasag/20261224/fel-milliardert-epulhet-lombkoronasetany-egy-nehany-tucat-fos-faluban-885577",
      "published": "2026-12-24T14:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8385aa3b14",
+   "group": "hu",
+   "title": "Nemcsak bulira, hanem az Orbán-rendszer bukására is vágytak a fiatalok",
+   "latest": "2026-12-24T14:27:11.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Nemcsak bulira, hanem az Orbán-rendszer bukására is vágytak a fiatalok",
+     "url": "https://telex.hu/video/2026/12/24/bestof-2026-rendszerbonto-valasztasi-musor-hosok-tere",
+     "published": "2026-12-24T14:27:11.000Z",
+     "author": "Rédli Balázs"
     }
    ]
   },
@@ -1900,6 +2111,23 @@
    ]
   },
   {
+   "id": "s-f060647228",
+   "group": "hu",
+   "title": "Helyt adtak Havasi Bertalan illetménye iránti panaszának",
+   "latest": "2026-12-24T12:17:14.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "Helyt adtak Havasi Bertalan illetménye iránti panaszának",
+     "url": "https://telex.hu/belfold/2026/12/24/helyt-adtak-havasi-bertalan-panaszanak",
+     "published": "2026-12-24T12:17:14.000Z",
+     "author": "Vida Benjámin"
+    }
+   ]
+  },
+  {
    "id": "s-f7ec5dab77",
    "group": "hu",
    "title": "Lebukott az ukrán csirke: uniós jelöléssel került a boltokba a szalmonellával fertőzött hús az egyik Tescóban – egyre nő a kockázat, kongatják a vészharangot",
@@ -1928,185 +2156,6 @@
      "title": "Előbb a NER-média, majd az ikonikus NER-cég ment csődbe, de lett új köztársasági elnökünk – 2026 Krónikája, 3. rész",
      "url": "https://hvg.hu/360/20261224_hvg-2026-kronikaja-magyarorszag-3-resz",
      "published": "2026-12-24T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d24828e02f",
-   "group": "hu",
-   "title": "OpenAI-vezér Sam Altman szövetségi AI-hatóságot sürget, az EU már vizsgál",
-   "latest": "2026-12-24T11:57:06.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "euronews",
-     "title": "OpenAI-vezér Sam Altman szövetségi AI-hatóságot sürget, az EU már vizsgál",
-     "url": "https://hu.euronews.com/2026/12/24/openai-vezer-sam-altman-szovetsegi-ai-hatosagot-surget-az-eu-mar-vizsgal",
-     "published": "2026-12-24T11:57:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0fdda06ed8",
-   "group": "hu",
-   "title": "Kivégzik a határon túli polgári sajtót: új kedvenceinek nyújt támogatást a Tisza",
-   "latest": "2026-12-24T11:29:21.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Kivégzik a határon túli polgári sajtót: új kedvenceinek nyújt támogatást a Tisza",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/kivegzik-a-hataron-tuli-polgari-sajtot-uj-kedvenceinek-nyujt-tamogatast-a-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-24T11:29:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-49489df58d",
-   "group": "hu",
-   "title": "Magyar Péter reméli, hogy békesség költözik a családok életébe",
-   "latest": "2026-12-24T11:19:00.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hang",
-     "title": "Magyar Péter reméli, hogy békesség költözik a családok életébe",
-     "url": "https://hang.hu/belfold/magyar-peter-remeli-hogy-bekesseg-koltozik-a-csaladok-eletebe-194910",
-     "published": "2026-12-24T11:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bede21d1a8",
-   "group": "hu",
-   "title": "Tovább szigorít a kormány, kevesebb mint harmadára csökkentik a vendégmunkás-engedélyek keretét 2027-ben",
-   "latest": "2026-12-24T11:15:00.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Tovább szigorít a kormány, kevesebb mint harmadára csökkentik a vendégmunkás-engedélyek keretét 2027-ben",
-     "url": "http://index.hu/belfold/2026/12/24/szocialis-es-csaladugyi-miniszterium-tisza-kormany-magyar-kozlony-szigoritas-vendegmunkasok/",
-     "published": "2026-12-24T11:15:00.000Z",
-     "author": "Földesi Ádám"
-    }
-   ]
-  },
-  {
-   "id": "s-0d689e7630",
-   "group": "hu",
-   "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
-   "latest": "2026-12-24T11:05:00.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
-     "url": "http://index.hu/belfold/2026/12/24/kapitany-istvan-orban-viktor-reakcio-karacsony/",
-     "published": "2026-12-24T11:05:00.000Z",
-     "author": "Szántó Dávid István"
-    }
-   ]
-  },
-  {
-   "id": "s-9ae54633e0",
-   "group": "hu",
-   "title": "Woke karácsony Liverpoolban: középpontban az LMBTQ-jogok és az antirasszizmus",
-   "latest": "2026-12-24T10:57:27.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Woke karácsony Liverpoolban: középpontban az LMBTQ-jogok és az antirasszizmus",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/woke-karacsony-liverpoolban-kozeppontban-az-lmbtq-jogok-es-az-antirasszizmus?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-24T10:57:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0fc485eff6",
-   "group": "hu",
-   "title": "Dornfeld László: A Tisza retteg attól, hogy elveszíti a népszerűségét",
-   "latest": "2026-12-24T10:47:17.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Dornfeld László: A Tisza retteg attól, hogy elveszíti a népszerűségét",
-     "url": "https://magyarnemzet.hu/belfold/2026/12/dornfeld-laszlo-orban-vitor-fidesz-tisza-ertekeles?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-24T10:47:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-39e928d192",
-   "group": "hu",
-   "title": "Már csak egy hét, és 26 adóintézkedés lép életbe: ezeket a terheket hozza a Tisza adócsomagja",
-   "latest": "2026-12-24T10:44:33.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Már csak egy hét, és 26 adóintézkedés lép életbe: ezeket a terheket hozza a Tisza adócsomagja",
-     "url": "https://magyarnemzet.hu/gazdasag/2026/12/mar-csak-egy-het-es-26-adointezkedes-lep-eletbe-ezeket-a-terheket-hozza-a-tisza-adocsomagja?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-24T10:44:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-50c26e53aa",
-   "group": "hu",
-   "title": "Macron szerint csak a kétállami megoldás hozhat tartós békét a Közel-Keleten",
-   "latest": "2026-12-24T10:33:00.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Macron szerint csak a kétállami megoldás hozhat tartós békét a Közel-Keleten",
-     "url": "https://magyarhirlap.hu/kulfold/20261224-macron-szerint-csak-a-ketallami-megoldas-hozhat-tartos-beket-a-kozel-keleten",
-     "published": "2026-12-24T10:33:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cd1e217ca6",
-   "group": "hu",
-   "title": "Házibulit terveztünk, rendszerváltás lett belőle",
-   "latest": "2026-12-24T10:18:00.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Házibulit terveztünk, rendszerváltás lett belőle",
-     "url": "https://magyarhirlap.hu/publicisztika/20261224-hazibulit-terveztunk-rendszervaltas-lett-belole",
-     "published": "2026-12-24T10:18:00.000Z",
-     "author": "Hollósi Benedek"
-    }
-   ]
-  },
-  {
-   "id": "s-7b6605aea8",
-   "group": "hu",
-   "title": "Fejes: Az aranykonvoj-ügyben is lesznek megalapozott gyanúsítások",
-   "latest": "2026-12-24T09:47:00.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "klubradio",
-     "title": "Fejes: Az aranykonvoj-ügyben is lesznek megalapozott gyanúsítások",
-     "url": "http://www.klubradio.hu/adasok/fejes-az-aranykonvoj-ugyben-is-lesznek-megalapozott-gyanusitasok-166686",
-     "published": "2026-12-24T09:47:00.000Z"
     }
    ]
   },
@@ -2519,26 +2568,10 @@
    }
   },
   {
-   "id": "s-33d36dfdef",
-   "group": "eu",
-   "title": "Solidarity with Ukraine",
-   "latest": "2026-12-22T23:00:00.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "commission",
-     "title": "Solidarity with Ukraine",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565",
-     "published": "2026-12-22T23:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-54f2195aa7",
    "group": "world",
    "title": "Zelenskyy slams Russian attacks hours before Christmas ceasefire",
-   "latest": "2026-12-24T19:33:27.000Z",
+   "latest": "2026-12-24T21:31:00.000Z",
    "firstSeen": "2026-12-24T20:35:46.332Z",
    "category": "Világ",
    "reports": [
@@ -2596,6 +2629,13 @@
      "author": "Léopold Rannou"
     },
     {
+     "outlet": "nyt",
+     "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+     "published": "2026-12-24T08:58:13.000Z",
+     "author": "Andrew E. Kramer"
+    },
+    {
      "outlet": "france24",
      "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
      "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
@@ -2622,51 +2662,54 @@
      "author": "Taz Ali"
     },
     {
-     "outlet": "thehill",
-     "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are 'calm'",
-     "url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
-     "published": "2026-12-24T16:22:59.000Z",
-     "author": "Suryatapa Chakraborty"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-     "published": "2026-12-24T18:10:23.000Z",
-     "author": "Andrew E. Kramer"
+     "outlet": "sky",
+     "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+     "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+     "published": "2026-12-24T18:25:00.000Z"
     },
     {
      "outlet": "scmp",
      "title": "Wretched weather in US prompts holiday travel chaos",
      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
      "published": "2026-12-24T19:33:27.000Z"
+    },
+    {
+     "outlet": "bloomberg",
+     "title": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video",
+     "published": "2026-12-24T19:52:43.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+     "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T19:53:56.000Z"
+    },
+    {
+     "outlet": "dw",
+     "title": "Storms spark US holiday travel chaos",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-24T21:31:00.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Karácsonyi tűzszünet lépett életbe Ukrajnában",
-    "lede": "Ideiglenes tűzszünet lépett életbe Ukrajnában és Oroszországban december végén, miután halálos légitámadások érték az ukrán városokat.",
+    "headline": "Karácsonyi tűzszünet lépett életbe Ukrajnában orosz támadások után",
+    "lede": "Orosz rakéta- és dróntámadások rákkódták meg Ukrajnát a karácsonyi tűzszünet kezdete előtt.",
     "framing": "same",
     "terms": [
      {
       "term": "tűzszünet",
       "surface": "tűzszünet",
-      "explanation": "A harcoló felek közötti fegyveres küzdelem ideiglenes szüneteltetése.",
-      "inContext": "A felek egy rövid, ünnepekhez kötött tűzszünetet hirdettek meg.",
-      "example": "A frontvonalon két napra felfüggesztették a harcokat."
-     },
-     {
-      "term": "légitámadás",
-      "surface": "légitámadás",
-      "explanation": "Katonai akció, amely során repülőgépekkel vagy rakétákkal mérnek csapást a célpontokra.",
-      "inContext": "Az orosz erők nagyszabású rakéta- és dróntámadásokat hajtottak végre az ország különböző területein.",
-      "example": "A légvédelmi szirénák szólása után a lakosok óvóhelyekre vonultak."
+      "explanation": "A harcoló felek által kötött ideiglenes megállapodás a katonai cselekmények szüneteltetéséről.",
+      "inContext": "A karácsony alkalmából hirdetett ideiglenes megállapodás lépett életbe Ukrajnában.",
+      "example": "A felek a megbeszélések idejére negyvennyolc órás tűzszünetet hirdettek."
      }
     ],
     "body": [
-     "Oroszország rakéta- és dróntámadásokat hajtott végre ukrán városok ellen a karácsonyi tűzszünet kezdete előtt. A becsapódások következtében legkevesebb tizenhét ember vesztette életét, és többen megsérültek. A támadások célnak vették a hidakat és a fővárosban lévő Vöröskereszt létesítményeit is.",
-     "A Donald Trump által közvetített fegyvernyugvés megkezdődött, és nagyrészt érvényben maradt. Mindkét fél jelentett kisebb megsértéseket a megállapodás ellenére. Volodimir Zelenszkij elnök közlése szerint a frontvonalak nagyobb részén csend van, és rakétacsapásokat nem regisztráltak."
+     "Oroszország rakétákkal és drónokkal támadta Ukrajnát a karácsonyi tűzszünetet megelőző órákban. A csapások Kijevet és más városokat is elértek, emellett halálos áldozatokat követeltek. A támadások következtében legalább tizenhét ember vesztette életét.",
+     "A harcok szüneteltetéséről szóló megállapodás érvénybe lépett. Mindkét fél a megállapodás megsértéséről számolt be."
     ],
     "views": [
      {
@@ -2675,7 +2718,7 @@
       "title": "Zelenskyy slams Russian attacks hours before Christmas ceasefire",
       "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
       "sentences": [
-       "Az Euractiv cikke szerint Volodimir Zelenszkij bírálta a támadásokat órákkal a fegyvernyugvés életbe lépése előtt."
+       "Az Euractiv szerint Volodimir Zelenszkij bírálta az orosz támadásokat, amelyek órákkal a tűzszünet előtt történtek."
       ]
      },
      {
@@ -2684,7 +2727,7 @@
       "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
       "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
       "sentences": [
-       "A Axios úgy írja, hogy az ukrán elnök egy keddi telefonbeszélgetés során figyelmeztette Donald Trumpot a készülő orosz offenzívára, és közben intervenciót kért."
+       "Az Axios úgy írja, hogy Volodimir Zelenszkij egy interjúban elmondta, figyelmeztette Donald Trumpot az Oroszország által tervezett nagyszabású támadásra, és felszólította a közbelépésre."
       ]
      },
      {
@@ -2693,7 +2736,7 @@
       "title": "Russian missiles flew over Belarus during attack on Ukraine, Kyiv says",
       "url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
       "sentences": [
-       "A Kyiv Independent beszámolója alapján Andrij Szibiha külügyminiszter bűntársnak nevezte Fehéroroszországot az orosz agresszióban."
+       "A Kyiv Independent szerint Andrij Szibiha külügyminiszter úgy nyilatkozott, hogy Fehéroroszország bűnrészes az orosz agresszióban."
       ]
      },
      {
@@ -2702,7 +2745,321 @@
       "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
       "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
       "sentences": [
-       "A The Guardian jelentése szerint Ukrajna kétszázötvenegy esett katona holttestét kapta vissza egy fogolycserében, míg Oroszország huszonkét elhunyt katonáról számolt be."
+       "Volodimir Zelenszkij ukrán elnök kijelentette, hogy rakétatámadások nem történtek, de tüzérségi lövészetekről és drónokról ledobott lőszerekről számolt be."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-25T00:43:15.754Z",
+    "basedOn": 18
+   }
+  },
+  {
+   "id": "s-8945cd791f",
+   "group": "world",
+   "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+   "latest": "2026-12-24T19:30:36.000Z",
+   "firstSeen": "2026-12-23T14:50:31.180Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "washpost",
+     "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+     "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+     "published": "2026-12-23T00:45:53.000Z",
+     "author": "Gerry Shih, Lior Soroka, Isaac Arnsdorf"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "published": "2026-12-23T00:57:38.000Z",
+     "author": "Andrew Roth"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Eisenkot holds first face-to-face meeting with Trump",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+     "published": "2026-12-23T01:14:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+     "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+     "published": "2026-12-23T01:29:49.000Z"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+     "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+     "published": "2026-12-23T04:27:00.000Z"
+    },
+    {
+     "outlet": "haaretz",
+     "title": "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel in meeting",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
+     "published": "2026-12-23T05:03:50.000Z",
+     "author": "Liza Rozovsky"
+    },
+    {
+     "outlet": "npr",
+     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+     "published": "2026-12-23T09:41:29.000Z",
+     "author": "Leila Fadel"
+    },
+    {
+     "outlet": "axios",
+     "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "published": "2026-12-23T19:44:25.000Z",
+     "author": "Barak Ravid"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+     "published": "2026-12-24T01:15:00.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+     "published": "2026-12-24T02:24:32.000Z",
+     "author": "Aaron Boxerman"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T19:30:36.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Trump és Eisenkot találkozott Mar-a-Lagóban",
+    "lede": "Donald Trump amerikai elnök találkozott az új izraeli miniszterelnökkel, Gadi Eisenkottal a floridai Mar-a-Lagóban.",
+    "framing": "differ",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnökkel",
+      "explanation": "A kormány vezetője egy parlamentáris rendszerben.",
+      "inContext": "Gadi Eisenkot az új izraeli miniszterelnökként tárgyalt az Amerikai Egyesült Államok elnökével.",
+      "example": "A miniszterelnök vezeti a miniszterek tanácsát."
+     }
+    ],
+    "background": [
+     {
+      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
+      "kind": "wikipedia",
+      "title": "Donald Trump",
+      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
+     }
+    ],
+    "body": [
+     "Donald Trump kijelentette, hogy nincs azonnali terv Iránnal kapcsolatban. A két vezető a megbeszélésen érintette az amerikai katonai segélyek ügyét is."
+    ],
+    "views": [
+     {
+      "outlet": "cbs",
+      "title": "Eisenkot holds first face-to-face meeting with Trump",
+      "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+      "sentences": [
+       "A CBS News jelentése szerint a felek közös tájékoztatóján Trump arról beszélt, hogy Izrael tisztában van az amerikai katonai támogatás leállításával."
+      ]
+     },
+     {
+      "outlet": "haaretz",
+      "author": "Liza Rozovsky",
+      "title": "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel in meeting",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
+      "sentences": [
+       "A Haaretz arról ír, hogy Eisenkot cáfolta a katonai segélyek megvitatását, és közölte, hogy egyeztetőcsoportot hoznak létre Irán ügyében."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "US President: \"No immediate plan\" for more stikres on Iran",
+      "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+      "sentences": [
+       "A France 24 úgy számol be, hogy Eisenkot köszönetet mondott az elnöknek Izrael biztonságáért."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:17:24.076Z",
+    "basedOn": 11
+   }
+  },
+  {
+   "id": "s-8fcbcb1431",
+   "group": "world",
+   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips",
+   "latest": "2026-12-24T15:55:42.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bloomberg",
+     "title": "China Extends US Trade Truce, Delaying Showdown Over Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs",
+     "published": "2026-12-24T01:02:45.000Z",
+     "author": "Bloomberg News"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "U.S. and China agree to extend trade truce by another six months",
+     "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
+     "published": "2026-12-24T01:31:00.000Z"
+    },
+    {
+     "outlet": "ft",
+     "title": "US and China agree 6-month extension to trade truce",
+     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+     "published": "2026-12-24T05:28:15.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "U.S., China agree to extend their trade truce for 6 months until July",
+     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+     "published": "2026-12-24T06:06:52.000Z"
+    },
+    {
+     "outlet": "npr",
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "published": "2026-12-24T06:33:05.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "independent",
+     "title": "US and China extend trade truce by six months amid fresh tensions over AI chip curbs",
+     "url": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html",
+     "published": "2026-12-24T08:17:49.000Z",
+     "author": "Namita Singh"
+    },
+    {
+     "outlet": "bbc",
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T14:25:11.000Z"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+     "published": "2026-12-24T14:39:24.000Z"
+    },
+    {
+     "outlet": "africanews",
+     "title": "China and US agree to extend trade truce by six months",
+     "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+     "published": "2026-12-24T15:55:42.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hat hónappal meghosszabbították az Egyesült Államok és Kína kereskedelmi egyezményét",
+    "lede": "Az Egyesült Államok és Kína szerdán bejelentette, hogy fél évvel meghosszabbítja a kereskedelmi egyezményét.",
+    "framing": "same",
+    "why": "A megállapodás révén mindkét gazdaság elkerüli a vámok további emelkedését a következő hat hónapban.",
+    "terms": [
+     {
+      "term": "vám",
+      "surface": "vámok",
+      "explanation": "Határokon átáruzó termékekre kivetett adó, amely drágíthatja az import termékeket.",
+      "inContext": "A felek a kereskedelmi viták rendezéséig elkerülik a vámok további emelését.",
+      "example": "Amikor külföldről rendelünk egy terméket, gyakran vámot kell fizetni érte a határon."
+     },
+     {
+      "term": "exportkorlátozás",
+      "surface": "exportkorlátozás",
+      "explanation": "Olyan állami intézkedés, amely bizonyos termékek vagy technológiák külföldre történő eladását szabályozza vagy tiltja.",
+      "inContext": "A kongresszusi exportkorlátozások újbóli bevezetése veszélyeztetheti a kereskedelmi békét.",
+      "example": "Egy ország megtilthatja a fejlett számítógépes csipek kiszerelését más államokba."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Amerikai Egyesült Államok független szövetségi köztársaság, amely ötven tagállamot és egy szövetségi kerületet foglal magában Észak-Amerikában.",
+      "kind": "wikipedia",
+      "title": "Amerikai Egyesült Államok",
+      "url": "https://hu.wikipedia.org/wiki/Amerikai_Egyes%C3%BClt_%C3%81llamok"
+     },
+     {
+      "text": "Hszi Csin-ping a Kínai Népköztársaság elnöke és a Kínai Kommunista Párt főtitkára.",
+      "kind": "wikipedia",
+      "title": "Hszi Csin-ping",
+      "url": "https://hu.wikipedia.org/wiki/Hszi_Csin-ping"
+     }
+    ],
+    "body": [
+     "A felek eközben továbbra is vitás kérdésekről tárgyalnak."
+    ],
+    "views": [
+     {
+      "outlet": "bloomberg",
+      "author": "Yash Roy, Alicia Diaz, Jeff Mason",
+      "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+      "sentences": [
+       "A Bloomberg cikke szerint a tárgyalásokat nehezítheti az Nvidia vállalattal kapcsolatos helyzet és a kongresszusi exportkorlátozási javaslat."
+      ]
+     },
+     {
+      "outlet": "nbc",
+      "author": "Steve Kopack",
+      "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+      "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+      "sentences": [
+       "Az NBC News beszámolója alapján Scott Bessent amerikai pénzügyminiszter szerdán jelentette be a megállapodást."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "author": "Nayan Seth, Mark Magnier",
+      "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+      "sentences": [
+       "A South China Morning Post úgy írja, hogy Donald Trump amerikai elnök közlése szerint a döntést megelőzte a Hszi Csin-ping kínai vezetővel folytatott találkozója Miamiban."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Léonie Chao-Fong",
+      "title": "US and China agree to extend trade truce for another six months",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+      "sentences": [
+       "A The Guardian jelentése említi, hogy a Busan-egyezmény alacsonyan tartja a vámokat és enyhíti az exportkorlátozásokat."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC híradása szerint a döntés azután született, hogy Trump szigorúbb amerikai chipkorlátozásokat fontolgat, amit Peking kritizált."
+      ]
+     },
+     {
+      "outlet": "ft",
+      "title": "US and China agree 6-month extension to trade truce",
+      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "sentences": [
+       "A Financial Times megjegyzi, hogy a megállapodás értelmében a Busan-egyezmény hatálya júliusig tolódik ki."
       ]
      }
     ],
@@ -2712,8 +3069,127 @@
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T20:36:46.139Z",
-    "basedOn": 15
+    "generatedAt": "2026-12-24T08:09:46.427Z",
+    "basedOn": 8
+   }
+  },
+  {
+   "id": "s-d1d5881da0",
+   "group": "world",
+   "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+   "latest": "2026-12-24T22:56:05.000Z",
+   "firstSeen": "2026-12-24T15:04:23.932Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "kyivindependent",
+     "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+     "published": "2026-12-24T08:32:09.000Z",
+     "author": "Tim Zadorozhnyy"
+    },
+    {
+     "outlet": "npr",
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "published": "2026-12-24T14:40:34.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+     "published": "2026-12-24T15:13:42.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Russia accused of breaking Christmas ceasefire on Ukraine frontline",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
+     "published": "2026-12-24T16:31:23.000Z",
+     "author": "James C. Reynolds"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Ukraine and Russia accuse each other of violating holiday truce",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+     "published": "2026-12-24T17:54:25.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+     "published": "2026-12-24T18:10:23.000Z",
+     "author": "Andrew E. Kramer"
+    },
+    {
+     "outlet": "abcau",
+     "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+     "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+     "published": "2026-12-24T18:55:23.000Z"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "War in Ukraine: Christmas truce holds despite violations",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html",
+     "published": "2026-12-24T22:56:05.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Kölcsönös vádak a karácsonyi tűzszünet megsértéséről",
+    "lede": "Oroszország és Ukrajna egymást vádolta a karácsonyi tűzszünet megsértésével.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A harcoló felek fegyveres erejének ideiglenes felfüggesztése.",
+      "inContext": "Oroszország és Ukrajna egyeztetett a karácsonyi és újévi ünnepi időszakra vonatkozó ideiglenes fegyvernyugvásról.",
+      "example": "A felek a békemegtárgyalások idejére huszonnégy órás tűzszünetet hirdettek."
+     }
+    ],
+    "body": [
+     "Az Egyesült Államok közvetítésével létrejött megállapodás három darab negyvennyolc órás tűzszünetet foglal magában a karácsonyi és újévi időszakra. A megállapodás szerdán lépett hatályba. A további két tűzszünetet december harmincegyedike és január másodika, valamint január hatodika és nyolcadika között tervezik."
+    ],
+    "views": [
+     {
+      "outlet": "kyivindependent",
+      "author": "Tim Zadorozhnyy",
+      "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+      "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+      "sentences": [
+       "A Kyiv Independent cikke szerint az Egyesült Államok monitoringmechanizmust indított a tűzszünet ellenőrzésére az ukrán aggodalmak miatt.",
+       "David Arakhamia ukrán tárgyaló tájékoztatása alapján az amerikai fél naponta többször készít jelentéseket a helyzetről."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+      "sentences": [
+       "A The Hindu beszámolója szerint a tűzszünet közvetlenül egy olyan orosz rakéta- és dróntámadás után lépett életbe, amely tizenhét ember halálát okozta és sebesüléseket hagyott maga után.",
+       "A hivatalos források szerint a támadás miatt Kijevben le kellett zárni egy fontos hidat is."
+      ]
+     },
+     {
+      "outlet": "nyt",
+      "author": "Andrew E. Kramer",
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "sentences": [
+       "A lap megállapítása szerint a megállapodás nem változtatta meg a háború általános helyzetét."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-25T00:43:29.024Z",
+    "basedOn": 8
    }
   },
   {
@@ -2735,12 +3211,6 @@
      "title": "At least 27 killed in suicide bombing in northwest Pakistan",
      "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
      "published": "2026-12-24T10:07:41.000Z"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
-     "published": "2026-12-24T10:19:38.000Z"
     },
     {
      "outlet": "npr",
@@ -2855,390 +3325,6 @@
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-24T20:38:13.629Z",
     "basedOn": 9
-   }
-  },
-  {
-   "id": "s-49c7479c96",
-   "group": "world",
-   "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-   "latest": "2026-12-24T14:36:36.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "kyivindependent",
-     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-     "published": "2026-12-23T18:32:43.000Z",
-     "author": "Olena Goncharova"
-    },
-    {
-     "outlet": "washpost",
-     "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
-     "published": "2026-12-23T19:51:02.000Z",
-     "author": "Faiz Siddiqui"
-    },
-    {
-     "outlet": "cbs",
-     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-     "published": "2026-12-24T01:50:06.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-     "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
-     "published": "2026-12-24T04:45:37.000Z",
-     "author": "Akash Sriram, Anhata Rooprai"
-    },
-    {
-     "outlet": "france24",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "published": "2026-12-24T11:08:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-     "published": "2026-12-24T12:35:53.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T12:52:12.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-     "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-     "published": "2026-12-24T14:36:36.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "A SpaceX elismerte a Starlink korlátozását Ukrajnában",
-    "lede": "A SpaceX szerdán közzétett közleményében elismerte, hogy korlátozta a Starlink műholdas internetelérést Ukrajnában.",
-    "framing": "same",
-    "why": "Az intézkedések befolyásolták az ukrajnai katonai műveleteket és a kommunikációs hálózat elérését.",
-    "terms": [
-     {
-      "term": "Starlink",
-      "surface": "Starlink",
-      "explanation": "Műholdas alapú internet-hozzáférési hálózat.",
-      "inContext": "A SpaceX által biztosított műholdas internetes szolgáltatás, amelyet Ukrajnában használnak.",
-      "example": "Olyan helyeken is biztosít internetet, ahol a hagyományos hálózatok nem érhetők el."
-     }
-    ],
-    "background": [
-     {
-      "text": "A SpaceX egy amerikai űrkutatási vállalat, amelynek központja a kaliforniai Hawthorne-ban található.",
-      "kind": "wikipedia",
-      "title": "SpaceX",
-      "url": "https://hu.wikipedia.org/wiki/SpaceX"
-     },
-     {
-      "text": "A céget 2002-ben alapította Elon Musk.",
-      "kind": "wikipedia",
-      "title": "SpaceX",
-      "url": "https://hu.wikipedia.org/wiki/SpaceX"
-     }
-    ],
-    "body": [
-     "A vállalat indoklása szerint a döntést az engedély nélküli drónhasználat miatt hozták meg. A cég közlése alapján a hálózatot olyan drónműveletekre használták, amelyek nem szerepeltek a megállapodásban. Az ukrán tisztviselők nyilatkozatai szerint a korlátozások hátráltatták a katonai műveleteket.",
-     "A cég rögzítette, hogy az amerikai kormánnyal kötött szerződéseket katonai célokra gondosan meghatározott esetekben alkalmazzák."
-    ],
-    "views": [
-     {
-      "outlet": "kyivindependent",
-      "author": "Olena Goncharova",
-      "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-      "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-      "sentences": [
-       "A vállalat közölte, hogy az ukrán ellenőrzés alatt álló területeken feloldotta a korlátozásokat a civilek védelme érdekében."
-      ]
-     },
-     {
-      "outlet": "aljazeera",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "sentences": [
-       "Az Al Jazeera beszámolója szerint Kijev azt állítja, hogy soha nem kaptak értesítést a szolgáltatás helytelen használatáról."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 10,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:09:36.300Z",
-    "basedOn": 9
-   }
-  },
-  {
-   "id": "s-b5800fcf23",
-   "group": "world",
-   "title": "Hezbollah blocks roads across Lebanon in expanding anti-government protests",
-   "latest": "2026-12-24T19:20:30.000Z",
-   "firstSeen": "2026-12-23T20:35:35.368Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "haaretz",
-     "title": "Hezbollah blocks roads across Lebanon in expanding anti-government protests",
-     "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/hezbollah-blocks-roads-across-lebanon-in-expanding-anti-government-protests/000001a2-a22c-d126-abef-f7ee139b0000",
-     "published": "2026-12-23T10:35:54.000Z",
-     "author": "Maysan Madi"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
-     "published": "2026-12-23T10:48:33.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-     "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
-     "published": "2026-12-23T13:38:24.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Beirut’s Christmas tree goes up in flames during protests",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
-     "published": "2026-12-23T16:45:00.000Z",
-     "author": "Mohamad El Chamaa, Suzan Haidamous"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "Hezbollah announces Christmas pause on Lebanon protests",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/hezbollah-announces-christmas-pause-on-lebanon-protests_6812104_4.html",
-     "published": "2026-12-24T17:04:37.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-     "published": "2026-12-24T18:38:02.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Lebanon on the brink: On the protests by Hezbollah",
-     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-     "published": "2026-12-24T19:20:30.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Tüntetések és útlezárások zajlanak Libanonban a Hezbollah leszerelése miatt",
-    "lede": "A Hezbollah támogatói tüntetéseket és útlezárásokat tartanak Libanonban a kormány leszerelési törekvései miatt.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "robbanóanyag",
-      "surface": "robbanóanyag",
-      "explanation": "Olyan vegyi anyag vagy keverék, amely külső hatásra hirtelen nagy mennyiségű gázt és hőt termel.",
-      "inContext": "A hatóságok egy fél tonna Hezbollahhoz köthető robbanóanyag lefoglalásának ügyét utalták bíróság elé.",
-      "example": "A pirotechnikai eszközök és a dinamit is ehhez a kategóriához tartoznak."
-     }
-    ],
-    "background": [
-     {
-      "text": "A Hezbollah libanoni székhelyű, síita iszlamista politikai és katonai szervezet.",
-      "kind": "wikipedia",
-      "title": "Hezbollah",
-      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
-     },
-     {
-      "text": "Bejrút a Libanoni Köztársaság fővárosa és egyben legnagyobb városa, amely saját nemzetközi repülőtérrel rendelkezik.",
-      "kind": "wikipedia",
-      "title": "Bejrút",
-      "url": "https://hu.wikipedia.org/wiki/Bejr%C3%BAt"
-     }
-    ],
-    "body": [
-     "A megmozdulások résztvevői eltorlaszolták a közutakat, és megzavarták a Bejrúti nemzetközi repülőtér megközelítését is."
-    ],
-    "views": [
-     {
-      "outlet": "dw",
-      "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-      "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
-      "sentences": [
-       "A Deutsche Welle szerint a Hezbollah lemondásra szólította fel Libanon miniszterelnökét és elnökét, miközben felerősödött a szembenállás."
-      ]
-     },
-     {
-      "outlet": "euronewsen",
-      "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-      "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
-      "sentences": [
-       "A demonstrációk azután indultak el, hogy a kormány a nemzetbiztonsági ügyekkel foglalkozó bíróság elé utalta egy fél tonna robbanóanyag lefoglalásának ügyét.",
-       "Az Euronews arról számol be, hogy a miniszterelnök bírálta a Hezbollah támogatóit a bejrúti utak eltorlaszolása miatt."
-      ]
-     },
-     {
-      "outlet": "abcnews",
-      "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-      "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
-      "sentences": [
-       "Az ABC News jelentése szerint a kormányellenes tiltakozások közepette felgyújtottak egy nagy karácsonyfát Bejrút központjában."
-      ]
-     },
-     {
-      "outlet": "haaretz",
-      "title": "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions",
-      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
-      "sentences": [
-       "A Haaretz úgy tudja, hogy a szervezet szentestére és karácsony napjára felfüggesztette a tüntetéseket a felekezeti feszültségek és a keresztény többségű területeket is érintő lezárások után."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 10,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T15:07:16.436Z",
-    "basedOn": 6
-   }
-  },
-  {
-   "id": "s-8945cd791f",
-   "group": "world",
-   "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-   "latest": "2026-12-24T02:24:32.000Z",
-   "firstSeen": "2026-12-23T14:50:31.180Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-     "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-     "published": "2026-12-22T22:33:21.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
-     "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-     "published": "2026-12-23T00:45:53.000Z",
-     "author": "Gerry Shih, Lior Soroka, Isaac Arnsdorf"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-     "published": "2026-12-23T00:57:38.000Z",
-     "author": "Andrew Roth"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Eisenkot holds first face-to-face meeting with Trump",
-     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-     "published": "2026-12-23T01:14:00.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-     "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-     "published": "2026-12-23T04:27:00.000Z"
-    },
-    {
-     "outlet": "haaretz",
-     "title": "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel in meeting",
-     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
-     "published": "2026-12-23T05:03:50.000Z",
-     "author": "Liza Rozovsky"
-    },
-    {
-     "outlet": "axios",
-     "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-     "published": "2026-12-23T19:44:25.000Z",
-     "author": "Barak Ravid"
-    },
-    {
-     "outlet": "japantimes",
-     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
-     "published": "2026-12-24T01:15:00.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-     "published": "2026-12-24T02:24:32.000Z",
-     "author": "Aaron Boxerman"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Trump és Eisenkot találkozott Mar-a-Lagóban",
-    "lede": "Donald Trump amerikai elnök találkozott az új izraeli miniszterelnökkel, Gadi Eisenkottal a floridai Mar-a-Lagóban.",
-    "framing": "differ",
-    "terms": [
-     {
-      "term": "miniszterelnök",
-      "surface": "miniszterelnökkel",
-      "explanation": "A kormány vezetője egy parlamentáris rendszerben.",
-      "inContext": "Gadi Eisenkot az új izraeli miniszterelnökként tárgyalt az Amerikai Egyesült Államok elnökével.",
-      "example": "A miniszterelnök vezeti a miniszterek tanácsát."
-     }
-    ],
-    "background": [
-     {
-      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
-      "kind": "wikipedia",
-      "title": "Donald Trump",
-      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
-     }
-    ],
-    "body": [
-     "Donald Trump kijelentette, hogy nincs azonnali terv Iránnal kapcsolatban. A két vezető a megbeszélésen érintette az amerikai katonai segélyek ügyét is."
-    ],
-    "views": [
-     {
-      "outlet": "cbs",
-      "title": "Eisenkot holds first face-to-face meeting with Trump",
-      "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-      "sentences": [
-       "A CBS News jelentése szerint a felek közös tájékoztatóján Trump arról beszélt, hogy Izrael tisztában van az amerikai katonai támogatás leállításával."
-      ]
-     },
-     {
-      "outlet": "haaretz",
-      "author": "Liza Rozovsky",
-      "title": "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel in meeting",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
-      "sentences": [
-       "A Haaretz arról ír, hogy Eisenkot cáfolta a katonai segélyek megvitatását, és közölte, hogy egyeztetőcsoportot hoznak létre Irán ügyében."
-      ]
-     },
-     {
-      "outlet": "france24",
-      "title": "US President: \"No immediate plan\" for more stikres on Iran",
-      "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-      "sentences": [
-       "A France 24 úgy számol be, hogy Eisenkot köszönetet mondott az elnöknek Izrael biztonságáért."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:17:24.076Z",
-    "basedOn": 11
    }
   },
   {
@@ -3364,339 +3450,133 @@
    }
   },
   {
-   "id": "s-3149102e2c",
+   "id": "s-d77722dc26",
    "group": "world",
-   "title": "Can the US and China preserve their brittle truce in 2027?",
-   "latest": "2026-12-24T15:55:42.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "Trump Says He Will Sign Chip Export Control Legislation",
+   "latest": "2026-12-25T00:33:24.000Z",
+   "firstSeen": "2026-12-24T20:35:46.332Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "dw",
-     "title": "Can the US and China preserve their brittle truce in 2027?",
-     "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-23T12:09:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "U.S., China agree to extend their trade truce for 6 months until July",
-     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
-     "published": "2026-12-24T06:06:52.000Z"
-    },
-    {
-     "outlet": "npr",
-     "title": "U.S. and China agree to extend their trade truce for 6 months",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-     "published": "2026-12-24T06:33:05.000Z",
-     "author": "The Associated Press"
-    },
     {
      "outlet": "bloomberg",
-     "title": "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-24/daybreak-europe-12-24-2026-video",
-     "published": "2026-12-24T09:36:03.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "US and China agree to extend trade truce by six months",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T14:25:11.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-     "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-     "published": "2026-12-24T14:39:24.000Z"
-    },
-    {
-     "outlet": "africanews",
-     "title": "China and US agree to extend trade truce by six months",
-     "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
-     "published": "2026-12-24T15:55:42.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Hat hónappal meghosszabbították az Egyesült Államok és Kína kereskedelmi fegyverszünetét",
-    "lede": "Az Egyesült Államok és Kína megállapodott a kereskedelmi fegyverszünet hat hónapos meghosszabbításáról.",
-    "framing": "same",
-    "why": "A fegyverszünet meghosszabbítása alacsonyan tartja a vámkulcsokat és enyhíti az exportkorlátozásokat.",
-    "terms": [
-     {
-      "term": "vámkulcs",
-      "surface": "vámkulcsokat",
-      "explanation": "A behozott árukra kivetett adó mértéke százalékban kifejezve.",
-      "inContext": "A megállapodás alacsonyan tartja a vámkulcsokat a kereskedelmi fegyverszünet ideje alatt.",
-      "example": "Ha egy termékre magas vámkulcsot vetnek ki, az drágábbá válik a piacon."
-     },
-     {
-      "term": "exportkorlátozás",
-      "surface": "exportkorlátozásokat",
-      "explanation": "Valamely áru vagy technológia külföldre történő kiszállításának korlátozása vagy tilalma.",
-      "inContext": "A felek megállapodása enyhíti az exportkorlátozásokat, például a ritkaföldfémek terén.",
-      "example": "Az ország biztonsági okokból korlátozhatja bizonyos elektronikai alkatrészek exportját."
-     }
-    ],
-    "background": [
-     {
-      "text": "Peking a Kínai Népköztársaság fővárosa, négy tartományi jogú városának egyike.",
-      "kind": "wikipedia",
-      "title": "Peking",
-      "url": "https://hu.wikipedia.org/wiki/Peking"
-     },
-     {
-      "text": "Népességét tekintve Sanghaj után a második legnagyobb kínai város.",
-      "kind": "wikipedia",
-      "title": "Peking",
-      "url": "https://hu.wikipedia.org/wiki/Peking"
-     }
-    ],
-    "body": [
-     "A felek megállapodása értelmében a fegyverszünet 2027 júliusáig marad érvényben. A megállapodás alacsonyan tartja a vámkulcsokat, valamint enyhíti az exportkorlátozásokat."
-    ],
-    "views": [
-     {
-      "outlet": "dw",
-      "title": "Can the US and China preserve their brittle truce in 2027?",
-      "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
-      "sentences": [
-       "A DW beszámolója szerint az amerikai demokraták a Kongresszus irányításának átvételével várhatóan szigorúbb Tajvan-támogatást és chip-exportkorlátozásokat fognak szorgalmazni, miközben Donald Trump politikai tőkéje fogyatkozik, Hszi Csin-ping pedig újra konszolidálja hatalmát."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "U.S., China agree to extend their trade truce for 6 months until July",
-      "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
-      "sentences": [
-       "The Hindu cikkéből kiderül, hogy a megállapodás előzményeként Donald Trump 2025 elején kereskedelmi háborút indított Kína ellen, ami megemelte a kínai importra kivetett vámokat."
-      ]
-     },
-     {
-      "outlet": "bbc",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC úgy tudja, hogy a lépés akkor történt, amikor Trump szigorúbb amerikai chipkorlátozásokat fontolgat, amit Peking kritizált."
-      ]
-     },
-     {
-      "outlet": "euronewsen",
-      "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-      "sentences": [
-       "Az Euronews megjegyzi, hogy a megállapodás átmeneti stabilitást nyújt a globális piacoknak, annak ellenére, hogy a javasolt amerikai félvezető-korlátozások ellenállást váltanak ki Kínából és az amerikai szövetségesekből."
-      ]
-     },
-     {
-      "outlet": "africanews",
-      "title": "China and US agree to extend trade truce by six months",
-      "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
-      "sentences": [
-       "A döntést csütörtökön Peking is megerősítette."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 12,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T20:37:08.402Z",
-    "basedOn": 7
-   }
-  },
-  {
-   "id": "s-d1d5881da0",
-   "group": "world",
-   "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
-   "latest": "2026-12-24T18:55:23.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "kyivindependent",
-     "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
-     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
-     "published": "2026-12-24T08:32:09.000Z",
-     "author": "Tim Zadorozhnyy"
-    },
-    {
-     "outlet": "npr",
-     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-     "published": "2026-12-24T14:40:34.000Z",
-     "author": "The Associated Press"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-     "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
-     "published": "2026-12-24T15:13:42.000Z"
+     "title": "Trump Says He Will Sign Chip Export Control Legislation",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+     "published": "2026-12-24T17:55:15.000Z",
+     "author": "Hadriana Lowenkron"
     },
     {
      "outlet": "independent",
-     "title": "Russia accused of breaking Christmas ceasefire on Ukraine frontline",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
-     "published": "2026-12-24T16:31:23.000Z",
-     "author": "James C. Reynolds"
+     "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
+     "published": "2026-12-24T18:56:21.000Z",
+     "author": "Courtney Rozen"
     },
     {
-     "outlet": "cbs",
-     "title": "Ukraine and Russia accuse each other of violating holiday truce",
-     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-     "published": "2026-12-24T17:54:25.000Z"
+     "outlet": "scmp",
+     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+     "published": "2026-12-24T21:07:24.000Z",
+     "author": "Nayan Seth"
     },
     {
-     "outlet": "abcau",
-     "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-     "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-     "published": "2026-12-24T18:55:23.000Z"
+     "outlet": "ft",
+     "title": "Trump set to impose export controls on AI chips to China",
+     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+     "published": "2026-12-24T22:09:34.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+     "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+     "published": "2026-12-24T23:41:23.000Z",
+     "author": "Mallory Wilson"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+     "published": "2026-12-25T00:33:24.000Z",
+     "author": "Keely Aouga"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Kölcsönös vádak: Oroszország és Ukrajna megsértette a tűzszünetet",
-    "lede": "Oroszország és Ukrajna egymást vádolja a karácsonyi tűzszünet megsértésével.",
+    "headline": "Donald Trump aláírja a Kína elleni chip-exportkorlátozási törvényt",
+    "lede": "Donald Trump amerikai elnök csütörtökön bejelentette, hogy aláírja a mesterséges intelligenciához használt chipek kínai elérését korlátozó jogszabályt.",
     "framing": "same",
+    "why": "A jogszabály korlátozza Kína képességét a mesterséges intelligenciához szükséges chipek elérésére.",
     "terms": [
      {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "A harcoló felek által ideiglenesen megállapított fegyvernyugvás.",
-      "inContext": "Oroszország és Ukrajna az Egyesült Államok által közvetített karácsonyi tűzszünet megsértésével vádolja egymást.",
-      "example": "A felek a vallási ünnepek idejére hirdettek meg ideiglenes fegyvernyugvást."
-     }
-    ],
-    "body": [
-     "Ez az első olyan negyvennyolc órás szünet, amelyet továbbiak követnek szilveszterkor és az ortodox karácsony idején."
-    ],
-    "views": [
-     {
-      "outlet": "kyivindependent",
-      "author": "Tim Zadorozhnyy",
-      "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
-      "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
-      "sentences": [
-       "A Kyiv Independent cikke szerint az amerikai fél figyeli a helyzetet, és naponta több alkalommal készít jelentést az ukrán tárgyaló, David Arakhamia közlése alapján."
-      ]
+      "term": "vétójog",
+      "surface": "vétójogával",
+      "explanation": "Az államfő joga arra, hogy megakadályozza egy elfogadott törvény hatályba lépését.",
+      "inContext": "Donald Trump kijelentette, hogy nem él a vétójogával a chip-exportkorlátozási törvény kapcsán.",
+      "example": "Az elnök visszaküldheti a parlamentnek a jogszabályt megfontolásra."
      },
      {
-      "outlet": "hindu",
-      "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-      "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
-      "sentences": [
-       "A The Hindu beszámolója szerint a tűzszünet szerdán este lépett hatályba egy olyan orosz rakéta- és dróntámadás után, amely tizenhét ember halálát okozta, és a kijevi híd lezárásához vezetett."
-      ]
-     },
-     {
-      "outlet": "abcau",
-      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-      "sentences": [
-       "Az ABC jelentése szerint a felek már néhány órával a megállapodás hatályba lépése után bejelentették a szabályok megsértését."
-      ]
+      "term": "félvezetőipar",
+      "surface": "félvezetőipar",
+      "explanation": "A számítógépes chipek és mikrochipek előállításával foglalkozó iparág.",
+      "inContext": "Aggodalmak merültek fel amiatt, hogy a korlátozások kárt okozhatnak a hazai félvezetőiparban.",
+      "example": "A mobiltelefonokban és autókban található vezérlőegységek mind ebbe az ágazatba tartoznak."
      }
     ],
-    "check": {
-     "sentences": 6,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T20:38:37.302Z",
-    "basedOn": 6
-   }
-  },
-  {
-   "id": "s-7dde755e4b",
-   "group": "world",
-   "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-   "latest": "2026-12-24T15:13:00.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-     "published": "2026-12-24T13:07:40.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-     "published": "2026-12-24T13:18:35.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-     "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-     "published": "2026-12-24T13:35:54.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-     "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
-     "published": "2026-12-24T14:02:31.000Z"
-    },
-    {
-     "outlet": "sky",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "published": "2026-12-24T15:13:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Betlehemben elkezdték a karácsonyi ünnepségeket",
-    "lede": "Csütörtökön megkezdték a karácsonyi ünnepségeket Betlehemben.",
-    "framing": "same",
-    "terms": [],
     "background": [
      {
-      "text": "Betlehem egy város Ciszjordániában, Palesztinában.",
+      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
       "kind": "wikipedia",
-      "title": "Betlehem",
-      "url": "https://hu.wikipedia.org/wiki/Betlehem"
-     },
-     {
-      "text": "A település Jeruzsálemtől nagyjából tíz kilométerre délre fekszik.",
-      "kind": "wikipedia",
-      "title": "Betlehem",
-      "url": "https://hu.wikipedia.org/wiki/Betlehem"
+      "title": "Donald Trump",
+      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
      }
     ],
     "body": [
-     "Több ezren gyűltek össze a Jászol téren a karácsony este alkalmából. Palesztin keresztény közösségek cserkészei dobokkal és dudákkal vonultak be a térre karácsonyi énekel kíséretében.",
-     "Az eseményt a térségben történt erőszakos események és konfliktusok évében tartották meg. A helyiek jobb jövőben és a háború utáni helyzet jobbra fordulásában reménykednek."
+     "Az amerikai elnök nyilatkozatában kijelentette, hogy nem él a vétójogával. A döntés azután született, hogy Washington és Peking meghosszabbította kereskedelmi megállapodását."
     ],
     "views": [
      {
-      "outlet": "france24",
-      "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+      "outlet": "bloomberg",
+      "author": "Hadriana Lowenkron",
+      "title": "Trump Says He Will Sign Chip Export Control Legislation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
       "sentences": [
-       "A France 24 szerint a karácsonyt egy évvel a ciszjordániai erőszak kiújulása, a gázai izraeli csapások és az iráni konfliktus után tartják, két héttel egy új izraeli kormány megalakulása után."
+       "A Bloomberg szerint az intézkedés újabb összecsapást kockáztat Pekinggel a kereskedelmi fegyverszünet meghosszabbítása után."
       ]
      },
      {
-      "outlet": "hindu",
-      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-      "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+      "outlet": "independent",
+      "author": "Courtney Rozen",
+      "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
       "sentences": [
-       "A városban felállított karácsonyfát piros és arany díszekkel ékesítették."
+       "A The Independent úgy írja, hogy Trump korábbi kétségei ellenére döntött az aláírásról, korábban ugyanis attól tartott, hogy a jogszabály kárt okoz a hazai félvezetőiparban."
       ]
      },
      {
-      "outlet": "aljazeera",
-      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+      "outlet": "scmp",
+      "author": "Nayan Seth",
+      "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
       "sentences": [
-       "Az Al Jazeera arról számol be, hogy a helyszínen tartózkodik Pierbattista Pizzaballa bíboros is, aki az éjféli misét vezeti."
+       "A South China Morning Post beszámolója szerint Kína határozott ellenintézkedéseket ígért, Trump pedig vonakodva ugyan, de hamarosan szentesíti a csomagot."
+      ]
+     },
+     {
+      "outlet": "thehill",
+      "author": "Mallory Wilson",
+      "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+      "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+      "sentences": [
+       "A The Hill megjegyzi, hogy az elnök újságíróknak úgy fogalmazott: a részletek megvalósítása rajta múlik, és még aznap este átnézi a dokumentumot."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Keely Aouga",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "sentences": [
+       "A The Guardian hozzáteszi, hogy a korlátozásokat a Kongresszus egyhangúlag hagyta jóvá, és a folyamatot az Nvidia vezérigazgatójához kapcsolódó botrány váltotta ki."
       ]
      }
     ],
@@ -3706,80 +3586,91 @@
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T20:37:27.656Z",
-    "basedOn": 5
+    "generatedAt": "2026-12-25T00:42:38.354Z",
+    "basedOn": 6
    }
   },
   {
-   "id": "s-4dd21e3c29",
+   "id": "s-0453648ed0",
    "group": "world",
-   "title": "Trump meets Eisenkot: No immediate plans to strike Iran, rules out U.S. military aid",
-   "latest": "2026-12-24T19:30:36.000Z",
+   "title": "Democrats say they will oppose any US military action in Cuba",
+   "latest": "2026-12-24T22:59:00.000Z",
    "firstSeen": "2026-12-24T20:35:46.332Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "haaretz",
-     "title": "Trump meets Eisenkot: No immediate plans to strike Iran, rules out U.S. military aid",
-     "url": "https://www.haaretz.com/us-news/2026-12-23/ty-article/.premium/trump-says-no-immediate-plans-for-attack-in-iran-after-meeting-eisenkot/000001a2-a003-dcd0-adbf-bc176b020000",
-     "published": "2026-12-22T23:43:04.000Z",
-     "author": "Liza Rozovsky"
+     "outlet": "ft",
+     "title": "Democrats say they will oppose any US military action in Cuba",
+     "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+     "published": "2026-12-24T16:33:57.000Z"
     },
     {
-     "outlet": "hindu",
-     "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-     "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-     "published": "2026-12-23T01:29:49.000Z"
+     "outlet": "thehill",
+     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+     "published": "2026-12-24T20:26:50.000Z",
+     "author": "Ellen Mitchell"
     },
     {
-     "outlet": "guardian",
-     "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-     "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-     "published": "2026-12-23T14:22:17.000Z",
-     "author": "Joanna Partridge"
+     "outlet": "france24",
+     "title": "Trump says weighing whether Cuba military action necessary",
+     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+     "published": "2026-12-24T21:29:40.000Z"
     },
     {
-     "outlet": "bbc",
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T19:30:36.000Z"
+     "outlet": "lemonde",
+     "title": "Trump says he'll decide within weeks on possible Cuba military operations",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operations_6812236_4.html",
+     "published": "2026-12-24T21:48:29.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+     "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+     "published": "2026-12-24T22:59:00.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Donald Trump találkozott Gadi Eizenkottal",
-    "lede": "Donald Trump amerikai elök találkozott Gadi Eizenkottal, és kijelentette, hogy nincs azonnali tervük Irán elleni katonai akcióra.",
+    "headline": "Trump döntené el a kubai katonai akciót",
+    "lede": "Donald Trump amerikai elök csütörtökön nyilatkozott egy telefonos interjúban a kubai katonai akciók lehetőségéről.",
     "framing": "same",
-    "terms": [],
-    "body": [],
+    "terms": [
+     {
+      "term": "ENSZ-nagykövetség",
+      "surface": "ENSZ-nagykövete",
+      "explanation": "Egy ország hivatalos képviselője a nemzetközi szervezetnél.",
+      "inContext": "Kuba ENSZ-nagykövete nyilatkozott a katonai fenyegetésről.",
+      "example": "A nagykövet képviseli az államát a tárgyalásokon."
+     }
+    ],
+    "background": [
+     {
+      "text": "Donald John Trump amerikai üzletember, multimilliárdos és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
+      "kind": "wikipedia",
+      "title": "Donald Trump",
+      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
+     }
+    ],
+    "body": [
+     "Az amerikai elnök elmondása alapján a következő hetekben dől el, hogy szükség van-e katonai beavatkozásra. A nyilatkozatot egy karácsony este adott telefonhívás során tette az elnök."
+    ],
     "views": [
      {
-      "outlet": "haaretz",
-      "author": "Liza Rozovsky",
-      "title": "Trump meets Eisenkot: No immediate plans to strike Iran, rules out U.S. military aid",
-      "url": "https://www.haaretz.com/us-news/2026-12-23/ty-article/.premium/trump-says-no-immediate-plans-for-attack-in-iran-after-meeting-eisenkot/000001a2-a003-dcd0-adbf-bc176b020000",
+      "outlet": "ft",
+      "title": "Democrats say they will oppose any US military action in Cuba",
+      "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
       "sentences": [
-       "A Haaretz szerint Trump kijelentette, hogy az Izraelnek nyújtott katonai támogatás nem marad fenn, és támogatásáról biztosította az izraeli katonai akciókat a Hamász ellen, ha az elutasítja a fegyverletételt.",
-       "A lap úgy tudja, hogy Trump véleménye szerint Izrael ki fog vonulni a szír területekről."
+       "A Financial Times arról ír, hogy a demokrata politikusok jelezték, ellenállnak mindenféle kubai amerikai katonai akciónak."
       ]
      },
      {
-      "outlet": "hindu",
-      "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-      "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+      "outlet": "cbs",
+      "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+      "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
       "sentences": [
-       "A The Hindu beszámolója szerint az amerikai vezető korábban támogatásáról biztosította Netanjahut az októberi izraeli választásokon, de most úgy nyilatkozott, hogy egy hullámhosszon van Eizenkottal az Iránnal kapcsolatos megközelítésben."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Joanna Partridge",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "sentences": [
-       "A találkozót követően az olaj ára esett a nemzetközi piacon.",
-       "A The Guardian jelentése szerint a Brent kőolaj hordónkénti ára mintegy három százalékkal, 91,01 dollárra csökkent szerdán, ami lezárta az öt napon át tartó áremelkedést."
+       "A CBS News jelentése szerint Kuba ENSZ-nagykövete, Ernesto Soberón Guzmán kijelentette, hogy országa felkészült a katonai fenyegetésre, de a párbeszédre összpontosít."
       ]
      }
     ],
@@ -3789,7 +3680,286 @@
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T20:37:41.173Z",
+    "generatedAt": "2026-12-25T00:42:48.467Z",
+    "basedOn": 5
+   }
+  },
+  {
+   "id": "s-49c7479c96",
+   "group": "world",
+   "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+   "latest": "2026-12-24T12:35:53.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "kyivindependent",
+     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+     "published": "2026-12-23T18:32:43.000Z",
+     "author": "Olena Goncharova"
+    },
+    {
+     "outlet": "washpost",
+     "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
+     "url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
+     "published": "2026-12-23T19:51:02.000Z",
+     "author": "Faiz Siddiqui"
+    },
+    {
+     "outlet": "cbs",
+     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+     "published": "2026-12-24T01:50:06.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+     "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+     "published": "2026-12-24T04:45:37.000Z",
+     "author": "Akash Sriram, Anhata Rooprai"
+    },
+    {
+     "outlet": "france24",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "published": "2026-12-24T11:08:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+     "published": "2026-12-24T12:35:53.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "A SpaceX elismerte a Starlink korlátozását Ukrajnában",
+    "lede": "A SpaceX szerdán közzétett közleményében elismerte, hogy korlátozta a Starlink műholdas internetelérést Ukrajnában.",
+    "framing": "same",
+    "why": "Az intézkedések befolyásolták az ukrajnai katonai műveleteket és a kommunikációs hálózat elérését.",
+    "terms": [
+     {
+      "term": "Starlink",
+      "surface": "Starlink",
+      "explanation": "Műholdas alapú internet-hozzáférési hálózat.",
+      "inContext": "A SpaceX által biztosított műholdas internetes szolgáltatás, amelyet Ukrajnában használnak.",
+      "example": "Olyan helyeken is biztosít internetet, ahol a hagyományos hálózatok nem érhetők el."
+     }
+    ],
+    "background": [
+     {
+      "text": "A SpaceX egy amerikai űrkutatási vállalat, amelynek központja a kaliforniai Hawthorne-ban található.",
+      "kind": "wikipedia",
+      "title": "SpaceX",
+      "url": "https://hu.wikipedia.org/wiki/SpaceX"
+     },
+     {
+      "text": "A céget 2002-ben alapította Elon Musk.",
+      "kind": "wikipedia",
+      "title": "SpaceX",
+      "url": "https://hu.wikipedia.org/wiki/SpaceX"
+     }
+    ],
+    "body": [
+     "A vállalat indoklása szerint a döntést az engedély nélküli drónhasználat miatt hozták meg. A cég közlése alapján a hálózatot olyan drónműveletekre használták, amelyek nem szerepeltek a megállapodásban. Az ukrán tisztviselők nyilatkozatai szerint a korlátozások hátráltatták a katonai műveleteket.",
+     "A cég rögzítette, hogy az amerikai kormánnyal kötött szerződéseket katonai célokra gondosan meghatározott esetekben alkalmazzák."
+    ],
+    "views": [
+     {
+      "outlet": "kyivindependent",
+      "author": "Olena Goncharova",
+      "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+      "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+      "sentences": [
+       "A vállalat közölte, hogy az ukrán ellenőrzés alatt álló területeken feloldotta a korlátozásokat a civilek védelme érdekében."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera beszámolója szerint Kijev azt állítja, hogy soha nem kaptak értesítést a szolgáltatás helytelen használatáról."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:09:36.300Z",
+    "basedOn": 9
+   }
+  },
+  {
+   "id": "s-e1ba8a7ad4",
+   "group": "world",
+   "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
+   "latest": "2026-12-25T00:34:54.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "independent",
+     "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
+     "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
+     "published": "2026-12-24T22:26:46.000Z",
+     "author": "Joshua McElwee"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+     "published": "2026-12-24T22:46:52.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+     "published": "2026-12-24T23:02:08.000Z"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "Pope prays for the 'peace of Christmas' to spread around the world",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/25/pope-prays-for-the-peace-of-christmas-to-spread-around-the-world_6812368_4.html",
+     "published": "2026-12-25T00:34:54.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Ferenc pápa békeírást és egységet sürgetett a karácsonyi szentmisén",
+    "lede": "Ferenc pápa szenteste egységre és békére szólított fel a világban fennálló feszültségek közepette.",
+    "framing": "same",
+    "terms": [],
+    "body": [
+     "Az egyházfő a karácsonyi szentmisén arról beszélt, hogy az emberiség gyakran tehetetlen a saját hibái és igazságtalanságai által okozott sebek gyógyításában."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+      "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint a pápa a hatvanas évekbeli hidegháború csúcspontjához hasonlította a jelenlegi geopolitikai feszültségeket.",
+       "A cikk megemlíti, hogy a pápai beszédben szó esett az ukrajnai, iráni és gázai konfliktusok lezárásának szükségességéről is."
+      ]
+     },
+     {
+      "outlet": "lemonde",
+      "title": "Pope prays for the 'peace of Christmas' to spread around the world",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/25/pope-prays-for-the-peace-of-christmas-to-spread-around-the-world_6812368_4.html",
+      "sentences": [
+       "A katolikus egyház vezetője a Vatikánban, a Szent Péter-bazilikában mutatta be a szertartást.",
+       "A Le Monde úgy ír, hogy a megközelítőleg 1,4 milliárd katolikust számláló közösség vezetőjének miséjével párhuzamosan Betlehemben is ünnepeltek az emberek."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-25T00:42:56.142Z",
+    "basedOn": 4
+   }
+  },
+  {
+   "id": "s-903c5363eb",
+   "group": "world",
+   "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
+   "latest": "2026-12-24T23:37:00.000Z",
+   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "lemonde",
+     "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html",
+     "published": "2026-12-24T14:11:42.000Z"
+    },
+    {
+     "outlet": "euractiv",
+     "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
+     "url": "https://www.rapporteur.com/news/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
+     "published": "2026-12-24T15:17:35.000Z",
+     "author": "Charles Szumski"
+    },
+    {
+     "outlet": "france24",
+     "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+     "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+     "published": "2026-12-24T15:18:33.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+     "published": "2026-12-24T23:37:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Macron és az iráni elnök telefonon tárgyalt a franciaországi kibertámadásokról",
+    "lede": "Emmanuel Macron francia elnök csütörtökön telefonon beszélt Maszúd Pezeskian iráni elnökkel a Franciaország elleni ellenséges cselekményekről.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "kibertámadás",
+      "surface": "kibertámadásokat",
+      "explanation": "Számítógépes rendszerek, hálózatok vagy adatok elleni szándékos, rosszindulatú beavatkozás.",
+      "inContext": "Franciaország azzal vádolja Iránt, hogy nagyszabású kibertámadásokat hajtott végre franciaországi hűtőszekrények ellen.",
+      "example": "Amikor egy cég szervereit leállítják zsarolóvírussal."
+     }
+    ],
+    "background": [
+     {
+      "text": "Teherán Irán fővárosa és Teherán tartomány központja.",
+      "kind": "wikipedia",
+      "title": "Teherán",
+      "url": "https://hu.wikipedia.org/wiki/Teher%C3%A1n"
+     },
+     {
+      "text": "A városhoz tartozó lakosság száma a 2020-as évek közepén közel tízmillió fő.",
+      "kind": "wikipedia",
+      "title": "Teherán",
+      "url": "https://hu.wikipedia.org/wiki/Teher%C3%A1n"
+     }
+    ],
+    "body": [
+     "Párizs azzal vádolja Iránt, hogy októberben nagyszabású kibertámadásokat hajtott végre franciaországi hűtőszekrények ellen. Az iráni elnöki hivatal közleménye szerint Maszúd Pezeskian visszautasította a vádakat."
+    ],
+    "views": [
+     {
+      "outlet": "lemonde",
+      "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html",
+      "sentences": [
+       "A Le Monde cikke szerint Emmanuel Macron arra kérte az iráni elnököt, hogy szüntesse be az ország elleni ellenséges lépéseket."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+      "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+      "sentences": [
+       "A France 24 jelentése szerint Párizs az iráni Forradalmi Gárdát nevezi meg a százas nagyságrendű szupermarketbeli hűtőket célzó hackertámadások hátterében, a hivatalos iráni álláspont pedig határozottan elutasítja a felvetést."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-25T00:43:05.960Z",
     "basedOn": 4
    }
   },
@@ -3867,251 +4037,156 @@
    }
   },
   {
-   "id": "s-6f12dabcd5",
+   "id": "s-7dde755e4b",
    "group": "world",
-   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-   "latest": "2026-12-24T09:52:37.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+   "latest": "2026-12-24T15:13:00.000Z",
+   "firstSeen": "2026-12-24T15:04:23.932Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "unnews",
-     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-     "published": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "UN appoints Catherine Pollard as interim secretary-general",
-     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-     "published": "2026-12-23T21:43:40.000Z"
+     "outlet": "france24",
+     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+     "published": "2026-12-24T13:07:40.000Z"
     },
     {
      "outlet": "hindu",
-     "title": "Catherine Pollard sworn in as UN interim chief",
-     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-     "published": "2026-12-23T23:49:02.000Z"
+     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+     "published": "2026-12-24T13:18:35.000Z"
     },
     {
-     "outlet": "scmp",
-     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-     "published": "2026-12-24T02:14:36.000Z"
+     "outlet": "abcnews",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+     "published": "2026-12-24T14:02:31.000Z"
     },
     {
-     "outlet": "africanews",
-     "title": "Catherine Pollard sworn in caretaker UN secretary-general",
-     "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
-     "published": "2026-12-24T09:52:37.000Z"
+     "outlet": "sky",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "published": "2026-12-24T15:13:00.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Catherine Pollardot választották az ENSZ ügyvezető főtitkárává",
-    "lede": "Az ENSZ-közgyűlés január 1-jei hatállyal ideiglenes főtitkárrá választotta Catherine Pollardot.",
+    "headline": "Betlehemben elkezdték a karácsonyi ünnepségeket",
+    "lede": "Csütörtökön megkezdték a karácsonyi ünnepségeket Betlehemben.",
     "framing": "same",
-    "terms": [
-     {
-      "term": "főtitkár",
-      "surface": "főtitkár",
-      "explanation": "A nemzetközi szervezet legmagasabb rangú vezetője, aki irányítja a hivatalt.",
-      "inContext": "Catherine Pollard tölti be az ideiglenes ENSZ-főtitkári tisztséget.",
-      "example": "Egy nagy nemzetközi szervezet ügyvezető igazgatója."
-     },
-     {
-      "term": "Biztonsági Tanács",
-      "surface": "Biztonsági Tanács",
-      "explanation": "Az ENSZ egyik legfontosabb szerve, amely a nemzetközi béke és biztonság fenntartásáért felel.",
-      "inContext": "A Biztonsági Tanács nem tudott megállapodni az új vezető személyéről.",
-      "example": "Egy döntéshozó testület, amely vitás kérdésekben határoz."
-     },
-     {
-      "term": "Közgyűlés",
-      "surface": "Közgyűlés",
-      "explanation": "Az ENSZ összes tagállamát tömörítő fórum, ahol minden országnak egy szavazata van.",
-      "inContext": "Az ENSZ-közgyűlés választotta meg ideiglenes főtitkárrá Catherine Pollardot.",
-      "example": "Egy szervezet összes tagjának éves gyűlése."
-     }
-    ],
+    "terms": [],
     "background": [
      {
-      "text": "Az Egyesült Nemzetek Szervezete az államok közti együttműködést a világbéke érdekében elősegíteni hivatott nemzetközi szervezet.",
+      "text": "Betlehem egy város Ciszjordániában, Palesztinában.",
       "kind": "wikipedia",
-      "title": "Egyesült Nemzetek Szervezete",
-      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+      "title": "Betlehem",
+      "url": "https://hu.wikipedia.org/wiki/Betlehem"
      },
      {
-      "text": "A szervezet a nemzetközi jog és biztonság, a gazdasági fejlődés, a szociális ügyek és az emberi jogok terén tevékenykedik.",
+      "text": "A település Jeruzsálemtől nagyjából tíz kilométerre délre fekszik.",
       "kind": "wikipedia",
-      "title": "Egyesült Nemzetek Szervezete",
-      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+      "title": "Betlehem",
+      "url": "https://hu.wikipedia.org/wiki/Betlehem"
      }
     ],
     "body": [
-     "Catherine Pollard kéthónapos időtartamra tölti be a tisztséget január 1. és február 28. között. A gyajanai diplomata az első nő, aki élére áll a világszervezetnek. A döntésre azért volt szükség, mert a Biztonsági Tanács nem tudott megállapodni az új vezető személyéről.",
-     "A jelöltet a Közgyűlés egyhangúlag hagyta jóvá. A diplomatát szerdán iktatták be a tisztségébe."
+     "Több ezren gyűltek össze a Jászol téren a karácsony este alkalmából. Palesztin keresztény közösségek cserkészei dobokkal és dudákkal vonultak be a térre karácsonyi énekel kíséretében.",
+     "Az eseményt a térségben történt erőszakos események és konfliktusok évében tartották meg. A helyiek jobb jövőben és a háború utáni helyzet jobbra fordulásában reménykednek."
     ],
     "views": [
-     {
-      "outlet": "elpais",
-      "author": "Luis Doncel",
-      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-      "sentences": [
-       "Az El País cikke szerint a Biztonsági Tanács javasolta a megoldást tíz nappal António Guterres mandátumának lejárta előtt."
-      ]
-     },
-     {
-      "outlet": "euronewsen",
-      "title": "UN appoints Catherine Pollard as interim secretary-general",
-      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-      "sentences": [
-       "Az Euronews úgy írja, hogy legutóbb 1961-ben fordult elő, hogy a szervezet nem tudott megegyezni az új főtitkárról Dag Hammarskjold halála után."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-      "sentences": [
-       "A Biztonsági Tanács tagjai eddig nem tudtak megállapodni az öt évre szóló rendes mandátumról.",
-       "A South China Morning Post beszámolója szerint Catherine Pollard nyilatkozatában említette a megbízatásának sajátos jellegét."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 13,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:17:49.292Z",
-    "basedOn": 8
-   }
-  },
-  {
-   "id": "s-d8a9d66313",
-   "group": "world",
-   "title": "'Utterly senseless evil' — Russia pounds Kyiv in waves of attacks, killing 7, injuring 30 ahead of Christmas truce",
-   "latest": "2026-12-24T17:15:11.000Z",
-   "firstSeen": "2026-12-24T04:05:11.415Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "kyivindependent",
-     "title": "'Utterly senseless evil' — Russia pounds Kyiv in waves of attacks, killing 7, injuring 30 ahead of Christmas truce",
-     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-     "published": "2026-12-22T21:20:00.000Z",
-     "author": "Olena Goncharova"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-     "published": "2026-12-24T08:58:13.000Z",
-     "author": "Andrew E. Kramer"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/russia-batters-ukraine-s-zaporizhzhia-ahead-of-christmas-truce_6811841_4.html",
-     "published": "2026-12-24T09:30:04.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Christmas: What do Ukrainians and Russians think about the truce?",
-     "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-     "published": "2026-12-24T17:15:11.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Orosz légitámadások előzték meg a karácsonyi tűzszünetet Ukrajnában",
-    "lede": "Orosz rakéta- és dróntámadások érték Ukrajna területeit, halálos áldozatokat követelve, órákkal a karácsonyi tűzszünet kezdete előtt.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "A hadviselő felek által kötött ideiglenes megállapodás a harcok szüneteltetéséről.",
-      "inContext": "Szerda éjszaka lépett életbe a kétnapos karácsonyi tűzszünet Oroszország és Ukrajna között.",
-      "example": "A felek a karácsonyi ünnepek idejére ideiglenes fegyvernyugvásban állapodtak meg."
-     },
-     {
-      "term": "humanitárius jog",
-      "surface": "nemzetközi humanitárius jog",
-      "explanation": "A fegyveres konfliktusok idején alkalmazandó szabályok összessége, amelyek védik a harcokban részt nem vevő személyeket.",
-      "inContext": "A Vöröskereszt a kijevi irodáját ért támadás után követelte a nemzetközi humanitárius jog betartását.",
-      "example": "A nemzetközi szabályok tiltják a polgári infrastruktúra szándékos bombázását háború idején."
-     }
-    ],
-    "body": [
-     "Oroszország rakétákkal és drónokkal támadta Ukrajna fővárosát, Kijevet, valamint más nagyobb városokat szerdán. A csapások következtében legalább tizenheten meghaltak az országban. Orosz drón találta el a Vöröskereszt kijevi irodáját is, ami tüzet okozott.",
-     "Szerda éjszaka életbe lépett a kétnapos karácsonyi tűzszünet Oroszország és Ukrajna között."
-    ],
-    "views": [
-     {
-      "outlet": "independent",
-      "author": "James C. Reynolds",
-      "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
-      "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3107534.html",
-      "sentences": [
-       "The Independent cikkéből kiderül, hogy Kijev korábban cinikus csapdának minősítette egy korábbi orosz tűzszüneti javaslatot."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Russian barrage kills at least 20 in Ukraine before Christmas ceasefire",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
-      "sentences": [
-       "A South China Morning Post beszámolója szerint a Vöröskereszt a kijevi irodájukat ért dróntámadás után a nemzetközi humanitárius jog betartását követelte."
-      ]
-     },
-     {
-      "outlet": "axios",
-      "author": "Barak Ravid",
-      "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-      "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
-      "sentences": [
-       "A cikk szerint Volodimir Zelenszkij ukrán elnök egy interjúban elmondta, hogy keddi telefonbeszélgetésük során figyelmeztette Donald Trumpot a készülő orosz támadásra, és közbeavatkozást sürgetett."
-      ]
-     },
-     {
-      "outlet": "lemonde",
-      "title": "Ukraine truce begins after day of massive Russian attacks",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/ukraine-truce-begins-after-day-of-massive-russian-attacks_6811576_4.html",
-      "sentences": [
-       "A fegyvernyugvás a tervek szerint a pénteki nap végéig tart."
-      ]
-     },
      {
       "outlet": "france24",
-      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
       "sentences": [
-       "Mindkét fél azonnali válaszlépéssel fenyegetőzött arra az esetre, ha a tűzszünetet megszegik."
+       "A France 24 szerint a karácsonyt egy évvel a ciszjordániai erőszak kiújulása, a gázai izraeli csapások és az iráni konfliktus után tartják, két héttel egy új izraeli kormány megalakulása után."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+      "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+      "sentences": [
+       "A városban felállított karácsonyfát piros és arany díszekkel ékesítették."
       ]
      },
      {
       "outlet": "aljazeera",
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
       "sentences": [
-       "Az Al Jazeera jelentése szerint Donald Trump a béke felé vezető lépésnek nevezte a tűzszünetet, és felszólította a feleket kötelezettségeik teljes tiszteletben tartására."
+       "Az Al Jazeera arról számol be, hogy a helyszínen tartózkodik Pierbattista Pizzaballa bíboros is, aki az éjféli misét vezeti."
       ]
      }
     ],
     "check": {
-     "sentences": 13,
-     "dropped": 2,
+     "sentences": 10,
+     "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:09:28.038Z",
-    "basedOn": 16
+    "generatedAt": "2026-12-24T20:37:27.656Z",
+    "basedOn": 5
    }
+  },
+  {
+   "id": "s-99afb9a582",
+   "group": "world",
+   "title": "Norad Santa tracker livestream: Watch where Father Christmas is now as he begins his festive journey",
+   "latest": "2026-12-24T22:56:59.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "independent",
+     "title": "Norad Santa tracker livestream: Watch where Father Christmas is now as he begins his festive journey",
+     "url": "https://www.independent.co.uk/news/world/norad-santa-tracker-watch-live-b3108216.html",
+     "published": "2026-12-24T16:05:29.000Z",
+     "author": "Lucy Leeson"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T22:55:49.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+     "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+     "published": "2026-12-24T22:56:59.000Z",
+     "author": "Mallory Wilson"
+    }
+   ]
+  },
+  {
+   "id": "s-4268b720ef",
+   "group": "world",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "latest": "2026-12-24T21:52:08.000Z",
+   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "published": "2026-12-24T15:54:34.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+     "published": "2026-12-24T16:18:19.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+     "published": "2026-12-24T21:52:08.000Z"
+    }
+   ]
   },
   {
    "id": "s-b9c60a2441",
@@ -4365,35 +4440,109 @@
    }
   },
   {
-   "id": "s-d77722dc26",
+   "id": "s-b5800fcf23",
    "group": "world",
-   "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
-   "latest": "2026-12-24T18:56:21.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "title": "Hezbollah blocks roads across Lebanon in expanding anti-government protests",
+   "latest": "2026-12-24T19:20:30.000Z",
+   "firstSeen": "2026-12-23T20:35:35.368Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "bloomberg",
-     "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
-     "published": "2026-12-24T17:55:15.000Z",
-     "author": "Hadriana Lowenkron"
+     "outlet": "haaretz",
+     "title": "Hezbollah blocks roads across Lebanon in expanding anti-government protests",
+     "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/hezbollah-blocks-roads-across-lebanon-in-expanding-anti-government-protests/000001a2-a22c-d126-abef-f7ee139b0000",
+     "published": "2026-12-23T10:35:54.000Z",
+     "author": "Maysan Madi"
     },
     {
-     "outlet": "thehill",
-     "title": "Trump says he will sign export control bill despite reservations",
-     "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
-     "published": "2026-12-24T18:27:49.000Z",
-     "author": "Mallory Wilson"
+     "outlet": "euronewsen",
+     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+     "published": "2026-12-23T10:48:33.000Z"
     },
     {
-     "outlet": "independent",
-     "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
-     "published": "2026-12-24T18:56:21.000Z",
-     "author": "Courtney Rozen"
+     "outlet": "hindu",
+     "title": "Lebanon on the brink: On the protests by Hezbollah",
+     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+     "published": "2026-12-24T19:20:30.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Tüntetések és útlezárások zajlanak Libanonban a Hezbollah leszerelése miatt",
+    "lede": "A Hezbollah támogatói tüntetéseket és útlezárásokat tartanak Libanonban a kormány leszerelési törekvései miatt.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "robbanóanyag",
+      "surface": "robbanóanyag",
+      "explanation": "Olyan vegyi anyag vagy keverék, amely külső hatásra hirtelen nagy mennyiségű gázt és hőt termel.",
+      "inContext": "A hatóságok egy fél tonna Hezbollahhoz köthető robbanóanyag lefoglalásának ügyét utalták bíróság elé.",
+      "example": "A pirotechnikai eszközök és a dinamit is ehhez a kategóriához tartoznak."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Hezbollah libanoni székhelyű, síita iszlamista politikai és katonai szervezet.",
+      "kind": "wikipedia",
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+     },
+     {
+      "text": "Bejrút a Libanoni Köztársaság fővárosa és egyben legnagyobb városa, amely saját nemzetközi repülőtérrel rendelkezik.",
+      "kind": "wikipedia",
+      "title": "Bejrút",
+      "url": "https://hu.wikipedia.org/wiki/Bejr%C3%BAt"
+     }
+    ],
+    "body": [
+     "A megmozdulások résztvevői eltorlaszolták a közutakat, és megzavarták a Bejrúti nemzetközi repülőtér megközelítését is."
+    ],
+    "views": [
+     {
+      "outlet": "dw",
+      "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+      "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
+      "sentences": [
+       "A Deutsche Welle szerint a Hezbollah lemondásra szólította fel Libanon miniszterelnökét és elnökét, miközben felerősödött a szembenállás."
+      ]
+     },
+     {
+      "outlet": "euronewsen",
+      "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+      "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+      "sentences": [
+       "A demonstrációk azután indultak el, hogy a kormány a nemzetbiztonsági ügyekkel foglalkozó bíróság elé utalta egy fél tonna robbanóanyag lefoglalásának ügyét.",
+       "Az Euronews arról számol be, hogy a miniszterelnök bírálta a Hezbollah támogatóit a bejrúti utak eltorlaszolása miatt."
+      ]
+     },
+     {
+      "outlet": "abcnews",
+      "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+      "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
+      "sentences": [
+       "Az ABC News jelentése szerint a kormányellenes tiltakozások közepette felgyújtottak egy nagy karácsonyfát Bejrút központjában."
+      ]
+     },
+     {
+      "outlet": "haaretz",
+      "title": "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
+      "sentences": [
+       "A Haaretz úgy tudja, hogy a szervezet szentestére és karácsony napjára felfüggesztette a tüntetéseket a felekezeti feszültségek és a keresztény többségű területeket is érintő lezárások után."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T15:07:16.436Z",
+    "basedOn": 6
+   }
   },
   {
    "id": "s-7c4168fe64",
@@ -4506,31 +4655,170 @@
    }
   },
   {
-   "id": "s-903c5363eb",
+   "id": "s-2cd86a25d6",
    "group": "world",
-   "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
-   "latest": "2026-12-24T15:18:33.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "title": "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions",
+   "latest": "2026-12-24T18:38:02.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
    "category": "Világ",
    "reports": [
     {
+     "outlet": "haaretz",
+     "title": "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions",
+     "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
+     "published": "2026-12-24T09:57:15.000Z"
+    },
+    {
      "outlet": "lemonde",
-     "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html",
-     "published": "2026-12-24T14:11:42.000Z"
+     "title": "Hezbollah announces Christmas pause on Lebanon protests",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/24/hezbollah-announces-christmas-pause-on-lebanon-protests_6812104_4.html",
+     "published": "2026-12-24T17:04:37.000Z"
     },
     {
-     "outlet": "euractiv",
-     "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-     "url": "https://www.rapporteur.com/news/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
-     "published": "2026-12-24T15:17:35.000Z",
-     "author": "Charles Szumski"
+     "outlet": "aljazeera",
+     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "published": "2026-12-24T18:38:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6f12dabcd5",
+   "group": "world",
+   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+   "latest": "2026-12-24T09:52:37.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "unnews",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+     "published": "2026-12-23T12:00:00.000Z"
     },
     {
-     "outlet": "france24",
-     "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-     "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
-     "published": "2026-12-24T15:18:33.000Z"
+     "outlet": "euronewsen",
+     "title": "UN appoints Catherine Pollard as interim secretary-general",
+     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+     "published": "2026-12-23T21:43:40.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Catherine Pollard sworn in as UN interim chief",
+     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+     "published": "2026-12-23T23:49:02.000Z"
+    },
+    {
+     "outlet": "africanews",
+     "title": "Catherine Pollard sworn in caretaker UN secretary-general",
+     "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
+     "published": "2026-12-24T09:52:37.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Catherine Pollardot választották az ENSZ ügyvezető főtitkárává",
+    "lede": "Az ENSZ-közgyűlés január 1-jei hatállyal ideiglenes főtitkárrá választotta Catherine Pollardot.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "főtitkár",
+      "surface": "főtitkár",
+      "explanation": "A nemzetközi szervezet legmagasabb rangú vezetője, aki irányítja a hivatalt.",
+      "inContext": "Catherine Pollard tölti be az ideiglenes ENSZ-főtitkári tisztséget.",
+      "example": "Egy nagy nemzetközi szervezet ügyvezető igazgatója."
+     },
+     {
+      "term": "Biztonsági Tanács",
+      "surface": "Biztonsági Tanács",
+      "explanation": "Az ENSZ egyik legfontosabb szerve, amely a nemzetközi béke és biztonság fenntartásáért felel.",
+      "inContext": "A Biztonsági Tanács nem tudott megállapodni az új vezető személyéről.",
+      "example": "Egy döntéshozó testület, amely vitás kérdésekben határoz."
+     },
+     {
+      "term": "Közgyűlés",
+      "surface": "Közgyűlés",
+      "explanation": "Az ENSZ összes tagállamát tömörítő fórum, ahol minden országnak egy szavazata van.",
+      "inContext": "Az ENSZ-közgyűlés választotta meg ideiglenes főtitkárrá Catherine Pollardot.",
+      "example": "Egy szervezet összes tagjának éves gyűlése."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Egyesült Nemzetek Szervezete az államok közti együttműködést a világbéke érdekében elősegíteni hivatott nemzetközi szervezet.",
+      "kind": "wikipedia",
+      "title": "Egyesült Nemzetek Szervezete",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+     },
+     {
+      "text": "A szervezet a nemzetközi jog és biztonság, a gazdasági fejlődés, a szociális ügyek és az emberi jogok terén tevékenykedik.",
+      "kind": "wikipedia",
+      "title": "Egyesült Nemzetek Szervezete",
+      "url": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Nemzetek_Szervezete"
+     }
+    ],
+    "body": [
+     "Catherine Pollard kéthónapos időtartamra tölti be a tisztséget január 1. és február 28. között. A gyajanai diplomata az első nő, aki élére áll a világszervezetnek. A döntésre azért volt szükség, mert a Biztonsági Tanács nem tudott megállapodni az új vezető személyéről.",
+     "A jelöltet a Közgyűlés egyhangúlag hagyta jóvá. A diplomatát szerdán iktatták be a tisztségébe."
+    ],
+    "views": [
+     {
+      "outlet": "elpais",
+      "author": "Luis Doncel",
+      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+      "sentences": [
+       "Az El País cikke szerint a Biztonsági Tanács javasolta a megoldást tíz nappal António Guterres mandátumának lejárta előtt."
+      ]
+     },
+     {
+      "outlet": "euronewsen",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "sentences": [
+       "Az Euronews úgy írja, hogy legutóbb 1961-ben fordult elő, hogy a szervezet nem tudott megegyezni az új főtitkárról Dag Hammarskjold halála után."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+      "sentences": [
+       "A Biztonsági Tanács tagjai eddig nem tudtak megállapodni az öt évre szóló rendes mandátumról.",
+       "A South China Morning Post beszámolója szerint Catherine Pollard nyilatkozatában említette a megbízatásának sajátos jellegét."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 13,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T08:17:49.292Z",
+    "basedOn": 8
+   }
+  },
+  {
+   "id": "s-bc6a02d13b",
+   "group": "world",
+   "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+   "latest": "2026-12-25T00:00:00.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronewsen",
+     "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "published": "2026-12-23T12:08:24.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+     "published": "2026-12-25T00:00:00.000Z"
     }
    ]
   },
@@ -4565,168 +4853,117 @@
    ]
   },
   {
-   "id": "s-8fcbcb1431",
+   "id": "s-399d00075d",
    "group": "world",
-   "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "latest": "2026-12-24T05:28:15.000Z",
-   "firstSeen": "2026-12-24T00:36:25.686Z",
+   "title": "European leaders call for two-week Christmas truce in Ukraine",
+   "latest": "2026-12-24T22:40:37.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "bloomberg",
-     "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
-     "published": "2026-12-23T21:00:31.000Z",
-     "author": "Yash Roy, Alicia Diaz, Jeff Mason"
+     "outlet": "euractiv",
+     "title": "European leaders call for two-week Christmas truce in Ukraine",
+     "url": "https://www.rapporteur.com/news/european-leaders-call-for-two-week-christmas-truce-in-ukraine/",
+     "published": "2026-12-24T08:59:27.000Z",
+     "author": "Charles Szumski"
     },
     {
-     "outlet": "japantimes",
-     "title": "U.S. and China agree to extend trade truce by another six months",
-     "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-     "published": "2026-12-24T01:31:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
-     "published": "2026-12-24T01:39:37.000Z"
-    },
-    {
-     "outlet": "ft",
-     "title": "US and China agree 6-month extension to trade truce",
-     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-     "published": "2026-12-24T05:28:15.000Z"
+     "outlet": "independent",
+     "title": "Ukraine-Russia war latest: Kyiv’s allies call for extension to Christmas ceasefire as leaders say truce mostly holding",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html",
+     "published": "2026-12-24T22:40:37.000Z",
+     "author": "Alisha Rahaman Sarkar, Maryam Zakir-Hussain, James C. Reynolds"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Hat hónappal meghosszabbították az Egyesült Államok és Kína kereskedelmi egyezményét",
-    "lede": "Az Egyesült Államok és Kína szerdán bejelentette, hogy fél évvel meghosszabbítja a kereskedelmi egyezményét.",
-    "framing": "same",
-    "why": "A megállapodás révén mindkét gazdaság elkerüli a vámok további emelkedését a következő hat hónapban.",
-    "terms": [
-     {
-      "term": "vám",
-      "surface": "vámok",
-      "explanation": "Határokon átáruzó termékekre kivetett adó, amely drágíthatja az import termékeket.",
-      "inContext": "A felek a kereskedelmi viták rendezéséig elkerülik a vámok további emelését.",
-      "example": "Amikor külföldről rendelünk egy terméket, gyakran vámot kell fizetni érte a határon."
-     },
-     {
-      "term": "exportkorlátozás",
-      "surface": "exportkorlátozás",
-      "explanation": "Olyan állami intézkedés, amely bizonyos termékek vagy technológiák külföldre történő eladását szabályozza vagy tiltja.",
-      "inContext": "A kongresszusi exportkorlátozások újbóli bevezetése veszélyeztetheti a kereskedelmi békét.",
-      "example": "Egy ország megtilthatja a fejlett számítógépes csipek kiszerelését más államokba."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Amerikai Egyesült Államok független szövetségi köztársaság, amely ötven tagállamot és egy szövetségi kerületet foglal magában Észak-Amerikában.",
-      "kind": "wikipedia",
-      "title": "Amerikai Egyesült Államok",
-      "url": "https://hu.wikipedia.org/wiki/Amerikai_Egyes%C3%BClt_%C3%81llamok"
-     },
-     {
-      "text": "Hszi Csin-ping a Kínai Népköztársaság elnöke és a Kínai Kommunista Párt főtitkára.",
-      "kind": "wikipedia",
-      "title": "Hszi Csin-ping",
-      "url": "https://hu.wikipedia.org/wiki/Hszi_Csin-ping"
-     }
-    ],
-    "body": [
-     "A felek eközben továbbra is vitás kérdésekről tárgyalnak."
-    ],
-    "views": [
-     {
-      "outlet": "bloomberg",
-      "author": "Yash Roy, Alicia Diaz, Jeff Mason",
-      "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
-      "sentences": [
-       "A Bloomberg cikke szerint a tárgyalásokat nehezítheti az Nvidia vállalattal kapcsolatos helyzet és a kongresszusi exportkorlátozási javaslat."
-      ]
-     },
-     {
-      "outlet": "nbc",
-      "author": "Steve Kopack",
-      "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-      "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
-      "sentences": [
-       "Az NBC News beszámolója alapján Scott Bessent amerikai pénzügyminiszter szerdán jelentette be a megállapodást."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "author": "Nayan Seth, Mark Magnier",
-      "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
-      "sentences": [
-       "A South China Morning Post úgy írja, hogy Donald Trump amerikai elnök közlése szerint a döntést megelőzte a Hszi Csin-ping kínai vezetővel folytatott találkozója Miamiban."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Léonie Chao-Fong",
-      "title": "US and China agree to extend trade truce for another six months",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-      "sentences": [
-       "A The Guardian jelentése említi, hogy a Busan-egyezmény alacsonyan tartja a vámokat és enyhíti az exportkorlátozásokat."
-      ]
-     },
-     {
-      "outlet": "bbc",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC híradása szerint a döntés azután született, hogy Trump szigorúbb amerikai chipkorlátozásokat fontolgat, amit Peking kritizált."
-      ]
-     },
-     {
-      "outlet": "ft",
-      "title": "US and China agree 6-month extension to trade truce",
-      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-      "sentences": [
-       "A Financial Times megjegyzi, hogy a megállapodás értelmében a Busan-egyezmény hatálya júliusig tolódik ki."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 12,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T08:09:46.427Z",
-    "basedOn": 8
-   }
+   ]
   },
   {
-   "id": "s-f47908bf6c",
+   "id": "s-74c4ce8e51",
    "group": "world",
-   "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
-   "latest": "2026-12-24T12:35:23.000Z",
-   "firstSeen": "2026-12-24T08:09:00.226Z",
+   "title": "Beirut’s Christmas tree goes up in flames during protests",
+   "latest": "2026-12-24T22:04:48.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "abcnews",
-     "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
-     "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
-     "published": "2026-12-23T13:46:17.000Z"
+     "outlet": "washpost",
+     "title": "Beirut’s Christmas tree goes up in flames during protests",
+     "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+     "published": "2026-12-23T16:45:00.000Z",
+     "author": "Mohamad El Chamaa, Suzan Haidamous"
     },
     {
-     "outlet": "allafrica",
-     "title": "South Africa: Lightning Leaves Six Dead in Limpopo",
-     "url": "https://allafrica.com/stories/202612240135.html",
-     "published": "2026-12-24T07:25:22.000Z"
+     "outlet": "fox",
+     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+     "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+     "published": "2026-12-24T22:04:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-302e6605eb",
+   "group": "world",
+   "title": "Latest news bulletin | December 23rd, 2026 – Midday",
+   "latest": "2026-12-24T21:45:29.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronewsen",
+     "title": "Latest news bulletin | December 23rd, 2026 – Midday",
+     "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday",
+     "published": "2026-12-23T11:00:16.000Z"
+    },
+    {
+     "outlet": "haaretz",
+     "title": "Daily Cartoon, December 25, 2026",
+     "url": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-24/ty-article-opinion/daily-cartoon-december-25-2026/000001a2-a9ff-df37-aff6-bbff12b40000",
+     "published": "2026-12-24T21:45:29.000Z",
+     "author": "Amos Biderman"
+    }
+   ]
+  },
+  {
+   "id": "s-d0b4ca023c",
+   "group": "world",
+   "title": "Megaspeed facing charges in Singapore after Nvidia chip scandal",
+   "latest": "2026-12-24T21:32:15.000Z",
+   "firstSeen": "2026-12-24T15:04:23.932Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "independent",
+     "title": "Megaspeed facing charges in Singapore after Nvidia chip scandal",
+     "url": "https://www.independent.co.uk/news/world/asia/megaspeed-charges-nvidia-scandal-huang-b3108215.html",
+     "published": "2026-12-24T17:29:32.000Z",
+     "author": "Bryony Gooch"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Megaspeed to face criminal charges in Singapore",
+     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+     "published": "2026-12-24T21:32:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dc02c7d3dd",
+   "group": "world",
+   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+   "latest": "2026-12-24T20:54:43.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "aljazeera",
+     "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+     "published": "2026-12-24T18:51:14.000Z"
     },
     {
      "outlet": "bbc",
-     "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-     "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T12:35:23.000Z"
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T20:54:43.000Z"
     }
    ]
   },
@@ -4749,29 +4986,6 @@
      "title": "At least 115 people killed in Congo during days of flooding",
      "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
      "published": "2026-12-24T20:34:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0453648ed0",
-   "group": "world",
-   "title": "Democrats say they will oppose any US military action in Cuba",
-   "latest": "2026-12-24T20:26:50.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "ft",
-     "title": "Democrats say they will oppose any US military action in Cuba",
-     "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-     "published": "2026-12-24T16:33:57.000Z"
-    },
-    {
-     "outlet": "thehill",
-     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba: Report",
-     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
-     "published": "2026-12-24T20:26:50.000Z",
-     "author": "Ellen Mitchell"
     }
    ]
   },
@@ -4882,23 +5096,23 @@
   {
    "id": "s-1482c13cbf",
    "group": "world",
-   "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
+   "title": "What to Know About the Anti-Government Protests in Israel",
    "latest": "2026-12-24T11:00:07.000Z",
    "firstSeen": "2026-12-24T15:04:23.932Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "cbs",
-     "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
-     "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/",
-     "published": "2026-12-23T00:27:29.000Z"
-    },
     {
      "outlet": "nyt",
      "title": "What to Know About the Anti-Government Protests in Israel",
      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
      "published": "2026-12-23T12:39:32.000Z",
      "author": "Natan Odenheimer, Leo Sands"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "What to know about the key Brazilian ministers shaping Lula’s next cabinet",
+     "url": "https://abcnews.com/International/wireStory/key-brazilian-ministers-shaping-lulas-cabinet-139156175",
+     "published": "2026-12-23T22:56:54.000Z"
     },
     {
      "outlet": "time",
@@ -4933,28 +5147,123 @@
    ]
   },
   {
-   "id": "s-7739f3f920",
+   "id": "s-3149102e2c",
    "group": "world",
-   "title": "Hillary Clinton recalls ‘Home Alone’ moment … at the Kremlin",
-   "latest": "2026-12-24T17:32:15.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "title": "Can the US and China preserve their brittle truce in 2027?",
+   "latest": "2026-12-24T09:36:03.000Z",
+   "firstSeen": "2026-12-24T00:36:25.686Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "independent",
-     "title": "Hillary Clinton recalls ‘Home Alone’ moment … at the Kremlin",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/hillary-clinton-home-alone-chelsea-kremlin-b3108203.html",
-     "published": "2026-12-24T17:12:42.000Z",
-     "author": "Rhian Lubin"
+     "outlet": "dw",
+     "title": "Can the US and China preserve their brittle truce in 2027?",
+     "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T12:09:00.000Z"
     },
     {
-     "outlet": "thehill",
-     "title": "Hillary Clinton: Motorcade 'forgot Chelsea' at Kremlin like Christmas favorite 'Home Alone'",
-     "url": "https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/",
-     "published": "2026-12-24T17:32:15.000Z",
-     "author": "Suryatapa Chakraborty"
+     "outlet": "hindu",
+     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+     "published": "2026-12-24T01:39:37.000Z"
+    },
+    {
+     "outlet": "bloomberg",
+     "title": "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/daybreak-europe-12-24-2026-video",
+     "published": "2026-12-24T09:36:03.000Z"
     }
-   ]
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Hat hónappal meghosszabbították az Egyesült Államok és Kína kereskedelmi fegyverszünetét",
+    "lede": "Az Egyesült Államok és Kína megállapodott a kereskedelmi fegyverszünet hat hónapos meghosszabbításáról.",
+    "framing": "same",
+    "why": "A fegyverszünet meghosszabbítása alacsonyan tartja a vámkulcsokat és enyhíti az exportkorlátozásokat.",
+    "terms": [
+     {
+      "term": "vámkulcs",
+      "surface": "vámkulcsokat",
+      "explanation": "A behozott árukra kivetett adó mértéke százalékban kifejezve.",
+      "inContext": "A megállapodás alacsonyan tartja a vámkulcsokat a kereskedelmi fegyverszünet ideje alatt.",
+      "example": "Ha egy termékre magas vámkulcsot vetnek ki, az drágábbá válik a piacon."
+     },
+     {
+      "term": "exportkorlátozás",
+      "surface": "exportkorlátozásokat",
+      "explanation": "Valamely áru vagy technológia külföldre történő kiszállításának korlátozása vagy tilalma.",
+      "inContext": "A felek megállapodása enyhíti az exportkorlátozásokat, például a ritkaföldfémek terén.",
+      "example": "Az ország biztonsági okokból korlátozhatja bizonyos elektronikai alkatrészek exportját."
+     }
+    ],
+    "background": [
+     {
+      "text": "Peking a Kínai Népköztársaság fővárosa, négy tartományi jogú városának egyike.",
+      "kind": "wikipedia",
+      "title": "Peking",
+      "url": "https://hu.wikipedia.org/wiki/Peking"
+     },
+     {
+      "text": "Népességét tekintve Sanghaj után a második legnagyobb kínai város.",
+      "kind": "wikipedia",
+      "title": "Peking",
+      "url": "https://hu.wikipedia.org/wiki/Peking"
+     }
+    ],
+    "body": [
+     "A felek megállapodása értelmében a fegyverszünet 2027 júliusáig marad érvényben. A megállapodás alacsonyan tartja a vámkulcsokat, valamint enyhíti az exportkorlátozásokat."
+    ],
+    "views": [
+     {
+      "outlet": "dw",
+      "title": "Can the US and China preserve their brittle truce in 2027?",
+      "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+      "sentences": [
+       "A DW beszámolója szerint az amerikai demokraták a Kongresszus irányításának átvételével várhatóan szigorúbb Tajvan-támogatást és chip-exportkorlátozásokat fognak szorgalmazni, miközben Donald Trump politikai tőkéje fogyatkozik, Hszi Csin-ping pedig újra konszolidálja hatalmát."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "U.S., China agree to extend their trade truce for 6 months until July",
+      "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+      "sentences": [
+       "The Hindu cikkéből kiderül, hogy a megállapodás előzményeként Donald Trump 2025 elején kereskedelmi háborút indított Kína ellen, ami megemelte a kínai importra kivetett vámokat."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC úgy tudja, hogy a lépés akkor történt, amikor Trump szigorúbb amerikai chipkorlátozásokat fontolgat, amit Peking kritizált."
+      ]
+     },
+     {
+      "outlet": "euronewsen",
+      "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+      "sentences": [
+       "Az Euronews megjegyzi, hogy a megállapodás átmeneti stabilitást nyújt a globális piacoknak, annak ellenére, hogy a javasolt amerikai félvezető-korlátozások ellenállást váltanak ki Kínából és az amerikai szövetségesekből."
+      ]
+     },
+     {
+      "outlet": "africanews",
+      "title": "China and US agree to extend trade truce by six months",
+      "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+      "sentences": [
+       "A döntést csütörtökön Peking is megerősítette."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 12,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-24T20:37:08.402Z",
+    "basedOn": 7
+   }
   },
   {
    "id": "s-2fb6ffda82",
@@ -4977,29 +5286,6 @@
      "url": "https://www.independent.co.uk/news/world/americas/iowa-lead-detonation-safety-b3107860.html",
      "published": "2026-12-24T17:30:20.000Z",
      "author": "Rachel Dobkin"
-    }
-   ]
-  },
-  {
-   "id": "s-d0b4ca023c",
-   "group": "world",
-   "title": "Megaspeed to face criminal charges in Singapore",
-   "latest": "2026-12-24T17:29:32.000Z",
-   "firstSeen": "2026-12-24T15:04:23.932Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "cbs",
-     "title": "Megaspeed to face criminal charges in Singapore",
-     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
-     "published": "2026-12-24T13:55:01.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "Megaspeed facing charges in Singapore after Nvidia chip scandal",
-     "url": "https://www.independent.co.uk/news/world/asia/megaspeed-charges-nvidia-scandal-huang-b3108215.html",
-     "published": "2026-12-24T17:29:32.000Z",
-     "author": "Bryony Gooch"
     }
    ]
   },
@@ -5050,145 +5336,27 @@
    ]
   },
   {
-   "id": "s-b7718e616b",
+   "id": "s-fd79f0e8f4",
    "group": "world",
-   "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-   "latest": "2026-12-24T16:37:52.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
+   "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+   "latest": "2026-12-25T00:38:42.000Z",
+   "firstSeen": "2026-12-25T00:42:18.586Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "scmp",
-     "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-     "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
-     "published": "2026-12-24T08:02:33.000Z",
-     "author": "Gabriel Dominguez"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
-     "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece",
-     "published": "2026-12-24T16:37:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ac9768d64a",
-   "group": "world",
-   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-   "latest": "2026-12-24T16:29:22.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "aljazeera",
-     "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-     "published": "2026-12-24T15:00:34.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Three dead, seven injured in Damascus taxi explosion",
-     "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
-     "published": "2026-12-24T16:29:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4268b720ef",
-   "group": "world",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "latest": "2026-12-24T16:18:19.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-     "published": "2026-12-24T15:54:34.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-     "published": "2026-12-24T16:18:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9397eee9fe",
-   "group": "world",
-   "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
-   "latest": "2026-12-24T15:55:10.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
-     "url": "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
-     "published": "2026-12-24T14:53:36.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-     "published": "2026-12-24T15:55:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-17b61290fd",
-   "group": "world",
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "latest": "2026-12-24T15:44:00.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "guardian",
-     "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-     "published": "2026-12-24T15:23:55.000Z",
-     "author": "Tiago Rogero South"
-    },
-    {
-     "outlet": "mercopress",
-     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-     "url": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "published": "2026-12-24T15:44:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9e998c14fc",
-   "group": "world",
-   "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-   "latest": "2026-12-24T15:30:15.000Z",
-   "firstSeen": "2026-12-24T20:35:46.332Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-     "url": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
-     "published": "2026-12-24T15:21:07.000Z"
-    },
-    {
-     "outlet": "africanews",
-     "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-     "url": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
-     "published": "2026-12-24T15:30:15.000Z",
-     "author": "Alexis Caraco"
+     "outlet": "thehill",
+     "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+     "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+     "published": "2026-12-25T00:38:42.000Z",
+     "author": "Joshua Feldstein"
     }
    ]
   }
  ],
  "daily": {
   "v": 1,
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T20:35:46.332Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T00:42:18.586Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
@@ -5198,12 +5366,12 @@
     "url": "https://www.vg.hu/kozelet/2026/12/korhaz-tragedia-egeszsegugyi-miniszter-hegedus-zsolt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    },
    {
-    "text": "Megjelent a kormányrendelet a januári nyugdíjemelésről a Magyar Közlönyben. A juttatások három százalékkal növekednek január elsejétől.",
+    "text": "Megjelent a kormányrendelet a januári nyugdíjemelésről a Magyar Közlönyben. A juttatások január elsejétől három százalékkal növekednek minden nyugdíjtípus esetében.",
     "storyId": "s-b2c5230328",
     "url": "https://hvg.hu/itthon/20261224_megjelent-a-rendelet-a-nyugdijemelesrol"
    },
    {
-    "text": "Ideiglenes tűzszünet lépett életbe Ukrajnában és Oroszországban december végén. A karácsonyi tűzszünet kezdete előtt tizenhét ember vesztette életét rakéta- és dróntámadásokban.",
+    "text": "Orosz rakéta- és dróntámadások érték Ukrajnát a karácsonyi tűzszünet kezdete előtt, amelyek legalább tizenhét halálos áldozatot követeltek. A harcok szüneteltetéséről szóló megállapodás érvénybe lépett, de mindkét fél a megállapodás megsértéséről számolt be.",
     "storyId": "s-54f2195aa7",
     "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/"
    },
@@ -5213,19 +5381,19 @@
     "url": "https://hang.hu/kulfold/ukrajna-oroszorszag-tuzszunet-194914"
    },
    {
-    "text": "A Közszolgálati Döntőbizottság helyt adott Havasi Bertalan panaszának. Háromhavi fizetést és késedelmi kamatot kell utalnia a Miniszterelnökségnek.",
+    "text": "A Közszolgálati Döntőbizottság helyt adott Havasi Bertalan panaszának. A testület a Miniszterelnökséget háromhavi fizetés és késedelmi kamat kifizetésére kötelezte.",
     "storyId": "s-1115f289a2",
     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/havasi-bertalan-miniszterelnokseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    },
    {
-    "text": "Orbán Viktor karácsonyi politikai összegzést tett közzé a közösségi oldalán. A bejegyzésben a kormánya és az ellenzék közötti helyzetről, valamint a 2027-es tervekről írt.",
-    "storyId": "s-82503ecad7",
-    "url": "http://index.hu/belfold/2026/12/24/orban-viktor-fidesz-evertekelo-tisza-kormany-hazugsag-kozvelemeny-kutatas/"
+    "text": "Gulyás Gergely közzétette a karácsonyi fenyőfájáról készült fényképét a közösségi oldalán. A bejegyzéshez a Van, ami nem változik! szöveget írta.",
+    "storyId": "s-5fd71531e8",
+    "url": "https://telex.hu/zacc/2026/12/24/van-ami-nem-valtozik-gulyas-gergely-es-a-karacsonyfaja"
    },
    {
-    "text": "Gulyás Gergely közzétette a karácsonyi fenyőfájáról készült fényképét az ünnepek alatt. A képhez a Van, ami nem változik! szöveget írta.",
-    "storyId": "s-5fd71531e8",
-    "url": "http://index.hu/belfold/2026/12/24/gulyas-gergely-karacsony-karacsonyfa-fenyofa/"
+    "text": "Orbán Viktor karácsonyi politikai összegzést tett közzé a közösségi oldalán. A bejegyzésben a kormánya és az ellenzék közötti helyzetről, valamint a 2027-es tervekről írt.",
+    "storyId": "s-82503ecad7",
+    "url": "https://index.hu/belfold/2026/12/24/orban-viktor-fidesz-evertekelo-tisza-kormany-hazugsag-kozvelemeny-kutatas/"
    }
   ],
   "basedOn": [
@@ -5234,9 +5402,9 @@
    "s-54f2195aa7",
    "s-e68318b93d",
    "s-1115f289a2",
-   "s-82503ecad7",
    "s-5fd71531e8",
-   "s-21209d674e"
+   "s-82503ecad7",
+   "s-8945cd791f"
   ],
   "check": {
    "items": 7,
