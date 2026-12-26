@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IE",
- "generatedAt": "2026-12-25T20:52:25.180Z",
- "translatedAt": "2026-12-25T20:52:25.180Z",
+ "generatedAt": "2026-12-26T19:06:01.145Z",
+ "translatedAt": "2026-12-26T19:06:01.145Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -69,9 +69,84 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-ded994f3c7",
+   "titleHu": "Az Egészségügyi Szolgálat irányításának és költségvetésének felülvizsgálatát rendelték el",
+   "summaryHu": "Közel egymilliárd eurós költségvetési túllépés miatt korlátozásokat vezettek be négy egészségügyi régiónál.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimespolitika",
+     "title": "Review of HSE governance and spending to be commissioned in wake of controversies",
+     "url": "https://www.irishtimes.com/politics/2026/12/26/review-of-hse-governance-and-spending-to-be-commissioned-in-wake-of-controversies/",
+     "published": "2026-12-26T06:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-39ef74ac42",
+   "titleHu": "A Toyota lobbizott az ír közlekedési miniszternél az európai gyártású termékekről szóló javaslat miatt",
+   "summaryHu": "Darragh O'Brien miniszter a japán autógyártó képviselőivel találkozott Dublinban és Brüsszelben.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimespolitika",
+     "title": "Toyota lobbied Irish Minister over ‘Made in Europe’ proposal concerns",
+     "url": "https://www.irishtimes.com/politics/2026/12/26/toyota-lobbied-irish-minister-over-made-in-europe-proposal-concerns/",
+     "published": "2026-12-26T06:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0d9256f2e4",
+   "titleHu": "Az esetek hetven százalékát elveszíti a menekültügyi bíróság a legfelsőbb bíróságon",
+   "summaryHu": "Az alacsony arány részben azzal magyarázható, hogy a bírósági felülvizsgálatokat csak erős kérelmezői ügyekben indítják meg.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimes",
+     "title": "Refugee tribunal loses 70 per cent of cases in the High Court",
+     "url": "https://www.irishtimes.com/crime-law/courts/2026/12/26/refugee-tribunal-loses-70-per-cent-of-cases-in-the-high-court/",
+     "published": "2026-12-26T06:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3eaa5257e1",
+   "titleHu": "Uniós szabályokat sértenének a hazai mézelő méhek védelméről szóló törvények",
+   "summaryHu": "Kutatók figyelmeztetése szerint a betelepített fajták veszélyeztetik a fekete ír mézelő méh populációját.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimes",
+     "title": "Native honey bee protection laws would break EU rules",
+     "url": "https://www.irishtimes.com/environment/2026/12/26/native-honey-bee-protection-laws-would-break-eu-rules/",
+     "published": "2026-12-26T06:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-76003e8981",
+   "titleHu": "Felülvizsgálják az ír katonai attasék hálózatát a bővítésről szóló döntés előtt",
+   "summaryHu": "A dokumentumokból kiderül, hogy egy év után tervezik összegyűjteni a visszajelzéseket a tengerentúli kiküldetésekről.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T05:30:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-independent",
+     "title": "Review of Ireland’s new military attache network to decide on expansion",
+     "url": "https://www.independent.ie/irish-news/review-of-irelands-new-military-attache-network-to-decide-on-expansion/a/165493139.html",
+     "published": "2026-12-26T05:30:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-d6d42f6460",
-   "titleHu": "Szankciókat vezetett be Florida Írországgal szemben az izraeli termékek tilalma miatt",
-   "summaryHu": "Az Egyesült Államokbeli állam kétszázmilliárd eurós nyugdíjalapja nem fektethet be többé ír államkötvényekbe.",
+   "titleHu": "Szankciókat vezetett be Írország ellen Florida az izraeli telepekről származó áruk tilalma miatt",
+   "summaryHu": "Az amerikai állam kétszázmilliárd eurós nyugdíjalapja a továbbiakban nem fektethet be ír államkötvényekbe.",
    "topic": "Külpolitika",
    "latest": "2026-12-25T11:00:00.000Z",
    "reports": [
@@ -158,21 +233,6 @@
      "title": "Government set to consider extension of payment to people hosting Ukrainian refugees",
      "url": "https://www.irishtimes.com/politics/2026/12/24/government-set-to-consider-extension-of-payment-to-people-hosting-ukrainian-refugees/",
      "published": "2026-12-24T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d40bc05807",
-   "titleHu": "Megugrott az ír állampolgárságért folyamodók száma a szigorodó szabályok előtt",
-   "summaryHu": "Három hónap alatt több mint húszezer kérelmet nyújtottak be az új, szigorúbb feltételek bevezetése előtt.",
-   "topic": "Társadalom",
-   "latest": "2026-12-23T16:08:53.000Z",
-   "reports": [
-    {
-     "outlet": "ie-gript",
-     "title": "Rush for Irish citizenship ahead of tougher new rules",
-     "url": "https://gript.ie/rush-for-irish-citizenship-ahead-of-tougher-new-rules/",
-     "published": "2026-12-23T16:08:53.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LT",
- "generatedAt": "2026-12-25T20:52:25.180Z",
- "translatedAt": "2026-12-25T20:52:25.180Z",
+ "generatedAt": "2026-12-26T19:06:01.145Z",
+ "translatedAt": "2026-12-26T19:06:01.145Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -41,12 +41,134 @@
    "url": "https://madeinvilnius.lt"
   }
  ],
- "failed": [],
+ "failed": [
+  "lt-bernardinai"
+ ],
  "stories": [
   {
+   "id": "s-d962e62066",
+   "titleHu": "Több külföldön elítélt litván állampolgárt adtak át az országnak",
+   "summaryHu": "Tavaly 59 elítéltet adtak át külföldi államokból a büntetésük hátralévő részének letöltésére.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T13:06:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrt",
+     "title": "Daugėja Lietuvai perduotų nuteistųjų – užsienyje lietuviai dažniausiai kali dėl narkotikų",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3156048/daugeja-lietuvai-perduotu-nuteistuju-uzsienyje-lietuviai-dazniausiai-kali-del-narkotiku",
+     "published": "2026-12-26T13:06:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-421820283a",
+   "titleHu": "Jövőre fejeződhet be a Gediminas-hegy rendezésének első üteme",
+   "summaryHu": "A Litván Nemzeti Múzeum tervei szerint jövőre stabilizálják a délkeleti lejtőt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T12:30:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrt",
+     "title": "Kitąmet planuojama baigti tvarkyti Gedimino kalno dalį, antro etapo pradžia neaiški",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3156047/kitamet-planuojama-baigti-tvarkyti-gedimino-kalno-dali-antro-etapo-pradzia-neaiski",
+     "published": "2026-12-26T12:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3e5100f6c3",
+   "titleHu": "Felújítják a Grigiškės strandot",
+   "summaryHu": "A Dividio építőipari vállalat 2,7 millió euróért újítja fel a Grigiškės strandot a Vokė patak mellett.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T11:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-madeinvilnius",
+     "title": "Grigiškių paplūdimys pasikeis neatpažįstamai",
+     "url": "https://madeinvilnius.lt/naujienos/miestas/grigiskiu-papludimys-pasikeis-neatpazistamai/",
+     "published": "2026-12-26T11:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-533a1d30bd",
+   "titleHu": "Az uniós szankciók miatt illegális borostyánáramlás indulhat meg",
+   "summaryHu": "A tilalom ellenére Oroszországból származó borostyán érkezik az Európai Unióba.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T10:14:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-vz",
+     "title": "Sankcijos keičia gintaro verslą",
+     "url": "https://www.vz.lt/pramone/2026/12/26/sankcijos-keicia-gintaro-versla-594197",
+     "published": "2026-12-26T10:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f6b8f4b733",
+   "titleHu": "Új hétvégi vonatok indulnak Vilnius és Daugpils között",
+   "summaryHu": "Az LTG Link elindította a rendszeres hétvégi járatokat Vilnius és Daugpils között.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T09:58:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-madeinvilnius",
+     "title": "Nuo šiandien iš Vilniaus į Daugpilį kursuoja nauji savaitgalio traukiniai",
+     "url": "https://madeinvilnius.lt/transportas/traukiniai/nuo-siandien-is-vilniaus-i-daugpili-kursuoja-nauji-savaitgalio-traukiniai/",
+     "published": "2026-12-26T09:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e08a4c5110",
+   "titleHu": "Tiltakoznak a lakosok a tervezett drónközpont ellen",
+   "summaryHu": "Ellenállást váltott ki a lakosok körében a déli Varėna járásba tervezett drónkompetencia-központ létrehozása.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrten",
+     "title": "Residents oppose planned drone training centre in southern Lithuania",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
+     "published": "2026-12-26T06:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4dd89cd452",
+   "titleHu": "Közel száz szovjet utcanév maradt fenn Litvániában",
+   "summaryHu": "Körülbelül száz olyan utca van az országban, amelynek elnevezése sérti a totalitárius és autoriter rendszerek propaganda-tilalmát.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T05:43:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrt",
+     "title": "Nuo Kolūkiečių iki Nėries: Lietuvoje tebėra apie šimtą sovietinių gatvių",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3156012/nuo-kolukieciu-iki-neries-lietuvoje-tebera-apie-simta-sovietiniu-gatviu",
+     "published": "2026-12-26T05:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2b390a7b08",
+   "titleHu": "Négyszer több panasz érkezett az idegen nyelvű kiszolgálás miatt",
+   "summaryHu": "Az Állami Nyelvi Felügyelőség 195 panaszt kapott idén a nem litván nyelvű kiszolgálás miatt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T05:38:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrt",
+     "title": "Skundų dėl aptarnavimo ne lietuvių kalba šiemet sulaukta keturiskart daugiau nei pernai",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3156011/skundu-del-aptarnavimo-ne-lietuviu-kalba-siemet-sulaukta-keturiskart-daugiau-nei-pernai",
+     "published": "2026-12-26T05:38:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-9222f0373d",
-   "titleHu": "Prezidentas teigia, kad Rusija Kaliningrade stiprina pajėgumus, o ne ruošiasi puolimui",
-   "summaryHu": "Prezidentas Gitanas Nausėda teigia, kad Rusijos karinių pajėgumų stiprinimas Kaliningrado srityje labiau susijęs su šio regiono saugumu, o ne pasirengimu karinei operacijai prieš NATO.",
+   "titleHu": "Nausėda szerint Oroszország nem készít elő hadműveletet a NATO ellen",
+   "summaryHu": "Gitanas Nausėda elnök szerint a kalinyingrádi orosz katonai képességek erősítése nem jelenti azt, hogy Moszkva katonai műveletet készítene elő a NATO ellen.",
    "topic": "Külpolitika",
    "latest": "2026-12-25T17:12:00.000Z",
    "reports": [
@@ -106,66 +228,6 @@
      "title": "K. Budrys po Suomijos oro erdvės pažeidimo ragina didinti spaudimą Rusijai",
      "url": "https://www.bernardinai.lt/k-budrys-po-suomijos-oro-erdves-pazeidimo-ragina-didinti-spaudima-rusijai/",
      "published": "2026-12-24T06:12:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c3683b813a",
-   "titleHu": "Külföldi azonos nemű házasságok regisztrálásáról döntött a bíróság",
-   "summaryHu": "A Legfelsőbb Közigazgatási Bíróság szerdai határozata értelmében Litvánia nem utasíthatja el a külföldön kötött azonos nemű házasságok hazai nyilvántartásba vételét kizárólag a felek neme miatt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T13:12:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Lithuanian court says authorities must register same-sex marriages performed abroad",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3153315/lithuanian-court-says-authorities-must-register-same-sex-marriages-performed-abroad",
-     "published": "2026-12-23T13:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a0632da38b",
-   "titleHu": "Visszafogottabb gazdasági növekedést valószínűsít a jegybank",
-   "summaryHu": "A litván központi bank a gyengébb lakossági fogyasztás és az export lassulása miatt 2,2 százalékra mérsékelte a 2027-es gazdasági növekedési előrejelzését.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T11:12:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Bank of Lithuania cuts 2027 economic growth forecast to 2.2%, inflation to remain elevated",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3153229/bank-of-lithuania-cuts-2027-economic-growth-forecast-to-2-2-inflation-to-remain-elevated",
-     "published": "2026-12-23T11:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-993f2f598f",
-   "titleHu": "Törvényjavaslat érkezett a litván személynevek helyesírásáról",
-   "summaryHu": "Hatvan parlamenti képviselő írta alá azt a törvénymódosítási tervezetet, amely a litván személynevek hagyományos formájának rögzítését célozza.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T10:21:42.000Z",
-   "reports": [
-    {
-     "outlet": "lt-alkas",
-     "title": "Kalėdinė dovana lietuvių kalbai – 60 Seimo narių parašų!",
-     "url": "https://alkas.lt/2026/12/23/kaledine-dovana-lietuviu-kalbai-60-seimo-nariu-parasu/",
-     "published": "2026-12-23T10:21:42.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3d9103bbe1",
-   "titleHu": "Kiberbiztonsági incidens érte a védelmi minisztériumot és a hadsereget",
-   "summaryHu": "Robertas Kaunas védelmi miniszter megerősítése szerint a Microsoft rendszereinek globális sérülékenysége a litván védelmi tárca és a katonaság szervereit, valamint a dolgozók e-mail fiókjait is érintette.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T07:25:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
-     "published": "2026-12-23T07:25:00.000Z"
     }
    ]
   }

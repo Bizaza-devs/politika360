@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IT",
- "generatedAt": "2026-12-25T20:52:25.180Z",
- "translatedAt": "2026-12-25T20:52:25.180Z",
+ "generatedAt": "2026-12-26T19:06:01.145Z",
+ "translatedAt": "2026-12-26T19:06:01.145Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -86,32 +86,132 @@
    "url": "https://www.today.it"
   }
  ],
- "failed": [],
+ "failed": [
+  "it-askanews"
+ ],
  "stories": [
   {
-   "id": "s-5e2a7a26ae",
-   "titleHu": "A kormány fegyverszünetet hirdetett Ukrajna támogatásában",
-   "summaryHu": "Matteo Salvini kérésére a kormánypártok megegyeztek abban, hogy a törvényhozási ciklus végéig nem küldenek új fegyvereket Ukrajnának.",
+   "id": "s-29b2712fad",
+   "titleHu": "Az iskolai tankönyvek árengedményét 2028-ra halasztották",
+   "summaryHu": "A digitális könyvek kedvezményét a Milleproroghe rendeletbe illesztett módosítással halasztották el, hogy elkerüljék a frakciók vitáit.",
    "topic": "Belpolitika",
-   "latest": "2026-12-25T19:11:48.000Z",
+   "latest": "2026-12-26T19:02:07.000Z",
    "reports": [
     {
+     "outlet": "it-repubblica",
+     "title": "Libri digitali, vittoria dei Berlusconi: per le scuole lo sconto slitta al 2028",
+     "url": "https://www.repubblica.it/politica/2026/12/26/news/scuole_sconto_slitta_2028_libri_digitali_vittoria_berlusconi-425827337/?rss",
+     "published": "2026-12-26T19:02:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-faecab5628",
+   "titleHu": "Két egyiptomi férfit fogtak el a római Termini állomásnál történt késelés miatt",
+   "summaryHu": "A 28 és 30 éves gyanúsított ügye a hatóságok előtt van egy 19 éves diák kirablása és megsebesítése ügyében.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T18:38:22.000Z",
+   "reports": [
+    {
+     "outlet": "it-open",
+     "title": "Roma, 19enne accoltellato e rapinato con la fidanzata davanti alla stazione Termini: fermati due giovani",
+     "url": "https://www.open.online/2026/12/26/roma-termini-10enne-rapina-accoltellamento/",
+     "published": "2026-12-26T18:38:22.000Z"
+    },
+    {
+     "outlet": "it-secolo",
+     "title": "Aggressione a Termini, fermati due uomini per l’accoltellamento dello studente 19enne: uno ha precedenti",
+     "url": "https://www.secoloditalia.it/2026/12/aggressione-a-termini-fermati-due-uomini-per-laccoltellamento-dello-studente-19enne-uno-ha-precedenti/",
+     "published": "2026-12-26T18:12:56.000Z"
+    },
+    {
+     "outlet": "it-domani",
+     "title": "Roma, ricoverato in codice rosso lo studente 19enne rapinato e accoltellato vicino Termini",
+     "url": "https://www.editorialedomani.it/fatti/roma-termini-rapinato-accoltellato-giovane-19enne-sk1h32gg",
+     "published": "2026-12-26T16:35:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8f6b881f21",
+   "titleHu": "Börtönben maradt a Pescara közelében meggyilkolt lány apja",
+   "summaryHu": "A 22 éves Fatiha El Haouzit több késszúrással ölték meg Città Sant'Angélóban, az apja letartóztatását a bíróság jóváhagyta.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T18:30:00.000Z",
+   "reports": [
+    {
+     "outlet": "it-today",
+     "title": "Fatiha è stata uccisa con 10 coltellate: \"Colpita con accanimento\". Il gip: \"Il padre voleva assoggettarla\", convalidato l'arresto",
+     "url": "https://www.today.it/cronaca/autopsia-fatiha-uccisa-padre-10-coltellate.html",
+     "published": "2026-12-26T18:30:00.000Z"
+    },
+    {
+     "outlet": "it-open",
+     "title": "«Fatiha El Haouzi colpita con accanimento», l’autopsia sulla 22enne. Il gip conferma il carcere per il padre: «Voleva assoggettarla perché donna»",
+     "url": "https://www.open.online/2026/12/26/femminicidio-fatiha-el-haouzi-autopsia-fermo-convalidato-padre/",
+     "published": "2026-12-26T17:41:18.000Z"
+    },
+    {
+     "outlet": "it-secolo",
+     "title": "Fatiha massacrata a coltellate dal padre, l’autopsia choc. Il gip: «Voleva dominarla perché donna»",
+     "url": "https://www.secoloditalia.it/2026/12/fatiha-massacrata-a-coltellate-dal-padre-lautopsia-choc-il-gip-voleva-dominarla-perche-donna/",
+     "published": "2026-12-26T17:02:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ebe575a2e2",
+   "titleHu": "Az Olasz Társadalmi Mozgalom alapításáról emlékezett meg a szenátus elnöke",
+   "summaryHu": "Ignazio La Russa közösségi oldalán osztott meg egy emlékvignettát a szervezet megalakulásának évfordulóján.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T18:29:57.000Z",
+   "reports": [
+    {
+     "outlet": "it-ansa",
+     "title": "La Russa ricorda la fondazione del Msi: 'Una storia meravigliosa'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html",
+     "published": "2026-12-26T14:16:42.000Z"
+    },
+    {
+     "outlet": "it-secolo",
+     "title": "80 anni del Msi, De Corato replica al dem Sensi: «Orgogliosi della nostra storia. E voi del Pci?»",
+     "url": "https://www.secoloditalia.it/2026/12/80-anni-del-msi-de-corato-replica-al-dem-sensi-orgogliosi-della-nostra-storia-e-voi-del-pci/",
+     "published": "2026-12-26T18:29:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3becbb278c",
+   "titleHu": "A hazai filmek vezetik a karácsonyi jegypénztárak listáját",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T16:16:23.000Z",
+   "reports": [
+    {
+     "outlet": "it-secolo",
+     "title": "Box office, “Bentornati al Sud” è il film più visto di Natale: Bisio e Siani e la risata made in Italy battono Avengers e woke in salsa kolossal",
+     "url": "https://www.secoloditalia.it/2026/12/box-office-bentornati-al-sud-e-il-film-piu-visto-di-natale-bisio-e-siani-e-la-risata-made-in-italy-battono-avengers-e-woke-in-salsa-kolossal/",
+     "published": "2026-12-26T14:00:58.000Z"
+    },
+    {
      "outlet": "it-fatto",
-     "title": "L’ultimo cdm dell’anno del governo Meloni è sugli aiuti all’Ucraina. Ma con “tregua”: passa la linea Salvini su “basta armi fino a fine legislatura”",
-     "url": "https://www.ilfattoquotidiano.it/2026/12/25/lultimo-cdm-dellanno-del-governo-meloni-e-sugli-aiuti-allucraina-ma-con-tregua-passa-la-linea-salvini-su-basta-armi-fino-a-fine-legislatura/8612987/",
-     "published": "2026-12-25T19:11:48.000Z"
-    },
+     "title": "Bentornati al Sud sbanca al box office di Natale: Bisio e Siani conquistano il primo posto con oltre 2,1 milioni",
+     "url": "https://www.ilfattoquotidiano.it/2026/12/26/bentornati-al-sud-box-office-natale-notizie/8613258/",
+     "published": "2026-12-26T16:16:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fdd7b4657c",
+   "titleHu": "Petardák robbanása miatt vesztette el a kezét egy fiú Nápoly közelében",
+   "summaryHu": "A 13 éves fiatal karácsony napján sérült meg Tufinóban, amikor földről felvett egy pirotechnikai eszközt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T13:41:00.000Z",
+   "reports": [
     {
-     "outlet": "it-corriere",
-     "title": "Il decreto sì, le armi no. L’intesa sugli aiuti all'Ucraina che il consiglio dei ministri ​varerà martedì",
-     "url": "https://roma.corriere.it/notizie/politica/26_dicembre_25/il-decreto-si-le-armi-no-l-intesa-sugli-aiuti-all-ucraina-che-il-consiglio-dei-ministri-varera-martedi-cdbe60ad-99cf-48d3-94ab-26b8e5501xlk.shtml",
-     "published": "2026-12-25T10:20:20.000Z"
-    },
-    {
-     "outlet": "it-adnkronos",
-     "title": "Ucraina, Salvini: \"Sì a sostegno a Kiev, ma no a nuove armi fino a fine legislatura\"",
-     "url": "https://www.adnkronos.com/politica/ucraina-salvini-kiev-sostegno-nuove-armi-legislatura_1iMUIjpmdgLswzTzgfZR3w",
-     "published": "2026-12-24T16:39:54.000Z"
+     "outlet": "it-today",
+     "title": "Raccoglie un petardo da terra, poi l'esplosione: ragazzino di 13 anni perde una mano",
+     "url": "https://www.today.it/citta/raccoglie-petardo-esplode-perde-mano-13-anni-tufino.html",
+     "published": "2026-12-26T13:41:00.000Z"
     }
    ]
   },
@@ -139,6 +239,21 @@
      "title": "Allarme Nexi, attacco hacker ai sistemi: rubati dati delle carte e codici CVV. Cosa rischiano i clienti",
      "url": "https://www.secoloditalia.it/2026/12/nexi-attacco-hacker-dati-carte-rubati-cosa-rischiano-clienti/",
      "published": "2026-12-25T16:01:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-02f01f3cbd",
+   "titleHu": "Megegyezett a kormány az ukrajnai támogatásokról",
+   "summaryHu": "A keddiminisztertanácson benyújtandó ukrajnai segélycsomagról szóló egyezség feltétele, hogy a törvényhozás végéig nem küldenek katonai felszerelést.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-25T10:20:20.000Z",
+   "reports": [
+    {
+     "outlet": "it-corriere",
+     "title": "Il decreto sì, le armi no. L’intesa sugli aiuti all'Ucraina che il consiglio dei ministri ​varerà martedì",
+     "url": "https://roma.corriere.it/notizie/politica/26_dicembre_25/il-decreto-si-le-armi-no-l-intesa-sugli-aiuti-all-ucraina-che-il-consiglio-dei-ministri-varera-martedi-cdbe60ad-99cf-48d3-94ab-26b8e5501xlk.shtml",
+     "published": "2026-12-25T10:20:20.000Z"
     }
    ]
   },
@@ -280,36 +395,6 @@
      "title": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html",
      "published": "2026-12-23T22:20:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-07a2f69e4f",
-   "titleHu": "Donato Luciano lett a Kulturális Minisztérium új kabinetfuttatója",
-   "summaryHu": "A kinevezés két nappal az előző kabinetfuttató, Valentina Gemignani elmozdítása után történt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T16:01:09.000Z",
-   "reports": [
-    {
-     "outlet": "it-adnkronos",
-     "title": "Ministero Cultura, Donato Luciano è il nuovo capo di Gabinetto",
-     "url": "https://www.adnkronos.com/politica/mic-donato-luciano-capo-gabinetto_4u663bsVoxZjppPsemZLFk",
-     "published": "2026-12-23T16:01:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d41a04a531",
-   "titleHu": "A kormány az Alkotmánybíróság elé vitette az umbriai eutanáziatörvényt",
-   "summaryHu": "A Minisztertanács a Chigi-palota közleménye szerint a miniszter javaslatára támadta meg a regionális jogszabályt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-22T21:57:46.000Z",
-   "reports": [
-    {
-     "outlet": "it-sole24ore",
-     "title": "Il Governo impugna la legge dell’Umbria sul fine vita",
-     "url": "https://www.ilsole24ore.com/art/il-governo-impugna-legge-dell-umbria-fine-vita-AJ7g1ouC",
-     "published": "2026-12-22T21:57:46.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "MT",
- "generatedAt": "2026-12-25T20:52:25.180Z",
- "translatedAt": "2026-12-25T20:52:25.180Z",
+ "generatedAt": "2026-12-26T19:06:01.145Z",
+ "translatedAt": "2026-12-26T19:06:01.145Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -61,10 +61,95 @@
    "url": "https://www.illum.com.mt"
   }
  ],
- "failed": [
-  "mt-gozo"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-5c5b9ef981",
+   "titleHu": "Hárommillió eurónál jár az L-Istrina gyűjtés",
+   "summaryHu": "A máltai jótékonysági maraton elért a hárommillió eurós adományösszeget.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T19:03:47.000Z",
+   "reports": [
+    {
+     "outlet": "mt-times",
+     "title": "L-Istrina hits €3 million as Peppi Azzopardi makes appeal from hospital",
+     "url": "https://timesofmalta.com/article/istrina-charity-tv-telethon-returns-2026-31-edition.1139074",
+     "published": "2026-12-26T07:18:00.000Z"
+    },
+    {
+     "outlet": "mt-newsbook2",
+     "title": "“Għannaqni b’telefonata” – L-appell ta’ Peppi Azzopardi waqt l-Istrina",
+     "url": "https://newsbook.com.mt/ghannaqni-btelefonata-l-appell-ta-peppi-azzopardi-waqt-l-istrina/",
+     "published": "2026-12-26T19:03:47.000Z"
+    },
+    {
+     "outlet": "mt-lovin",
+     "title": "Watch: Malta Public Transport Donates €110,000 To L-Istrina",
+     "url": "https://lovinmalta.com/news/local/watch-malta-public-transport-donates-e110000-to-l-istrina/",
+     "published": "2026-12-26T15:42:23.000Z"
+    },
+    {
+     "outlet": "mt-gozo",
+     "title": "Bank of Valletta presents €314,000 to L-Istrina",
+     "url": "https://gozo.news/129672/bank-of-valletta-presents-e314000-to-l-istrina/",
+     "published": "2026-12-26T14:48:10.000Z"
+    },
+    {
+     "outlet": "mt-illum",
+     "title": "L-Istrina taqbeż il-€1.2 miljun fl-ewwel sigħat tal-maratona",
+     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76926/listrina_taqbe_il12_miljun_flewwel_sigat_talmaratona",
+     "published": "2026-12-26T13:56:00.000Z"
+    },
+    {
+     "outlet": "mt-newsbook",
+     "title": "Johann Vella joins charity police run in aid of L-Istrina",
+     "url": "https://newsbook.com.mt/en/johann-vella-joins-charity-police-run-in-aid-of-l-istrina/",
+     "published": "2026-12-26T13:46:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1ee350b798",
+   "titleHu": "Vandálok rongáltak meg egy nyilvános vécét Vallettai kertben",
+   "summaryHu": "A vallettai helyi tanács rendőrségi feljelentést tett, miután karácsony napján letörték egy újonnan nyitott nyilvános vécé üvegajtaját a Hastings Gardenben.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T16:14:34.000Z",
+   "reports": [
+    {
+     "outlet": "mt-newsbook",
+     "title": "Vandals target new Valletta public toilet on Christmas Day",
+     "url": "https://newsbook.com.mt/en/vandals-target-new-valletta-public-toilet-on-christmas-day/",
+     "published": "2026-12-26T16:14:34.000Z"
+    },
+    {
+     "outlet": "mt-newsbook2",
+     "title": "Ara: Jinqabdu jkissru latrina pubblika ġdida fil-Belt",
+     "url": "https://newsbook.com.mt/ara-jinqabdu-jkissru-latrina-pubblika-gdida-fil-belt/",
+     "published": "2026-12-26T15:33:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d839cfd520",
+   "titleHu": "Három év börtön bolti lopásért és bántalmazásért",
+   "summaryHu": "Egy 38 éves nő bűnösnek vallotta magát egy sliemai üzletben történt lopásban, amely során megütöttek egy alkalmazottat.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T16:09:44.000Z",
+   "reports": [
+    {
+     "outlet": "mt-newsbook2",
+     "title": "3 snin ħabs wara serqa minn ħanut u aggressjoni fuq impjegat",
+     "url": "https://newsbook.com.mt/tliet-snin-habs-wara-serqa-minn-hanut-u-aggressjoni-fuq-impjegat/",
+     "published": "2026-12-26T16:09:44.000Z"
+    },
+    {
+     "outlet": "mt-newsbook",
+     "title": "Woman jailed over theft from Sliema shop which saw attendant beaten",
+     "url": "https://newsbook.com.mt/en/woman-jailed-over-theft-from-sliema-shop-which-saw-attendant-beaten/",
+     "published": "2026-12-26T10:02:33.000Z"
+    }
+   ]
+  },
   {
    "id": "s-8763643040",
    "titleHu": "Letartóztattak egy börtönőrt Máltán",
@@ -164,72 +249,6 @@
      "title": "Public expenditure",
      "url": "https://maltabusinessweekly.com/public-expenditure/31456/",
      "published": "2026-12-24T07:19:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e37f2c5dc4",
-   "titleHu": "A börtönbe bekerülő mobiltelefonokról kérdezi a minisztert az ellenzék",
-   "summaryHu": "Az ellenzék a börtön biztonsági intézkedéseinek tisztázását követeli Glenn Bedingfield belügyminisztertől, miután három hónap alatt az ötödik mobiltelefont találták meg a kordini büntetés-végrehajtási intézetben.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T14:17:00.000Z",
-   "reports": [
-    {
-     "outlet": "mt-illum",
-     "title": "Il-PN jisfida lil Bedingfield jispjega kif qed jidħlu l-mobiles fil-ħabs",
-     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76901/ilpn_jisfida_lil_bedingfield_jispjega_kif_qed_jidlu_lmobiles_filabs",
-     "published": "2026-12-23T14:17:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8285c063e0",
-   "titleHu": "Máltán volt a legalacsonyabb a megújuló energia aránya az EU-ban",
-   "summaryHu": "A harmadik negyedévben Máltán regisztrálták a legalacsonyabb arányú megújuló energiából előállított villamos energiát az Európai Unióban.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T13:13:19.000Z",
-   "reports": [
-    {
-     "outlet": "mt-businessnow",
-     "title": "Malta records EU’s lowest share of electricity from renewable sources in Q3 of 2026",
-     "url": "https://businessnow.mt/malta-records-eus-lowest-share-of-electricity-from-renewable-sources-in-q3-of-2026/",
-     "published": "2026-12-23T13:13:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1ecfe3ca32",
-   "titleHu": "Harminchét év börtönre ítéltek egy férfit gyilkosság miatt",
-   "summaryHu": "Mohamed Hamdant 37 év börtönbüntetésre ítélték Jean Paul Busuttil 2025 júniusában elkövetett bidnijai meggyilkolásáért, miután beismerte tettét.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T12:27:07.000Z",
-   "reports": [
-    {
-     "outlet": "mt-lovin",
-     "title": "Mohamed Hamdan Sentenced To 37 Years In Prison For Murder Of Jean Paul Busuttil",
-     "url": "https://lovinmalta.com/court/mohamed-hamdan-sentenced-to-37-years-in-prison-for-murder-of-jean-paul-busuttil/",
-     "published": "2026-12-23T12:01:53.000Z"
-    },
-    {
-     "outlet": "mt-illum",
-     "title": "Mohammed Hamdan ikkundannat 37 sena ħabs għall-qtil ta’ Jean Paul Busuttil",
-     "url": "https://www.illum.com.mt/ahbarijiet/qrati_u_pulizija/76898/mohammed_hamdan_ikkundannat_37_sena_abs_gallqtil_ta_jean_paul_busuttil",
-     "published": "2026-12-23T12:27:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6bbcadc640",
-   "titleHu": "Két egész négy tized százalék maradt az infláció novemberben",
-   "summaryHu": "Novemberben is 2,4 százalékos maradt az inflációs ráta Máltán, miközben a lakhatási és otthonfenntartási költségek tovább növekedtek.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T10:32:28.000Z",
-   "reports": [
-    {
-     "outlet": "mt-businessnow",
-     "title": "Inflation remains at 2.4% in November as housing costs continue to rise",
-     "url": "https://businessnow.mt/inflation-remains-at-2-4-in-november-as-housing-costs-continue-to-rise/",
-     "published": "2026-12-23T10:32:28.000Z"
     }
    ]
   }

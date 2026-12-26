@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "RU",
- "generatedAt": "2026-12-25T20:52:25.180Z",
- "translatedAt": "2026-12-25T20:52:25.180Z",
+ "generatedAt": "2026-12-26T19:06:01.145Z",
+ "translatedAt": "2026-12-26T19:06:01.145Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -94,6 +94,90 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-b9544ad1fb",
+   "titleHu": "Dróntámadás ért egy buszt a Zaporizzsjai területen",
+   "summaryHu": "Három ember meghalt és ketten megsérültek, amikor egy ukrán drón eltalált egy menetrend szerinti autóbuszt.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-26T18:28:48.000Z",
+   "reports": [
+    {
+     "outlet": "ru-interfax",
+     "title": "Три человека погибли в результате атаки БПЛА автобуса в Запорожской области",
+     "url": "https://www.interfax.ru/russia/1139120",
+     "published": "2026-12-26T18:23:00.000Z"
+    },
+    {
+     "outlet": "ru-rbk",
+     "title": "Три человека погибли при ударе БПЛА по автобусу в Запорожской области",
+     "url": "https://www.rbc.ru/rbcfreenews/6b30065b09067a154783e597",
+     "published": "2026-12-26T18:28:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5a9744649a",
+   "titleHu": "Vizsgálat indulhat a szatirikus mémoldal ellen",
+   "summaryHu": "Extremista platformmá nyilváníthatják azt a szatirikus weboldalat, amelyen keresztül az oroszok szilveszteri viccként regisztráltak egy elektronikus sorba.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T18:26:35.000Z",
+   "reports": [
+    {
+     "outlet": "ru-meduza",
+     "title": "Похоже, мемом про «Госрасстрел» заинтересовались власти. Сайт, где в шутку записываются на расстрел, могут объявить «экстремистским», утверждает его разработчик",
+     "url": "https://meduza.io/feature/2026/12/26/pohozhe-memom-pro-gosrasstrel-zainteresovalis-vlasti-sayt-gde-v-shutku-zapisyvayutsya-na-rasstrel-mogut-ob-yavit-ekstremistskim-utverzhdaet-ego-razrabotchik",
+     "published": "2026-12-26T15:21:07.000Z"
+    },
+    {
+     "outlet": "ru-agentsztvo",
+     "title": "«Мем уже пошел намного дальше, чем следовало». Автор мема о «расстреле» россиян закрыл доступ к своим постам в X",
+     "url": "https://www.agents.media/mem-uzhe-poshel-namnogo-dalshe-chem-sledovalo-avtor-mema-o-rasstrele-rossiyan-zakryl-dostup-k-svoim-postam-v-x/",
+     "published": "2026-12-26T18:26:35.000Z"
+    },
+    {
+     "outlet": "ru-novajagazetajevropa",
+     "title": "«В Новый год все тревоги немного отступают даже в нашей страшной реальности»",
+     "url": "https://novayagazeta.eu/articles/2026/12/26/v-novyi-god-vse-trevogi-nemnogo-otstupaiut-dazhe-v-nashei-strashnoi-realnosti",
+     "published": "2026-12-26T14:11:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f2d77ea134",
+   "titleHu": "Megugrott a bolti lopások száma Oroszországban",
+   "summaryHu": "Évente 328 ezerre nőtt a bírósági statisztikák és kutatások szerint a bolti lopások száma, amelyek során leggyakrabban élelmiszert tulajdonítanak el.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T14:50:25.000Z",
+   "reports": [
+    {
+     "outlet": "ru-meduza",
+     "title": "В России в шесть раз выросло число магазинных краж — до 328 тысяч в год. Чаще всего воруют еду",
+     "url": "https://meduza.io/news/2026/12/26/v-rossii-v-shest-raz-vyroslo-chislo-magazinnyh-krazh-do-328-tysyach-v-god-chasche-vsego-voruyut-edu",
+     "published": "2026-12-26T14:50:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-231688d7ec",
+   "titleHu": "Csökkentették a külföldre távozott akadémikusok juttatásait",
+   "summaryHu": "Az orosz kormány határozata értelmében a külföldön tartózkodó és feladataikat nem teljesítő akadémikusok havi kifizetéseit az előírt összeg egy százalékára csökkentették.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T14:31:12.000Z",
+   "reports": [
+    {
+     "outlet": "ru-kommerszant",
+     "title": "Правительство сократило до 1% выплаты уехавшим за рубеж академикам",
+     "url": "https://www.kommersant.ru/doc/9224936",
+     "published": "2026-12-26T09:39:16.000Z"
+    },
+    {
+     "outlet": "ru-theinsider",
+     "title": "Уехавшим из России академикам урежут выплаты до 1%",
+     "url": "https://theins.ru/news/301108",
+     "published": "2026-12-26T14:31:12.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-aeafd9b1c7",
    "titleHu": "Moldova a Független Államok Közösségéből való kilépésekor fizetné ki tartozását",
    "summaryHu": "A chisinaui külügyminisztérium tájékoztatása szerint a titkárság által becsült összeget túlzónak tartják.",
@@ -176,7 +260,7 @@
   },
   {
    "id": "s-faa6db17f2",
-   "titleHu": "Vlagyimir Putyin aláírta a 2027-es sorkatonai behívásról szóló rendeletet",
+   "titleHu": "Katonai sorozásról döntött az elnök",
    "topic": "Belpolitika",
    "latest": "2026-12-25T18:44:52.000Z",
    "reports": [
@@ -197,12 +281,6 @@
      "title": "Путин подписал указ о призыве 286 тысяч человек в 2027 году. Это на 25 тысяч больше плана на этот год",
      "url": "https://verstka.media/putin-podpisal-ukaz-o-prizyve-286-tysyach-chelovek-v-2027-godu-eto-na-25-tysyach-bolshe-plana-na-etot-god",
      "published": "2026-12-25T18:44:52.000Z"
-    },
-    {
-     "outlet": "ru-agentsztvo",
-     "title": "Путин объявил второй по численности годовой призыв на срочную службу с начала войны",
-     "url": "https://www.agents.media/putin-obyavil-vtoroj-po-chislennosti-godovoj-prizyv-na-srochnuyu-sluzhbu-s-nachala-vojny/",
-     "published": "2026-12-25T12:15:53.000Z"
     }
    ]
   },
@@ -431,36 +509,6 @@
      "title": "Власти выделили регионам почти 90 млрд рублей для инфраструктурных проектов",
      "url": "https://www.kommersant.ru/doc/9207684",
      "published": "2026-12-24T07:11:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3a69826190",
-   "titleHu": "Börtönbüntetés külföldi finanszírozás miatt a Krímben",
-   "summaryHu": "Egy ukrán állampolgárt 11 év börtönre ítéltek a Krímben egy idegen államnak nyújtott pénzügyi segítség ügyében.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T18:29:16.000Z",
-   "reports": [
-    {
-     "outlet": "ru-mediazona",
-     "title": "В Крыму гражданина Украины приговорили к 11 годам колонии по делу об «оказании финансовой помощи иностранному государству»",
-     "url": "https://zona.media/news/2026/12/23/fisun",
-     "published": "2026-12-23T18:29:16.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8acbeedfaa",
-   "titleHu": "Kémkedés miatt letartóztatott fehérorosz állampolgár Moszkvában",
-   "summaryHu": "Moszkvában letartóztattak egy 20 éves fehérorosz állampolgárt, aki dezertált az orosz hadseregből, és kémkedéssel gyanúsítják.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T15:15:56.000Z",
-   "reports": [
-    {
-     "outlet": "ru-mediazona",
-     "title": "В Москве по делу о шпионаже арестовали 20‑летнего беларуса, дезертировавшего из российской армии",
-     "url": "https://zona.media/news/2026/12/23/kartel",
-     "published": "2026-12-23T15:15:56.000Z"
     }
    ]
   }
