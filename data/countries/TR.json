@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "TR",
- "generatedAt": "2026-12-25T15:12:44.632Z",
- "translatedAt": "2026-12-25T15:12:44.632Z",
+ "generatedAt": "2026-12-26T14:27:04.696Z",
+ "translatedAt": "2026-12-26T14:27:04.696Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,10 +71,80 @@
    "url": "https://medyascope.tv"
   }
  ],
- "failed": [
-  "tr-dailysabah"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-e8a4d75a95",
+   "titleHu": "Országos hamisalkohol-ellenes művelet Törökországban",
+   "summaryHu": "A belügyminisztérium közlése szerint a csempészett és hamis szeszes italok elleni országos műveletekben tizenhárom illegális szeszesital-főzdét azonosítottak, és 122 gyanúsított ellen indult eljárás.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T14:14:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-trthaber",
+     "title": "Yurt genelindeki operasyonlarda 13 yasa dışı içki imalathanesi tespit edildi",
+     "url": "https://www.trthaber.com/haber/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi-967987.html",
+     "published": "2026-12-26T14:14:00.000Z"
+    },
+    {
+     "outlet": "tr-hurriyet",
+     "title": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
+     "url": "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952",
+     "published": "2026-12-26T12:40:38.000Z"
+    },
+    {
+     "outlet": "tr-ntv",
+     "title": "Sahte içki operasyonlarında bilanço: 68 bin 810 litre alkol ele geçirildi",
+     "url": "https://www.ntv.com.tr/turkiye/sahte-icki-operasyonlarinda-bilanco-68-bin-810-litre-alkol-ele-gecirildi-1757373",
+     "published": "2026-12-26T12:59:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-06eed91161",
+   "titleHu": "Csődbe ment a Bulls Yatırım brókercég",
+   "summaryHu": "A Bulls Yatırım török brókercég nem fizette vissza 737 millió lírás kötvényét a befektetőknek, miután a szabályozó hatóságok felfüggesztették a működését.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T13:52:08.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Brokerage linked to Turkey’s fund crisis defaults on 737 million lira bond",
+     "url": "https://www.turkishminute.com/2026/12/26/brokerage-linked-to-turkeys-fund-crisis-defaults-on-737-million-lira-bond/",
+     "published": "2026-12-26T13:52:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-662dd7dad4",
+   "titleHu": "Újabb letartóztatások a Süleymanlılar közösség ellen",
+   "summaryHu": "A török bíróságok további 14 ember letartóztatásáról döntöttek a Süleymanlılar vallási csoport ellen indított nyomozásban, amivel 106-ra emelkedett a bíróság által kijelölt vagyonfelügyelet alá helyezett cégek száma.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T13:35:43.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Turkey jails 14 more in crackdown on Süleymanlılar religious group; 106 companies now under trustees",
+     "url": "https://www.turkishminute.com/2026/12/26/turkey-jails-14-more-in-crackdown-on-suleymanlilar-religious-group-106-companies-now-under-trustees/",
+     "published": "2026-12-26T13:35:43.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fce3e453cd",
+   "titleHu": "Új vezérigazgató a Polgári Repülési Főigazgatóság élén",
+   "summaryHu": "Cengiz Paşaoğlut nevezték ki a Közlekedési és Infrastrukturális Minisztérium Polgári Repülési Főigazgatóságának élére.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T21:49:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-trthaber",
+     "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+     "url": "https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html",
+     "published": "2026-12-25T21:49:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-2b7716a827",
    "titleHu": "Nem engedték szabadon a leváltott beykozi polgármestert",

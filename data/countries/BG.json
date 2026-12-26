@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-25T15:12:44.632Z",
- "translatedAt": "2026-12-25T15:12:44.632Z",
+ "generatedAt": "2026-12-26T14:27:04.696Z",
+ "translatedAt": "2026-12-26T14:27:04.696Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,10 +62,190 @@
   }
  ],
  "failed": [
-  "bg-24chasa",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-f23f645779",
+   "titleHu": "Közel háromezer kijevi lakóépület maradt fűtés nélkül",
+   "summaryHu": "Közel háromezer lakóépület maradt fűtés nélkül Kijevben az energetikai infrastruktúrát ért orosz csapások után.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-26T14:23:07.000Z",
+   "reports": [
+    {
+     "outlet": "bg-fakti",
+     "title": "Около 3000 жилищни сгради в Киев са без отопление",
+     "url": "https://fakti.bg/world/1114979-okolo-3000-jilishtni-sgradi-v-kiev-sa-bez-otoplenie",
+     "published": "2026-12-26T14:23:07.000Z"
+    },
+    {
+     "outlet": "bg-24chasa",
+     "title": "Над 3000 сгради в Киев без отопление след нова руска атака",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24162717",
+     "published": "2026-12-26T14:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-10880c4c51",
+   "titleHu": "Letartóztatásban marad a Köztársaság-hágón történt halálos baleset sofőrje",
+   "summaryHu": "Letartóztatásban marad a sofőr, akit egy férfi és egy csecsemő halálát okozó balesettel gyanúsítanak a Köztársaság-hágón.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T14:20:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnes",
+     "title": "Шофьорът, обвинен за смъртта на мъж и бебе в Прохода на Републиката, остава в ареста",
+     "url": "https://www.dnes.bg/a/6-krimi/747207-shofyorat-obvinen-za-smartta-na-mazh-i-bebe-v-prohoda-na-republikata-ostava-v-aresta",
+     "published": "2026-12-26T14:20:00.000Z"
+    },
+    {
+     "outlet": "bg-focus",
+     "title": "Оставиха в ареста шофьора, обвинен за смъртта на мъж и бебе в Прохода на Републиката",
+     "url": "https://www.focus-news.net/novini/regioni/Ostaviha-v-aresta-shofyora-obvinen-za-smurtta-na-muzh-i-bebe-v-Prohoda-na-Republikata-3077685",
+     "published": "2026-12-26T13:37:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3ddd18e2fc",
+   "titleHu": "Több mint tizenhatezer járművet ellenőrzött a rendőrség",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T14:10:54.000Z",
+   "reports": [
+    {
+     "outlet": "bg-fakti",
+     "title": "16 071 коли проверени при полицейската операция на КАТ",
+     "url": "https://fakti.bg/bulgaria/1114969-16-071-koli-provereni-pri-policeiskata-operacia-na-kat",
+     "published": "2026-12-26T14:10:54.000Z"
+    },
+    {
+     "outlet": "bg-offnews",
+     "title": "40 пияни и 5 дрогирани шофьори хвана полицията на Коледа",
+     "url": "https://offnews.bg/112/40-piani-i-5-drogirani-shofiori-hvana-politciata-na-koleda-881178.html",
+     "published": "2026-12-26T12:23:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4f5aca4e12",
+   "titleHu": "Zelenszkij újabb nagyszabású orosz támadásra figyelmeztetett",
+   "summaryHu": "Volodimir Zelenszkij ukrán elnök kijelentette, hogy Oroszország újabb nagyszabású csapást készít elő Ukrajna ellen.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-26T14:09:20.000Z",
+   "reports": [
+    {
+     "outlet": "bg-fakti",
+     "title": "Зеленски предупреди за нов масиран руски удар по Украйна",
+     "url": "https://fakti.bg/world/1114975-zelenski-predupredi-za-nov-masiran-ruski-udar-po-ukraina",
+     "published": "2026-12-26T14:09:20.000Z"
+    },
+    {
+     "outlet": "bg-focus",
+     "title": "Зеленски: Русия подготвя нов масивен удар срещу Украйна в края на годината",
+     "url": "https://www.focus-news.net/novini/mejdunarodni/Zelenski-Rusiya-podgotvya-nov-masiven-udar-sreshtu-Ukraina-v-kraya-na-godinata-3077683",
+     "published": "2026-12-26T13:34:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7bdca28b52",
+   "titleHu": "Kényszergyógykezelést kért az ügyészség egy férfira, aki megölte az apját",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T13:55:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Прокуратурата поиска 33-годишният Стоян да бъде настанен в психиатрия",
+     "url": "https://offnews.bg/112/prokuraturata-poiska-33-godishniat-stoian-da-bade-nastanen-v-psihiatri-881179.html",
+     "published": "2026-12-26T12:46:26.000Z"
+    },
+    {
+     "outlet": "bg-dnes",
+     "title": "Пратиха принудително в психиатрия Стоян Стоянов, убил баща си в Лозенец",
+     "url": "https://www.dnes.bg/a/6-krimi/747192-pratiha-prinuditelno-v-psihiatriya-stoyan-stoyanov-ubil-bashta-si-v-lozenets",
+     "published": "2026-12-26T13:55:00.000Z"
+    },
+    {
+     "outlet": "bg-vestibg",
+     "title": "Съдът принудително настани в психиатрията на затвора в Ловеч нападателя от връх Мургаш, убил баща си",
+     "url": "https://www.vesti.bg/bulgaria/sydyt-prinuditelno-nastani-v-psihiatriiata-na-zatvora-v-lovech-napadatelia-ot-vryh-murgash-ubil-bashta-si-6280059",
+     "published": "2026-12-26T13:26:00.000Z"
+    },
+    {
+     "outlet": "bg-actualno",
+     "title": "Мъжът, убил баща си в \"Лозенец\", може да избегне затвора: Иска лечение в психиатрия",
+     "url": "https://www.actualno.com/crime/myjyt-ubil-bashta-si-v-lozenec-moje-da-izbegne-zatvora-iska-lechenie-v-psihiatrija-news_2679746.html",
+     "published": "2026-12-26T13:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7b2395fce3",
+   "titleHu": "Időjárási ballon okozhatta a riadót egy ciprusi katonai bázison",
+   "summaryHu": "Vaszilisz Palmasz védelmi miniszter közölte, hogy egy meteorológiai ballon váltotta ki a riadót a brit akrotiri katonai bázison.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-26T13:54:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-24chasa",
+     "title": "Обявената тревога във военна база в Кипър - заради метеорологичен балон",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24162661",
+     "published": "2026-12-26T13:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-abf13b5df4",
+   "titleHu": "Az elmúlt öt év leghűvösebb éve volt 2026",
+   "summaryHu": "A 2026-os év a klímanorma feletti középhőmérséklete ellenére a leghűvösebb volt Bulgáriában 2022 óta.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T13:52:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-24chasa",
+     "title": "2026 г. е най-хладната и дъждовна за последните 5 години",
+     "url": "https://www.24chasa.bg/bulgaria/article/24162597",
+     "published": "2026-12-26T13:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3c177bb6bb",
+   "titleHu": "Bezár a montanai pszichiátriai osztály",
+   "summaryHu": "Orvoshiány miatt bezárja kapuit a montanai pszichiátriai osztály újévtől, a krónikus betegeket más kórházakban látják el.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T13:21:41.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Психиатрията в Монтана затваря, пациентите ще търсят помощ в региона",
+     "url": "https://offnews.bg/zdrave/psihiatriata-v-montana-zatvaria-patcientite-shte-tarsiat-pomosht-v-re-881176.html",
+     "published": "2026-12-26T11:25:35.000Z"
+    },
+    {
+     "outlet": "bg-focus",
+     "title": "Клара Асенова за затварянето на психиатричното отделение в Монтана: Имаме притеснения, ако трябва да поемем и техните пациенти",
+     "url": "https://www.focus-news.net/novini/regioni/Klara-Asenova-za-zatvaryaneto-na-psihiatrichnoto-otdelenie-v-Montana-Imamepritesneniya-ako-tryabva-da-poememi-tehnite-pacienti-3077676",
+     "published": "2026-12-26T13:21:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c6d7b3ade6",
+   "titleHu": "Politikusok tisztelegtek a totalitárius rezsim áldozatainak emléke előtt",
+   "summaryHu": "A Mogyorós nevű momcsilgrádi faluban megemlékeztek a bolgár muszlimok ellen elkövetett erőszacos névváltoztatások és elnyomások évfordulójáról.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T12:18:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Политици почетоха паметта на жертвите на \"възродителния процес\" на Тюркян чешма",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/26/4996012_politici_pochetoha_pametta_na_jertvite_na/?ref=rss",
+     "published": "2026-12-26T12:18:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-2a716cfdbf",
    "titleHu": "Kínai hajók áthaladását engedélyezték az Ormuzi-szorosban",
@@ -283,51 +463,6 @@
      "title": "Bulgaria Approves €3.7 Million for Ukrainian Refugee Accommodation",
      "url": "https://www.novinite.com/view_news.php?id=242210",
      "published": "2026-12-23T15:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d715c4e772",
-   "titleHu": "Kiberbiztonsági incidens érte a Nemzeti Statisztikai Intézet honlapját",
-   "summaryHu": "Az intézmény öt nappal az eset után megerősítette a weboldalát ért hackertámadást.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T13:13:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Bulgaria’s Statistical Institute Was Hacked Despite Earlier Cybersecurity Warnings",
-     "url": "https://www.novinite.com/view_news.php?id=242208",
-     "published": "2026-12-23T13:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7c67565657",
-   "titleHu": "Új elsősegélycsomag-szabályok lépnek életbe Görögországba utazó sofőröknek",
-   "summaryHu": "Január 1-jétől a görög előírásoknak megfelelő gépjármű-elsősegélycsomagot kell tartani az autóban, ennek hiányában harminc eurós bírság szabható ki.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-23T12:03:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Bulgarian Drivers Face New First-Aid Kit Rules When Traveling to Greece",
-     "url": "https://www.novinite.com/view_news.php?id=242206",
-     "published": "2026-12-23T12:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-25f25f38ed",
-   "titleHu": "A Belügyminisztérium szerint Plovdivon túlra is kiterjedt a kórházak gyógyszerellátási hálózata",
-   "summaryHu": "Szervezett bűnözői hálózatok alakítottak ki kapcsolatokat szinte valamennyi egészségügyi intézményben, a hatóságok pedig fel akarják számolni a teljes hálózatot.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T11:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Bulgaria's Interior Ministry Says Hospital Medicine Diversion Extended Beyond Plovdiv",
-     "url": "https://www.novinite.com/view_news.php?id=242204",
-     "published": "2026-12-23T11:00:00.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "AL",
- "generatedAt": "2026-12-25T15:12:44.632Z",
- "translatedAt": "2026-12-25T15:12:44.632Z",
+ "generatedAt": "2026-12-26T14:27:04.696Z",
+ "translatedAt": "2026-12-26T14:27:04.696Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -31,10 +31,83 @@
    "url": "https://ata.gov.al"
   }
  ],
- "failed": [
-  "al-tiranatimes"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-e9ae881ec4",
+   "titleHu": "Az Európai Unió Tanácsa az előrelépést elért országok között említi Albániát",
+   "summaryHu": "Az Európai Unió Tanácsa közzétette a bővítési folyamat idei mérlegét, amelyben Albániát a csatlakozás felé haladó négy ország között sorolta fel.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-26T13:46:02.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "Këshilli i BE-së: Shqipëria mes katër vendeve që kanë shënuar progres drejt anëtarësimit në 2026",
+     "url": "https://ata.gov.al/2026/12/26/keshilli-i-be-se-shqiperia-mes-kater-vendeve-qe-kane-shenuar-progres-drejt-anetaresimit-ne-2026/",
+     "published": "2026-12-26T13:46:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-07188c74b7",
+   "titleHu": "Új szűrési módszert vezetnek be a méhnyakrák korai felismerésére",
+   "summaryHu": "Januártól egész Albániában elérhetővé válik a méhnyakrák szűrésének egy fejlettebb módszere, amely évente húszezer ingyenes vizsgálatot céloz meg a harmincöt és ötvenöt év közötti nőknél.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T12:58:10.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "Spahiu: Nga janari metodë më e avancuar për depistimin e kancerit të qafës së mitrës",
+     "url": "https://ata.gov.al/2026/12/26/spahiu-nga-janari-metode-me-e-avancuar-per-depistimin-e-kancerit-te-qafes-se-mitres/",
+     "published": "2026-12-26T12:58:10.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-57aff677e0",
+   "titleHu": "Közel kétmilliárd lekes pluszforrást kap a 61 önkormányzat",
+   "summaryHu": "A kormány az év végi normatív aktus keretében 1,97 milliárd lek összegű pótforrást biztosít az ország összes önkormányzatának.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T12:46:07.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "Malaj: 1,97 miliardë lekë fonde shtesë për 61 bashkitë",
+     "url": "https://ata.gov.al/2026/12/26/malaj-197-miliarde-leke-fonde-shtese-per-61-bashkite/",
+     "published": "2026-12-26T12:46:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e1c6be0725",
+   "titleHu": "Polgármester-cseréket jelentett be a kormányfő Korçă térségében",
+   "summaryHu": "Edi Rama miniszterelnök bejelentette, hogy a május 9-i választásokon Korçă kerület három jelenlegi polgármestere nem indul újra a tisztségért.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T12:24:00.000Z",
+   "reports": [
+    {
+     "outlet": "al-euronewsalbania",
+     "title": "Zgjedhjet e 9 majit, Rama njofton largimin e Sotiraq Filos, Ilir Xhakollit dhe Gëzim Topçiut: Nuk ka konfirmim as Erjon Isai",
+     "url": "https://euronews.al/zgjedhjet-e-9-majit-rama-njofton-largimin-e-sotiraq-filos-ilir-xhakollit-dhe-gezim-topciut-nuk-ka-konfirmim-as-erjon-isai/",
+     "published": "2026-12-26T12:24:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6d94ba1db6",
+   "titleHu": "A Fier börtönbe szállították vissza Erion Veliaj-t",
+   "summaryHu": "A Büntetés-végrehajtási Főigazgatóság közlése szerint a traumatológiai kórházból a Fier börtönbe szállították vissza Erion Veliaj tiranai polgármestert.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T12:19:31.000Z",
+   "reports": [
+    {
+     "outlet": "al-euronewsalbania",
+     "title": "Erion Veliaj largohet nga Spitali i Traumës dhe rikthehet në burgun e Fierit",
+     "url": "https://euronews.al/erion-veliaj-largohet-nga-spitali-i-traumes-dhe-rikthehet-ne-burgun-e-fierit/",
+     "published": "2026-12-26T12:19:31.000Z"
+    }
+   ]
+  },
   {
    "id": "s-3658a596e6",
    "titleHu": "Albánia kifejezte szolidaritását Finnországgal a légtérsértés miatt",
@@ -167,36 +240,6 @@
      "title": "Albania and Saudi Arabia Expand Air Links, Opening a New Gateway to the Balkans",
      "url": "https://www.tiranatimes.com/albania-and-saudi-arabia-expand-air-links-opening-a-new-gateway-to-the-balkans/",
      "published": "2026-12-23T15:48:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-47a2f288cd",
-   "titleHu": "A parlament elfogadta a törvényt a letartóztatott tiranai polgármester ellen",
-   "summaryHu": "Az albán parlament egy hajnali szavazáson sietve fogadta el azt a vitatott jogszabályt, amely megnyitja az utat Erion Veliaj leváltása előtt, kevesebb mint öt hónappal a helyhatósági választások előtt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T10:02:53.000Z",
-   "reports": [
-    {
-     "outlet": "al-tiranatimes",
-     "title": "Parliament Rushes Through Law to Sideline Tirana’s Jailed Mayor",
-     "url": "https://www.tiranatimes.com/parliament-rushes-through-law-to-sideline-tiranas-jailed-mayor/",
-     "published": "2026-12-23T10:02:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-aa2cbe8f99",
-   "titleHu": "Amerikai kongresszusi képviselők szankciókat és politikai átmenetet szorgalmaznak Albániában",
-   "summaryHu": "Három amerikai kongresszusi képviselő arra kérte Marco Rubio külügyminisztert, hogy fontolja meg Edi Rama miniszterelnök lemondását és egy átmeneti kormány felállítását.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-23T08:44:05.000Z",
-   "reports": [
-    {
-     "outlet": "al-tiranatimes",
-     "title": "Albania’s Political Crisis Reaches Washington as U.S. Lawmakers Call for Sanctions and a Political Transition",
-     "url": "https://www.tiranatimes.com/albanias-political-crisis-reaches-washington-as-u-s-lawmakers-call-for-sanctions-and-a-political-transition/",
-     "published": "2026-12-23T08:44:05.000Z"
     }
    ]
   }

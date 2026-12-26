@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DK",
- "generatedAt": "2026-12-25T15:12:44.632Z",
- "translatedAt": "2026-12-25T15:12:44.632Z",
+ "generatedAt": "2026-12-26T14:27:04.696Z",
+ "translatedAt": "2026-12-26T14:27:04.696Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,13 +71,38 @@
    "url": "https://www.version2.dk"
   }
  ],
- "failed": [
-  "dk-cphpost",
-  "dk-arbejderen",
-  "dk-denkorteavis",
-  "dk-thelocaldenmark"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-af8cad8f90",
+   "titleHu": "Állampolgársági csalás gyanúja Dániában",
+   "summaryHu": "A dán bevándorlási és integrációs minisztérium 18 gyanús esetet jelentett az állampolgársági csalások ügyében. 2022 márciusa óta hat ember veszítette el a dán állampolgárságát bírósági döntés nyomán.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T07:59:17.000Z",
+   "reports": [
+    {
+     "outlet": "dk-cphpost",
+     "title": "Denmark reports 18 suspected cases of citizenship fraud",
+     "url": "https://cphpost.dk/2026-12-26/news/round-up/denmark-reports-18-suspected-cases-of-citizenship-fraud/",
+     "published": "2026-12-26T07:59:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5869f616be",
+   "titleHu": "Zenia Stampe a sajtóombudsmanról szóló bírálatokról beszélt",
+   "summaryHu": "Zenia Stampe kulturális miniszter a Facebookon reagált a médiaombudsman körüli bírálatokra. Kifejtette, hogy a parlamenti képviselők nem hozták fel kritikájukat a törvényjavaslat tárgyalása során.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T04:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "dk-dr",
+     "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+     "url": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
+     "published": "2026-12-26T04:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-2b15c8b64d",
    "titleHu": "Lopott holmival teli házat talált a rendőrség",
@@ -171,6 +196,21 @@
      "title": "Kan medieombudsmanden få politikerne til at holde sig til fakta?",
      "url": "https://www.berlingske.dk/kommentatorer/kan-medieombudsmanden-faa-politikerne-til-at-holde-sig-til-fakta?referrer=RSS",
      "published": "2026-12-25T13:00:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-65f5262cc8",
+   "titleHu": "Gyógyszertárak hiányos vészhelyzeti tervei Dániában",
+   "summaryHu": "A dán gyógyszertárak nem rendelkeznek országos vészhelyzeti tervvel a hosszan tartó áramkimaradások esetére. Emiatt kérdésessé válhat a gyógyszerellátás egy válsághelyzetben.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T08:49:11.000Z",
+   "reports": [
+    {
+     "outlet": "dk-cphpost",
+     "title": "Danish pharmacies warn they are unprepared for prolonged power outages",
+     "url": "https://cphpost.dk/2026-12-25/news/round-up/danish-pharmacies-warn-they-are-unprepared-for-prolonged-power-outages/",
+     "published": "2026-12-25T08:49:11.000Z"
     }
    ]
   },
