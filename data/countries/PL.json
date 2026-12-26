@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PL",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -83,6 +83,65 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-aa90e4af99",
+   "titleHu": "A legfiatalabbak szerint a PiS, az idősebbek szerint a KO nyer",
+   "summaryHu": "A lengyel választók több mint fele úgy véli, hogy a közelgő parlamenti választásokat a Koalicja Obywatelska vagy a Prawo i Sprawiedliwość nyeri meg.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T06:05:06.000Z",
+   "reports": [
+    {
+     "outlet": "pl-rp",
+     "title": "Sondaż: Najmłodsi uważają, że wybory wygra PiS. Starsi stawiają na KO",
+     "url": "https://www.rp.pl/polityka/art45683271-sondaz-najmlodsi-uwazaja-ze-wybory-wygra-pis-starsi-stawiaja-na-ko",
+     "published": "2026-12-26T06:05:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6ea558ad0d",
+   "titleHu": "Jelentős változások jönnek az adókedvezményekben 2027-ben",
+   "summaryHu": "2027 elejétől megszűnik az internet- és az expanziós kedvezmény. A véradók kétszer magasabb levonási limitet kapnak.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T05:50:00.000Z",
+   "reports": [
+    {
+     "outlet": "pl-rp",
+     "title": "Duże zmiany w ulgach podatkowych w 2027 r. Koniec odliczeń za internet, bonus dla krwiodawców",
+     "url": "https://www.rp.pl/podatki/art45600061-duze-zmiany-w-ulgach-podatkowych-w-2027-r-koniec-odliczen-za-internet-bonus-dla-krwiodawcow",
+     "published": "2026-12-26T05:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e615890f8e",
+   "titleHu": "Drágulnak az üzemanyagok az ünnepek után",
+   "summaryHu": "A maximális árak legfeljebb 6 grosszal magasabbak a szerdai árakhoz képest.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T05:32:36.000Z",
+   "reports": [
+    {
+     "outlet": "pl-onet",
+     "title": "Ceny paliw po świętach. Kierowcy zapłacą więcej",
+     "url": "https://wiadomosci.onet.pl/kraj/ceny-paliw-po-swietach-kierowcy-zaplaca-wiecej/v54hcpd",
+     "published": "2026-12-26T05:32:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4dd305e3b0",
+   "titleHu": "Új szabályok a munkaviszony számításában a ZUS-nál",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T05:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "pl-bankier",
+     "title": "Nowe zasady obliczania stażu pracy. ZUS przypomina: emerytura nie wzrośnie",
+     "url": "https://www.bankier.pl/wiadomosc/nowe-zasady-obliczania-stazu-pracy-zus-przypomina-emerytura-nie-wzrosnie-9243987.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+     "published": "2026-12-26T05:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-b95371f65b",
    "titleHu": "Kiberbetámadás érte a krakkói polgármesteri hivatalt",

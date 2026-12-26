@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NO",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,67 @@
    "url": "https://www.thelocal.no"
   }
  ],
- "failed": [],
+ "failed": [
+  "no-thelocalnorway"
+ ],
  "stories": [
+  {
+   "id": "s-90f1e9cd99",
+   "titleHu": "Meghalt egy ember egy lakástűzben Møre og Romsdalban",
+   "summaryHu": "Halálos tüzet regisztráltak egy többlakásos épületben Hustadvika településen. A rendőrség tájékoztatása szerint a hozzátartozókat értesítették.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T05:55:20.000Z",
+   "reports": [
+    {
+     "outlet": "no-document",
+     "title": "En person bekreftet omkommet i boligbrann i Møre og Romsdal",
+     "url": "https://www.document.no/2026/12/26/en-person-bekreftet-omkommet-i-boligbrann-i-more-og-romsdal",
+     "published": "2026-12-26T04:16:44.000Z"
+    },
+    {
+     "outlet": "no-aftenposten",
+     "title": "En person bekreftet omkommet i boligbrann i Møre og Romsdal",
+     "url": "https://www.aftenposten.no/norge/i/yz7dzE/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
+     "published": "2026-12-26T05:55:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0177f536b3",
+   "titleHu": "Orosz katonai repülőgép sérthette meg a finn légteret",
+   "summaryHu": "A gyanú szerint egy orosz katonai repülőgép hatolt be a finn légtérbe a Finn-öbölben, Porvoo közelében.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-25T20:58:23.000Z",
+   "reports": [
+    {
+     "outlet": "no-tv2",
+     "title": "Mistenker at russisk militærfly krenket finsk luftrom",
+     "url": "https://www.tv2.no/a/19565302",
+     "published": "2026-12-25T20:58:23.000Z"
+    },
+    {
+     "outlet": "no-adresseavisen",
+     "title": "Finlands forsvarsdepartement: Mistanke om at russisk militærfly krenket finsk luftrom",
+     "url": "https://www.adressa.no/nyheter/utenriks/i/g30nPk/finlands-forsvarsdepartement-mistenker-at-russisk-militaerfly-krenket-finsk-luftrom",
+     "published": "2026-12-25T20:36:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-be855aff75",
+   "titleHu": "Elutasították Karlsøy turisztikai adóra vonatkozó kérelmét",
+   "summaryHu": "Karlsøy az országban elsőként kapott elutasító választ a minisztériumtól a turisztikai adó bevezetésére. Az önkormányzat újabb kérelmet nyújt be.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T11:37:07.000Z",
+   "reports": [
+    {
+     "outlet": "no-itromso",
+     "title": "Fikk turistskatt-nei som de første i landet: – Uheldig",
+     "url": "https://www.itromso.no/nyheter/n/KLpAKy/fikk-turistskatt-nei-som-de-foerste-i-landet-uheldig",
+     "published": "2026-12-25T11:37:07.000Z"
+    }
+   ]
+  },
   {
    "id": "s-357666ed8f",
    "titleHu": "Az otthonápolás nem észlelte időben az idősek állapotromlását",

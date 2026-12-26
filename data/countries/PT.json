@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -82,9 +82,86 @@
   }
  ],
  "failed": [
-  "pt-dn"
+  "pt-dn",
+  "pt-visao",
+  "pt-negocios"
  ],
  "stories": [
+  {
+   "id": "s-4c998eabc4",
+   "titleHu": "2027-re csúszik a rendőri testkamerák bevezetése",
+   "summaryHu": "A képbázis-tároló platform kompatibilitási tesztjei még zajlanak. A biztonsági erők 1568 taser fegyvert már megkaptak, de a képzés még hiányzik.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T06:32:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publico",
+     "title": "Entrega de bodycams às polícias derrapa para 2027, armas taser já estão a chegar",
+     "url": "https://www.publico.pt/2026/12/26/sociedade/noticia/entrega-bodycams-policias-derrapa-2027-armas-tasers-ja-estao-chegar-2199126",
+     "published": "2026-12-26T06:32:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-238b498b6b",
+   "titleHu": "Sztrájkba léptek a Ryanair földi kiszolgáló dolgozói",
+   "summaryHu": "A munkavállalók az év végéig megtagadják a túlórákat, vasárnap és hétfőn pedig teljes munkabeszüntetést tartanak.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T22:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-jornaleconomico",
+     "title": "Trabalhadores do handling da Ryanair começam esta sexta-feira greve até final do ano",
+     "url": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-do-handling-da-ryanair-comecam-hoje-greve-ate-final-do-ano-2/",
+     "published": "2026-12-25T22:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c0973d5951",
+   "titleHu": "550 bírósági tisztviselő felvételét hagyta jóvá a kormány",
+   "summaryHu": "A kabinet engedélyezte az új igazságügyi alkalmazottak felvételét, és szabályozta a pályára lépést, valamint a karrierutat.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-25T20:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-theportugalnews",
+     "title": "Portuguese Government has authorized the recruitment of 550 judicial officers",
+     "url": "https://www.theportugalnews.com/news/2026-12-25/portuguese-government-has-authorized-the-recruitment-of-550-judicial-officers/1136434",
+     "published": "2026-12-25T20:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-50a5db9f7f",
+   "titleHu": "Lakóhelyét veszítheti a miniszterelnök elleni támadásra uszító brazil férfi",
+   "summaryHu": "A kormány korábban figyelmeztetett, hogy a közrendet tüntetéseken veszélyeztető külföldiek elveszíthetik tartózkodási jogukat.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T19:50:26.000Z",
+   "reports": [
+    {
+     "outlet": "pt-portugalresident",
+     "title": "Brazilian man who called for attack on PM’s home risks losing residency",
+     "url": "https://www.portugalresident.com/brazilian-man-who-called-for-attack-on-pms-home-risks-losing-residency/",
+     "published": "2026-12-25T19:50:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-870580877e",
+   "titleHu": "A hulladékgyűjtők sztrájkja akadályozza a szemétszállítást Lisszabonban",
+   "summaryHu": "A munkabeszüntetés karácsonytól január 3-ig tart a fővárosban.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T10:00:56.000Z",
+   "reports": [
+    {
+     "outlet": "pt-portugalresident",
+     "title": "Lisbon rubbish collection disrupted by festive season strikes",
+     "url": "https://www.portugalresident.com/lisbon-rubbish-collection-disrupted-by-festive-season-strikes/",
+     "published": "2026-12-25T10:00:56.000Z"
+    }
+   ]
+  },
   {
    "id": "s-fa56a1c805",
    "titleHu": "António José Seguro kihirdette a költségvetést, de három norma felülvizsgálatát kérte",

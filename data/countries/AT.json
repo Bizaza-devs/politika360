@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "AT",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -63,6 +63,69 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-c08495307c",
+   "titleHu": "Két hónap múlva választások Karintiában",
+   "summaryHu": "Két hónap múlva Karintia mind a 132 községében önkormányzati választásokat tartanak.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T05:08:03.000Z",
+   "reports": [
+    {
+     "outlet": "at-kleine",
+     "title": "In 132 Kärntner Gemeinden wird in zwei Monaten gewählt",
+     "url": "https://www.kleinezeitung.at/artikel/41577505/in-132-kaerntner-gemeinden-wird-in-zwei-monaten-gewaehlt",
+     "published": "2026-12-26T05:08:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a8eb01bdd5",
+   "titleHu": "Bővülő ganztagsschule és nyári felügyelet",
+   "summaryHu": "A reformpartnerség megállapodott a ganztagsschulék bővítéséről és a szünidei gyermekfelügyelet megerősítéséről. Christoph Wiederkehr oktatási miniszter közlése szerint a személyzet rugalmasságára van szükség.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T19:24:48.000Z",
+   "reports": [
+    {
+     "outlet": "at-standard",
+     "title": "Ganztagsschule: Reformpartnerschaft will auch mehr Ferienbetreuung",
+     "url": "https://www.derstandard.at/story/3000000355889/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung?ref=rss",
+     "published": "2026-12-25T09:04:52.000Z"
+    },
+    {
+     "outlet": "at-presse",
+     "title": "Ganztagsschule: Reformpartnerschaft will auch mehr Ferienbetreuung",
+     "url": "https://www.diepresse.com/41577361/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung",
+     "published": "2026-12-25T16:17:04.000Z"
+    },
+    {
+     "outlet": "at-kurier",
+     "title": "Reformpartnerschaft fordert mehr Ferienbetreuung",
+     "url": "https://kurier.at/politik/inland/ganztagsschule-reformpartnerschaft-ferienbetreuung-ausbau/403215424",
+     "published": "2026-12-25T07:13:47.000Z"
+    },
+    {
+     "outlet": "at-orf",
+     "title": "Pläne auch für mehr Ferienbetreuung",
+     "url": "https://orf.at/stories/3451995/",
+     "published": "2026-12-25T19:24:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-15be71ff5a",
+   "titleHu": "Felmentették Lisa Totzauert az ORF-nél",
+   "summaryHu": "Az ORF közvetlenül karácsony előtt felfüggesztette Lisa Totzauer magazinvezetőt egy las vegasi utazása miatt. Az ügyben a csatorna hallgat, a Stiftungsratban felháborodás uralkodik.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T11:39:41.000Z",
+   "reports": [
+    {
+     "outlet": "at-exxpress",
+     "title": "ORF stellt Totzauer am Tag vor Weihnachten frei – „Menschlich letztklassig“",
+     "url": "https://exxpress.at/politik/orf-stellt-totzauer-am-tag-vor-weihnachten-frei-menschlich-letztklassig/",
+     "published": "2026-12-25T11:39:41.000Z"
+    }
+   ]
+  },
   {
    "id": "s-4c8fbd4712",
    "titleHu": "Bővítenék a napközis iskolai szünidei felügyeletet",
@@ -273,42 +336,6 @@
      "title": "Förderungen sind 2025 deutlich gesunken - aber es gibt mehrere Schönheitsfehler",
      "url": "https://www.diepresse.com/41574484/foerderungen-sind-2025-deutlich-gesunken-aber-es-gibt-mehrere-schoenheitsfehler",
      "published": "2026-12-23T08:50:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-83e1f38d72",
-   "titleHu": "Bírálta az Alkotmánybíróságot Gerhard Karner belügyminiszter",
-   "summaryHu": "Az Alkotmánybíróság ugyan elismerte a hírnökalkalmazások megfigyelését, de annak egyes részleteit hatályon kívül helyezte.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T06:54:28.000Z",
-   "reports": [
-    {
-     "outlet": "at-presse",
-     "title": "Innenminister Karner kritisiert VfGH als „mutlos“",
-     "url": "https://www.diepresse.com/41574277/innenminister-karner-kritisiert-vfgh-als-mutlos",
-     "published": "2026-12-23T06:54:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-188b339f34",
-   "titleHu": "Szigorú szabályokat és ivóvízvédelmet követel az adatközpontokhoz az SPÖ",
-   "summaryHu": "Az európai üzemeltetők élvezzenek előnyt, és az ivóvíz védelme álljon a középpontban.",
-   "topic": "Társadalom",
-   "latest": "2026-12-23T06:29:49.000Z",
-   "reports": [
-    {
-     "outlet": "at-standard",
-     "title": "SPÖ legt Fünf-Punkte-Plan mit strengen Regeln für Rechenzentren in Österreich vor",
-     "url": "https://www.derstandard.at/story/3000000355676/sp214-legt-5-punkte-plan-f252r-rechenzentren-in-214sterreich-vor?ref=rss",
-     "published": "2026-12-23T06:26:09.000Z"
-    },
-    {
-     "outlet": "at-kurier",
-     "title": "Rechenzentren: SPÖ will Trinkwasser streng schützen",
-     "url": "https://kurier.at/politik/inland/spoe-rechenzentren-oesterreich-ki-trinkwasser/403215088",
-     "published": "2026-12-23T06:29:49.000Z"
     }
    ]
   }

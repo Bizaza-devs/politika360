@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BE",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,132 @@
    "url": "https://www.lavenir.net"
   }
  ],
- "failed": [],
+ "failed": [
+  "be-lecho"
+ ],
  "stories": [
+  {
+   "id": "s-0b69c7bd4a",
+   "titleHu": "Robbanószerkezetet dobtak egy lakóház bejáratához Antwerpenben",
+   "summaryHu": "Személyi sérülés nem történt, de anyagi kár keletkezett a bejárati ajtóban és egy parkoló autóban.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T06:28:21.000Z",
+   "reports": [
+    {
+     "outlet": "be-vrt",
+     "title": "Explosief naar voordeur gegooid in Antwerpen-Zuid, 1 verdachte opgepakt",
+     "url": "https://vrtnws.be/p.APQV7WZpy",
+     "published": "2026-12-26T05:56:13.000Z"
+    },
+    {
+     "outlet": "be-dh",
+     "title": "Un explosif jeté contre un immeuble à Anvers : la porte d’entrée et une voiture abîmées",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/26/un-explosif-jete-contre-un-immeuble-a-anvers-la-porte-dentree-et-une-voiture-abimees-GMT4NXSKCZHNFOHVXPVBDRFBUE/",
+     "published": "2026-12-26T06:28:21.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4654727657",
+   "titleHu": "Nagyszabású takarítási akciót ígérnek Brüsszelben",
+   "summaryHu": "Az Alhambra negyed lakói a hulladék okozta panaszok miatt tiltakoztak, mire Brüsszel városa átfogó takarítást ígért.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T06:14:36.000Z",
+   "reports": [
+    {
+     "outlet": "be-bruzz",
+     "title": "Stad belooft grote antisluikstortoperatie in Alhambrawijk",
+     "url": "https://www.bruzz.be/actua/milieu/stad-belooft-grote-antisluikstortoperatie-alhambrawijk-2026-12-25",
+     "published": "2026-12-26T06:14:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5abbec958b",
+   "titleHu": "Negyven eurós hívási hitelt kapnak a belga rabok az ünnepekre",
+   "summaryHu": "A szakszervezetek nehezen fogadják el a fogvatartottaknak adott juttatást.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T06:11:35.000Z",
+   "reports": [
+    {
+     "outlet": "be-rtlinfo",
+     "title": "40 euros de cadeaux offerts aux détenus belges : « La pilule passe très difficilement » du côté des syndicats",
+     "url": "http://www.rtl.be/actu/belgique/justice/40-euros-de-cadeaux-offerts-aux-detenus-belges-la-pilule-passe-tres/2026-12-26/article/811061",
+     "published": "2026-12-26T06:11:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5970697588",
+   "titleHu": "Rekordszámú csőd várható az országban",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T05:10:00.000Z",
+   "reports": [
+    {
+     "outlet": "be-vrt",
+     "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
+     "url": "https://vrtnws.be/p.M9moPOwxB",
+     "published": "2026-12-26T05:10:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4973606e4e",
+   "titleHu": "Biztonsági szolgálatok: Szabotázsakciókat készíthetnek elő a védelmi ipar ellen",
+   "summaryHu": "A belbiztonsági szervek információi szerint gyújtogatásokat vagy dróntámadásokat tervezhetnek a hadiipari vállalatok ellen.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T21:12:00.000Z",
+   "reports": [
+    {
+     "outlet": "be-7sur7",
+     "title": "Menaces russes contre les entreprises de défense: “Cela correspond typiquement au mode opératoire de Moscou”",
+     "url": "https://www.7sur7.be/belgique/menaces-russes-contre-les-entreprises-de-defense-cela-correspond-typiquement-au-mode-operatoire-de-moscou~ab54e042/",
+     "published": "2026-12-25T21:12:00.000Z"
+    },
+    {
+     "outlet": "be-lalibre",
+     "title": "Menaces criminelles contre les entreprises de la défense en Belgique: l'Ocam maintient le niveau de la menace",
+     "url": "https://www.lalibre.be/belgique/societe/2026/12/25/menaces-dincendies-criminels-contre-les-entreprises-de-defense-en-belgique-locam-maintient-le-niveau-de-la-menace-Y6C3J4QQZVDATPKB6EMN5MUJNU/",
+     "published": "2026-12-25T08:43:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-716de42b90",
+   "titleHu": "Összekapcsolhatják az F-35-ösök és a rakéták beszerzését",
+   "summaryHu": "Theo Francken védelmi miniszter megerősítette az AMRAAM-rakéták szerződésének és a tizenegy további F-35-ös vásárlásának összekapcsolását.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T16:41:54.000Z",
+   "reports": [
+    {
+     "outlet": "be-7sur7",
+     "title": "Pression sur la Belgique pour l’achat de F-35: la FN risque de voir un gros marché lui passer sous le nez",
+     "url": "https://www.7sur7.be/belgique/pression-sur-la-belgique-pour-lachat-de-f-35-la-fn-risque-de-voir-un-gros-marche-lui-passer-sous-le-nez~aac652e9/",
+     "published": "2026-12-25T13:35:00.000Z"
+    },
+    {
+     "outlet": "be-dh",
+     "title": "Chantage américain sur les F-35 : \"Bill White avait raison\", clame Theo Francken",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/25/chantage-americain-sur-les-f-35-bill-white-avait-raison-clame-theo-francken-ONX4P42QIZD45CKHY4CYK4KEI4/",
+     "published": "2026-12-25T16:41:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f191db9fbe",
+   "titleHu": "Elítélték a vallási szimbólumok elleni vandalizmust Brüsszelben",
+   "summaryHu": "Ahmed Laaouej kultuszokért felelős miniszter elítélte a foresti Szent Dénes-templom külsején lévő feszület megrongálását.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T13:45:46.000Z",
+   "reports": [
+    {
+     "outlet": "be-lalibre",
+     "title": "Les actes de vandalisme visant des symboles religieux se multiplient: \"De tels agissements ne peuvent être banalisés\", condamne Ahmed Laaouej",
+     "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/25/les-actes-de-vandalisme-visant-des-symboles-religieux-se-multiplient-de-tels-agissements-ne-peuvent-etre-banalises-condamne-ahmed-laaouej-TQMCJYSK6FBDHIFPCRMYA7Z6M4/",
+     "published": "2026-12-25T13:45:46.000Z"
+    }
+   ]
+  },
   {
    "id": "s-4981dc991f",
    "titleHu": "Legalább két év érvényességi időt írnak elő az ajándékutalványokra",
@@ -349,21 +473,6 @@
      "title": "Le contrat de gestion de bpost prolongé en 2027 par le gouvernement en affaires courantes : \"L'ensemble des missions restent inchangées\"",
      "url": "https://www.dhnet.be/actu/belgique/2026/12/23/le-contrat-de-gestion-de-bpost-prolonge-en-2027-par-le-gouvernement-en-affaires-courantes-lensemble-des-missions-restent-inchangees-A4FLRO2KGBH7NC2DJRX3D7XXO4/",
      "published": "2026-12-23T15:47:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cb597f2d56",
-   "titleHu": "Nukleáris elrettentési megállapodást kötött Belgium és Franciaország",
-   "summaryHu": "A két ország egyezményt írt alá az erős Európáért és a Oroszerszámmal szembeni előreható nukleáris elrettentésről.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-23T02:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "be-demorgen",
-     "title": "‘Voor een sterker Europa’: België en Frankrijk sluiten akkoord over ‘voorwaartse nucleaire afschrikking’ tegenover Rusland",
-     "url": "https://www.demorgen.be/nieuws/voor-een-sterker-europa-belgie-en-frankrijk-sluiten-akkoord-over-voorwaartse-nucleaire-afschrikking-tegenover-rusland~b82a4d58/",
-     "published": "2026-12-23T02:00:00.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IS",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -46,8 +46,86 @@
    "url": "https://www.icelandreview.com"
   }
  ],
- "failed": [],
+ "failed": [
+  "is-dv",
+  "is-reykjavikgrapevine"
+ ],
  "stories": [
+  {
+   "id": "s-45309ea846",
+   "titleHu": "Helyreállt az izlandi áramhálózat a karácsonyi zavar után",
+   "summaryHu": "A Landsnet jelentése szerint elhárították azt a hálózatokat és erőműveket érintő hibát, amely csütörtökön okozott áramkimaradásokat Izlandon.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T21:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Iceland’s Electricity Grid Recovers After Christmas Eve Disruption",
+     "url": "https://www.icelandreview.com/news/iceland-electricity-grid-christmas-eve-disruption-2026/",
+     "published": "2026-12-25T21:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ff4bea610d",
+   "titleHu": "Viták övezik az új kereskedelmi hatóság megalakítását",
+   "summaryHu": "A Fogyasztóvédelmi Egyesület elnöke a vállalkozások kiszolgálásának nevezte az összevonást, míg az ipari miniszter szerint a változások erősítik a fogyasztóvédelmet.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T19:36:58.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Sitt sýnist hverjum um nýja Viðskiptastofnun",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-25-sitt-synist-hverjum-um-nyja-vidskiptastofnun-496919/",
+     "published": "2026-12-25T19:36:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-662f695505",
+   "titleHu": "Világosabb szabályokat javasolnak a szén-dioxid-tárolás kutatására",
+   "summaryHu": "Egy tervezet világosabbá tenné a föld alatti szén-dioxid-tárolóhelyek kutatási engedélyeinek kiadását. A hatóságok január 11-ig várják a lakossági véleményeket.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T19:00:20.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Iceland Proposes Clearer Rules for Carbon Storage Exploration",
+     "url": "https://www.icelandreview.com/news/iceland-carbon-storage-exploration-permits-consultation-2026/",
+     "published": "2026-12-25T19:00:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-920f710729",
+   "titleHu": "Part menti áradás rongált meg épületeket Víken",
+   "summaryHu": "A hullámok átcsaptak az új partvédműveken a dél-izlandi faluban, és megrongáltak egy lóistállót meg az útfenntartó épületét.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T15:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Coastal Flooding Damages Vík as Clean-Up Awaits Safer Seas",
+     "url": "https://www.icelandreview.com/news/vik-coastal-flooding-damage-christmas-2026/",
+     "published": "2026-12-25T15:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b4f1b4d89d",
+   "titleHu": "Más útvonalon közlekedik a Vestmannaeyjar komp",
+   "summaryHu": "A Herjólfur komp karácsony napján Þorlákshöfnbe hajózik, mert az önkormányzat tartalék hajó beszerzését követeli.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T12:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Westman Islands Ferry Rerouted as Council Pushes for Reliable Winter Service",
+     "url": "https://www.icelandreview.com/news/westman-islands-ferry-contract-winter-transport-december-2026/",
+     "published": "2026-12-25T12:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-c88725e995",
    "titleHu": "Ketten indulnak a skálholti szentelési püspöki tisztségért",
@@ -227,20 +305,6 @@
      "title": "Iceland’s Parliament Approves Golden Circle Nature Pass",
      "url": "https://www.icelandreview.com/news/iceland-golden-circle-nature-pass-approved-december-2026/",
      "published": "2026-12-23T10:00:16.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-133c9cc222",
-   "titleHu": "Ötvenkét százalékra csökkent az infláció decemberben Izlandon",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Inflation in Iceland Falls to 5.2% in December",
-     "url": "https://www.icelandreview.com/news/iceland-inflation-december-2026/",
-     "published": "2026-12-23T07:00:00.000Z"
     }
    ]
   }

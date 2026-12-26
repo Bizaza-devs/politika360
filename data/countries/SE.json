@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SE",
- "generatedAt": "2026-12-25T07:37:20.612Z",
- "translatedAt": "2026-12-25T07:37:20.612Z",
+ "generatedAt": "2026-12-26T07:13:56.548Z",
+ "translatedAt": "2026-12-26T07:13:56.548Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,8 +106,70 @@
    "url": "https://proletaren.se"
   }
  ],
- "failed": [],
+ "failed": [
+  "se-thelocal"
+ ],
  "stories": [
+  {
+   "id": "s-bc5fe20b7b",
+   "titleHu": "Alsó tagozaton felüli évfolyamokat is indítanak egy lundai iskolában",
+   "summaryHu": "A csökkenő születésszám miatt a Råbylundskolan nevű intézmény a hatodik évfolyamig bővíti oktatási kínálatát, ami más iskolákat is érint a városban.",
+   "topic": "Társadalom",
+   "latest": "2026-12-26T07:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-sydsvenskan",
+     "title": "Dominoeffekt när Lunds nya skola får mellanstadium",
+     "url": "https://www.sydsvenskan.se/lund/dominoeffekt-nar-lunds-nya-skola-far-mellanstadium/",
+     "published": "2026-12-26T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0109f6ef93",
+   "titleHu": "A személyzet és az alkatrészek hiánya lassítja a svéd fegyveripart",
+   "summaryHu": "Egy új jelentés szerint több akadály is nehezíti, hogy az ipar növelje a kapacitását.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T04:35:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-sr",
+     "title": "Brist på personal och delar bromsar svensk försvarsindustri",
+     "url": "https://www.sverigesradio.se/artikel/9371579",
+     "published": "2026-12-26T04:35:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3da5a90e2e",
+   "titleHu": "A felére esett vissza a skandináv országban a lőfegyveres bűncselekmények száma",
+   "summaryHu": "Az év első tizenegy hónapjában 71 lövöldözés történt Svédországban, ami nagyjából a fele a tavalyi azonos időszaki adatoknak.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T16:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-samnytt",
+     "title": "Skjutningarna har halverats för andra året i rad",
+     "url": "https://samnytt.se/skjutningarna-har-halverats-for-andra-aret-i-rad-gerell-hade-aldrig-kunnat-gissa-det",
+     "published": "2026-12-25T16:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-74b979773d",
+   "titleHu": "A svéd AP-alapok továbbra is a Blackrocknál maradnak a bírálatok ellenére",
+   "summaryHu": "A Blackrock kezeli az AP7 és az AP4 tőkéjét, miközben az AP3 már befejezte az együttműködést.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T14:45:35.000Z",
+   "reports": [
+    {
+     "outlet": "se-dagensindustri",
+     "title": "Svenska AP-fonder kvar hos Blackrock trots fossilkritik",
+     "url": "https://www.di.se/nyheter/svenska-ap-fonder-kvar-hos-blackrock-trots-fossilkritik/",
+     "published": "2026-12-25T14:45:35.000Z"
+    }
+   ]
+  },
   {
    "id": "s-502ad853fd",
    "titleHu": "Felezett a skottlossningar száma két év alatt",
