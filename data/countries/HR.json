@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "HR",
- "generatedAt": "2026-12-24T08:23:50.282Z",
- "translatedAt": "2026-12-24T08:23:50.282Z",
+ "generatedAt": "2026-12-26T01:04:33.464Z",
+ "translatedAt": "2026-12-26T01:04:33.464Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -86,10 +86,59 @@
    "url": "https://h-alter.org"
   }
  ],
- "failed": [
-  "hr-halter"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-415827d9ef",
+   "titleHu": "Horvát nyelvtudáshoz kötnék a külföldi munkások munkavállalási engedélyét 2027-ben",
+   "summaryHu": "A külföldi munkavállalók integrációja egyre nagyobb kihívást jelent a horvát munkaerőpiacon.",
+   "topic": "Társadalom",
+   "latest": "2026-12-25T21:00:01.000Z",
+   "reports": [
+    {
+     "outlet": "hr-direktno",
+     "title": "Što čeka strane radnike u 2027.? 'Bez znanja hrvatskog jezika nema radne dozvole'",
+     "url": "https://direktno.hr/direkt/sto-ceka-strane-radnike-2027g-bez-znanja-hrvatskog-jezika-nema-radne-dozvole-410869/",
+     "published": "2026-12-25T21:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e36998c50a",
+   "titleHu": "A splitski Lučko Igazgatóság vezetője magándetektívet fogadott egy betegszabadságon lévő dolgozó megfigyelésére",
+   "summaryHu": "Vice Mihanović a rendőrségi kihallgatásán elismerte, hogy magándetektívet bérelt fel Natalija Princi Duhović referens megfigyelésére és filmezésére, miután a dolgozó az OECD-hez fordult mobing miatt.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-25T19:34:39.000Z",
+   "reports": [
+    {
+     "outlet": "hr-nacional",
+     "title": "VICE I DETEKTIVI Vice Mihanović angažirao privatnog detektiva za praćenje zaposlenice na bolovanju nakon što je Lučku upravu prijavila OECD-u za mobing",
+     "url": "https://www.nacional.hr/petak-tisak-vice-i-detektivi-vice-mihanovic-angazirao-privatnog-detektiva-za-pracenje-zaposlenice-na-bolovanju-nakon-sto-1496-a229c438bc-0/",
+     "published": "2026-12-25T19:34:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7efd249205",
+   "titleHu": "Károlyváros megye 4,3 millió euró értékű élelmiszer-közbeszerzést írt ki",
+   "summaryHu": "A megyei intézmények évi 700 tonna élelmiszerrel való ellátására családi gazdaságok, kisiparosok, szövetkezetek és cégek jelentkezhetnek január 28-ig.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-25T18:37:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-poslovni",
+     "title": "Hrvatska županija traži 700 tona hrane godišnje, otvorena nabava vrijedna 4,3 milijuna eura: Prijave do 28. siječnja",
+     "url": "https://www.poslovni.hr/vijesti/hrvatska-zupanija-trazi-700-tona-hrane-godisnje-otvorena-nabava-vrijedna-43-milijuna-eura-prijave-do-28-sijecnja-4570792",
+     "published": "2026-12-25T18:01:38.000Z"
+    },
+    {
+     "outlet": "hr-index",
+     "title": "Karlovačka županija pozvala poljoprivrednike: Treba nam 700 tona domaće hrane godišnje",
+     "url": "https://www.index.hr/vijesti/clanak/karlovacka-zupanija-trazi-od-poljoprivrednika-700-tona-domace-hrane-za-javne-ustanove/2872713.aspx",
+     "published": "2026-12-25T18:37:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-fee8e619b6",
    "titleHu": "Külföldi állampolgárok bántalmaztak egy férfit Pozsegán",
