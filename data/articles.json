@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-26T19:04:20.132Z",
+ "generatedAt": "2026-12-26T22:44:41.680Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -325,6 +325,93 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-d8d864605e",
+   "group": "hu",
+   "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
+   "latest": "2026-12-26T20:15:29.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
+     "url": "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
+     "published": "2026-12-25T15:39:00.000Z",
+     "author": "Balogh Gábor"
+    },
+    {
+     "outlet": "magyarhirlap",
+     "title": "Magyar Péter és a közvetlenség politikája",
+     "url": "https://magyarhirlap.hu/publicisztika/20261226-magyar-peter-es-a-kozvetlenseg-politikaja",
+     "published": "2026-12-26T10:44:00.000Z",
+     "author": "Szigeti Krisztina"
+    },
+    {
+     "outlet": "24hu",
+     "title": "Nincs karácsony Magyar Péter nélkül",
+     "url": "https://24.hu/belfold/2026/12/26/magyar-peter-karacsony-video-reszkessetek-betorok/",
+     "published": "2026-12-26T20:15:29.000Z",
+     "author": "Birkás Péter"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Magyarország",
+    "headline": "Bejelentés érkezett a kormányhoz egy karácsonyi videó miatt",
+    "lede": "Állampolgári bejelentés futott be a kabinethez egy karácsonyi videós megnyilvánulás következtében.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "állampolgári bejelentés",
+      "surface": "Állampolgári bejelentés",
+      "explanation": "Magánszemélyek által hivatalos szervekhez intézett megkeresés vagy jelzés.",
+      "inContext": "Az Index szerint egy ilyen jelzés érkezett a kormányhoz.",
+      "example": "Amikor egy lakos jelez egy hatóságnak egy észlelt szabálytalanságot."
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "index",
+      "author": "Balogh Gábor",
+      "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
+      "url": "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
+      "sentences": [
+       "Az Index arról számolt be, hogy egy magánszemély hivatalos jelzéssel élt a miniszterelnök egyik internetes felvételével kapcsolatban.",
+       "Az Index cikke szerint a kormányhoz érkezett jelzést egy olyan felvétel váltotta ki, amelyen a kormányfő szerepelt az ünnepek alatt."
+      ]
+     },
+     {
+      "outlet": "magyarhirlap",
+      "author": "Szigeti Krisztina",
+      "title": "Magyar Péter és a közvetlenség politikája",
+      "url": "https://magyarhirlap.hu/publicisztika/20261226-magyar-peter-es-a-kozvetlenseg-politikaja",
+      "sentences": [
+       "A Magyar Hírlap írása a politikai szereplés és a népszerűség kérdéseivel foglalkozik az események kapcsán."
+      ]
+     },
+     {
+      "outlet": "24hu",
+      "author": "Birkás Péter",
+      "title": "Nincs karácsony Magyar Péter nélkül",
+      "url": "https://24.hu/belfold/2026/12/26/magyar-peter-karacsony-video-reszkessetek-betorok/",
+      "sentences": [
+       "A 24.hu információi szerint a karácsonyi időszakban egy ismert filmes utalást tartalmazó kisfilm készült.",
+       "A 24.hu megjegyzi, hogy a videóban egy klasszikus film szerepére és jelenetére utaltak vissza december végén."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T22:45:00.368Z",
+    "basedOn": 3
+   }
+  },
+  {
    "id": "s-dc59aa847a",
    "group": "hu",
    "title": "Hegedűs Zsolt: Súlyos szabálysértésekre utalnak a Bajcsy-Zsilinszky Kórházban történt tragédia első vizsgálatai",
@@ -498,119 +585,25 @@
    }
   },
   {
-   "id": "s-824138acf8",
+   "id": "s-3c2349a357",
    "group": "hu",
-   "title": "Orosz katonai repülőgép sértette meg Finnország légterét",
-   "latest": "2026-12-26T14:21:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "origo",
-     "title": "Orosz katonai repülőgép sértette meg Finnország légterét",
-     "url": "https://www.origo.hu/kulpol/2026/12/orosz-katonai-repulogep-sertette-meg-finnorszag-legteret",
-     "published": "2026-12-26T09:50:54.000Z"
-    },
-    {
-     "outlet": "magyarnemzet",
-     "title": "A rakétaincidens után megint egy orosz repülő miatt volt készültség Finnországban",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/orosz-raketa-repulo-finnorszag-haboru-legter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-26T10:10:57.000Z"
-    },
-    {
-     "outlet": "hang",
-     "title": "Finnország szerint orosz robotrepülőgép sérthette meg a légterét",
-     "url": "https://hang.hu/kulfold/finnorszag-szerint-orosz-robotrepulogep-serthettemeg-a-legteret-194932",
-     "published": "2026-12-26T14:21:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Újabb orosz légi incidens történt Finnországban",
-    "lede": "Orosz katonai repülőgép sértette meg a finn légteret, amiről a védelmi miniszter számolt be.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "légtér",
-      "surface": "légteret",
-      "explanation": "Egy ország feletti, a nemzetközi jog szerint az állam szuverenitása alá tartozó levegőoszlop.",
-      "inContext": "Az orosz katonai repülőgép engedély nélkül hatolt be ebbe a zónába.",
-      "example": "Ha egy idegen gép beazonosíthatatlanul lép be ide, az biztonsági készültséget vált ki."
-     }
-    ],
-    "background": [
-     {
-      "text": "Finnország hivatalosan Finn Köztársaság, amely észak-európai ország.",
-      "kind": "wikipedia",
-      "title": "Finnország",
-      "url": "https://hu.wikipedia.org/wiki/Finnorsz%C3%A1g"
-     },
-     {
-      "text": "Az állam szárazföldön Oroszországgal, Svédországgal és Norvégiával határos.",
-      "kind": "wikipedia",
-      "title": "Finnország",
-      "url": "https://hu.wikipedia.org/wiki/Finnorsz%C3%A1g"
-     }
-    ],
-    "body": [
-     "Antti Häkkänen védelmi miniszter nyilatkozott az esetről. A hatóságok vizsgálatot indítottak az ügyben."
-    ],
-    "views": [
-     {
-      "outlet": "origo",
-      "title": "Orosz katonai repülőgép sértette meg Finnország légterét",
-      "url": "https://www.origo.hu/kulpol/2026/12/orosz-katonai-repulogep-sertette-meg-finnorszag-legteret",
-      "sentences": [
-       "Az Origo szerint az eset néhány órával azután történt, hogy a finn államfő egy sajtótájékoztatón beszélt egy szerdai eseményről."
-      ]
-     },
-     {
-      "outlet": "magyarnemzet",
-      "title": "A rakétaincidens után megint egy orosz repülő miatt volt készültség Finnországban",
-      "url": "https://magyarnemzet.hu/kulfold/2026/12/orosz-raketa-repulo-finnorszag-haboru-legter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "sentences": [
-       "A Magyar Nemzet úgy írja, hogy a rakétaincidens után lépett életbe a készültség, és a miniszter hangsúlyozta a helyzet komolyságát."
-      ]
-     },
-     {
-      "outlet": "hang",
-      "title": "Finnország szerint orosz robotrepülőgép sérthette meg a légterét",
-      "url": "https://hang.hu/kulfold/finnorszag-szerint-orosz-robotrepulogep-serthettemeg-a-legteret-194932",
-      "sentences": [
-       "A Magyar Hang jelentése alapján a légteret valószínűleg egy orosz robotrepülőgép sérthette meg."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T14:25:43.682Z",
-    "basedOn": 3
-   }
-  },
-  {
-   "id": "s-88ed250ea2",
-   "group": "hu",
-   "title": "Magyar Péter önfényező karácsonyi interjút adott, de a lényegről, az ország helyzetéről nem beszélt",
-   "latest": "2026-12-26T16:36:41.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
+   "latest": "2026-12-26T19:11:00.000Z",
+   "firstSeen": "2026-12-26T07:11:53.724Z",
    "category": "Magyarország",
    "reports": [
     {
-     "outlet": "origo",
-     "title": "Magyar Péter önfényező karácsonyi interjút adott, de a lényegről, az ország helyzetéről nem beszélt",
-     "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-karacsonyi-interjut-adott-2026",
-     "published": "2026-12-26T11:01:08.000Z"
+     "outlet": "hvg",
+     "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
+     "url": "https://hvg.hu/360/20261226_hvg-2026-kronikaja-magyarorszag-5-resz-trafikmutyi-vagyonado-nojogi-intezkedesek-ugynokaktak",
+     "published": "2026-12-26T06:00:00.000Z"
     },
     {
-     "outlet": "vg",
-     "title": "Magyar Péter karácsonyi interjúja: népszerűtlen döntésekre készíti fel az országot a miniszterelnök",
-     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-nepszerutlen-dontesekre-keszul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-26T16:36:41.000Z"
+     "outlet": "index",
+     "title": "Magyar Péter: Reszkessetek, magyar betörők!",
+     "url": "https://index.hu/belfold/2026/12/26/magyar-peter-karacsony-video-reszkessetek-betorok/",
+     "published": "2026-12-26T19:11:00.000Z",
+     "author": "Lendvai András"
     }
    ]
   },
@@ -634,6 +627,40 @@
      "url": "https://444.hu/2026/12/26/andrij-melnik-szerint-az-afd-putyin-otodik-hadoszlopa-nemetorszagban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
      "published": "2026-12-26T13:43:26.000Z",
      "author": "Herczeg Márk"
+    }
+   ]
+  },
+  {
+   "id": "s-dfbb7d6a62",
+   "group": "hu",
+   "title": "A jingle bellsező extábornok, az influenszergeneráció és a botránycsinálást az EP-be exportáló képviselők",
+   "latest": "2026-12-26T19:57:16.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "telex",
+     "title": "A jingle bellsező extábornok, az influenszergeneráció és a botránycsinálást az EP-be exportáló képviselők",
+     "url": "https://telex.hu/kulfold/2026/12/26/europai-parlament-kepviselok-fiatalok-volt-kormanyfok-botranyok-gyujtes",
+     "published": "2026-12-26T19:57:16.000Z",
+     "author": "Szántó-Nagy Bálint"
+    }
+   ]
+  },
+  {
+   "id": "s-157fa163fc",
+   "group": "hu",
+   "title": "A nap legfontosabb hírei – 2026. december 26.",
+   "latest": "2026-12-26T19:42:57.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "24hu",
+     "title": "A nap legfontosabb hírei – 2026. december 26.",
+     "url": "https://24.hu/belfold/2026/12/26/a-nap-legfontosabb-hirei-2026-december-26/",
+     "published": "2026-12-26T19:42:57.000Z",
+     "author": "Papp Atilla"
     }
    ]
   },
@@ -689,30 +716,6 @@
      "url": "https://24.hu/belfold/2026/12/26/l-ritok-nora-elheto-orszag-melyszegenyseg-oktatas/",
      "published": "2026-12-26T18:55:59.000Z",
      "author": "Varga Zsuzsa"
-    }
-   ]
-  },
-  {
-   "id": "s-e812fa99b0",
-   "group": "hu",
-   "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
-   "latest": "2026-12-26T10:44:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
-     "url": "https://index.hu/belfold/2026/12/25/schiffer-andras-evertekelo-kozelkep/",
-     "published": "2026-12-25T18:46:00.000Z",
-     "author": "Balogh Gábor"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Magyar Péter és a közvetlenség politikája",
-     "url": "https://magyarhirlap.hu/publicisztika/20261226-magyar-peter-es-a-kozvetlenseg-politikaja",
-     "published": "2026-12-26T10:44:00.000Z",
-     "author": "Szigeti Krisztina"
     }
    ]
   },
@@ -777,23 +780,6 @@
      "title": "Tisza-kormány: Magyar Péter nyugodtabb stílust ígért 2027-re",
      "url": "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-magyar-peter-nyugodtabb-stilust-igert-2027-re-885667",
      "published": "2026-12-26T17:40:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-064675e106",
-   "group": "hu",
-   "title": "Forsthoffer Ágnes: nekifogtunk egy igazságosabb, emberségesebb ország építésének",
-   "latest": "2026-12-26T17:39:57.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "24hu",
-     "title": "Forsthoffer Ágnes: nekifogtunk egy igazságosabb, emberségesebb ország építésének",
-     "url": "https://24.hu/belfold/2026/12/26/forsthoffer-agnes-karacsonyi-bejegyzes/",
-     "published": "2026-12-26T17:39:57.000Z",
-     "author": "Birkás Péter"
     }
    ]
   },
@@ -863,29 +849,6 @@
    ]
   },
   {
-   "id": "s-d8d864605e",
-   "group": "hu",
-   "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
-   "latest": "2026-12-26T08:49:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "index",
-     "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
-     "url": "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
-     "published": "2026-12-25T15:39:00.000Z",
-     "author": "Balogh Gábor"
-    },
-    {
-     "outlet": "magyarhirlap",
-     "title": "Kiderült mit olvasott Magyar Péter",
-     "url": "https://magyarhirlap.hu/belfold/20261226-kiderult-mit-olvasott-magyar-peter",
-     "published": "2026-12-26T08:49:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-019c425a60",
    "group": "hu",
    "title": "Lebuktatták Magyar Pétert: már jóval a választások előtt egyeztetett a Tisza és Ursula von der Leyen",
@@ -898,6 +861,22 @@
      "title": "Lebuktatták Magyar Pétert: már jóval a választások előtt egyeztetett a Tisza és Ursula von der Leyen",
      "url": "https://magyarnemzet.hu/kulfold/2026/12/magyar-peter-lebukas-tisza-kormany-brusszel-ursula-von-der-leyen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-26T16:37:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-88ed250ea2",
+   "group": "hu",
+   "title": "Magyar Péter karácsonyi interjúja: népszerűtlen döntésekre készíti fel az országot a miniszterelnök",
+   "latest": "2026-12-26T16:36:41.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "vg",
+     "title": "Magyar Péter karácsonyi interjúja: népszerűtlen döntésekre készíti fel az országot a miniszterelnök",
+     "url": "https://www.vg.hu/kozelet/2026/12/magyar-peter-nepszerutlen-dontesekre-keszul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+     "published": "2026-12-26T16:36:41.000Z"
     }
    ]
   },
@@ -1028,6 +1007,89 @@
      "published": "2026-12-26T14:25:52.000Z"
     }
    ]
+  },
+  {
+   "id": "s-824138acf8",
+   "group": "hu",
+   "title": "Finnország szerint orosz robotrepülőgép sérthette meg a légterét",
+   "latest": "2026-12-26T14:21:00.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hang",
+     "title": "Finnország szerint orosz robotrepülőgép sérthette meg a légterét",
+     "url": "https://hang.hu/kulfold/finnorszag-szerint-orosz-robotrepulogep-serthettemeg-a-legteret-194932",
+     "published": "2026-12-26T14:21:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Újabb orosz légi incidens történt Finnországban",
+    "lede": "Orosz katonai repülőgép sértette meg a finn légteret, amiről a védelmi miniszter számolt be.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "légtér",
+      "surface": "légteret",
+      "explanation": "Egy ország feletti, a nemzetközi jog szerint az állam szuverenitása alá tartozó levegőoszlop.",
+      "inContext": "Az orosz katonai repülőgép engedély nélkül hatolt be ebbe a zónába.",
+      "example": "Ha egy idegen gép beazonosíthatatlanul lép be ide, az biztonsági készültséget vált ki."
+     }
+    ],
+    "background": [
+     {
+      "text": "Finnország hivatalosan Finn Köztársaság, amely észak-európai ország.",
+      "kind": "wikipedia",
+      "title": "Finnország",
+      "url": "https://hu.wikipedia.org/wiki/Finnorsz%C3%A1g"
+     },
+     {
+      "text": "Az állam szárazföldön Oroszországgal, Svédországgal és Norvégiával határos.",
+      "kind": "wikipedia",
+      "title": "Finnország",
+      "url": "https://hu.wikipedia.org/wiki/Finnorsz%C3%A1g"
+     }
+    ],
+    "body": [
+     "Antti Häkkänen védelmi miniszter nyilatkozott az esetről. A hatóságok vizsgálatot indítottak az ügyben."
+    ],
+    "views": [
+     {
+      "outlet": "origo",
+      "title": "Orosz katonai repülőgép sértette meg Finnország légterét",
+      "url": "https://www.origo.hu/kulpol/2026/12/orosz-katonai-repulogep-sertette-meg-finnorszag-legteret",
+      "sentences": [
+       "Az Origo szerint az eset néhány órával azután történt, hogy a finn államfő egy sajtótájékoztatón beszélt egy szerdai eseményről."
+      ]
+     },
+     {
+      "outlet": "magyarnemzet",
+      "title": "A rakétaincidens után megint egy orosz repülő miatt volt készültség Finnországban",
+      "url": "https://magyarnemzet.hu/kulfold/2026/12/orosz-raketa-repulo-finnorszag-haboru-legter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "sentences": [
+       "A Magyar Nemzet úgy írja, hogy a rakétaincidens után lépett életbe a készültség, és a miniszter hangsúlyozta a helyzet komolyságát."
+      ]
+     },
+     {
+      "outlet": "hang",
+      "title": "Finnország szerint orosz robotrepülőgép sérthette meg a légterét",
+      "url": "https://hang.hu/kulfold/finnorszag-szerint-orosz-robotrepulogep-serthettemeg-a-legteret-194932",
+      "sentences": [
+       "A Magyar Hang jelentése alapján a légteret valószínűleg egy orosz robotrepülőgép sérthette meg."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T14:25:43.682Z",
+    "basedOn": 3
+   }
   },
   {
    "id": "s-eccaeacd9c",
@@ -1289,22 +1351,6 @@
    ]
   },
   {
-   "id": "s-e14f692b1f",
-   "group": "hu",
-   "title": "Félreérthetetlen üzenetet kapott a Tisza-kormány a Bankszövetségtől: egyeztetés van, látványos eredmény már annál kevesebb – 2027-ben további visszaesés jöhet",
-   "latest": "2026-12-26T09:22:10.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Félreérthetetlen üzenetet kapott a Tisza-kormány a Bankszövetségtől: egyeztetés van, látványos eredmény már annál kevesebb – 2027-ben további visszaesés jöhet",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/bank-fotitkar-hitel-nyereseg-otthon-start-lakossag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-26T09:22:10.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-609a281e84",
    "group": "hu",
    "title": "Magyar Péter: Elveszítettem azt a szabadságot, amely egyébként szép volt ebben az elég összetett és nehéz feladatban",
@@ -1373,22 +1419,6 @@
    ]
   },
   {
-   "id": "s-70c9702c03",
-   "group": "hu",
-   "title": "Ebbe már beleszólhatnak az osztrákok is: uniós pénzből fejleszt stratégiai vasútvonalat a GYSEV – kilométer hosszú monstrumok lepik el a magyar síneket",
-   "latest": "2026-12-26T07:06:01.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "vg",
-     "title": "Ebbe már beleszólhatnak az osztrákok is: uniós pénzből fejleszt stratégiai vasútvonalat a GYSEV – kilométer hosszú monstrumok lepik el a magyar síneket",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/tehervonat-gysev-aruszallitas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-26T07:06:01.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-72555ffdd5",
    "group": "hu",
    "title": "A NATO folytatja a keleti szárny védelmi fejlesztését a finnországi légtérbehatolást követően",
@@ -1439,22 +1469,6 @@
    ]
   },
   {
-   "id": "s-3c2349a357",
-   "group": "hu",
-   "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
-   "latest": "2026-12-26T06:00:00.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
-     "url": "https://hvg.hu/360/20261226_hvg-2026-kronikaja-magyarorszag-5-resz-trafikmutyi-vagyonado-nojogi-intezkedesek-ugynokaktak",
-     "published": "2026-12-26T06:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-1825bd5a4c",
    "group": "hu",
    "title": "Pert nyert a Szijjártó-féle külügy ellen a hatóság, ki kell adniuk, milyen utazásokra ment el 900 millió",
@@ -1478,40 +1492,6 @@
    ]
   },
   {
-   "id": "s-4c8b3ff929",
-   "group": "hu",
-   "title": "Magyar Péter szerint a választás éjszakáján nem sokat mosolygott, akkor érezte meg a felelősség súlyát",
-   "latest": "2026-12-25T21:15:12.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Magyar Péter szerint a választás éjszakáján nem sokat mosolygott, akkor érezte meg a felelősség súlyát",
-     "url": "https://telex.hu/belfold/2026/12/25/magyar-peter-szily-nora-interju-elozetes",
-     "published": "2026-12-25T21:15:12.000Z",
-     "author": "Fehér János"
-    }
-   ]
-  },
-  {
-   "id": "s-b25570fd5e",
-   "group": "hu",
-   "title": "Hegedűs Zsolt szerint a sürgősségin meghalt nőről téves következtetések jelentek meg a médiában",
-   "latest": "2026-12-25T19:48:16.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Hegedűs Zsolt szerint a sürgősségin meghalt nőről téves következtetések jelentek meg a médiában",
-     "url": "https://telex.hu/belfold/2026/12/25/hegedus-zsolt-szerint-a-surgossegin-meghalt-norol-teves-kovetkeztetesek-jelentek-meg-a-mediaban",
-     "published": "2026-12-25T19:48:16.000Z",
-     "author": "Fehér János"
-    }
-   ]
-  },
-  {
    "id": "s-867de97d87",
    "group": "hu",
    "title": "„Nincs olyan ember Magyarországon, aki most ne tudná, hogy kik azok a gyerekek, akik a parlamentben zenéltek” – hogyan változott meg a világ a SUGO tamburazenekar körül?",
@@ -1525,6 +1505,23 @@
      "url": "https://hvg.hu/360/20261225_hvg-sukosdi-sugo-tamburazenekar-nebl-zsolt-gyerekmuzsikusok-parlament-riport",
      "published": "2026-12-25T19:00:00.000Z",
      "author": "Vatai Dalma"
+    }
+   ]
+  },
+  {
+   "id": "s-e812fa99b0",
+   "group": "hu",
+   "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
+   "latest": "2026-12-25T18:46:00.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
+     "url": "https://index.hu/belfold/2026/12/25/schiffer-andras-evertekelo-kozelkep/",
+     "published": "2026-12-25T18:46:00.000Z",
+     "author": "Balogh Gábor"
     }
    ]
   },
@@ -1563,6 +1560,56 @@
    ]
   },
   {
+   "id": "s-29bad7997d",
+   "group": "hu",
+   "title": "RTL: kamerafelvételek bizonyítják, hogy több nővér is elsétált a haldokló édesanya mellett a Bajcsy-Zsilinszky Kórházban",
+   "latest": "2026-12-25T17:52:00.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "RTL: kamerafelvételek bizonyítják, hogy több nővér is elsétált a haldokló édesanya mellett a Bajcsy-Zsilinszky Kórházban",
+     "url": "https://index.hu/belfold/2026/12/25/surgossegi-bajcsy-zsilinszky-korhaz-tragedia-no-halal-noverek-kamerafelvetel/",
+     "published": "2026-12-25T17:52:00.000Z",
+     "author": "Lendvai András"
+    }
+   ]
+  },
+  {
+   "id": "s-6b9b4f2892",
+   "group": "hu",
+   "title": "Nem ilyen ajándékra számítottak a felvidéki magyarok: iskoláik felét bezárhatják",
+   "latest": "2026-12-25T17:12:00.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "index",
+     "title": "Nem ilyen ajándékra számítottak a felvidéki magyarok: iskoláik felét bezárhatják",
+     "url": "https://index.hu/belfold/2026/12/25/felvidek-szlovakia-magyarsag-iskolak/",
+     "published": "2026-12-25T17:12:00.000Z",
+     "author": "Balogh Gábor"
+    }
+   ]
+  },
+  {
+   "id": "s-83e5db639c",
+   "group": "hu",
+   "title": "Csendes éj",
+   "latest": "2026-12-25T17:00:00.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hang",
+     "title": "Csendes éj",
+     "url": "https://hang.hu/marabu/csendes-ej-194902",
+     "published": "2026-12-25T17:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-9344e36eb5",
    "group": "eu",
    "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
@@ -1595,207 +1642,6 @@
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-25T15:10:55.172Z",
     "basedOn": 1
-   }
-  },
-  {
-   "id": "s-43afb866fd",
-   "group": "world",
-   "title": "Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
-   "latest": "2026-12-26T16:48:08.000Z",
-   "firstSeen": "2026-12-25T15:10:19.753Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bloomberg",
-     "title": "Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-     "published": "2026-12-25T10:58:42.000Z",
-     "author": "Kirsi Heikel, Kati Pohjanpalo"
-    },
-    {
-     "outlet": "euractiv",
-     "title": "Finland says downed unmanned object likely Russian missile",
-     "url": "https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/",
-     "published": "2026-12-25T12:05:56.000Z",
-     "author": "Cristina Maza"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "Finnish president says downed object was likely a Russian cruise missile",
-     "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
-     "published": "2026-12-25T12:12:56.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Finnish president says downed object was likely a Russian missile",
-     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
-     "published": "2026-12-25T13:58:50.000Z"
-    },
-    {
-     "outlet": "kyivindependent",
-     "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
-     "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
-     "published": "2026-12-25T14:10:37.000Z",
-     "author": "Yuliia Taradiuk"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Finnish President says downed object was likely Russian cruise missile",
-     "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-     "published": "2026-12-25T14:34:08.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-     "published": "2026-12-25T14:42:36.000Z"
-    },
-    {
-     "outlet": "time",
-     "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
-     "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
-     "published": "2026-12-25T16:43:36.000Z",
-     "author": "Rebecca Schneid"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-     "published": "2026-12-25T17:47:16.000Z",
-     "author": "Cassandra Vinograd"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-     "published": "2026-12-25T22:54:57.000Z",
-     "author": "Jane Clinton"
-    },
-    {
-     "outlet": "ft",
-     "title": "Finland says downed object was probably a Russian cruise missile",
-     "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "published": "2026-12-25T23:29:11.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html",
-     "published": "2026-12-25T23:48:02.000Z",
-     "author": "Harriette Boucher"
-    },
-    {
-     "outlet": "japantimes",
-     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
-     "published": "2026-12-26T00:31:00.000Z"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Object shot down likely a Russian cruise missile, Finland says",
-     "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
-     "published": "2026-12-26T04:35:16.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-     "published": "2026-12-26T09:02:06.000Z",
-     "author": "Mohamad El Chamaa"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T16:48:08.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Orosz cirkálórakéta lehetett a Finnországban lelőtt repülő tárgy",
-    "lede": "Finnországban egy finn vadászgép szerdán lelőtt egy pilóta nélküli repülő tárgyat.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "légtér",
-      "surface": "légteret",
-      "explanation": "Egy adott ország területe feletti légoszlop, amely az állam szuverenitása alá tartozik.",
-      "inContext": "A repülő tárgy átlépte az ország határát és a finn légtérben haladt.",
-      "example": "Ha egy idegen repülő engedély nélkül repül be egy ország felett, az légtérsértésnek minősül."
-     },
-     {
-      "term": "cirkálórakéta",
-      "surface": "cirkálórakéta",
-      "explanation": "Önvezető, robbanófejjel ellátott katonai lövedék, amely alacsony magasságban képes repülni a célpont felé.",
-      "inContext": "A finn elnök nyilatkozata szerint egy orosz gyártmányú cirkálórakéta zuhant le az országban.",
-      "example": "A modern hadviselésben nagy távolságra lévő katonai vagy infrastrukturális célpontok elérésére használják."
-     }
-    ],
-    "background": [
-     {
-      "text": "Alexander Stubb finn politikus, aki 2014 és 2015 között Finnország miniszterelnöke volt.",
-      "kind": "wikipedia",
-      "title": "Alexander Stubb",
-      "url": "https://hu.wikipedia.org/wiki/Alexander_Stubb"
-     },
-     {
-      "text": "Stubb 2024-től tölti be Finnország elnöki tisztségét.",
-      "kind": "wikipedia",
-      "title": "Alexander Stubb",
-      "url": "https://hu.wikipedia.org/wiki/Alexander_Stubb"
-     }
-    ],
-    "body": [
-     "A tárgy a Pihtiputaa és Pyhäsalmi közötti területen lépte át a határot. Alexander Stubb elnök közölte, hogy a tárgy nagy valószínűséggel orosz cirkálórakéta volt. A rakéta robbanóanyagot tartalmazott.",
-     "A finn külügyminisztérium beérettette Oroszország nagykövetét. Az elnök nyilatkozata szerint nincs arra utaló jel, hogy szándékos támadás történt volna Finnország ellen. Alexander Stubb az incidenst rendkívül komolynak és kivételesnek nevezte."
-    ],
-    "views": [
-     {
-      "outlet": "bloomberg",
-      "author": "Kirsi Heikel, Kati Pohjanpalo",
-      "title": "Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-      "sentences": [
-       "A Bloomberg szerint a rakéta lelövése után nem sokkal egy gyanús orosz katonai repülőgép is megsértette a finn légteret."
-      ]
-     },
-     {
-      "outlet": "independent",
-      "author": "Paul Farrell",
-      "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
-      "url": "https://www.independent.co.uk/news/world/europe/finland-russian-cruise-missile-stubb-b3108394.html",
-      "sentences": [
-       "A The Independent úgy írja, hogy a megsemmisített eszköz egy Kh-101-es típusú orosz cirkálórakéta volt."
-      ]
-     },
-     {
-      "outlet": "washpost",
-      "author": "Mohamad El Chamaa",
-      "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-      "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-      "sentences": [
-       "A The Washington Post úgy számol be az esetről, hogy az elnök Oroszország ukrajnai háborújának átgyűrődéseként értékelte a történteket."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Jane Clinton",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "sentences": [
-       "A The Guardian azt írja, hogy a NATO a keleti szárny biztonságának megerősítését ígéri az incidens után."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 14,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T07:13:34.323Z",
-    "basedOn": 17
    }
   },
   {
@@ -1966,6 +1812,287 @@
    }
   },
   {
+   "id": "s-f345eca18a",
+   "group": "world",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "latest": "2026-12-26T21:25:48.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+     "published": "2026-12-25T22:54:57.000Z",
+     "author": "Jane Clinton"
+    },
+    {
+     "outlet": "independent",
+     "title": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html",
+     "published": "2026-12-25T23:48:02.000Z",
+     "author": "Harriette Boucher"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+     "published": "2026-12-26T00:31:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+     "published": "2026-12-26T02:33:22.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Suspected Russian plane near Porvoo",
+     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+     "published": "2026-12-26T09:31:29.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+     "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+     "published": "2026-12-26T19:39:27.000Z",
+     "author": "Ford McCracken"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Poland and Finland report new Russian military airspace violations",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "published": "2026-12-26T21:25:48.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "A NATO erősíti védelmét egy Finnország felett lelőtt rakéta után",
+    "lede": "A NATO erősíteni fogja keleti határainak védelmét, miután Finnországban egy Oroszországból származó rakétát lőttek le.",
+    "framing": "same",
+    "why": "A NATO a keleti határ menti biztonság fokozásáról döntött a légtérsértések miatt.",
+    "terms": [
+     {
+      "term": "főtitkár",
+      "surface": "főtitkár",
+      "explanation": "Egy nemzetközi szervezet vagy párt élén álló vezető tisztségviselő.",
+      "inContext": "Mark Rutte, a NATO főtitkára nyilatkozott az incidensről.",
+      "example": "A szervezet adminisztratív irányítója."
+     }
+    ],
+    "background": [
+     {
+      "text": "Porvoo Finnország második legrégibb városa.",
+      "kind": "wikipedia",
+      "title": "Porvoo",
+      "url": "https://hu.wikipedia.org/wiki/Porvoo"
+     }
+    ],
+    "body": [
+     "Finnország védelmi minisztériuma bejelentette, hogy egy orosz katonai repülőgépet észleltek a Finn-öböl felett Porvoo déli városa közelében. Az eset néhány órával azután történt, hogy Alexander Stubb elnök közölte: szerdán egy robbanóanyagot szállító orosz rakétát lőttek le az ország középső része felett. A finn légierő biztonságosan elfogta a veszélyt.",
+     "Mark Rutte, a katonai szövetség főtitkára veszélyes incidensnek nevezte a történteket."
+    ],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "Finnország védelmi minisztere kijelentette, hogy komolyan veszik a gyanús területi sérülést, és vizsgálatot indítottak."
+      ]
+     },
+     {
+      "outlet": "thehill",
+      "author": "Ford McCracken",
+      "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+      "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+      "sentences": [
+       "A The Hill cikke úgy fogalmaz, hogy európai vezetők állnak Finnország mögött, amely az első ilyen incursion az országban."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera jelentése szerint a legfrissebb incidensek aggodalmat keltenek abban a tekintetben, hogy a háború átterjedhet a NATO-országokra."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 11,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T22:45:10.542Z",
+    "basedOn": 8
+   }
+  },
+  {
+   "id": "s-43afb866fd",
+   "group": "world",
+   "title": "Finland says downed unmanned object likely Russian missile",
+   "latest": "2026-12-26T09:02:06.000Z",
+   "firstSeen": "2026-12-25T15:10:19.753Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euractiv",
+     "title": "Finland says downed unmanned object likely Russian missile",
+     "url": "https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/",
+     "published": "2026-12-25T12:05:56.000Z",
+     "author": "Cristina Maza"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "Finnish president says downed object was likely a Russian cruise missile",
+     "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+     "published": "2026-12-25T12:12:56.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Finnish president says downed object was likely a Russian missile",
+     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+     "published": "2026-12-25T13:58:50.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
+     "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
+     "published": "2026-12-25T14:10:37.000Z",
+     "author": "Yuliia Taradiuk"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Finnish President says downed object was likely Russian cruise missile",
+     "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+     "published": "2026-12-25T14:34:08.000Z"
+    },
+    {
+     "outlet": "time",
+     "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
+     "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+     "published": "2026-12-25T16:43:36.000Z",
+     "author": "Rebecca Schneid"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+     "published": "2026-12-25T17:47:16.000Z",
+     "author": "Cassandra Vinograd"
+    },
+    {
+     "outlet": "ft",
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "published": "2026-12-25T23:29:11.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+     "published": "2026-12-26T09:02:06.000Z",
+     "author": "Mohamad El Chamaa"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz cirkálórakéta lehetett a Finnországban lelőtt repülő tárgy",
+    "lede": "Finnországban egy finn vadászgép szerdán lelőtt egy pilóta nélküli repülő tárgyat.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "légtér",
+      "surface": "légteret",
+      "explanation": "Egy adott ország területe feletti légoszlop, amely az állam szuverenitása alá tartozik.",
+      "inContext": "A repülő tárgy átlépte az ország határát és a finn légtérben haladt.",
+      "example": "Ha egy idegen repülő engedély nélkül repül be egy ország felett, az légtérsértésnek minősül."
+     },
+     {
+      "term": "cirkálórakéta",
+      "surface": "cirkálórakéta",
+      "explanation": "Önvezető, robbanófejjel ellátott katonai lövedék, amely alacsony magasságban képes repülni a célpont felé.",
+      "inContext": "A finn elnök nyilatkozata szerint egy orosz gyártmányú cirkálórakéta zuhant le az országban.",
+      "example": "A modern hadviselésben nagy távolságra lévő katonai vagy infrastrukturális célpontok elérésére használják."
+     }
+    ],
+    "background": [
+     {
+      "text": "Alexander Stubb finn politikus, aki 2014 és 2015 között Finnország miniszterelnöke volt.",
+      "kind": "wikipedia",
+      "title": "Alexander Stubb",
+      "url": "https://hu.wikipedia.org/wiki/Alexander_Stubb"
+     },
+     {
+      "text": "Stubb 2024-től tölti be Finnország elnöki tisztségét.",
+      "kind": "wikipedia",
+      "title": "Alexander Stubb",
+      "url": "https://hu.wikipedia.org/wiki/Alexander_Stubb"
+     }
+    ],
+    "body": [
+     "A tárgy a Pihtiputaa és Pyhäsalmi közötti területen lépte át a határot. Alexander Stubb elnök közölte, hogy a tárgy nagy valószínűséggel orosz cirkálórakéta volt. A rakéta robbanóanyagot tartalmazott.",
+     "A finn külügyminisztérium beérettette Oroszország nagykövetét. Az elnök nyilatkozata szerint nincs arra utaló jel, hogy szándékos támadás történt volna Finnország ellen. Alexander Stubb az incidenst rendkívül komolynak és kivételesnek nevezte."
+    ],
+    "views": [
+     {
+      "outlet": "bloomberg",
+      "author": "Kirsi Heikel, Kati Pohjanpalo",
+      "title": "Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "sentences": [
+       "A Bloomberg szerint a rakéta lelövése után nem sokkal egy gyanús orosz katonai repülőgép is megsértette a finn légteret."
+      ]
+     },
+     {
+      "outlet": "independent",
+      "author": "Paul Farrell",
+      "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
+      "url": "https://www.independent.co.uk/news/world/europe/finland-russian-cruise-missile-stubb-b3108394.html",
+      "sentences": [
+       "A The Independent úgy írja, hogy a megsemmisített eszköz egy Kh-101-es típusú orosz cirkálórakéta volt."
+      ]
+     },
+     {
+      "outlet": "washpost",
+      "author": "Mohamad El Chamaa",
+      "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+      "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+      "sentences": [
+       "A The Washington Post úgy számol be az esetről, hogy az elnök Oroszország ukrajnai háborújának átgyűrődéseként értékelte a történteket."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Jane Clinton",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "sentences": [
+       "A The Guardian azt írja, hogy a NATO a keleti szárny biztonságának megerősítését ígéri az incidens után."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 14,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T07:13:34.323Z",
+    "basedOn": 17
+   }
+  },
+  {
    "id": "s-2d1078a639",
    "group": "world",
    "title": "Boko Haram attack kills more than 50 Chadian soldiers",
@@ -1989,7 +2116,7 @@
      "outlet": "cbs",
      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
-     "published": "2026-12-26T10:49:23.000Z"
+     "published": "2026-12-26T10:49:00.000Z"
     },
     {
      "outlet": "hindu",
@@ -2091,6 +2218,104 @@
    }
   },
   {
+   "id": "s-f8ff97e180",
+   "group": "world",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "latest": "2026-12-26T21:17:32.000Z",
+   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "At least 14 die in retirement home fire in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "published": "2026-12-26T05:27:33.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Retirement home fire kills 14, injures eight in Brazil",
+     "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+     "published": "2026-12-26T06:27:19.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T12:10:29.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+     "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+     "published": "2026-12-26T15:25:56.000Z"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "Fire in a Brazilian retirement home kills 14 people",
+     "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
+     "published": "2026-12-26T17:02:36.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
+     "url": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html",
+     "published": "2026-12-26T18:50:06.000Z",
+     "author": "Mike Taylor"
+    },
+    {
+     "outlet": "fox",
+     "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+     "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+     "published": "2026-12-26T21:17:32.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Tizennégyen haltak meg egy idősotthonban kiütött tűzben Brazíliában",
+    "lede": "Tizennégy ember életét vesztette egy idősotthonban felcsapó tűzben Brazíliában karácsony napján.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "idősotthon",
+      "surface": "idősotthonban",
+      "explanation": "Olyan bentlakásos szociális intézmény, amely az önellátásra részben vagy teljesen képtelen idősek ápolását és lakhatását biztosítja.",
+      "inContext": "Az esemény egy brazíliai idősotthonban történt, ahol a bent lakó idősek közül vesztették életüket tizennégyen.",
+      "example": "A családok gyakran idősotthonba adják rokonukat, ha folyamatos egészségügyi felügyeletre van szüksége."
+     },
+     {
+      "term": "katonai tűzoltóság",
+      "surface": "katonai tűzoltóság",
+      "explanation": "Olyan fegyveres vagy rendvédelmi jellegű tűzoltó szervezet, amely katonai struktúrában látja el a mentési és tűzvédelmi feladatokat.",
+      "inContext": "A Santa Catarina-i katonai tűzoltóság egységei vonultak ki a helyszínre a riasztást követően.",
+      "example": "Bizonyos országokban a tűzoltói feladatokat közvetlenül a fegyveres erők kötelékébe tartozó egységek végzik."
+     }
+    ],
+    "body": [
+     "A lángok egy Porto Belo nevű tengerparti város intézményében pusztítottak az ország déli részén. A helyi katonai tűzoltóság este tizenkét perc múlva fél nyolckor kapott riasztást. A tűzoltók közlése szerint a lángokat sikerült megfékezni.",
+     "A katasztrófa következtében nyolcan megsérültek. A hatóságok vizsgálják a tűzeset körülményeit."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+      "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint hét embert élve mentettek ki és kórházba szállítottak, szombati sajtótájékoztatóján pedig Silva Martins alezredes arról tájékoztatott, hogy az első ellenőrzések alapján az intézmény érvényes engedélyekkel rendelkezett."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T19:05:56.090Z",
+    "basedOn": 6
+   }
+  },
+  {
    "id": "s-1a63a2680d",
    "group": "world",
    "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
@@ -2115,12 +2340,6 @@
      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
      "published": "2026-12-26T10:48:00.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Ebola death toll surpasses 7,000 in DR Congo",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-     "published": "2026-12-26T11:35:49.000Z"
     },
     {
      "outlet": "abcau",
@@ -2211,84 +2430,211 @@
    }
   },
   {
-   "id": "s-f8ff97e180",
+   "id": "s-6c73bd8ab2",
    "group": "world",
-   "title": "At least 14 die in retirement home fire in Brazil",
-   "latest": "2026-12-26T18:50:06.000Z",
+   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "latest": "2026-12-26T19:13:34.000Z",
    "firstSeen": "2026-12-26T07:11:53.724Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "guardian",
-     "title": "At least 14 die in retirement home fire in Brazil",
-     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-     "published": "2026-12-26T05:27:33.000Z"
+     "outlet": "japantimes",
+     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+     "published": "2026-12-26T01:43:00.000Z"
     },
     {
      "outlet": "hindu",
-     "title": "Retirement home fire kills 14, injures eight in Brazil",
-     "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-     "published": "2026-12-26T06:27:19.000Z"
+     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+     "published": "2026-12-26T05:15:53.000Z"
     },
     {
-     "outlet": "bbc",
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T12:10:29.000Z"
+     "outlet": "france24",
+     "title": "US warship spotted off Cuban coast",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+     "published": "2026-12-26T10:48:12.000Z"
     },
     {
-     "outlet": "scmp",
-     "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-     "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-     "published": "2026-12-26T15:25:56.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "Fire in a Brazilian retirement home kills 14 people",
-     "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
-     "published": "2026-12-26T17:02:36.000Z"
+     "outlet": "fox",
+     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+     "published": "2026-12-26T13:32:25.000Z"
     },
     {
      "outlet": "independent",
-     "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
-     "url": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html",
-     "published": "2026-12-26T18:50:06.000Z",
-     "author": "Mike Taylor"
+     "title": "US warship spotted off Cuba coast sparks military strike fears",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+     "published": "2026-12-26T17:36:44.000Z",
+     "author": "Leila Miller"
+    },
+    {
+     "outlet": "scmp",
+     "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+     "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+     "published": "2026-12-26T19:13:34.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Tizennégyen haltak meg egy idősotthonban kiütött tűzben Brazíliában",
-    "lede": "Tizennégy ember életét vesztette egy idősotthonban felcsapó tűzben Brazíliában karácsony napján.",
+    "headline": "Amerikai hadihajót láttak Kuba partjainál",
+    "lede": "Egy amerikai hadihajót filmeztek le Kuba partjainál, ami feszültséget keltett a szigetországban.",
     "framing": "same",
     "terms": [
      {
-      "term": "idősotthon",
-      "surface": "idősotthonban",
-      "explanation": "Olyan bentlakásos szociális intézmény, amely az önellátásra részben vagy teljesen képtelen idősek ápolását és lakhatását biztosítja.",
-      "inContext": "Az esemény egy brazíliai idősotthonban történt, ahol a bent lakó idősek közül vesztették életüket tizennégyen.",
-      "example": "A családok gyakran idősotthonba adják rokonukat, ha folyamatos egészségügyi felügyeletre van szüksége."
+      "term": "hadihajó",
+      "surface": "hadihajó",
+      "explanation": "Katonai feladatokra tervezett, fegyverekkel felszerelt hajó, amely a haditengerészet része.",
+      "inContext": "Egy amerikai hadihajót észleltek Kuba közelében, ami miatt katonai akcióktól tartanak a helyiek.",
+      "example": "A rombolók és a repülőgép-hordozók is ebbe a kategóriába tartoznak."
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "hindu",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+      "sentences": [
+       "A cikk szerint a hajókövetési adatok azt mutatják, hogy az amerikai jármű egy MS Volendam nevű utasszállító mellett haladt el, és a felvételt erről a hajóról rögzítették.",
+       "A Reuters archív képek alapján azonosította a hadihajó tatját és fedélzetét."
+      ]
      },
      {
-      "term": "katonai tűzoltóság",
-      "surface": "katonai tűzoltóság",
-      "explanation": "Olyan fegyveres vagy rendvédelmi jellegű tűzoltó szervezet, amely katonai struktúrában látja el a mentési és tűzvédelmi feladatokat.",
-      "inContext": "A Santa Catarina-i katonai tűzoltóság egységei vonultak ki a helyszínre a riasztást követően.",
-      "example": "Bizonyos országokban a tűzoltói feladatokat közvetlenül a fegyveres erők kötelékébe tartozó egységek végzik."
+      "outlet": "france24",
+      "title": "US warship spotted off Cuban coast",
+      "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+      "sentences": [
+       "A France 24 beszámolója alapján a hajót tizenkét kilométerre észlelték a partoktól, és a fellépés lehetősége spekulációkat szült a kommunista vezetésű szigeten."
+      ]
+     },
+     {
+      "outlet": "fox",
+      "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+      "sentences": [
+       "A Fox News úgy tudja, hogy a járművet a Playa Covarrubias közelében filmezték le szenteste, és legalább négy helikopter volt rajta."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+      "sentences": [
+       "Az amerikai déli parancsnokság közlése szerint a térségben tengeri és kétéltű kiképzési események zajlanak a Karib-tengeren.",
+       "A lap úgy írja, hogy az amerikai hadsereg szűkszavúan nyilatkozott, és a gyakorlatok Guantánamo Bay térségét is érintik."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T22:45:39.292Z",
+    "basedOn": 6
+   }
+  },
+  {
+   "id": "s-215d876de1",
+   "group": "world",
+   "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+   "latest": "2026-12-26T19:04:00.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "japantimes",
+     "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+     "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+     "published": "2026-12-25T06:26:00.000Z"
+    },
+    {
+     "outlet": "npr",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "published": "2026-12-25T10:56:42.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+     "published": "2026-12-26T15:50:00.000Z"
+    },
+    {
+     "outlet": "nbc",
+     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+     "published": "2026-12-26T16:37:42.000Z",
+     "author": "Freddie Clayton, Gabrielle Khoriaty"
+    },
+    {
+     "outlet": "time",
+     "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+     "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+     "published": "2026-12-26T16:41:32.000Z",
+     "author": "Rebecca Schneid"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Can the US block China’s access to AI chips?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+     "published": "2026-12-26T19:04:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Trump aláírja a Kína elleni chipkorlátozási törvényt",
+    "lede": "Donald Trump amerikai elnök bejelentette, hogy aláírja a Kína számítástechnikai chipjeinek elérését korlátozó törvényjavaslatot.",
+    "framing": "same",
+    "why": "A döntés korlátozza Kína hozzáférését a fejlett amerikai számítástechnikai csipekhez, és új kereskedelmi feszültségeket kelthet.",
+    "terms": [
+     {
+      "term": "chip",
+      "surface": "csipek",
+      "explanation": "Mikrocsip vagy félvezető, amely elektronikus eszközök, például számítógépek és telefonok működéséhez szükséges alkatrész.",
+      "inContext": "Az amerikai törvény korlátozza Kína hozzáférését a fejlett számítástechnikai csipekhez.",
+      "example": "Okostelefonok és autók vezérlésére is használják."
+     },
+     {
+      "term": "export",
+      "surface": "exportjának",
+      "explanation": "Termékek kivitele egy adott országból egy másik országba kereskedelmi céllal.",
+      "inContext": "A jogszabály szűkíti a fejlett amerikai csipek exportját Peking felé.",
+      "example": "Amikor egy ország gépkocsikat ad el külföldre."
      }
     ],
     "body": [
-     "A lángok egy Porto Belo nevű tengerparti város intézményében pusztítottak az ország déli részén. A helyi katonai tűzoltóság este tizenkét perc múlva fél nyolckor kapott riasztást. A tűzoltók közlése szerint a lángokat sikerült megfékezni.",
-     "A katasztrófa következtében nyolcan megsérültek. A hatóságok vizsgálják a tűzeset körülményeit."
+     "A jogszabály célja a fejlett amerikai csipek exportjának szűkítése Peking felé. Az amerikai elnök a jogszabály által biztosított elnöki diszkréciót használja majd fel annak eldöntésére, hogy mely csipeket értékesítik."
     ],
     "views": [
      {
-      "outlet": "scmp",
-      "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-      "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+      "outlet": "japantimes",
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
       "sentences": [
-       "A South China Morning Post beszámolója szerint hét embert élve mentettek ki és kórházba szállítottak, szombati sajtótájékoztatóján pedig Silva Martins alezredes arról tájékoztatott, hogy az első ellenőrzések alapján az intézmény érvényes engedélyekkel rendelkezett."
+       "A The Japan Times beszámolója szerint a fejlemény megújult kereskedelmi feszültségeket vet előre a két gazdasági nagyhatalom között, miközben Peking ellenintézkedésekkel fenyegetőzik."
+      ]
+     },
+     {
+      "outlet": "cbs",
+      "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+      "sentences": [
+       "A CBS News cikkéből az is kiderül, hogy a lépéssel párhuzamosan a Pentagon katonai akció lehetőségét vizsgálja Kuba vonatkozásában."
+      ]
+     },
+     {
+      "outlet": "time",
+      "author": "Rebecca Schneid",
+      "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+      "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+      "sentences": [
+       "Rebecca Schneid jelentése szerint Kuba ENSZ-nagykövete úgy nyilatkozott, hogy az ország kész megvédeni magát, de diplomatikus megoldásra törekszik."
       ]
      }
     ],
@@ -2298,8 +2644,255 @@
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:56.090Z",
-    "basedOn": 6
+    "generatedAt": "2026-12-26T19:05:20.036Z",
+    "basedOn": 5
+   }
+  },
+  {
+   "id": "s-ab77309c84",
+   "group": "world",
+   "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
+   "latest": "2026-12-26T22:40:34.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "haaretz",
+     "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
+     "published": "2026-12-26T20:05:33.000Z",
+     "author": "Yaniv Kubovich"
+    },
+    {
+     "outlet": "independent",
+     "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+     "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+     "published": "2026-12-26T21:15:35.000Z",
+     "author": "Sally Abou Aljoud, Abby Sewell"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+     "published": "2026-12-26T21:37:24.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-26T22:32:03.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+     "published": "2026-12-26T22:40:34.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Izraeli légcsapás ért egy libanoni célpontot",
+    "lede": "Az izraeli hadsereg légcsapást mért a Hezbollah katonai vezetőjére Libanonban.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "katonai vezető",
+      "surface": "katonai vezetőjére",
+      "explanation": "Egy fegyveres szervezet legfőbb irányítója.",
+      "inContext": "A támadás célpontja a Hezbollah katonai vezetője volt.",
+      "example": "A hadsereg vezetője irányítja a katonai műveleteket."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Hezbollah libanoni székhelyű, síita iszlamista politikai és katonai-ellenállási szervezet.",
+      "kind": "wikipedia",
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+     },
+     {
+      "text": "A csoportot az Egyesült Államok, Izrael és több más ország terrorista szervezetnek tekinti.",
+      "kind": "wikipedia",
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+     }
+    ],
+    "body": [
+     "Az izraeli katonai vezetés közlése szerint a célpont Bilal Abu Issa volt. A hadsereg tájékoztatása alapján a férfi körülbelül egy éve töltötte be ezt a tisztséget."
+    ],
+    "views": [
+     {
+      "outlet": "haaretz",
+      "author": "Yaniv Kubovich",
+      "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
+      "sentences": [
+       "A Haaretz beszámolója szerint a támadás Libanon északi részén, a Bekaa-völgyben történt egy rejtekhelyen. A cikk meglíti, hogy a katonák felkészültek a lehetséges válaszlépésekre, de új vészhelyzeti irányelveket nem adtak ki."
+      ]
+     },
+     {
+      "outlet": "independent",
+      "author": "Sally Abou Aljoud, Abby Sewell",
+      "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+      "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+      "sentences": [
+       "The Independent arról ír, hogy a csapás a Mount Lebanon területén, Bejrút közelében volt, ami az elmúlt hónapok legközelebbi támadása a libanoni fővároshoz."
+      ]
+     },
+     {
+      "outlet": "cbs",
+      "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+      "sentences": [
+       "A CBS News jelentése szerint a légitámadás szombaton történt a libanoni fővárostól, Bejrúttól délre."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "sentences": [
+       "A South China Morning Post információi alapján libanoni biztonsági források legalább egy halottról számoltak be, és további áldozatok is lehetnek. A lap hozzáteszi, hogy a Hezbollah még nem adott ki közleményt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T22:45:20.195Z",
+    "basedOn": 5
+   }
+  },
+  {
+   "id": "s-b619ef4050",
+   "group": "world",
+   "title": "Israeli military says it struck senior Hezbollah member",
+   "latest": "2026-12-26T22:26:50.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Israeli military says it struck senior Hezbollah member",
+     "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+     "published": "2026-12-26T20:04:11.000Z"
+    },
+    {
+     "outlet": "axios",
+     "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+     "published": "2026-12-26T21:05:49.000Z",
+     "author": "Barak Ravid"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T21:38:10.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+     "published": "2026-12-26T22:24:46.000Z",
+     "author": "Lior Soroka, Mohamad El Chamaa"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+     "published": "2026-12-26T22:26:50.000Z",
+     "author": "Alan Yuhas, Abdi Latif Dahir"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Izraeli légcsapás célozta a Hezbollah vezető katonai parancsnokát Libanonban",
+    "lede": "Az izraeli fegyveres erők légcsapást hajtottak végre Libanonban egy magas rangú Hezbollah-parancsnok ellen.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "légcsapás",
+      "surface": "légcsapást",
+      "explanation": "Katonai célpontok elleni támadás repülőgéppel vagy drónnal.",
+      "inContext": "Az izraeli fegyveres erők légcsapást hajtottak végre Libanonban egy magas rangú Hezbollah-parancsnok ellen.",
+      "example": "A vadászgépek lebombázták a megjelölt épületet."
+     },
+     {
+      "term": "vezérkari főnök",
+      "surface": "vezérkari főnökeként",
+      "explanation": "A fegyveres erők legmagasabb rangú hivatásos katonai vezetője.",
+      "inContext": "A célpont Bilal Abu Issa volt, akit a szervezet vezérkari főnökeként azonosítottak.",
+      "example": "A vezérkari főnök irányítja a hadsereg napi munkáját."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Hezbollah libanoni székhelyű, síita iszlamista szervezet, amelynek katonai szárnya is van.",
+      "kind": "wikipedia",
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+     },
+     {
+      "text": "Gadi Ejzenkot izraeli tábornok és politikus, aki 2026 óta tölti be a miniszterelnöki tisztséget.",
+      "kind": "wikipedia",
+      "title": "Gadi Ejzenkot",
+      "url": "https://hu.wikipedia.org/wiki/Gadi_Ejzenkot"
+     }
+    ],
+    "body": [
+     "A célpont Bilal Abu Issa volt, akit a szervezet vezérkari főnökeként azonosítottak. A támadás azóta a legjelentősebb katonai akció, amióta az új izraeli kormány hivatalba lépett ebben a hónapban. Az akció Gadi Eisenkot miniszterelnöksége alatt történt."
+    ],
+    "views": [
+     {
+      "outlet": "hindu",
+      "title": "Israeli military says it struck senior Hezbollah member",
+      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+      "sentences": [
+       "The Hindu jelentése szerint a csapást a Mount Lebanon területén hajtották végre, ami a fővároshoz legközelebbi ilyen eset a felek júniusi tűzszüneti megállapodása óta."
+      ]
+     },
+     {
+      "outlet": "axios",
+      "author": "Barak Ravid",
+      "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+      "sentences": [
+       "Axios cikke két izraeli tisztségviselőre hivatkozva arról ír, hogy a parancsnok 2025 novemberében vette át a katonai szárny irányítását, és egyelőre nem tudni, hogy életét vesztette-e a szombati támadásban."
+      ]
+     },
+     {
+      "outlet": "washpost",
+      "author": "Lior Soroka, Mohamad El Chamaa",
+      "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+      "sentences": [
+       "The Washington Post szerzői úgy számolnak be, hogy a támadás egy bejrúti külvárosban történt."
+      ]
+     },
+     {
+      "outlet": "nyt",
+      "author": "Alan Yuhas, Abdi Latif Dahir",
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "sentences": [
+       "The New York Times információi alapján az érintett fegyveres csoport nem kommentálta azonnal a történteket."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T22:45:29.400Z",
+    "basedOn": 5
    }
   },
   {
@@ -2323,12 +2916,6 @@
      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
      "published": "2026-12-25T11:20:31.000Z",
      "author": "Freddie Clayton"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
-     "published": "2026-12-26T10:56:53.000Z"
     },
     {
      "outlet": "cbs",
@@ -2407,6 +2994,109 @@
    }
   },
   {
+   "id": "s-ac01f83a95",
+   "group": "world",
+   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+   "latest": "2026-12-26T16:00:00.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "fox",
+     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "published": "2026-12-24T23:59:05.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Pope Calls for Peace During Christmas Eve Mass",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+     "published": "2026-12-25T01:34:38.000Z",
+     "author": "Ishani Desai"
+    },
+    {
+     "outlet": "time",
+     "title": "Christmas in Kyiv",
+     "url": "https://time.com/article/2026/12/24/christmas-kyiv-ukraine-russia-war-putin/",
+     "published": "2026-12-25T11:00:00.000Z",
+     "author": "Kristina Berdynskykh"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+     "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+     "published": "2026-12-25T14:19:27.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "End the economic war on Iran too",
+     "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+     "published": "2026-12-26T16:00:00.000Z",
+     "author": "Michael Galant"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Donald Trump és a pápa is nyilatkozott szenteste",
+    "lede": "Donald Trump szenteste nyilatkozott az Egyesült Államokban, míg a pápa misét tartott a Vatikánban.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "szenteste",
+      "surface": "szenteste",
+      "explanation": "December 24-e, karácsony előestéje.",
+      "inContext": "Donald Trump szenteste nyilatkozott.",
+      "example": "Szenteste minden évben összeül a család."
+     }
+    ],
+    "background": [
+     {
+      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Egyesült Államok elnöke.",
+      "kind": "wikipedia",
+      "title": "Donald Trump",
+      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
+     },
+     {
+      "text": "A Guantánamói-öböl Kuba szigetének délkeleti végén található természetes kikötőhely.",
+      "kind": "wikipedia",
+      "title": "Guantánamói-öböl",
+      "url": "https://hu.wikipedia.org/wiki/Guant%C3%A1nam%C3%B3i-%C3%B6b%C3%B6l"
+     }
+    ],
+    "body": [
+     "A pápa a Szent Péter-bazilikában tartott misét szenteste."
+    ],
+    "views": [
+     {
+      "outlet": "fox",
+      "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+      "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+      "sentences": [
+       "Donald Trump amerikai elnök Kuba helyzetéről és Iránról is beszélt szenteste.",
+       "A Fox News jelentése szerint Donald Trump elbukott nemzetnek nevezte Kubát, és figyelmeztette Iránt."
+      ]
+     },
+     {
+      "outlet": "cbs",
+      "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+      "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+      "sentences": [
+       "A CBS News beszámolója szerint a katolikus egyházfő a misén a mesterséges intelligencia emberiségre jelentett veszélyeire is figyelmeztetett."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T19:05:29.077Z",
+    "basedOn": 4
+   }
+  },
+  {
    "id": "s-fe22329a90",
    "group": "world",
    "title": "King Charles says tech must not eclipse humanity, compassion",
@@ -2419,12 +3109,6 @@
      "title": "King Charles says tech must not eclipse humanity, compassion",
      "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
      "published": "2026-12-25T16:40:49.000Z"
-    },
-    {
-     "outlet": "scmp",
-     "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-     "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
-     "published": "2026-12-25T16:56:47.000Z"
     },
     {
      "outlet": "washpost",
@@ -2538,12 +3222,6 @@
      "published": "2026-12-25T19:51:00.000Z"
     },
     {
-     "outlet": "scmp",
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-     "published": "2026-12-25T23:26:01.000Z"
-    },
-    {
      "outlet": "hindu",
      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
      "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
@@ -2628,331 +3306,10 @@
    }
   },
   {
-   "id": "s-6c73bd8ab2",
-   "group": "world",
-   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-   "latest": "2026-12-26T17:36:44.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "japantimes",
-     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
-     "published": "2026-12-26T01:43:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-     "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
-     "published": "2026-12-26T05:15:53.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "US warship spotted off Cuban coast",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-     "published": "2026-12-26T10:48:12.000Z"
-    },
-    {
-     "outlet": "fox",
-     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
-     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
-     "published": "2026-12-26T13:32:25.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "US warship spotted off Cuba coast sparks military strike fears",
-     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
-     "published": "2026-12-26T17:36:44.000Z",
-     "author": "Leila Miller"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Amerikai hadihajót láttak Kuba partjainál",
-    "lede": "Amerikai hadihajót észleltek Kuba partjainál csütörtökön egy üdülőhajóról készült felvételen.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "hadihajó",
-      "surface": "hadihajó",
-      "explanation": "Katonai feladatokra tervezett és felszerelt hajó, amely fegyverekkel rendelkezik.",
-      "inContext": "Az észlelt amerikai hadihajó Kuba partjainál haladt el.",
-      "example": "A rombolók és a repülőgép-hordozók a hadihajók közé tartoznak."
-     },
-     {
-      "term": "üdülőhajó",
-      "surface": "üdülőhajó",
-      "explanation": "Nagy méretű utasszállító hajó, amelyet turisztikai és pihenési célokra használnak.",
-      "inContext": "Az MS Volendam nevű üdülőhajó utasai rögzítették a videót.",
-      "example": "A tengeri utazásokra induló turisták ilyen hajókon utaznak."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Amerikai Egyesült Államok Haditengerészete a fegyveres erők egyik haderőneme, amely a tengeri műveletekért felel.",
-      "kind": "wikipedia",
-      "title": "Az Amerikai Egyesült Államok Haditengerészete",
-      "url": "https://hu.wikipedia.org/wiki/Az_Amerikai_Egyes%C3%BClt_%C3%81llamok_Haditenger%C3%A9szete"
-     }
-    ],
-    "body": [
-     "A Reuters hírügynökség hitelesítette a felvételt."
-    ],
-    "views": [
-     {
-      "outlet": "japantimes",
-      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
-      "sentences": [
-       "A The Japan Times szerint a helyiek körében aggodalmat keltettek a karácsony előtt szárnyra kapott pletykák egy lehetséges amerikai csapásról a két ország növekvő feszültsége közepette."
-      ]
-     },
-     {
-      "outlet": "aljazeera",
-      "title": "US warship spotted off Cuban coast as fears of a strike grow",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-      "sentences": [
-       "Az Al Jazeera arról ír, hogy a Washington és Havanna közötti feszültség már hónapok óta növekszik, és Donald Trump elnök nem zárta ki a támadás lehetőségét."
-      ]
-     },
-     {
-      "outlet": "thehill",
-      "author": "Ford McCracken",
-      "title": "US Navy warship spotted off the coast of Cuba",
-      "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
-      "sentences": [
-       "A közösségi oldalakon terjedő videót egy tengerjáró hajó utasai rögzítették.",
-       "A felvételen szereplő hadihajó az USS Hershel “Woody” Williams."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-      "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
-      "sentences": [
-       "A hajókövetési adatok szerint az amerikai jármű az MS Volendam nevű üdülőhajó mellett haladt el.",
-       "A hírügynökség archív képek alapján azonosította a hajó tatját és fedélzetét."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 10,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T07:12:45.991Z",
-    "basedOn": 4
-   }
-  },
-  {
-   "id": "s-215d876de1",
-   "group": "world",
-   "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-   "latest": "2026-12-26T16:41:32.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "japantimes",
-     "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-     "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-     "published": "2026-12-25T06:26:00.000Z"
-    },
-    {
-     "outlet": "npr",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "published": "2026-12-25T10:56:42.000Z",
-     "author": "The Associated Press"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-     "published": "2026-12-26T15:50:00.000Z"
-    },
-    {
-     "outlet": "nbc",
-     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-     "published": "2026-12-26T16:37:42.000Z",
-     "author": "Freddie Clayton"
-    },
-    {
-     "outlet": "time",
-     "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
-     "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
-     "published": "2026-12-26T16:41:32.000Z",
-     "author": "Rebecca Schneid"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Trump aláírja a Kína elleni chipkorlátozási törvényt",
-    "lede": "Donald Trump amerikai elnök bejelentette, hogy aláírja a Kína számítástechnikai chipjeinek elérését korlátozó törvényjavaslatot.",
-    "framing": "same",
-    "why": "A döntés korlátozza Kína hozzáférését a fejlett amerikai számítástechnikai csipekhez, és új kereskedelmi feszültségeket kelthet.",
-    "terms": [
-     {
-      "term": "chip",
-      "surface": "csipek",
-      "explanation": "Mikrocsip vagy félvezető, amely elektronikus eszközök, például számítógépek és telefonok működéséhez szükséges alkatrész.",
-      "inContext": "Az amerikai törvény korlátozza Kína hozzáférését a fejlett számítástechnikai csipekhez.",
-      "example": "Okostelefonok és autók vezérlésére is használják."
-     },
-     {
-      "term": "export",
-      "surface": "exportjának",
-      "explanation": "Termékek kivitele egy adott országból egy másik országba kereskedelmi céllal.",
-      "inContext": "A jogszabály szűkíti a fejlett amerikai csipek exportját Peking felé.",
-      "example": "Amikor egy ország gépkocsikat ad el külföldre."
-     }
-    ],
-    "body": [
-     "A jogszabály célja a fejlett amerikai csipek exportjának szűkítése Peking felé. Az amerikai elnök a jogszabály által biztosított elnöki diszkréciót használja majd fel annak eldöntésére, hogy mely csipeket értékesítik."
-    ],
-    "views": [
-     {
-      "outlet": "japantimes",
-      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-      "sentences": [
-       "A The Japan Times beszámolója szerint a fejlemény megújult kereskedelmi feszültségeket vet előre a két gazdasági nagyhatalom között, miközben Peking ellenintézkedésekkel fenyegetőzik."
-      ]
-     },
-     {
-      "outlet": "cbs",
-      "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-      "sentences": [
-       "A CBS News cikkéből az is kiderül, hogy a lépéssel párhuzamosan a Pentagon katonai akció lehetőségét vizsgálja Kuba vonatkozásában."
-      ]
-     },
-     {
-      "outlet": "time",
-      "author": "Rebecca Schneid",
-      "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
-      "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
-      "sentences": [
-       "Rebecca Schneid jelentése szerint Kuba ENSZ-nagykövete úgy nyilatkozott, hogy az ország kész megvédeni magát, de diplomatikus megoldásra törekszik."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:20.036Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-ac01f83a95",
-   "group": "world",
-   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-   "latest": "2026-12-26T16:00:00.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "published": "2026-12-24T23:59:05.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Pope Calls for Peace During Christmas Eve Mass",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-     "published": "2026-12-25T01:34:38.000Z",
-     "author": "Ishani Desai"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-     "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-     "published": "2026-12-25T14:19:27.000Z"
-    },
-    {
-     "outlet": "thehill",
-     "title": "End the economic war on Iran too",
-     "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-     "published": "2026-12-26T16:00:00.000Z",
-     "author": "Michael Galant"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Donald Trump és a pápa is nyilatkozott szenteste",
-    "lede": "Donald Trump szenteste nyilatkozott az Egyesült Államokban, míg a pápa misét tartott a Vatikánban.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "szenteste",
-      "surface": "szenteste",
-      "explanation": "December 24-e, karácsony előestéje.",
-      "inContext": "Donald Trump szenteste nyilatkozott.",
-      "example": "Szenteste minden évben összeül a család."
-     }
-    ],
-    "background": [
-     {
-      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Egyesült Államok elnöke.",
-      "kind": "wikipedia",
-      "title": "Donald Trump",
-      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
-     },
-     {
-      "text": "A Guantánamói-öböl Kuba szigetének délkeleti végén található természetes kikötőhely.",
-      "kind": "wikipedia",
-      "title": "Guantánamói-öböl",
-      "url": "https://hu.wikipedia.org/wiki/Guant%C3%A1nam%C3%B3i-%C3%B6b%C3%B6l"
-     }
-    ],
-    "body": [
-     "A pápa a Szent Péter-bazilikában tartott misét szenteste."
-    ],
-    "views": [
-     {
-      "outlet": "fox",
-      "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-      "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-      "sentences": [
-       "Donald Trump amerikai elnök Kuba helyzetéről és Iránról is beszélt szenteste.",
-       "A Fox News jelentése szerint Donald Trump elbukott nemzetnek nevezte Kubát, és figyelmeztette Iránt."
-      ]
-     },
-     {
-      "outlet": "cbs",
-      "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-      "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-      "sentences": [
-       "A CBS News beszámolója szerint a katolikus egyházfő a misén a mesterséges intelligencia emberiségre jelentett veszélyeire is figyelmeztetett."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:29.077Z",
-    "basedOn": 4
-   }
-  },
-  {
    "id": "s-0f80ff5151",
    "group": "world",
    "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-   "latest": "2026-12-26T15:46:05.000Z",
+   "latest": "2026-12-26T22:27:05.000Z",
    "firstSeen": "2026-12-26T14:25:27.147Z",
    "category": "Világ",
    "reports": [
@@ -2961,12 +3318,6 @@
      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
      "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
      "published": "2026-12-25T21:23:31.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-     "published": "2026-12-26T10:54:18.000Z"
     },
     {
      "outlet": "hindu",
@@ -2979,6 +3330,12 @@
      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
      "published": "2026-12-26T15:46:05.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+     "published": "2026-12-26T22:27:05.000Z"
     }
    ],
    "ai": {
@@ -3042,36 +3399,36 @@
    }
   },
   {
-   "id": "s-1cae1cf221",
+   "id": "s-8d64882db5",
    "group": "world",
-   "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
-   "latest": "2026-12-26T14:30:37.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+   "latest": "2026-12-26T19:35:39.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "scmp",
-     "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-     "published": "2026-12-26T01:30:11.000Z"
-    },
-    {
-     "outlet": "japantimes",
-     "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-     "published": "2026-12-26T03:57:00.000Z"
-    },
-    {
-     "outlet": "dw",
-     "title": "North Korea's Kim opens ski resort in tourism drive",
-     "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-26T13:47:00.000Z"
+     "outlet": "hindu",
+     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+     "published": "2026-12-26T13:19:54.000Z"
     },
     {
      "outlet": "aljazeera",
-     "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-     "published": "2026-12-26T14:30:37.000Z"
+     "title": "Hezbollah supporters block Beirut airport road as protests resume",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+     "published": "2026-12-26T15:42:01.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T18:27:47.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+     "published": "2026-12-26T19:35:39.000Z"
     }
    ]
   },
@@ -3112,10 +3469,154 @@
    ]
   },
   {
+   "id": "s-bacffbe693",
+   "group": "world",
+   "title": "Polish army says airspace breached by Russian drone",
+   "latest": "2026-12-26T22:15:27.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Polish army says airspace breached by Russian drone",
+     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "published": "2026-12-26T06:05:34.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Russian drone violates Polish airspace before crashing, officials say",
+     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+     "published": "2026-12-26T20:18:39.000Z",
+     "author": "Lachlan Hyatt"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Poland says Russian drone crashed on its territory",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+     "published": "2026-12-26T22:15:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ca26fd6813",
+   "group": "world",
+   "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+   "latest": "2026-12-26T19:56:06.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "cbs",
+     "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "published": "2026-12-26T16:20:44.000Z"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
+     "published": "2026-12-26T17:03:51.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+     "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+     "published": "2026-12-26T19:56:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8893567b16",
+   "group": "world",
+   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+   "latest": "2026-12-26T18:17:40.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "aljazeera",
+     "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+     "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+     "published": "2026-12-26T13:13:59.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+     "published": "2026-12-26T15:40:25.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Israeli strikes on Gaza kill at least 11, including child",
+     "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+     "published": "2026-12-26T18:17:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7e0083529f",
+   "group": "world",
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+   "latest": "2026-12-26T16:23:08.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+     "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+     "published": "2026-12-26T15:12:00.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+     "published": "2026-12-26T15:32:26.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+     "published": "2026-12-26T16:23:08.000Z",
+     "author": "William Christou"
+    }
+   ]
+  },
+  {
+   "id": "s-909ea92ad8",
+   "group": "world",
+   "title": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
+   "latest": "2026-12-26T16:07:13.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "kyivindependent",
+     "title": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
+     "url": "https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/",
+     "published": "2026-12-25T11:36:15.000Z",
+     "author": "Kate Tsurkan"
+    },
+    {
+     "outlet": "independent",
+     "title": "Do you read like a New Yorker? Here are the most borrowed books from the city’s public libraries in 2026",
+     "url": "https://www.independent.co.uk/news/world/americas/new-york-reading-list-library-best-books-b3108625.html",
+     "published": "2026-12-26T14:54:08.000Z",
+     "author": "Louise Boyle"
+    },
+    {
+     "outlet": "cbs",
+     "title": "The biggest headlines from 2026",
+     "url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
+     "published": "2026-12-26T16:07:13.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-09788570c3",
    "group": "world",
    "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-   "latest": "2026-12-26T13:56:19.000Z",
+   "latest": "2026-12-26T15:13:38.000Z",
    "firstSeen": "2026-12-26T14:25:27.147Z",
    "category": "Világ",
    "reports": [
@@ -3126,22 +3627,16 @@
      "published": "2026-12-26T09:27:39.000Z"
     },
     {
-     "outlet": "aljazeera",
-     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-     "published": "2026-12-26T10:25:09.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
-     "published": "2026-12-26T12:07:51.000Z"
-    },
-    {
      "outlet": "lemonde",
      "title": "Thousands protest in Bangladesh as ousted PM Hasina to return from exile",
      "url": "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html",
      "published": "2026-12-26T13:56:19.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "published": "2026-12-26T15:13:38.000Z"
     }
    ],
    "ai": {
@@ -3207,10 +3702,141 @@
    }
   },
   {
+   "id": "s-cb5e4ce3d2",
+   "group": "world",
+   "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+   "latest": "2026-12-26T15:12:08.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronewsen",
+     "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+     "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+     "published": "2026-12-25T07:28:53.000Z"
+    },
+    {
+     "outlet": "time",
+     "title": "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
+     "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/",
+     "published": "2026-12-25T19:57:08.000Z",
+     "author": "Rebecca Schneid"
+    },
+    {
+     "outlet": "bbc",
+     "title": "US storm continues to disrupt holiday travel",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T15:12:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1cae1cf221",
+   "group": "world",
+   "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
+   "latest": "2026-12-26T14:30:37.000Z",
+   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "japantimes",
+     "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+     "published": "2026-12-26T03:57:00.000Z"
+    },
+    {
+     "outlet": "dw",
+     "title": "North Korea's Kim opens ski resort in tourism drive",
+     "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T13:47:00.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+     "published": "2026-12-26T14:30:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-60e2472c8c",
+   "group": "world",
+   "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+   "latest": "2026-12-26T22:26:32.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "fox",
+     "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+     "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+     "published": "2026-12-26T18:57:04.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+     "published": "2026-12-26T22:26:32.000Z",
+     "author": "Namita Singh, Alex Croft"
+    }
+   ]
+  },
+  {
+   "id": "s-494b80f45e",
+   "group": "world",
+   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "latest": "2026-12-26T13:45:26.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+     "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+     "published": "2026-12-25T22:07:57.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Al Jazeera network banned from operating in Pakistan",
+     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T07:05:51.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+     "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+     "published": "2026-12-26T13:45:26.000Z",
+     "author": "William Christou"
+    }
+   ]
+  },
+  {
+   "id": "s-348e441561",
+   "group": "world",
+   "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+   "latest": "2026-12-26T21:43:38.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+     "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+     "published": "2026-12-25T11:20:25.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+     "published": "2026-12-26T21:43:38.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-93ce509371",
    "group": "world",
    "title": "Israel Police to detain violent masked protesters at anti-government rallies",
-   "latest": "2026-12-26T13:46:38.000Z",
+   "latest": "2026-12-26T13:32:54.000Z",
    "firstSeen": "2026-12-26T14:25:27.147Z",
    "category": "Világ",
    "reports": [
@@ -3233,12 +3859,6 @@
      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
      "published": "2026-12-26T13:32:54.000Z",
      "author": "Natan Odenheimer, Leo Sands"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "Netanyahu calls new anti-government protest one week after violent clashes",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/26/netanyahu-calls-new-anti-government-protest-one-week-after-violent-clashes_6813391_4.html",
-     "published": "2026-12-26T13:46:38.000Z"
     }
    ],
    "ai": {
@@ -3306,176 +3926,48 @@
    }
   },
   {
-   "id": "s-8d64882db5",
+   "id": "s-b6c9b76cc2",
    "group": "world",
-   "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-   "latest": "2026-12-26T18:27:47.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "title": "2 women killed in Saudi capital by debris from intercepted missile",
+   "latest": "2026-12-26T20:45:09.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "hindu",
-     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-     "published": "2026-12-26T13:19:54.000Z"
+     "title": "2 women killed in Saudi capital by debris from intercepted missile",
+     "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
+     "published": "2026-12-26T16:26:51.000Z"
     },
     {
-     "outlet": "aljazeera",
-     "title": "Hezbollah supporters block Beirut airport road as protests resume",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-     "published": "2026-12-26T15:42:01.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T18:27:47.000Z"
+     "outlet": "nyt",
+     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "published": "2026-12-26T20:45:09.000Z",
+     "author": "Abdi Latif Dahir"
     }
    ]
   },
   {
-   "id": "s-7e0083529f",
+   "id": "s-74ab7bff1d",
    "group": "world",
-   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-   "latest": "2026-12-26T16:23:08.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "title": "Man kills woman and three children under 12 in Christmas massacre at Florida home",
+   "latest": "2026-12-26T20:24:59.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "hindu",
-     "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-     "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
-     "published": "2026-12-26T15:12:00.000Z"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
-     "published": "2026-12-26T15:32:26.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-     "published": "2026-12-26T16:23:08.000Z",
-     "author": "William Christou"
-    }
-   ]
-  },
-  {
-   "id": "s-909ea92ad8",
-   "group": "world",
-   "title": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
-   "latest": "2026-12-26T16:07:13.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "kyivindependent",
-     "title": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
-     "url": "https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/",
-     "published": "2026-12-25T11:36:15.000Z",
-     "author": "Kate Tsurkan"
-    },
     {
      "outlet": "independent",
-     "title": "Do you read like a New Yorker? Here are the most borrowed books from the city’s public libraries in 2026",
-     "url": "https://www.independent.co.uk/news/world/americas/new-york-reading-list-library-best-books-b3108625.html",
-     "published": "2026-12-26T14:54:08.000Z",
+     "title": "Man kills woman and three children under 12 in Christmas massacre at Florida home",
+     "url": "https://www.independent.co.uk/news/world/americas/four-dead-christmas-stabbing-family-children-b3108678.html",
+     "published": "2026-12-26T18:42:04.000Z",
      "author": "Louise Boyle"
     },
     {
-     "outlet": "cbs",
-     "title": "The biggest headlines from 2026",
-     "url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
-     "published": "2026-12-26T16:07:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cb5e4ce3d2",
-   "group": "world",
-   "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
-   "latest": "2026-12-26T15:12:08.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
-     "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
-     "published": "2026-12-25T07:28:53.000Z"
-    },
-    {
-     "outlet": "time",
-     "title": "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
-     "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/",
-     "published": "2026-12-25T19:57:08.000Z",
-     "author": "Rebecca Schneid"
-    },
-    {
-     "outlet": "bbc",
-     "title": "US storm continues to disrupt holiday travel",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T15:12:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-697d772754",
-   "group": "world",
-   "title": "Daily Cartoon, December 25, 2026",
-   "latest": "2026-12-26T14:00:00.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "haaretz",
-     "title": "Daily Cartoon, December 25, 2026",
-     "url": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-24/ty-article-opinion/daily-cartoon-december-25-2026/000001a2-a9ff-df37-aff6-bbff12b40000",
-     "published": "2026-12-24T21:45:29.000Z",
-     "author": "Amos Biderman"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Latest news bulletin | December 25th, 2026 – Morning",
-     "url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-morning",
-     "published": "2026-12-25T06:00:32.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "12/26: CBS Saturday Morning",
-     "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
-     "published": "2026-12-26T14:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-494b80f45e",
-   "group": "world",
-   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-   "latest": "2026-12-26T13:45:26.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-     "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-     "published": "2026-12-25T22:07:57.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Al Jazeera network banned from operating in Pakistan",
-     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T07:05:51.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-     "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-     "published": "2026-12-26T13:45:26.000Z",
-     "author": "William Christou"
+     "outlet": "scmp",
+     "title": "Man kills 4, including 3 children, in Florida stabbing",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+     "published": "2026-12-26T20:24:59.000Z"
     }
    ]
   },
@@ -3503,26 +3995,24 @@
    ]
   },
   {
-   "id": "s-c0bf167ae0",
+   "id": "s-98dc27128e",
    "group": "world",
-   "title": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
-   "latest": "2026-12-26T18:48:18.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
+   "latest": "2026-12-26T18:40:20.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "thehill",
-     "title": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
-     "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
-     "published": "2026-12-26T16:14:11.000Z",
-     "author": "Sarah Davis"
+     "outlet": "hindu",
+     "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
+     "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
+     "published": "2026-12-26T18:20:13.000Z"
     },
     {
-     "outlet": "bloomberg",
-     "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
-     "published": "2026-12-26T18:48:18.000Z",
-     "author": "Joel Leon"
+     "outlet": "scmp",
+     "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+     "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+     "published": "2026-12-26T18:40:20.000Z"
     }
    ]
   },
@@ -3547,50 +4037,6 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
      "published": "2026-12-26T17:37:51.000Z",
      "author": "Kamailoudini Tagba"
-    }
-   ]
-  },
-  {
-   "id": "s-ca26fd6813",
-   "group": "world",
-   "title": "20 women killed in Nigeria stampede during Christmas food distribution",
-   "latest": "2026-12-26T17:03:51.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "cbs",
-     "title": "20 women killed in Nigeria stampede during Christmas food distribution",
-     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
-     "published": "2026-12-26T16:20:44.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-     "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
-     "published": "2026-12-26T17:03:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6b765e4417",
-   "group": "world",
-   "title": "What to expect as Serbia heads to key presidential election?",
-   "latest": "2026-12-26T17:00:48.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "aljazeera",
-     "title": "What to expect as Serbia heads to key presidential election?",
-     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-     "published": "2026-12-26T13:00:57.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Serbia to hold presidential election",
-     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-     "published": "2026-12-26T17:00:48.000Z"
     }
    ]
   },
@@ -3640,35 +4086,6 @@
    ]
   },
   {
-   "id": "s-181250b11b",
-   "group": "world",
-   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-   "latest": "2026-12-26T07:43:34.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "hindu",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-     "published": "2026-12-25T07:04:07.000Z"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Pope Leo urges awakening of the world’s conscience in Christmas message",
-     "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
-     "published": "2026-12-26T06:00:07.000Z"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Pope Leo urges world to 'wake up' in Christmas message",
-     "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
-     "published": "2026-12-26T07:43:34.000Z",
-     "author": "Rex Siu"
-    }
-   ]
-  },
-  {
    "id": "s-fcbdce845e",
    "group": "world",
    "title": "King Charles III leads royal family at Sandringham Christmas service",
@@ -3687,28 +4104,6 @@
      "title": "King Charles wins Christmas Day TV ratings battle",
      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
      "published": "2026-12-26T15:41:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8893567b16",
-   "group": "world",
-   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-   "latest": "2026-12-26T15:40:25.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "aljazeera",
-     "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-     "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-     "published": "2026-12-26T13:13:59.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-     "published": "2026-12-26T15:40:25.000Z"
     }
    ]
   },
@@ -3735,163 +4130,36 @@
    ]
   },
   {
-   "id": "s-cc45222038",
+   "id": "s-21a2bc97f1",
    "group": "world",
-   "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-   "latest": "2026-12-26T14:58:04.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "title": "Live: Aussies looking to steady ship on day two at MCG",
+   "latest": "2026-12-26T22:42:23.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "aljazeera",
-     "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-     "published": "2026-12-26T12:38:46.000Z"
-    },
-    {
-     "outlet": "thehill",
-     "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
-     "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
-     "published": "2026-12-26T14:58:04.000Z",
-     "author": "Sarah Davis"
+     "outlet": "abcau",
+     "title": "Live: Aussies looking to steady ship on day two at MCG",
+     "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+     "published": "2026-12-26T22:42:23.000Z",
+     "author": "Chris De Silva, Henry Hanson"
     }
    ]
   },
   {
-   "id": "s-50e1ad26ed",
+   "id": "s-7945a44772",
    "group": "world",
-   "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-   "latest": "2026-12-26T13:51:39.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+   "latest": "2026-12-26T22:42:03.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "guardian",
-     "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-     "published": "2026-12-26T02:14:08.000Z",
-     "author": "Cait Kelly"
-    },
-    {
-     "outlet": "independent",
-     "title": "Iran lists Australian Navy as ‘terrorist organisation’ in tit-for-tat move",
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-australia-navy-terrorist-organisation-irgc-b3108541.html",
-     "published": "2026-12-26T13:51:39.000Z",
-     "author": "Namita Singh"
-    }
-   ]
-  },
-  {
-   "id": "s-387062d507",
-   "group": "world",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "latest": "2026-12-26T13:42:22.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T19:26:38.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-     "published": "2026-12-26T13:42:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f712161793",
-   "group": "world",
-   "title": "Vucic's SNS boycotting presidential vote",
-   "latest": "2026-12-26T11:28:06.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Vucic's SNS boycotting presidential vote",
-     "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-     "published": "2026-12-26T09:34:27.000Z"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "2027 French presidential election: Moderates still lack clear candidate, four months before vote",
-     "url": "https://www.lemonde.fr/en/politics/article/2026/12/26/2027-french-presidential-election-moderates-still-lack-clear-candidate-four-months-before-vote_6813259_5.html",
-     "published": "2026-12-26T11:28:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f700f43fe4",
-   "group": "world",
-   "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-   "latest": "2026-12-26T11:16:16.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "hindu",
-     "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-     "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
-     "published": "2026-12-25T20:23:39.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-     "published": "2026-12-26T11:16:16.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-97898521b5",
-   "group": "world",
-   "title": "Why sad Christmas songs make us feel good",
-   "latest": "2026-12-26T11:11:41.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "axios",
-     "title": "Why sad Christmas songs make us feel good",
-     "url": "https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like",
-     "published": "2026-12-25T12:00:10.000Z",
-     "author": "Adam Tamburin"
-    },
     {
      "outlet": "nyt",
-     "title": "Good Advice",
-     "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
-     "published": "2026-12-26T11:11:41.000Z",
-     "author": "Melissa Kirsch"
-    }
-   ]
-  },
-  {
-   "id": "s-273cd1eec1",
-   "group": "world",
-   "title": "Our Best Profiles of 2026",
-   "latest": "2026-12-26T11:00:09.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "foreignpolicy",
-     "title": "Our Best Profiles of 2026",
-     "url": "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers/",
-     "published": "2026-12-25T13:00:03.000Z",
-     "author": "Audrey Wilson"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Best of 2026, Canada Edition",
-     "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
-     "published": "2026-12-26T11:00:09.000Z",
-     "author": "Vjosa Isai"
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "published": "2026-12-26T22:42:03.000Z",
+     "author": "Aaron Boxerman, Natan Odenheimer"
     }
    ]
   }
