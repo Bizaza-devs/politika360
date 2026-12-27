@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BE",
- "generatedAt": "2026-12-26T07:13:56.548Z",
- "translatedAt": "2026-12-26T07:13:56.548Z",
+ "generatedAt": "2026-12-27T09:24:11.652Z",
+ "translatedAt": "2026-12-27T09:24:11.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,10 +71,53 @@
    "url": "https://www.lavenir.net"
   }
  ],
- "failed": [
-  "be-lecho"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-d3fbdc6ba7",
+   "titleHu": "Több száz panasz érkezett a készpénzes fizetés elutasítása miatt",
+   "summaryHu": "A kereskedők kötelesek elektronikus fizetési módot biztosítani és elfogadni a készpénzt is, tavaly mégis 470 panasz érkezett a készpénz megtagadása miatt.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T08:48:00.000Z",
+   "reports": [
+    {
+     "outlet": "be-rtlinfo",
+     "title": "Accepter le cash, une obligation de plus en plus difficile à tenir pour les commerçants ?",
+     "url": "http://www.rtl.be/actu/belgique/economie/accepter-le-cash-une-obligation-de-plus-en-plus-difficile-tenir-pour-les/2026-12-27/article/811126",
+     "published": "2026-12-27T08:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f3b58eb840",
+   "titleHu": "Szigorúbb büntetést követel a N-VA jogosítvány nélküli sofőröknek",
+   "summaryHu": "A N-VA szigorítana a vezetéstől eltiltott gépjárművezetőkkel szemben. A kiszabható bírság akár az általuk vezetett autó árával is megegyezhet.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T07:17:33.000Z",
+   "reports": [
+    {
+     "outlet": "be-dh",
+     "title": "Plus de sévérité pour les conducteurs sans permis ? L’amende pourrait atteindre ... le prix de la voiture qu’ils conduisent !",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/27/plus-de-severite-pour-les-conducteurs-sans-permis-lamende-pourrait-atteindre-le-prix-de-la-voiture-quils-conduisent-6UFJFV6DNFFRDIKSQ2UICUG7E4/",
+     "published": "2026-12-27T07:17:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-657ea5ca36",
+   "titleHu": "Húsz százalékkal nőtt az antidepresszánsok használata Brüsszelben",
+   "summaryHu": "Öt év alatt húsz százalékkal nőtt az antidepresszánsok használata Brüsszelben a Belga Farmako-epidemiológiai Intézet jelentése szerint.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T07:00:16.000Z",
+   "reports": [
+    {
+     "outlet": "be-bruzz",
+     "title": "Gebruik van antidepressiva nam in Brussel toe met 20 procent sinds covid",
+     "url": "https://www.bruzz.be/actua/gezondheid/gebruik-van-antidepressiva-nam-brussel-toe-met-20-procent-sinds-covid-2026-12-27",
+     "published": "2026-12-27T07:00:16.000Z"
+    }
+   ]
+  },
   {
    "id": "s-0b69c7bd4a",
    "titleHu": "Robbanószerkezetet dobtak egy lakóház bejáratához Antwerpenben",
@@ -314,165 +357,6 @@
      "title": "Un élu Vlaams Belang suspendu après avoir dessiné une croix gammée lors d'un quiz",
      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/24/un-elu-vlaams-belang-suspendu-apres-avoir-dessine-une-croix-gammee-lors-dun-quiz-SVMVVA7LBFDFBDA2C7OAIN2YSY/",
      "published": "2026-12-24T13:23:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d2b91ebeba",
-   "titleHu": "Új regionális együttműködés indul Észak-Limburgban",
-   "summaryHu": "Január 1-jétől a jóléti régió és a szolgáltató szövetség Noordkracht néven olvad össze egyetlen szervezetté a hét érintett önkormányzat döntése alapján.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T08:12:00.000Z",
-   "reports": [
-    {
-     "outlet": "be-vrt",
-     "title": "Zeven Noord-Limburgse gemeenten gaan samenwerken in Noordkracht: \"Geen extra bestuurslaag, wel stem voor de regio\"",
-     "url": "https://vrtnws.be/p.KK8V8pAPX",
-     "published": "2026-12-24T08:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dd3d834ede",
-   "titleHu": "Nő az A vagy B energetikai címkéjű lakások aránya Flandriában",
-   "summaryHu": "A flamand lakások csaknem 40 százaléka rendelkezik már A vagy B besorolással, miközben az E és F kategóriájú ingatlanok aránya tovább csökkent.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T07:58:31.000Z",
-   "reports": [
-    {
-     "outlet": "be-hln",
-     "title": "Bijna 40 procent van Vlaamse woningen heeft energielabel A of B, aandeel met label E of F daalt",
-     "url": "https://www.hln.be/economie/bijna-40-procent-van-vlaamse-woningen-heeft-energielabel-a-of-b-aandeel-met-label-e-of-f-daalt~aa6dc40a/",
-     "published": "2026-12-24T05:24:00.000Z"
-    },
-    {
-     "outlet": "be-vrt",
-     "title": "Vlaamse woningen worden zuiniger: bijna 4 op de 10 hebben energielabel A of B",
-     "url": "https://vrtnws.be/p.E1dGebWMj",
-     "published": "2026-12-24T07:58:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a0bf41f0bb",
-   "titleHu": "A Vooruit továbbra sem vesz részt a titkos tárgyalásokon",
-   "summaryHu": "A belga kormányalakítási válságban a flamand szocialisták számára teljesen kizárt a folytatás, miközben a háttérben diszkrét egyeztetések zajlanak.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T07:54:00.000Z",
-   "reports": [
-    {
-     "outlet": "be-7sur7",
-     "title": "Des discussions discrètes en coulisses, mais sans Vooruit: il ne reste plus que deux issues à De Wever",
-     "url": "https://www.7sur7.be/belgique/des-discussions-discretes-en-coulisses-mais-sans-vooruit-il-ne-reste-plus-que-deux-issues-a-de-wever~af3ba322/",
-     "published": "2026-12-24T07:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-178ef306eb",
-   "titleHu": "Öt extra szabadságnapot kapnak a gyermekes szülők",
-   "summaryHu": "A szövetségi kormány második olvasatban jóváhagyta az új családi hitelt, amely 2027. április 1-jétől lép életbe, és az idei évben gyermeket vállalókra is vonatkozik.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T07:00:51.000Z",
-   "reports": [
-    {
-     "outlet": "be-hln",
-     "title": "5 extra verlofdagen als je een kind krijgt: zo werkt het nieuwe familiekrediet",
-     "url": "https://www.hln.be/binnenland/5-extra-verlofdagen-als-je-een-kind-krijgt-zo-werkt-het-nieuwe-familiekrediet~aea194db/",
-     "published": "2026-12-24T07:00:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7525ff9cd9",
-   "titleHu": "A flamand támogatás megszűnése ellenére folytatódik a Zorgbib",
-   "summaryHu": "A Vöröskereszt bejelentette, hogy a támogatás elvonása után is fenntartja szolgáltatásait 2027-ben és azt követően is.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T06:55:35.000Z",
-   "reports": [
-    {
-     "outlet": "be-bruzz",
-     "title": "Rode Kruis gaat door met 'Zorgbib' ondanks wegvallen Vlaamse subsidie",
-     "url": "https://www.bruzz.be/actua/samenleving/rode-kruis-gaat-door-met-zorgbib-ondanks-wegvallen-vlaamse-subsidie-2026-12-24",
-     "published": "2026-12-24T06:55:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b1858914fd",
-   "titleHu": "A lakosság kétharmada támogatja a nagy vagyonok megadóztatását",
-   "summaryHu": "A KU Leuven új elemzése szerint a megkérdezettek 67 százaléka véli úgy, hogy a nagy vagyonokat többel kellene adóztatni.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T22:38:45.000Z",
-   "reports": [
-    {
-     "outlet": "be-knack",
-     "title": "Analyse van KULeuven: twee op drie Belgen steunen hogere belastingen op grote vermogens",
-     "url": "https://www.knack.be/nieuws/belgie/maatschappij/analyse-van-kuleuven-twee-op-drie-belgen-steunen-hogere-belastingen-op-grote-vermogens/",
-     "published": "2026-12-23T19:40:46.000Z"
-    },
-    {
-     "outlet": "be-dh",
-     "title": "Deux Belges sur trois sont pour une hausse de l'imposition des grandes fortunes",
-     "url": "https://www.dhnet.be/actu/2026/12/23/deux-belges-sur-trois-sont-pour-une-hausse-de-limposition-des-grandes-fortunes-T6YSGWWCX5D7JLTPG7J6XRXQSA/",
-     "published": "2026-12-23T22:38:45.000Z"
-    },
-    {
-     "outlet": "be-lalibre",
-     "title": "Deux Belges sur trois favorables à une hausse de l'imposition des grandes fortunes",
-     "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/23/deux-belges-sur-trois-favorables-a-une-hausse-de-limposition-des-grandes-fortunes-VDIROLYNAJGSNG26IPI6IM2UCI/",
-     "published": "2026-12-23T19:46:26.000Z"
-    },
-    {
-     "outlet": "be-7sur7",
-     "title": "67% des Belges favorables à une hausse des impôts sur les grandes fortunes: les électeurs MR sont les plus sceptiques",
-     "url": "https://www.7sur7.be/belgique/67-des-belges-favorables-a-une-hausse-des-impots-sur-les-grandes-fortunes-les-electeurs-mr-sont-les-plus-sceptiques~ac4ff76e/",
-     "published": "2026-12-23T20:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-766a1c7fcd",
-   "titleHu": "Rendőrautókat gyújtottak fel a hareni őrsnél",
-   "summaryHu": "Egy ismeretlen személy átmászott a harni rendőrkapitányság kerítésén, és felgyújtott két szolgálati járművet.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T19:23:32.000Z",
-   "reports": [
-    {
-     "outlet": "be-bruzz",
-     "title": "Man klimt over hek van commissariaat van Haren en steekt politiewagens in brand",
-     "url": "https://www.bruzz.be/actua/veiligheid/man-klimt-over-hek-van-commissariaat-van-haren-en-steekt-politiewagens-brand-2026-12-23",
-     "published": "2026-12-23T19:23:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2dda456310",
-   "titleHu": "Büntetőeljárás indult a kameruni nagykövetségre betörők miatt",
-   "summaryHu": "A brüsszeli ügyészség igazságügyi vizsgálatot indított az afrikai ország képviseletén hétfőn történt incidens ügyében.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T19:09:49.000Z",
-   "reports": [
-    {
-     "outlet": "be-bruzz",
-     "title": "Gerechtelijk onderzoek naar indringers in Kameroense ambassade",
-     "url": "https://www.bruzz.be/actua/justitie/gerechtelijk-onderzoek-naar-indringers-kameroense-ambassade-2026-12-23",
-     "published": "2026-12-23T19:09:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4613ddf3af",
-   "titleHu": "Meghosszabbítják a bpost kezelési szerződését 2027-re",
-   "summaryHu": "A minisztertanács döntése értelmében a posta megbízatása változatlan feltételekkel folytatódik jövőre, mivel az ügyvivő kormány alatt nem sikerült lezárni az új szerződésről szóló tárgyalásokat.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T15:47:41.000Z",
-   "reports": [
-    {
-     "outlet": "be-dh",
-     "title": "Le contrat de gestion de bpost prolongé en 2027 par le gouvernement en affaires courantes : \"L'ensemble des missions restent inchangées\"",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/23/le-contrat-de-gestion-de-bpost-prolonge-en-2027-par-le-gouvernement-en-affaires-courantes-lensemble-des-missions-restent-inchangees-A4FLRO2KGBH7NC2DJRX3D7XXO4/",
-     "published": "2026-12-23T15:47:41.000Z"
     }
    ]
   }

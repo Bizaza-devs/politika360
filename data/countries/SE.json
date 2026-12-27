@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SE",
- "generatedAt": "2026-12-26T07:13:56.548Z",
- "translatedAt": "2026-12-26T07:13:56.548Z",
+ "generatedAt": "2026-12-27T09:24:11.652Z",
+ "translatedAt": "2026-12-27T09:24:11.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,10 +106,119 @@
    "url": "https://proletaren.se"
   }
  ],
- "failed": [
-  "se-thelocal"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-1a79e5ec6e",
+   "titleHu": "Két halálos áldozat egy stockholmi lövöldözésben",
+   "summaryHu": "Két embert lőttek le egy villában vasárnap éjjel Stockholm déli részén. A rendőrség gyilkosság gyanújával két embert őrizetbe vett.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T09:14:54.000Z",
+   "reports": [
+    {
+     "outlet": "se-sydsvenskan",
+     "title": "Två anhållna efter dubbelmord i villaområde",
+     "url": "https://www.sydsvenskan.se/sverige/tva-doda-efter-villaskjutning-i-stockholm/",
+     "published": "2026-12-27T09:14:54.000Z"
+    },
+    {
+     "outlet": "se-samnytt",
+     "title": "Två döda efter skjutning i villa",
+     "url": "https://samnytt.se/tva-doda-efter-skjutning-i-villa-i-tallkrogen",
+     "published": "2026-12-27T07:43:05.000Z"
+    },
+    {
+     "outlet": "se-tv4nyheter",
+     "title": "Grannarna i chock efter skjutningen: ”Våldet kryper närmare”",
+     "url": "https://www.tv4.se/artikel/2491zgOYxxZPLhShBbo8OD/tva-doeda-efter-skjutning-vid-villa",
+     "published": "2026-12-27T05:38:38.000Z"
+    },
+    {
+     "outlet": "se-svd",
+     "title": "Två döda efter skjutning i södra Stockholm",
+     "url": "https://www.svd.se/a/bkzxjk/tva-doda-efter-skjutning-i-tallkrogen-i-sodra-stockholm?utm_medium=rss",
+     "published": "2026-12-27T05:29:46.000Z"
+    },
+    {
+     "outlet": "se-dn",
+     "title": "Två döda i skjutning i Tallkrogen",
+     "url": "https://www.dn.se/sverige/tva-doda-i-skjutning-i-tallkrogen/",
+     "published": "2026-12-27T06:21:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-27d4d780e9",
+   "titleHu": "Késsel fenyegették az ambulancia személyzetét Sundbybergben",
+   "summaryHu": "A mentősöket korábban elutasította a rendőrség, amikor eskortot kértek a karácsony éjszakai riasztáshoz.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T07:00:10.000Z",
+   "reports": [
+    {
+     "outlet": "se-expressen",
+     "title": "Ambulanspersonal hotades – hade nekats polishjälp",
+     "url": "https://www.expressen.se/nyheter/sverige/ambulanspersonal-hotades-hade-nekats-polishjalp/",
+     "published": "2026-12-27T07:00:10.000Z"
+    },
+    {
+     "outlet": "se-svd",
+     "title": "Ambulanspersonal nekades polishjälp",
+     "url": "https://www.svd.se/a/z0r2br/ambulanspersonal-hotades-hade-nekats-polishjalp?utm_medium=rss",
+     "published": "2026-12-27T06:54:35.000Z"
+    },
+    {
+     "outlet": "se-aftonbladet",
+     "title": "Ambulanspersonal hotades – hade nekats polishjälp",
+     "url": "https://www.aftonbladet.se/nyheter/a/JnE8qJ/ambulanspersonal-hotades-hade-nekats-polishjalp?utm_medium=rss",
+     "published": "2026-12-27T06:54:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7cb6fe6a38",
+   "titleHu": "Ammuníciót spórol a svéd fegyveres erők",
+   "summaryHu": "A költségvetési egyensúly érdekében a hatóság korlátozza a lőszerfelhasználást és 25 százalékkal csökkenti az utazásokat.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T06:21:59.000Z",
+   "reports": [
+    {
+     "outlet": "se-samnytt",
+     "title": "Larmet: Försvarsmakten sparar på ammunitionen",
+     "url": "https://samnytt.se/forsvarsmakten-sparar-pa-ammunitionen-resorna-ska-minska-med-25-procent",
+     "published": "2026-12-27T06:21:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-cdc57eb602",
+   "titleHu": "Az abortuszkérdés újbóli megnyitását szorgalmazza a Kereszténydemokraták politikusa",
+   "summaryHu": "Mathias Bengtsson négy indítványt nyújtott be a témában.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T04:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-dagen",
+     "title": "Efter flera års tystnad – nu vill KD-politiker lyfta abortfrågan igen",
+     "url": "https://www.dagen.se/nyheter/efter-flera-ars-tystnad-nu-vill-kd-politiker-lyfta-abortfragan-igen/10687996",
+     "published": "2026-12-27T04:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ee8bbcf8f0",
+   "titleHu": "Titkos válságkezelő központot építtetett a svéd kormány",
+   "summaryHu": "A Fehér Ház mintájára létrehozott, csúcstechnológiás helyiség csaknem 16 millió koronába került.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-26T20:00:21.000Z",
+   "reports": [
+    {
+     "outlet": "se-svt",
+     "title": "Regeringens hemliga ”situation room” följer hoten mot Sverige",
+     "url": "https://www.svt.se/nyheter/inrikes/regeringens-hemliga-situation-room-foljer-hoten-mot-sverige",
+     "published": "2026-12-26T20:00:21.000Z"
+    }
+   ]
+  },
   {
    "id": "s-bc5fe20b7b",
    "titleHu": "Alsó tagozaton felüli évfolyamokat is indítanak egy lundai iskolában",
@@ -236,102 +345,6 @@
      "title": "\"Årets julnasse\": Heilande Ringqvist-docka anmäls för hets mot folkgrupp",
      "url": "https://www.friatider.se/arets-julnasse-heilande-ringqvist-docka-anmals-hets-mot-folkgrupp",
      "published": "2026-12-24T12:35:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-45c2c1759f",
-   "titleHu": "Hosszú idő után először nyitott ki a szülészeti osztály karácsonykor",
-   "summaryHu": "Hat év óta először tart nyitva a szülészeti osztály Lyckseleben az ünnepek alatt.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T07:32:41.000Z",
-   "reports": [
-    {
-     "outlet": "se-aftonbladet",
-     "title": "Julöppet på BB – första gången på flera år",
-     "url": "https://www.aftonbladet.se/nyheter/a/PvyA5J/juloppet-pa-bb-forsta-gangen-pa-flera-ar?utm_medium=rss",
-     "published": "2026-12-24T07:28:05.000Z"
-    },
-    {
-     "outlet": "se-expressen",
-     "title": "Julöppet på BB – första gången på flera år",
-     "url": "https://www.expressen.se/nyheter/sverige/juloppet-pa-bb-forsta-gangen-pa-flera-ar/",
-     "published": "2026-12-24T07:32:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3a1207a7c7",
-   "titleHu": "Helybenhagyta a bíróság egy palesztinpárti aktivista ítéletét",
-   "summaryHu": "A svéd legfelsőbb bíróság helybenhagyta a hatósági intézkedéssel szembeni engedetlenség miatt elítélt palesztinpárti aktivista büntetését.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-24T07:14:00.000Z",
-   "reports": [
-    {
-     "outlet": "se-sydsvenskan",
-     "title": "HD splittrat – men domen mot Palestina-aktivisten står fast",
-     "url": "https://www.sydsvenskan.se/lund/hd-splittrat-men-domen-mot-palestina-aktivisten-star-fast/",
-     "published": "2026-12-24T07:14:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-28419e12f4",
-   "titleHu": "Leállt a brunnsboi építkezés Göteborgban",
-   "summaryHu": "Vízproblémák miatt áll a munka a brunnsboi építkezésen, ami késést és költségnövekedést okoz.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T04:58:18.000Z",
-   "reports": [
-    {
-     "outlet": "se-gp",
-     "title": "Jättebygget i Göteborg pausat – år av förseningar väntar",
-     "url": "https://www.gp.se/nyheter/goteborg/vattnet-tranger-upp-i-schakten-ar-av-forseningar-vantar-i-brunnsbo.951b0f9c-2400-5141-b884-5f78b6f8897a",
-     "published": "2026-12-24T04:58:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6a3ecf9eab",
-   "titleHu": "Bírálta a svéd számvevőszék a migrációs hivatalt",
-   "summaryHu": "A svéd számvevőszék élesen bírálta a migrációs hivatal korrupcióellenes ellenőrzési intézkedéseit.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T11:39:25.000Z",
-   "reports": [
-    {
-     "outlet": "se-thelocal",
-     "title": "Swedish National Audit Office slams Migration Agency's anti-corruption controls",
-     "url": "https://www.thelocal.se/20261223/swedish-national-audit-office-slams-migration-agencys-anti-corruption-controls",
-     "published": "2026-12-23T11:39:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e2ec88cec9",
-   "titleHu": "Egymilliárd koronát meghaladó támogatási igény érkezett az energiahatékonysági pályázatra",
-   "summaryHu": "A lakástulajdonosoknak szóló energiahatékonysági támogatásra harminckétezer pályázat érkezett, és az igényelt összeg meghaladja az egymilliárd koronát.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T10:18:00.000Z",
-   "reports": [
-    {
-     "outlet": "se-radiosweden",
-     "title": "Energy-efficiency grant overwhelmed as applications top SEK 1 billion",
-     "url": "https://www.sverigesradio.se/artikel/9370769",
-     "published": "2026-12-23T10:18:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-64cdb35a62",
-   "titleHu": "Megszólalt az energiaügyi miniszter a távhőüzem privatizációjáról",
-   "summaryHu": "Carl-Oskar Bohlin energiaügyi miniszter írásbeli választ adott a Vattenfall tervezett távhőprivatizációjára vonatkozó kritikákra.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T10:06:48.000Z",
-   "reports": [
-    {
-     "outlet": "se-proletaren",
-     "title": "Vattenfall privatiserar fjärrvärmen – nu bryter regeringen tystnaden",
-     "url": "https://proletaren.se/artikel/vattenfall-privatiserar-fjarrvarmen-nu-bryter-regeringen-tystnaden/",
-     "published": "2026-12-23T10:06:48.000Z"
     }
    ]
   }

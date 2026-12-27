@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NO",
- "generatedAt": "2026-12-26T07:13:56.548Z",
- "translatedAt": "2026-12-26T07:13:56.548Z",
+ "generatedAt": "2026-12-27T09:24:11.652Z",
+ "translatedAt": "2026-12-27T09:24:11.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,10 +71,53 @@
    "url": "https://www.thelocal.no"
   }
  ],
- "failed": [
-  "no-thelocalnorway"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-fcb9696059",
+   "titleHu": "Pete Hegseth nyom nyomás alatt a Pentagon pénzköltései miatt",
+   "summaryHu": "Az Egyesült Államok védelmi minisztere nehéz helyzetbe került a Pentagon pénzköltéseiről szóló leleplezések miatt.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-27T08:10:09.000Z",
+   "reports": [
+    {
+     "outlet": "no-nettavisen",
+     "title": "Hegseth under press: – Vi har bedt dem om å stoppe",
+     "url": "https://www.nettavisen.no/nyheter/pentagon-i-pengenod-vi-har-bedt-dem-om-a-stoppe/s/80-95-368881",
+     "published": "2026-12-27T08:10:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-27a66edb47",
+   "titleHu": "Halálbüntetéstől tart a kokaincsempészettel vádolt norvég férfi Irakban",
+   "summaryHu": "A norvég rendőrség információkat küldött az iraki hatóságoknak a körözött David ügyében, akit most halálbüntetés fenye.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T07:08:51.000Z",
+   "reports": [
+    {
+     "outlet": "no-tv2",
+     "title": "Tatt på rømmen i Irak: Norske David frykter dødsstraff",
+     "url": "https://www.tv2.no/a/19557233",
+     "published": "2026-12-27T07:08:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5f6046a207",
+   "titleHu": "Izraeli támadásban meghalt a Hizbollah katonai törzsfőnöke",
+   "summaryHu": "A milícia maga is megerősítette egyik vezetőjének halálát egy izraeli légicsapás után.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-27T06:03:53.000Z",
+   "reports": [
+    {
+     "outlet": "no-aftenposten",
+     "title": "Hizbollah bekrefter at gruppens militære stabssjef er drept i israelsk angrep",
+     "url": "https://www.aftenposten.no/verden/i/ezPgeR/hizbollah-bekrefter-at-gruppens-militaere-stabssjef-er-drept-i-israelsk-angrep?utm_medium=rss",
+     "published": "2026-12-27T06:03:53.000Z"
+    }
+   ]
+  },
   {
    "id": "s-90f1e9cd99",
    "titleHu": "Meghalt egy ember egy lakástűzben Møre og Romsdalban",
@@ -269,105 +312,6 @@
      "title": "Dropper veto: Kina raser",
      "url": "https://borsen.dagbladet.no/nyheter/vil-ikke-legge-ned-veto/85590719",
      "published": "2026-12-24T19:01:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fa6b324187",
-   "titleHu": "Adattámadás érte a Coop egyik alvállalkozóját",
-   "summaryHu": "Egymillió ügyfelet értesítettek az adatszivárgásról a cikk szerint.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T07:20:11.000Z",
-   "reports": [
-    {
-     "outlet": "no-aftenposten",
-     "title": "1 million Coop-kunder rammet av dataangrep",
-     "url": "https://www.aftenposten.no/norge/i/GPQbW4/1-million-coop-kunder-rammet-av-dataangrep?utm_medium=rss",
-     "published": "2026-12-24T07:20:11.000Z"
-    },
-    {
-     "outlet": "no-tv2",
-     "title": "Datainnbrudd hos Coop",
-     "url": "https://www.tv2.no/a/19563076",
-     "published": "2026-12-23T22:08:36.000Z"
-    },
-    {
-     "outlet": "no-bergenstidende",
-     "title": "1 million Coop-kunder rammet av dataangrep",
-     "url": "https://www.bt.no/innenriks/i/lMz0qL/coop-rammet-av-dataangrep?utm_medium=rss",
-     "published": "2026-12-23T21:19:48.000Z"
-    },
-    {
-     "outlet": "no-stavangeraftenblad",
-     "title": "1 million Coop-kunder rammet av dataangrep",
-     "url": "https://www.aftenbladet.no/okonomi/i/6Pk0Oe/coop-rammet-av-dataangrep?utm_medium=rss",
-     "published": "2026-12-23T21:10:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e2dc9f9b59",
-   "titleHu": "Adatszivárgás érintette a Lea Bank ügyfeleit",
-   "summaryHu": "Illetéktelenek fértek hozzá csaknem két héten át a bank ügyfélportáljához, és személyes adatok kerültek illetéktelen kezekbe.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T02:57:10.000Z",
-   "reports": [
-    {
-     "outlet": "no-e24",
-     "title": "Datainnbrudd i bank – personopplysninger på avveie",
-     "url": "https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie?utm_medium=rss",
-     "published": "2026-12-23T21:09:32.000Z"
-    },
-    {
-     "outlet": "no-document",
-     "title": "Datainnbrudd i bank – fødselsnummer på avveie",
-     "url": "https://www.document.no/2026/12/24/datainnbrudd-i-bank-fodselsnummer-pa-avveie",
-     "published": "2026-12-24T02:57:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a11c01fed6",
-   "titleHu": "Távozik a Centrum Párt vezetője",
-   "summaryHu": "Trygve Slagsvold Vedum 13 év után távozik a Centrum Párt éléről, és a jövő áprilisi pártkongresszuson búcsúzik.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T23:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "no-klassekampen",
-     "title": "Mener Vedum ga partiet en ny dimensjon",
-     "url": "https://klassekampen.no/artikkel/2026-12-24/mener-vedum-ga-partiet-en-ny-dimensjon",
-     "published": "2026-12-23T23:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3d58f42f45",
-   "titleHu": "Felfüggesztették Odd Nerdrum valóságshowját",
-   "summaryHu": "A norvég közszolgálati műsorszolgáltató visszavonta az artistacsaládról szóló műsort, miután a család fejét, Odd Nerdrumot szexuális erőszakkal vádolták meg.",
-   "topic": "Társadalom",
-   "latest": "2026-12-23T16:23:39.000Z",
-   "reports": [
-    {
-     "outlet": "no-newsinenglish",
-     "title": "NRK pulls Nerdrum reality series following sexual assault charges",
-     "url": "https://www.newsinenglish.no/2026/12/23/nrk-removes-nerdrum-reality-series-following-charges-of-sexual-assault/",
-     "published": "2026-12-23T16:23:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3b87ec18c8",
-   "titleHu": "Minden járatát törli a Ryanair a Gardermoen repülőtérről",
-   "summaryHu": "A fapados légitársaság megszünteti járatait az Avinor üzemeltette repülőtérről.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T15:18:39.000Z",
-   "reports": [
-    {
-     "outlet": "no-e24",
-     "title": "Ryanair kutter alle avganger fra Gardermoen",
-     "url": "https://e24.no/naeringsliv/i/R1ywOA/ryanair-kutter-alle-avganger-fra-gardermoen?utm_medium=rss",
-     "published": "2026-12-23T15:18:39.000Z"
     }
    ]
   }

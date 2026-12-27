@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SI",
- "generatedAt": "2026-12-26T07:13:56.548Z",
- "translatedAt": "2026-12-26T07:13:56.548Z",
+ "generatedAt": "2026-12-27T09:24:11.652Z",
+ "translatedAt": "2026-12-27T09:24:11.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -76,11 +76,104 @@
    "url": "https://www.portalplus.si"
   }
  ],
- "failed": [
-  "si-domovina",
-  "si-portalplus"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-6ed6d8c0cb",
+   "titleHu": "Három nagy gázszolgáltató emeli az árakat januártól",
+   "summaryHu": "Januárban az Energetika Ljubljana, a Gen-I és a Petrol is növeli a gáz árát, míg az Adriaplin a 2025. szeptemberi árakat tartja meg.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T08:57:00.000Z",
+   "reports": [
+    {
+     "outlet": "si-slovenskenovice",
+     "title": "Že kmalu nov udarec za slovenska gospodinjstva: trije veliki dobavitelji dražijo plin, toliko višje bodo položnice",
+     "url": "https://slovenskenovice.delo.si/novice/slovenija/januarja-nov-udarec-za-slovenska-gospodinjstva-trije-veliki-dobavitelji-drazijo-plin-toliko-visje-bodo-poloznice",
+     "published": "2026-12-27T08:57:00.000Z"
+    },
+    {
+     "outlet": "si-24ur",
+     "title": "Z novim letom dražji plin: koliko višje bodo položnice?",
+     "url": "https://www.24ur.com/novice/slovenija/z-novim-letom-drazji-plin-koliko-visje-bodo-poloznice.html",
+     "published": "2026-12-27T08:16:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-77e1650483",
+   "titleHu": "Módosították az állatvédelmi törvényt a parlamentben",
+   "summaryHu": "A kedd esti ülésen a kedvezőtlennek ítélt rendelkezések eltörléséről döntöttek a képviselők.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T08:29:17.000Z",
+   "reports": [
+    {
+     "outlet": "si-nova24",
+     "title": "Janševa vlada sprejela nov zakon o zaščiti živali, kaj se je spremenilo?",
+     "url": "https://nova24tv.si/o-janseva-vlada-sprejela-nov-zakon-o-zasciti-zivali-kaj-se-je-spremenilo/",
+     "published": "2026-12-27T08:29:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-01e007474d",
+   "titleHu": "Munkacsoport alakul a sport adókedvezményeinek kidolgozására",
+   "summaryHu": "Katja Koren államtitkár bejelentése szerint a sportágazat szponzorálását ösztönző rendszert alakítanak ki.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T07:00:41.000Z",
+   "reports": [
+    {
+     "outlet": "si-demokracija",
+     "title": "Katja Koren: Vzpostavljamo delovno skupino za davčne olajšave v športu",
+     "url": "https://demokracija.si/izjava-dneva/katja-koren-vzpostavljamo-delovno-skupino-za-davcne-olajsave-v-sportu/",
+     "published": "2026-12-27T07:00:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-10e7668efa",
+   "titleHu": "Felfüggesztették a kötelező temetésről szóló törvény végrehajtását",
+   "summaryHu": "Az alkotmánybírák határozata ideiglenesen megállította a háborús és forradalmi áldozatok ljubljana-i temetéséről szóló jogszabályt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T06:00:06.000Z",
+   "reports": [
+    {
+     "outlet": "si-demokracija",
+     "title": "Ustavne sodnice brez integritete",
+     "url": "https://demokracija.si/fokus/ustavne-sodnice-brez-integritete/",
+     "published": "2026-12-27T06:00:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dc1ec89938",
+   "titleHu": "Teljes körűen korszerűsítik a karintiai vasútvonalat",
+   "summaryHu": "A felújítás első lépéseként a Maribor és Ruše közötti szakaszt fejlesztik.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T20:30:33.000Z",
+   "reports": [
+    {
+     "outlet": "si-rtv",
+     "title": "Pred koroško železniško progo sta posodobitev in elektrifikacija",
+     "url": "https://www.rtvslo.si/slovenija/pred-korosko-zeleznisko-progo-sta-posodobitev-in-elektrifikacija/804438",
+     "published": "2026-12-26T20:30:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9c2b8072c9",
+   "titleHu": "Adatközpont építése merült fel Kidričevemben",
+   "summaryHu": "A brit VivoPower International képviselőivel tárgyaltak a gazdasági minisztériumban a beruházási lehetőségekről.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-26T16:46:34.000Z",
+   "reports": [
+    {
+     "outlet": "si-rtv",
+     "title": "Investitorje iz tujine zanima gradnja podatkovnega centra na območju Taluma v Kidričevem",
+     "url": "https://www.rtvslo.si/slovenija/investitorje-iz-tujine-zanima-gradnja-podatkovnega-centra-na-obmocju-taluma-v-kidricevem/804428",
+     "published": "2026-12-26T16:46:34.000Z"
+    }
+   ]
+  },
   {
    "id": "s-d89fbdb204",
    "titleHu": "Útépítések és traffipaxok nehezítik a szlovén autópályás közlekedést 2027-ben",
@@ -213,105 +306,6 @@
      "title": "Prenova Trga republike v Ljubljani – državne pisarne v stolpnicah in muzej osamosvojitve v Maxiju?",
      "url": "https://www.rtvslo.si/slovenija/prenova-trga-republike-v-ljubljani-drzavne-pisarne-v-stolpnicah-in-muzej-osamosvojitve-v-maxiju/804320",
      "published": "2026-12-24T15:03:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9497153fc0",
-   "titleHu": "Lakossági pénzeket tartott vissza egy lakáskezelő cég",
-   "summaryHu": "A Primus Projekt nem utalta tovább a befizetett számlák összegét a szolgáltatóknak, miközben a vállalkozás tulajdonosai egy bazinnal rendelkező farmot építettek.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T07:57:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-necenzurirano",
-     "title": "Upravnik stanovanj ni plačeval računov, lastnika pa zgradila ranč z bazenom",
-     "url": "https://necenzurirano.si/clanek/preiskave/primus-projekt-upravnik-stanovanja-dolg-poloznice-voka-energetika-strubelj-1949763",
-     "published": "2026-12-23T04:55:54.000Z"
-    },
-    {
-     "outlet": "si-delo",
-     "title": "Položnice ste plačali, upravnik pa denarja ni nakazal dobaviteljem",
-     "url": "https://www.delo.si/novice/slovenija/poloznice-ste-placali-upravnik-pa-denarja-ni-nakazal-dobaviteljem",
-     "published": "2026-12-24T07:57:00.000Z"
-    },
-    {
-     "outlet": "si-slovenskenovice",
-     "title": "Živite v bloku in redno plačujete položnice? Kljub temu vas lahko doleti neprijetno presenečenje",
-     "url": "https://slovenskenovice.delo.si/novice/slovenija/r-zivite-v-bloku-in-redno-placujete-poloznice-kljub-temu-vas-lahko-doleti-neprijetno-presenecenje",
-     "published": "2026-12-24T07:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2f459421bc",
-   "titleHu": "Műsorcsökkentést jelentett be a Szlovén Televízió igazgatója",
-   "summaryHu": "Ksenija Horvat közlése szerint a költségvetési források elvonása miatt nem lesznek minőségi műsorbeli többletek, és egyes műsorokat megszüntetnek.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T07:43:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-portalplus",
-     "title": "“Ne bomo tako dobri pravzaprav v nobenem programu, ne v kulturno-umetniškem, ne v razvedrilnem, ne v informativnem programu, ukinili bomo nekatere oddaje, nekatere oddaje drastično skrajšali, torej nobenih tistih presežkov, vsega tistega, kar z variabilnimi sredstvi, dodatnimi, lahko naredimo, ne bo”",
-     "url": "https://www.plusportal.si/2026/12/24/ne-bomo-tako-dobri-pravzaprav-v-nobenem-programu-ne-v-kulturno-umetniskem-ne-v-razvedrilnem-ne-v-informativnem-programu-ukinili-bomo-nekatere-oddaje-nekatere-oddaje-drasticno-skrajsali-torej-n/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ne-bomo-tako-dobri-pravzaprav-v-nobenem-programu-ne-v-kulturno-umetniskem-ne-v-razvedrilnem-ne-v-informativnem-programu-ukinili-bomo-nekatere-oddaje-nekatere-oddaje-drasticno-skrajsali-torej-n",
-     "published": "2026-12-24T07:14:37.000Z"
-    },
-    {
-     "outlet": "si-rtv",
-     "title": "RTV Slovenija nasprotuje izločitvi Oddajnikov in zvez",
-     "url": "https://www.rtvslo.si/slovenija/rtv-slovenija-nasprotuje-izlocitvi-oddajnikov-in-zvez/804247",
-     "published": "2026-12-24T07:19:44.000Z"
-    },
-    {
-     "outlet": "si-delo",
-     "title": "Kdo so znani obrazi, ki zapuščajo RTV Slovenija?",
-     "url": "https://www.delo.si/novice/slovenija/stevilni-znani-obrazi-zapuscajo-rtv-ukinjene-oddaje-manj-sportnih-prenosov",
-     "published": "2026-12-24T07:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-54ddb8f684",
-   "titleHu": "Nataša Pirc Musar az orosz barátnőjéről beszélt",
-   "summaryHu": "A köztársasági elnök arról nyilatkozott, hogy a hírszerzéstől kapott tájékoztatás szerint minden rendben van Viktorija Krivoluckajával.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T07:35:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-siol",
-     "title": "Pirc Musarjeva o ruski prijateljici Viktoriji Krivolucki: Od Sove sem dobila obvestilo, da je vse v redu",
-     "url": "https://siol.net/novice/slovenija/pirc-musarjeva-o-ruski-prijateljici-viktoriji-krivolucki-od-sove-sem-dobila-obvestilo-da-je-vse-v-redu-709447",
-     "published": "2026-12-24T07:35:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0227b9e6b2",
-   "titleHu": "Szlovén cégek is kísérleteznek a szén-dioxid megkötésével",
-   "summaryHu": "A technológia hozzájárulhat az ipari ágazatok dekarbonizációjához.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T05:19:51.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "Tudi slovenska podjetja poskušajo zajeti ogljikov dioksid iz okolice dimnikov",
-     "url": "https://www.rtvslo.si/slovenija/tudi-slovenska-podjetja-poskusajo-zajeti-ogljikov-dioksid-iz-okolice-dimnikov/804189",
-     "published": "2026-12-24T05:19:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8419c88b87",
-   "titleHu": "A parlament jogászai szerint sérti az alkotmányt a rendőrségi törvény",
-   "summaryHu": "A belügyminisztérium által előkészített tervezet három helyen is ellentétes az alaptörvénnyel.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-23T11:00:45.000Z",
-   "reports": [
-    {
-     "outlet": "si-necenzurirano",
-     "title": "Pravniki DZ raztrgali Matozovo novelo o policiji: krši več členov ustave",
-     "url": "https://necenzurirano.si/clanek/novice/franci-matoz-zakon-policija-ustava-dz-franc-kangler-preiskave-varovalke-1949937",
-     "published": "2026-12-23T11:00:45.000Z"
     }
    ]
   }

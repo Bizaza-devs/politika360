@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IS",
- "generatedAt": "2026-12-26T07:13:56.548Z",
- "translatedAt": "2026-12-26T07:13:56.548Z",
+ "generatedAt": "2026-12-27T09:24:11.652Z",
+ "translatedAt": "2026-12-27T09:24:11.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -46,11 +46,65 @@
    "url": "https://www.icelandreview.com"
   }
  ],
- "failed": [
-  "is-dv",
-  "is-reykjavikgrapevine"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-9e23bc556e",
+   "titleHu": "Megeltek a lökösök a fővárosi rendőrségen",
+   "summaryHu": "Megteltek a rendőrségi fogdák a fővárosban az éjszakai műszak után. A rendőrség 92 esetet rögzített este öttől hajnali ötig.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T09:16:49.000Z",
+   "reports": [
+    {
+     "outlet": "is-dv",
+     "title": "Allar fangageymslur fullar eftir næturvaktina - Innbrotsþjófar reyndu að komast undan á hlaupum",
+     "url": "https://www.dv.is/frettir/2026/12/27/allar-fangageymslur-fullar-eftir-naeturvaktina-innbrotsthjofar-reyndu-ad-komast-undan-a-hlaupum",
+     "published": "2026-12-27T09:16:49.000Z"
+    },
+    {
+     "outlet": "is-visir",
+     "title": "Höfðu ekki erindi sem erfiði",
+     "url": "https://www.visir.is/g/20262982566d/hofdu-ekki-erindi-sem-erfidi",
+     "published": "2026-12-27T07:44:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b29b79f745",
+   "titleHu": "Hamis riasztás miatt vonult ki a fővárosi tűzoltóság",
+   "summaryHu": "A főváros mind a négy tűzoltóállomásáról riasztottak egységeket a Bústaðarvegur útjára lakástűz miatt. Tűz nem volt a helyszínen, a bejelentés hamisnak bizonyult.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T08:11:43.000Z",
+   "reports": [
+    {
+     "outlet": "is-visir",
+     "title": "„Graf­alvarlegt“ símaat til rann­sóknar",
+     "url": "https://www.visir.is/g/20262982568d/-grafalvarlegt-simaat-til-rannsoknar",
+     "published": "2026-12-27T08:11:43.000Z"
+    },
+    {
+     "outlet": "is-ruv",
+     "title": "Útkall á fjórar slökkvistöðvar í hæsta forgangi vegna símaats",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-26-utkall-a-fjorar-slokkvistodvar-i-haesta-forgangi-vegna-simaats-496975/",
+     "published": "2026-12-26T20:12:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9166acf027",
+   "titleHu": "Ipari területre törtek be Hafnarfjörður területén",
+   "summaryHu": "A rendőrök megérkezésekor futással próbáltak menekülni a betörők Hafnarfjörðurben. A hatóságok elfogták és fogdába zárták őket.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T07:15:57.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Brotist inn á iðnaðarsvæði í Hafnarfirði",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-27-brotist-inn-a-idnadarsvaedi-i-hafnarfirdi-496985/",
+     "published": "2026-12-27T07:15:57.000Z"
+    }
+   ]
+  },
   {
    "id": "s-45309ea846",
    "titleHu": "Helyreállt az izlandi áramhálózat a karácsonyi zavar után",
@@ -188,123 +242,6 @@
      "title": "Ný gagnaver gætu þurft á við fimm Þeistareykjavirkjanir",
      "url": "https://heimildin.is/qm9mk/ny-gagnaver-gaetu-thurft-a-vid-fimm-theistareykjavirkjanir/?utm_medium=rss",
      "published": "2026-12-24T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cf76675297",
-   "titleHu": "Viharos szél és nehéz útviszonyok várhatók Izlandon",
-   "summaryHu": "A meteorológiai hivatal tájékoztatása szerint a távol-déli területeken viharos szél, a hegyi utakon pedig hó várható.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Severe Gales and Difficult Driving Forecast for Christmas Eve in Iceland",
-     "url": "https://www.icelandreview.com/news/iceland-christmas-eve-severe-gales-driving-december-24-2026/",
-     "published": "2026-12-24T07:00:00.000Z"
-    },
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Útlit fyrir rauð jól víðast hvar",
-     "url": "https://www.mbl.is/frettir/innlent/2026/12/24/utlit_fyrir_raud_jol_vidast_hvar/",
-     "published": "2026-12-24T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ad21b710bc",
-   "titleHu": "Hatalmas hullám okozott károkat Vík í Mýrdalban",
-   "summaryHu": "Egy óriási hullám csapott partra a településen, és nagy károkat okozott az izlandi közútkezelő berendezéseiben és telephelyén.",
-   "topic": "Társadalom",
-   "latest": "2026-12-23T23:02:58.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "„Það er eins og ein alda hafi komið hér og rústað öllu“",
-     "url": "https://www.ruv.is/frettir/innlent/2026-12-23-thad-er-eins-og-ein-alda-hafi-komid-her-og-rustad-ollu-496855/",
-     "published": "2026-12-23T23:02:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-aa1b013416",
-   "titleHu": "Kétszáznyolcmillió koronás támogatás a kertészeti üvegházak hatékonyságának növelésére",
-   "summaryHu": "Huszonhárom kertészeti projekt részesül támogatásban az áramfogyasztás és a működési költségek csökkentése érdekében.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T19:00:26.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "208 Million ISK Investment to Boost Greenhouse Efficiency",
-     "url": "https://www.icelandreview.com/news/iceland-greenhouse-energy-efficiency-grants-december-2026/",
-     "published": "2026-12-23T19:00:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-435eff09ad",
-   "titleHu": "Szigorítja az izlandi külügyminisztérium az orosz állampolgárok vízumszabályait",
-   "summaryHu": "Január elsejétől kizárólag a schengeni térség többi részével összhangban lévő, alapvető utazásokhoz adnak ki vízumot.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-23T17:00:46.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Iceland to Tighten Visa Rules for Russian Citizens in January",
-     "url": "https://www.icelandreview.com/news/iceland-russian-visa-essential-travel-january-2027/",
-     "published": "2026-12-23T17:00:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-349c15f405",
-   "titleHu": "Elfogadták az izlandi légitársaság pilótáinak új kollektív szerződését",
-   "summaryHu": "Hosszú tárgyalássorozat után, a december tizenegyedikai megállapodást követően szavazták meg a megállapodást a szakszervezet tagjai.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T15:00:02.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Icelandair Pilots Ratify New Agreement Through 2028",
-     "url": "https://www.icelandreview.com/news/icelandair-pilots-ratify-agreement-december-2026/",
-     "published": "2026-12-23T15:00:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-04c0c34ca8",
-   "titleHu": "Korlátozzák a kanyaró elleni oltásokat az izlandi készletfogyás miatt",
-   "summaryHu": "Az egészségügyi hatóságok az exponált személyeket, az egészségügyi dolgozókat és bizonyos gyerekeket részesítik előnyben, amíg a vakcinakészlet korlátozott marad.",
-   "topic": "Társadalom",
-   "latest": "2026-12-23T14:00:32.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Measles Vaccinations Limited in Iceland Amid Supply Shortages",
-     "url": "https://www.icelandreview.com/news/iceland-measles-vaccine-priority-supply-december-2026/",
-     "published": "2026-12-23T14:00:32.000Z"
-    },
-    {
-     "outlet": "is-heimildin",
-     "title": "Svona smitast mislingar",
-     "url": "https://heimildin.is/s3gc2/svona-smitast-mislingar/?utm_medium=rss",
-     "published": "2026-12-23T13:38:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-33243aaf76",
-   "titleHu": "Jóváhagyta a parlament az Arany Kör természeti és infrastrukturális díját",
-   "summaryHu": "A törvényhozás elfogadta a természetvédelmi és infrastrukturális díjról szóló törvényjavaslatot, amelynek díjszabása egy újabb halasztás után kétezerhuszonhét november elsején lép hatályba.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T10:00:16.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Iceland’s Parliament Approves Golden Circle Nature Pass",
-     "url": "https://www.icelandreview.com/news/iceland-golden-circle-nature-pass-approved-december-2026/",
-     "published": "2026-12-23T10:00:16.000Z"
     }
    ]
   }
