@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "AT",
- "generatedAt": "2026-12-26T07:13:56.548Z",
- "translatedAt": "2026-12-26T07:13:56.548Z",
+ "generatedAt": "2026-12-27T21:00:48.604Z",
+ "translatedAt": "2026-12-27T21:00:48.604Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -63,6 +63,63 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-13b79c59b6",
+   "titleHu": "Hacker-támadás érte az Osztrák Szabadságpártot",
+   "summaryHu": "Egy felhőszolgáltató elleni támadás miatt hírlevél-feliratkozók e-mail-címei szivároghattak ki.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T14:35:04.000Z",
+   "reports": [
+    {
+     "outlet": "at-presse",
+     "title": "FPÖ wurde indirekt Opfer eines Hackerangriffs",
+     "url": "https://www.diepresse.com/41578871/fpoe-wurde-indirekt-opfer-eines-hackerangriffs",
+     "published": "2026-12-27T14:35:04.000Z"
+    },
+    {
+     "outlet": "at-kurier",
+     "title": "FPÖ wurde Opfer von Hacker-Angriff: Newsletter betroffen",
+     "url": "https://kurier.at/politik/inland/fpoe-hacker-angriff/403215560",
+     "published": "2026-12-27T13:51:23.000Z"
+    },
+    {
+     "outlet": "at-oonachrichten",
+     "title": "FP� wurde indirekt Opfer eines Hacker-Angriffs",
+     "url": "https://www.nachrichten.at/politik/innenpolitik/fpoe-wurde-indirekt-opfer-eines-hacker-angriffs;art385,4244851#ref=rss",
+     "published": "2026-12-27T14:23:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a649b89844",
+   "titleHu": "Johanna Mikl-Leitner elvetette az előrehozott választást",
+   "summaryHu": "Az alsó-ausztriai tartományfőnök a gazdasági helyszínre és az új munkahelyekre való összpontosítást sürgette a kormánynál.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T08:04:12.000Z",
+   "reports": [
+    {
+     "outlet": "at-presse",
+     "title": "Mikl-Leitner: „Keine Neuwahl, sondern Konzentration auf Wirtschaftsstandort und neue Jobs“",
+     "url": "https://www.diepresse.com/41578429/mikl-leitner-keine-neuwahl-sondern-konzentration-auf-wirtschaftsstandort-und-neue-jobs",
+     "published": "2026-12-27T08:04:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-56d5ffcb7d",
+   "titleHu": "Új börtön építését szorgalmazzák az alsó-ausztriai intézetben",
+   "summaryHu": "René Zeitlberger igazgatóhelyettes több igazságügyi őrt és új büntetés-végrehajtási intézetet követelt a zsúfoltság miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T15:25:14.000Z",
+   "reports": [
+    {
+     "outlet": "at-presse",
+     "title": "Zu viele Häftlinge, zu wenig Wachpersonal: „Man wird um einen Gefängnisneubau nicht herumkommen“ [premium]",
+     "url": "https://www.diepresse.com/41559436/zu-viele-haeftlinge-zu-wenig-wachpersonal-man-wird-um-einen-gefaengnisneubau-nicht-herumkommen",
+     "published": "2026-12-26T15:25:14.000Z"
+    }
+   ]
+  },
   {
    "id": "s-c08495307c",
    "titleHu": "Két hónap múlva választások Karintiában",
@@ -159,183 +216,6 @@
      "title": "Was die neue Teilhabekarte ist und wer sie bekommt",
      "url": "https://www.kleinezeitung.at/artikel/41576409/was-die-neue-teilhabekarte-ist-und-wer-sie-bekommt",
      "published": "2026-12-25T05:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0548895e64",
-   "titleHu": "Csökkentek a közvetlen szövetségi támogatások",
-   "summaryHu": "A 2025-ös évben összesen 10,5 milliárd euró közvetlen támogatást fizettek ki, ami 2,1 milliárd euróval kevesebb a 2024-es összegnél.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T13:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "at-oonachrichten",
-     "title": "2,1 Milliarden weniger: Direkte Bundesf�rderungen gingen 2025 zur�ck",
-     "url": "https://www.nachrichten.at/politik/innenpolitik/21-milliarden-weniger-direkte-bundesfoerderungen-gingen-2025-zurueck;art385,4244417#ref=rss",
-     "published": "2026-12-24T13:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1d0ea9a0e0",
-   "titleHu": "Óvodareformot tervez a szövetségi kormány",
-   "summaryHu": "A törvényjavaslat értelmében 2027 szeptemberétől kötelezővé válna a második óvodai év, valamint kisebb csoportokat és jobb ellátási arányokat vezetnének be.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T10:13:32.000Z",
-   "reports": [
-    {
-     "outlet": "at-oonachrichten",
-     "title": "Kindergarten-Reform: Was sich ab September 2027 �ndern soll",
-     "url": "https://www.nachrichten.at/politik/innenpolitik/kindergarten-reform-was-sich-ab-september-2027-aendern-soll;art385,4244589#ref=rss",
-     "published": "2026-12-24T10:13:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dcac13b30b",
-   "titleHu": "Változhatnak az orvosi képzés felvételi szabályai",
-   "summaryHu": "Külső szakértők vizsgálják meg, hogy összeegyeztethető-e az uniós joggal az a terv, amely előnyben részesítené a felvételin azokat, akik a kötegészségügyben való munkát vállalnak.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T09:29:26.000Z",
-   "reports": [
-    {
-     "outlet": "at-presse",
-     "title": "Ärzte für die Kassenmedizin: Sollen sie es beim Medizin-Aufnahmetest leichter haben?",
-     "url": "https://www.diepresse.com/41576892/aerzte-fuer-die-kassenmedizin-sollen-sie-es-beim-medizin-aufnahmetest-leichter-haben",
-     "published": "2026-12-24T08:29:46.000Z"
-    },
-    {
-     "outlet": "at-standard",
-     "title": "Reformpartnerschaft: Prüfung von \"Solidarbeitrag\" nach Medizinstudium",
-     "url": "https://www.derstandard.at/story/3000000355849/reformpartnerschaft-pr252fung-von-solidarbeitrag-nach-medizinstudium?ref=rss",
-     "published": "2026-12-24T08:05:17.000Z"
-    },
-    {
-     "outlet": "at-kurier",
-     "title": "Reformpartnerschaft: Prüfung von „Solidarbeitrag“ nach Medizinstudium",
-     "url": "https://kurier.at/politik/inland/reformpartnerschaft-pruefung-von-solidarbeitrag-nach-medizinstudium/403215387",
-     "published": "2026-12-24T09:29:26.000Z"
-    },
-    {
-     "outlet": "at-oonachrichten",
-     "title": "�sterreich plant �nderungen beim Aufnahmetest f�r Mediziner",
-     "url": "https://www.nachrichten.at/politik/innenpolitik/oesterreich-plant-aenderungen-beim-aufnahmetest-fuer-mediziner;art385,4244569#ref=rss",
-     "published": "2026-12-24T06:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d15239ba3c",
-   "titleHu": "További bírói és ügyészi álláshelyeket hozna létre Anna Sporrer",
-   "summaryHu": "Az igazságügyi miniszter átcsoportosítások útján teremtene új tervezett álláshelyeket 2028-ig.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-24T06:58:20.000Z",
-   "reports": [
-    {
-     "outlet": "at-kleine",
-     "title": "Sporrer will weitere Planstellen durch Umschichtung schaffen",
-     "url": "https://www.kleinezeitung.at/artikel/41576849/sporrer-will-weitere-planstellen-durch-umschichtung-schaffen",
-     "published": "2026-12-24T04:03:35.000Z"
-    },
-    {
-     "outlet": "at-orf",
-     "title": "Sporrer: Weitere Umschichtungen von Planstellen",
-     "url": "https://orf.at/stories/3451921/",
-     "published": "2026-12-24T06:58:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-150a7c9734",
-   "titleHu": "Begutachtás alá került az egészségügyi reform törvényi szabályozása",
-   "summaryHu": "A négyhetes véleményezési határidő január 18-ig tart.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T17:50:46.000Z",
-   "reports": [
-    {
-     "outlet": "at-presse",
-     "title": "Gesetzliche Bestimmungen für Gesundheitsreform nun in Begutachtung",
-     "url": "https://www.diepresse.com/41576712/gesetzliche-bestimmungen-fuer-gesundheitsreform-nun-in-begutachtung",
-     "published": "2026-12-23T17:50:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8d8a4eca13",
-   "titleHu": "Éves mérleget vont a kormánypvezetés a minisztertanács ülésén",
-   "summaryHu": "Az ülés Andreas Babler számára az utolsó lehetett aktuális miniszterelnök-helyettesi funkciójában.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T16:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "at-presse",
-     "title": "Bablers letzter Ministerrat als Vizekanzler? Regierungsspitzen ziehen Jahresbilanz [premium]",
-     "url": "https://www.diepresse.com/41574312/bablers-letzter-ministerrat-als-vizekanzler-regierungsspitzen-ziehen-jahresbilanz",
-     "published": "2026-12-23T11:27:56.000Z"
-    },
-    {
-     "outlet": "at-oonachrichten",
-     "title": "Andreas Babler nahm Abschied vom Ministerrat",
-     "url": "https://www.nachrichten.at/politik/innenpolitik/andreas-babler-nahm-abschied-vom-ministerrat;art385,4244400#ref=rss",
-     "published": "2026-12-23T16:15:00.000Z"
-    },
-    {
-     "outlet": "at-tirolertageszeitung",
-     "title": "Warten auf die rote Bescherung: So war Bablers letzter Ministerrat",
-     "url": "https://www.tt.com/artikel/30949782/warten-auf-die-rote-bescherung-so-war-bablers-letzter-ministerrat",
-     "published": "2026-12-23T12:14:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0a00a0fd36",
-   "titleHu": "Georg Dornauer illegális szabadidő-lakások legalizálását javasolja",
-   "summaryHu": "A meglévő státuszquo befagyasztását és határidőhöz kötött legalizálását szorgalmazza egy lakhatási adó bevezetésével.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T12:33:51.000Z",
-   "reports": [
-    {
-     "outlet": "at-tirolertageszeitung",
-     "title": "Dornauer will illegale Freizeitwohnsitze legalisieren: „Schluss mit Dauerkontrollen“",
-     "url": "https://www.tt.com/artikel/30949784/dornauer-will-illegale-freizeitwohnsitze-legalisieren-schluss-mit-dauerkontrollen",
-     "published": "2026-12-23T12:33:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2c515a3dfb",
-   "titleHu": "Megegyezett a koalíció a bírósági tisztviselők pótlékáról",
-   "summaryHu": "A mintegy hétszáz érintett különben jelentős jövedelemveszteséget szenvedett volna el.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T12:18:13.000Z",
-   "reports": [
-    {
-     "outlet": "at-kurier",
-     "title": "Koalition einigt sich doch noch auf Zulage für Rechtspfleger",
-     "url": "https://kurier.at/politik/inland/koalition-rechtspfleger-ergaenzungszulage/403215216",
-     "published": "2026-12-23T12:18:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-678336b957",
-   "titleHu": "Kétmilliárd euróval csökkentek a szövetségi támogatások 2025-ben",
-   "summaryHu": "A közvetlen támogatások 16,5 százalékkal estek vissza a 2024-es évhez képest. Az indirekt támogatások kismértékben emelkedtek.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-23T08:50:06.000Z",
-   "reports": [
-    {
-     "outlet": "at-kurier",
-     "title": "Förderungsbericht: 2 Milliarden Euro weniger Bundesförderungen 2025",
-     "url": "https://kurier.at/politik/inland/foerderungsbericht-bundesfoerderungen-marterbauer-2025/403215090",
-     "published": "2026-12-23T06:41:57.000Z"
-    },
-    {
-     "outlet": "at-presse",
-     "title": "Förderungen sind 2025 deutlich gesunken - aber es gibt mehrere Schönheitsfehler",
-     "url": "https://www.diepresse.com/41574484/foerderungen-sind-2025-deutlich-gesunken-aber-es-gibt-mehrere-schoenheitsfehler",
-     "published": "2026-12-23T08:50:06.000Z"
     }
    ]
   }

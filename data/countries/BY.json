@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BY",
- "generatedAt": "2026-12-26T14:27:04.696Z",
- "translatedAt": "2026-12-26T14:27:04.696Z",
+ "generatedAt": "2026-12-27T21:00:48.604Z",
+ "translatedAt": "2026-12-27T21:00:48.604Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -28,6 +28,63 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-50d12eaabf",
+   "titleHu": "Új katonai intézet jön létre Fehéroroszországban",
+   "summaryHu": "Viktor Hrenyin védelmi miniszter bejelentése szerint a tisztképzés fejlesztése érdekében új intézetet alapítanak.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T19:48:00.000Z",
+   "reports": [
+    {
+     "outlet": "by-zerkalo",
+     "title": "«Требуется подготовка офицеров». В Беларуси появится новый военный институт",
+     "url": "https://news.zerkalo.io/economics/143543.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
+     "published": "2026-12-27T18:44:00.000Z"
+    },
+    {
+     "outlet": "by-charter97",
+     "title": "Режим Лукашенко взялся за усиленную подготовку офицеров",
+     "url": "https://charter97.org/ru/news/2026/12/27/710282/",
+     "published": "2026-12-27T19:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-cfdaa6f0fd",
+   "titleHu": "Büntetőeljárás indul egy minszki férfi ellen, aki orosz webáruházból vett lőfegyvert",
+   "summaryHu": "A 45 éves férfi olyan raktárkészletből vásárolt revolver, amelyet Fehéroroszországban tűzfegyvernek minősítenek, noha Oroszországban szabadon árusítanak.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T14:59:29.000Z",
+   "reports": [
+    {
+     "outlet": "by-reformnews",
+     "title": "Минчанина будут судить за покупку револьвера на российском маркетплейсе",
+     "url": "https://reform.news/minchanina-budut-sudit-za-pokupku-revolvera-na-rossijskom-marketplejse/",
+     "published": "2026-12-27T14:59:29.000Z"
+    },
+    {
+     "outlet": "by-zerkalo",
+     "title": "«Товар конструктивно схож с оружием». Минчанин купил револьвер на маркетплейсе и попал под уголовное дело",
+     "url": "https://news.zerkalo.io/accidents/143533.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
+     "published": "2026-12-27T14:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8b1dad8a8e",
+   "titleHu": "Korlátoznák a kettős állampolgárságot Lettországban a fehérorosz és orosz gyermekek számára",
+   "summaryHu": "Jānis Dombrava belügyminiszter törvénymódosítási javaslatot nyújtott be a Szeim jogi bizottságához.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-27T12:44:23.000Z",
+   "reports": [
+    {
+     "outlet": "by-reformnews",
+     "title": "В Латвии предложили ограничить для детей двойное гражданство с Беларусью и Россией",
+     "url": "https://reform.news/v-latvii-predlozhili-ogranichit-dlja-detej-dvojnoe-grazhdanstvo-s-belarusju-i-rossiej/",
+     "published": "2026-12-27T12:44:23.000Z"
+    }
+   ]
+  },
   {
    "id": "s-61162cfb22",
    "titleHu": "Belarusz megfigyelők a szerbiai elnökválasztáson",
@@ -190,132 +247,6 @@
      "title": "Дом у Вячи, принадлежащий Виктору Бабарико, продали на аукционе",
      "url": "https://reform.news/dom-u-vjachi-prinadlezhashhij-viktoru-babariko-prodali-na-aukcione/",
      "published": "2026-12-25T09:38:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e1bc8e51d2",
-   "titleHu": "Csökkent az átlagfizetés novemberben Belaruszban",
-   "summaryHu": "A Belstat jelentése szerint a novemberi átlagbér 36,4 rubbbal csökkent, így az adózás előtti összeg 3083,5 rubel lett.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T08:12:13.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "Средняя зарплата в ноябре снизилась на 36,4 рубля",
-     "url": "https://reform.news/srednjaja-zarplata-v-nojabre-snizilas-na-36-4-rublja/",
-     "published": "2026-12-24T08:12:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0e9a247a07",
-   "titleHu": "Milliókért adtak el hamis gyémántokat és aranyat Belaruszban",
-   "summaryHu": "A nyomozás adatai szerint egy 62 éves férfi által irányított csoport 1,66 millió rubelt csalt ki állampolgároktól afrikai drágakövek ürügyén.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-24T07:45:02.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "Группа мошенников продала беларусам африканских алмазов и золота на 1,66 млн рублей",
-     "url": "https://reform.news/gruppa-moshennikov-prodala-belarusam-afrikanskih-almazov-i-zolota-na-1-66-mln-rublej/",
-     "published": "2026-12-24T07:07:18.000Z"
-    },
-    {
-     "outlet": "by-belta",
-     "title": "Афера с \"африканскими алмазами\": подробности масштабной мошеннической схемы раскрыли следователи",
-     "url": "https://belta.by/incident/view/afera-s-afrikanskimi-almazami-podrobnosti-masshtabnoj-moshennicheskoj-shemy-raskryli-sledovateli-817117-2026/",
-     "published": "2026-12-24T07:45:02.000Z"
-    },
-    {
-     "outlet": "by-zerkalo",
-     "title": "Алмазы из Индии выдавали за африканские, а инвесторам обещали золотые горы. В Беларуси раскрыли необычную аферу на миллионы",
-     "url": "https://news.zerkalo.io/accidents/143371.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-24T06:55:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cb5bda6582",
-   "titleHu": "Vesztegetés miatt tartóztattak le három vezetőt egy mogilevi holdingnál",
-   "summaryHu": "A belarusz belügyminisztérium közlése szerint három, 40 és 44 év közötti vezető kenőpénzeket fogadott el építési szerződésekért és gépbérlésekért cserébe.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T07:14:23.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "Схема с откатами проработала в могилевском холдинге три года",
-     "url": "https://reform.news/shema-s-otkatami-prorabotala-v-mogilevskom-holdinge-tri-goda/",
-     "published": "2026-12-24T05:17:20.000Z"
-    },
-    {
-     "outlet": "by-belta",
-     "title": "Подряды за вознаграждение. В Могилевской области выявили системную деловую коррупцию в крупном холдинге",
-     "url": "https://belta.by/incident/view/podrjady-za-voznagrazhdenie-v-mogilevskoj-oblasti-vyjavili-sistemnuju-delovuju-korruptsiju-v-krupnom-817111-2026/",
-     "published": "2026-12-24T07:14:23.000Z"
-    },
-    {
-     "outlet": "by-zerkalo",
-     "title": "Трех работников госхолдинга задержали за взятки на 345 тысяч рублей",
-     "url": "https://news.zerkalo.io/accidents/143363.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-24T05:34:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-548c621fd3",
-   "titleHu": "Nőtt a lengyel társadalombiztosításnál regisztrált belaruszok száma",
-   "summaryHu": "November végén 147 797 belarusz állampolgár szerepelt a lengyel társadalombiztosítási rendszer nyilvántartásában.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T07:06:28.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "Число беларусов, зарегистрированных в польском соцстрахе, выросло в ноябре",
-     "url": "https://reform.news/chislo-belarusov-zaregistrirovannyh-v-polskom-socstrahe-vyroslo-v-nojabre/",
-     "published": "2026-12-24T07:06:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f959d60a5b",
-   "titleHu": "Újabb holttestcsere lesz Oroszország és Ukrajna között Belaruszban",
-   "summaryHu": "Belarusz területén eddig mintegy nyolcvan alkalommal hajtottak végre halott katonák cseréjét.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-24T06:55:14.000Z",
-   "reports": [
-    {
-     "outlet": "by-belta",
-     "title": "В Беларуси пройдет очередной обмен телами погибших военнослужащих между Россией и Украиной",
-     "url": "https://belta.by/society/view/v-belarusi-projdet-ocherednoj-obmen-telami-pogibshih-voennosluzhaschih-mezhdu-rossiej-i-ukrainoj-817107-2026/",
-     "published": "2026-12-24T06:55:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3b77579364",
-   "titleHu": "Ukrán külügyminiszter: Orosz rakéták repültek át Belarusz légterén",
-   "summaryHu": "Andrij Szibija ukrán külügyminiszter szerint az Ukrajna elleni masszív légitámadás során orosz rakéták haladtak át Belarusz felett.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-24T06:09:37.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "Сибига: Российские ракеты пролетели через воздушное пространство Беларуси",
-     "url": "https://reform.news/sibiga-rossijskie-rakety-proleteli-cherez-vozdushnoe-prostranstvo-belarusi/",
-     "published": "2026-12-24T05:53:23.000Z"
-    },
-    {
-     "outlet": "by-zerkalo",
-     "title": "«Даже не утруждают себя тем, чтобы облетать ее воздушное пространство». Глава МИД Украины обвинил РФ в «неуважении» к Беларуси",
-     "url": "https://news.zerkalo.io/economics/143365.html?utm_campaign=news-feed&#x26;utm_medium=rss&#x26;utm_source=rss-news",
-     "published": "2026-12-24T05:59:00.000Z"
-    },
-    {
-     "outlet": "by-charter97",
-     "title": "Сибига: Лукашенко ответит за ракеты РФ над Беларусью",
-     "url": "https://charter97.org/ru/news/2026/12/24/709966/",
-     "published": "2026-12-24T06:09:37.000Z"
     }
    ]
   }
