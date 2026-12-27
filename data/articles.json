@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-26T22:44:41.680Z",
+ "generatedAt": "2026-12-27T02:27:52.600Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -322,7 +322,12 @@
    "group": "world"
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "id": "telex",
+   "error": "HTTP 403"
+  }
+ ],
  "stories": [
   {
    "id": "s-d8d864605e",
@@ -335,7 +340,7 @@
     {
      "outlet": "index",
      "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
-     "url": "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
+     "url": "http://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
      "published": "2026-12-25T15:39:00.000Z",
      "author": "Balogh Gábor"
     },
@@ -507,6 +512,29 @@
    }
   },
   {
+   "id": "s-3c2349a357",
+   "group": "hu",
+   "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
+   "latest": "2026-12-26T19:11:00.000Z",
+   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
+     "url": "https://hvg.hu/360/20261226_hvg-2026-kronikaja-magyarorszag-5-resz-trafikmutyi-vagyonado-nojogi-intezkedesek-ugynokaktak",
+     "published": "2026-12-26T06:00:00.000Z"
+    },
+    {
+     "outlet": "index",
+     "title": "Magyar Péter: Reszkessetek, magyar betörők!",
+     "url": "http://index.hu/belfold/2026/12/26/magyar-peter-karacsony-video-reszkessetek-betorok/",
+     "published": "2026-12-26T19:11:00.000Z",
+     "author": "Lendvai András"
+    }
+   ]
+  },
+  {
    "id": "s-47c11db83c",
    "group": "hu",
    "title": "🎄 Bóka János: Megvagyunk, itt vagyunk, és a Fidesz-frakció egyre jobban néz ki",
@@ -522,16 +550,9 @@
      "author": "Bódog Bálint"
     },
     {
-     "outlet": "telex",
-     "title": "Bóka János: A Fidesz frakciója egyre jobban néz ki",
-     "url": "https://telex.hu/belfold/2026/12/26/boka-janos-2027-fidesz-igazsag-eve",
-     "published": "2026-12-26T09:21:04.000Z",
-     "author": "Kovács Pál"
-    },
-    {
      "outlet": "index",
      "title": "Bóka János szerint egyre jobban néz ki a Fidesz-frakció",
-     "url": "https://index.hu/belfold/2026/12/26/boka-janos-karacsony-kerdezz-felelek-fidesz-frakcio-bejgli-szaloncukor-halaszle/",
+     "url": "http://index.hu/belfold/2026/12/26/boka-janos-karacsony-kerdezz-felelek-fidesz-frakcio-bejgli-szaloncukor-halaszle/",
      "published": "2026-12-26T17:05:00.000Z",
      "author": "Szántó Dávid István"
     }
@@ -585,29 +606,6 @@
    }
   },
   {
-   "id": "s-3c2349a357",
-   "group": "hu",
-   "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
-   "latest": "2026-12-26T19:11:00.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hvg",
-     "title": "Magyar Péter „államosítaná az egészet”, Ókovács uralma véget ért, a leggazdagabbakat meg vagyonadóval sújtják – 2026 végén is záporoztak a hírek",
-     "url": "https://hvg.hu/360/20261226_hvg-2026-kronikaja-magyarorszag-5-resz-trafikmutyi-vagyonado-nojogi-intezkedesek-ugynokaktak",
-     "published": "2026-12-26T06:00:00.000Z"
-    },
-    {
-     "outlet": "index",
-     "title": "Magyar Péter: Reszkessetek, magyar betörők!",
-     "url": "https://index.hu/belfold/2026/12/26/magyar-peter-karacsony-video-reszkessetek-betorok/",
-     "published": "2026-12-26T19:11:00.000Z",
-     "author": "Lendvai András"
-    }
-   ]
-  },
-  {
    "id": "s-8337ff5549",
    "group": "hu",
    "title": "Kőkemény kritika: így akarja Oroszország belülről szétverni Európát, Németországban felbukkant az „ötödik hadoszlop”",
@@ -627,23 +625,6 @@
      "url": "https://444.hu/2026/12/26/andrij-melnik-szerint-az-afd-putyin-otodik-hadoszlopa-nemetorszagban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
      "published": "2026-12-26T13:43:26.000Z",
      "author": "Herczeg Márk"
-    }
-   ]
-  },
-  {
-   "id": "s-dfbb7d6a62",
-   "group": "hu",
-   "title": "A jingle bellsező extábornok, az influenszergeneráció és a botránycsinálást az EP-be exportáló képviselők",
-   "latest": "2026-12-26T19:57:16.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "A jingle bellsező extábornok, az influenszergeneráció és a botránycsinálást az EP-be exportáló képviselők",
-     "url": "https://telex.hu/kulfold/2026/12/26/europai-parlament-kepviselok-fiatalok-volt-kormanyfok-botranyok-gyujtes",
-     "published": "2026-12-26T19:57:16.000Z",
-     "author": "Szántó-Nagy Bálint"
     }
    ]
   },
@@ -816,35 +797,18 @@
    ]
   },
   {
-   "id": "s-91abfd632d",
+   "id": "s-356b1895b6",
    "group": "hu",
    "title": "Magyar Péter elárulta, miket olvasott a pénteken megjelent karácsonyi videójában",
    "latest": "2026-12-26T17:07:00.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Magyar Péter elárulta, miket olvasott a pénteken megjelent karácsonyi videójában",
-     "url": "https://index.hu/belfold/2026/12/26/magyar-peter-karacsony-konyvek-festmeny-fenyo-gyorgy-kandallo/",
+     "url": "http://index.hu/belfold/2026/12/26/magyar-peter-karacsony-konyvek-festmeny-fenyo-gyorgy-kandallo/",
      "published": "2026-12-26T17:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-50648e704a",
-   "group": "hu",
-   "title": "Iszlamista fegyveresek öltek meg 56 csádi katonát",
-   "latest": "2026-12-26T16:53:16.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Iszlamista fegyveresek öltek meg 56 csádi katonát",
-     "url": "https://telex.hu/kulfold/2026/12/26/csad-56-halott-osszecsapasok-boko-haram",
-     "published": "2026-12-26T16:53:16.000Z",
-     "author": "Weiler Vilmos"
     }
    ]
   },
@@ -1221,17 +1185,17 @@
    ]
   },
   {
-   "id": "s-05ec63c726",
+   "id": "s-20cb67da46",
    "group": "hu",
    "title": "Tapasztó Orsi levelet írt Magyar Péternek: Ha ég a ház, nem elég a jövő évi tűzvédelmi terven dolgozni",
    "latest": "2026-12-26T12:17:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Tapasztó Orsi levelet írt Magyar Péternek: Ha ég a ház, nem elég a jövő évi tűzvédelmi terven dolgozni",
-     "url": "https://index.hu/belfold/2026/12/26/tapaszto-orsi-magyar-peter-gyermekvedelem/",
+     "url": "http://index.hu/belfold/2026/12/26/tapaszto-orsi-magyar-peter-gyermekvedelem/",
      "published": "2026-12-26T12:17:00.000Z"
     }
    ]
@@ -1301,23 +1265,6 @@
    ]
   },
   {
-   "id": "s-d772dd0a2b",
-   "group": "hu",
-   "title": "Magyar Péter karácsonyra megígérte, hogy ő is törekedni fog a nyugodtabb kommunikációra",
-   "latest": "2026-12-26T11:08:13.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Magyar Péter karácsonyra megígérte, hogy ő is törekedni fog a nyugodtabb kommunikációra",
-     "url": "https://telex.hu/belfold/2026/12/26/magyar-peter-szily-nora-interju-miniszterelnok",
-     "published": "2026-12-26T11:08:13.000Z",
-     "author": "Flachner Balázs"
-    }
-   ]
-  },
-  {
    "id": "s-301f527d94",
    "group": "hu",
    "title": "Magyar Péter: fényévekre vagyunk a korábbi világtól",
@@ -1334,34 +1281,17 @@
    ]
   },
   {
-   "id": "s-10c05d5c57",
-   "group": "hu",
-   "title": "Magyar Pétert meglepték a karácsonyi élőzését követő indulatok, ezért inkább megosztotta, mit olvasott",
-   "latest": "2026-12-26T09:56:05.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Magyar Pétert meglepték a karácsonyi élőzését követő indulatok, ezért inkább megosztotta, mit olvasott",
-     "url": "https://telex.hu/zacc/2026/12/26/magyar-peter-konyvek-olvasas-karacsony-elo-kozvetites",
-     "published": "2026-12-26T09:56:05.000Z",
-     "author": "Kovács Pál"
-    }
-   ]
-  },
-  {
-   "id": "s-609a281e84",
+   "id": "s-291620210e",
    "group": "hu",
    "title": "Magyar Péter: Elveszítettem azt a szabadságot, amely egyébként szép volt ebben az elég összetett és nehéz feladatban",
    "latest": "2026-12-26T09:16:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Magyar Péter: Elveszítettem azt a szabadságot, amely egyébként szép volt ebben az elég összetett és nehéz feladatban",
-     "url": "https://index.hu/belfold/2026/12/26/magyar-peter-szily-nora-interju-karacsony/",
+     "url": "http://index.hu/belfold/2026/12/26/magyar-peter-szily-nora-interju-karacsony/",
      "published": "2026-12-26T09:16:00.000Z",
      "author": "Szántó Dávid István"
     }
@@ -1385,36 +1315,19 @@
    ]
   },
   {
-   "id": "s-cf543eab2d",
+   "id": "s-ff8c3a4a6a",
    "group": "hu",
    "title": "Két budapesti kórházba látogatott el karácsony napján a Ruszin-Szendi Romulusz",
    "latest": "2026-12-26T07:38:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Két budapesti kórházba látogatott el karácsony napján a Ruszin-Szendi Romulusz",
-     "url": "https://index.hu/belfold/2026/12/26/ruszin-szendi-romulusz-karacsony-honvedelmi-miniszter-korhaz-peterfy-sandor-utcai-korhaz-unnepek-latogatas/",
+     "url": "http://index.hu/belfold/2026/12/26/ruszin-szendi-romulusz-karacsony-honvedelmi-miniszter-korhaz-peterfy-sandor-utcai-korhaz-unnepek-latogatas/",
      "published": "2026-12-26T07:38:00.000Z",
      "author": "Gerák Zoltán"
-    }
-   ]
-  },
-  {
-   "id": "s-44b8d9c471",
-   "group": "hu",
-   "title": "Orosz repülő hatolhatott be pénteken a finn légtérbe, vizsgálat indult",
-   "latest": "2026-12-26T07:36:44.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "telex",
-     "title": "Orosz repülő hatolhatott be pénteken a finn légtérbe, vizsgálat indult",
-     "url": "https://telex.hu/kulfold/2026/12/26/finnorszag-vizsgalat-repulogep-oroszorszag-orosz-ukran-haboru",
-     "published": "2026-12-26T07:36:44.000Z",
-     "author": "Flachner Balázs"
     }
    ]
   },
@@ -1509,34 +1422,34 @@
    ]
   },
   {
-   "id": "s-e812fa99b0",
+   "id": "s-dbcc1da043",
    "group": "hu",
    "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
    "latest": "2026-12-25T18:46:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
-     "url": "https://index.hu/belfold/2026/12/25/schiffer-andras-evertekelo-kozelkep/",
+     "url": "http://index.hu/belfold/2026/12/25/schiffer-andras-evertekelo-kozelkep/",
      "published": "2026-12-25T18:46:00.000Z",
      "author": "Balogh Gábor"
     }
    ]
   },
   {
-   "id": "s-d12d2870b3",
+   "id": "s-690ecd79e0",
    "group": "hu",
    "title": "Újra megnyitották a cigándi tározó zsilipjét, 1,5 millió köbméter vizet juttatnak a tájba",
    "latest": "2026-12-25T18:13:00.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Újra megnyitották a cigándi tározó zsilipjét, 1,5 millió köbméter vizet juttatnak a tájba",
-     "url": "https://index.hu/belfold/2026/12/25/gajdos-laszlo-tisza-vizszint-zsilipnyitas-cigand/",
+     "url": "http://index.hu/belfold/2026/12/25/gajdos-laszlo-tisza-vizszint-zsilipnyitas-cigand/",
      "published": "2026-12-25T18:13:00.000Z",
      "author": "Lendvai András"
     }
@@ -1560,34 +1473,34 @@
    ]
   },
   {
-   "id": "s-29bad7997d",
+   "id": "s-91b143210d",
    "group": "hu",
    "title": "RTL: kamerafelvételek bizonyítják, hogy több nővér is elsétált a haldokló édesanya mellett a Bajcsy-Zsilinszky Kórházban",
    "latest": "2026-12-25T17:52:00.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "RTL: kamerafelvételek bizonyítják, hogy több nővér is elsétált a haldokló édesanya mellett a Bajcsy-Zsilinszky Kórházban",
-     "url": "https://index.hu/belfold/2026/12/25/surgossegi-bajcsy-zsilinszky-korhaz-tragedia-no-halal-noverek-kamerafelvetel/",
+     "url": "http://index.hu/belfold/2026/12/25/surgossegi-bajcsy-zsilinszky-korhaz-tragedia-no-halal-noverek-kamerafelvetel/",
      "published": "2026-12-25T17:52:00.000Z",
      "author": "Lendvai András"
     }
    ]
   },
   {
-   "id": "s-6b9b4f2892",
+   "id": "s-e46b6f17e8",
    "group": "hu",
    "title": "Nem ilyen ajándékra számítottak a felvidéki magyarok: iskoláik felét bezárhatják",
    "latest": "2026-12-25T17:12:00.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Magyarország",
    "reports": [
     {
      "outlet": "index",
      "title": "Nem ilyen ajándékra számítottak a felvidéki magyarok: iskoláik felét bezárhatják",
-     "url": "https://index.hu/belfold/2026/12/25/felvidek-szlovakia-magyarsag-iskolak/",
+     "url": "http://index.hu/belfold/2026/12/25/felvidek-szlovakia-magyarsag-iskolak/",
      "published": "2026-12-25T17:12:00.000Z",
      "author": "Balogh Gábor"
     }
@@ -1606,6 +1519,86 @@
      "title": "Csendes éj",
      "url": "https://hang.hu/marabu/csendes-ej-194902",
      "published": "2026-12-25T17:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6b9553ac67",
+   "group": "hu",
+   "title": "Egy órával a tűzszünet lejárta után Oroszország több csapást is mért Kijevre",
+   "latest": "2026-12-25T16:48:48.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Egy órával a tűzszünet lejárta után Oroszország több csapást is mért Kijevre",
+     "url": "https://hu.euronews.com/2026/12/25/oroszorszag-es-ukrajna-egymast-vadoljak-a-karacsonyi-tuzszunet-megsertesevel",
+     "published": "2026-12-25T16:48:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f60c78c34c",
+   "group": "hu",
+   "title": "Abbasz Aragcsi: „Az amerikai szankciók és nyomás nem kényszerítik megadásra Iránt\"",
+   "latest": "2026-12-25T11:04:11.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Abbasz Aragcsi: „Az amerikai szankciók és nyomás nem kényszerítik megadásra Iránt\"",
+     "url": "https://hu.euronews.com/2026/12/25/abbasz-aragcsi-az-amerikai-szankciok-es-nyomas-nem-kenyszeritik-megadasra-irant",
+     "published": "2026-12-25T11:04:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8c4a9f80c3",
+   "group": "hu",
+   "title": "Európa drága otthonai: 2027-ben szinte mindenhol drágulás, Londonban árcsökkenés",
+   "latest": "2026-12-25T11:00:15.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Európa drága otthonai: 2027-ben szinte mindenhol drágulás, Londonban árcsökkenés",
+     "url": "https://hu.euronews.com/2026/12/25/europa-draga-otthonai-2027-ben-szinte-mindenhol-dragulas-londonban-arcsokkenes",
+     "published": "2026-12-25T11:00:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d84822f399",
+   "group": "hu",
+   "title": "Beindult az elszámológép: Matolcsy, Hankó, Orbán Áron, Seszták és a kiásott milliárdok – ez történt idehaza 2026 őszén",
+   "latest": "2026-12-25T11:00:00.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Beindult az elszámológép: Matolcsy, Hankó, Orbán Áron, Seszták és a kiásott milliárdok – ez történt idehaza 2026 őszén",
+     "url": "https://hvg.hu/360/20261225_hvg-2026-kronikaja-magyarorszag-4-resz",
+     "published": "2026-12-25T11:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ab078e5286",
+   "group": "hu",
+   "title": "Honvédszakszervezet: A korábbi kormány gyakorlatát idézi, ahogy Ruszin-Szendiék eljártak",
+   "latest": "2026-12-25T09:19:06.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "hvg",
+     "title": "Honvédszakszervezet: A korábbi kormány gyakorlatát idézi, ahogy Ruszin-Szendiék eljártak",
+     "url": "https://hvg.hu/itthon/20261225_honvedek-jogallasra-rendelet-tarsadalmi-egyeztetes-alkotmanyellenes-szakszervezet-elegedetlen",
+     "published": "2026-12-25T09:19:06.000Z"
     }
    ]
   },
@@ -1648,7 +1641,7 @@
    "id": "s-db3dde1ede",
    "group": "world",
    "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-   "latest": "2026-12-26T15:43:00.000Z",
+   "latest": "2026-12-26T17:51:00.000Z",
    "firstSeen": "2026-12-26T07:11:53.724Z",
    "category": "Világ",
    "reports": [
@@ -1673,12 +1666,6 @@
      "author": "Olesia Safronova"
     },
     {
-     "outlet": "scmp",
-     "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-     "published": "2026-12-26T02:00:36.000Z"
-    },
-    {
      "outlet": "hindu",
      "title": "Russian missiles target Kyiv after Christmas truce ends",
      "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
@@ -1690,6 +1677,13 @@
      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
      "published": "2026-12-26T09:09:57.000Z",
      "author": "The Associated Press"
+    },
+    {
+     "outlet": "nbc",
+     "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "published": "2026-12-26T11:17:02.000Z",
+     "author": "Freddie Clayton"
     },
     {
      "outlet": "abcnews",
@@ -1734,6 +1728,13 @@
      "title": "Russia resumes strikes on Ukraine as holiday truce ends",
      "url": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
      "published": "2026-12-26T15:43:00.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "published": "2026-12-26T17:51:00.000Z",
+     "author": "Andrew E. Kramer, Lars Dolder"
     }
    ],
    "ai": {
@@ -1812,127 +1813,307 @@
    }
   },
   {
-   "id": "s-f345eca18a",
+   "id": "s-ab77309c84",
    "group": "world",
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "latest": "2026-12-26T21:25:48.000Z",
+   "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
+   "latest": "2026-12-27T00:38:41.000Z",
    "firstSeen": "2026-12-26T22:44:41.680Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "guardian",
-     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-     "published": "2026-12-25T22:54:57.000Z",
-     "author": "Jane Clinton"
+     "outlet": "haaretz",
+     "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
+     "published": "2026-12-26T20:05:33.000Z",
+     "author": "Yaniv Kubovich"
+    },
+    {
+     "outlet": "axios",
+     "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+     "published": "2026-12-26T21:05:49.000Z",
+     "author": "Barak Ravid"
     },
     {
      "outlet": "independent",
-     "title": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html",
-     "published": "2026-12-25T23:48:02.000Z",
-     "author": "Harriette Boucher"
-    },
-    {
-     "outlet": "japantimes",
-     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
-     "published": "2026-12-26T00:31:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-     "published": "2026-12-26T02:33:22.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Suspected Russian plane near Porvoo",
-     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-     "published": "2026-12-26T09:31:29.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T16:48:08.000Z"
-    },
-    {
-     "outlet": "thehill",
-     "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-     "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
-     "published": "2026-12-26T19:39:27.000Z",
-     "author": "Ford McCracken"
+     "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+     "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+     "published": "2026-12-26T21:15:35.000Z",
+     "author": "Sally Abou Aljoud, Abby Sewell"
     },
     {
      "outlet": "aljazeera",
-     "title": "Poland and Finland report new Russian military airspace violations",
-     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-     "published": "2026-12-26T21:25:48.000Z"
+     "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+     "published": "2026-12-26T21:37:24.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+     "published": "2026-12-26T22:24:46.000Z",
+     "author": "Lior Soroka, Mohamad El Chamaa"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+     "published": "2026-12-26T22:26:50.000Z",
+     "author": "Alan Yuhas, Abdi Latif Dahir"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-26T22:32:03.000Z"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+     "published": "2026-12-26T22:40:34.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Israeli military says it struck Hezbollah’s chief of staff",
+     "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+     "published": "2026-12-26T23:51:25.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T00:38:41.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "A NATO erősíti védelmét egy Finnország felett lelőtt rakéta után",
-    "lede": "A NATO erősíteni fogja keleti határainak védelmét, miután Finnországban egy Oroszországból származó rakétát lőttek le.",
+    "headline": "Izraeli légitámadás érte a Hezbollah katonai parancsnokát Libanonban",
+    "lede": "Az izraeli hadsereg légitámadást hajtott végre Libanonban, amelynek célpontja a Hezbollah katonai vezetője volt.",
     "framing": "same",
-    "why": "A NATO a keleti határ menti biztonság fokozásáról döntött a légtérsértések miatt.",
     "terms": [
      {
-      "term": "főtitkár",
-      "surface": "főtitkár",
-      "explanation": "Egy nemzetközi szervezet vagy párt élén álló vezető tisztségviselő.",
-      "inContext": "Mark Rutte, a NATO főtitkára nyilatkozott az incidensről.",
-      "example": "A szervezet adminisztratív irányítója."
+      "term": "vezérkari főnök",
+      "surface": "vezérkari főnök",
+      "explanation": "A fegyveres erők legmagasabb rangú katonai vezetője, aki a hadműveleteket irányítja.",
+      "inContext": "Bilal Abu Issa töltötte be a Hezbollah vezérkari főnöki tisztét a támadás idején.",
+      "example": "A hadsereg vezérkari főnöke irányítja a katonai egységek mindennapi munkáját."
      }
     ],
     "background": [
      {
-      "text": "Porvoo Finnország második legrégibb városa.",
+      "text": "A Hezbollah libanoni székhelyű, síita iszlamista politikai és katonai szervezet.",
       "kind": "wikipedia",
-      "title": "Porvoo",
-      "url": "https://hu.wikipedia.org/wiki/Porvoo"
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+     },
+     {
+      "text": "A csoport félkatonai szárnyát Dzsihád Tanácsnak nevezik.",
+      "kind": "wikipedia",
+      "title": "Hezbollah",
+      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
      }
     ],
     "body": [
-     "Finnország védelmi minisztériuma bejelentette, hogy egy orosz katonai repülőgépet észleltek a Finn-öböl felett Porvoo déli városa közelében. Az eset néhány órával azután történt, hogy Alexander Stubb elnök közölte: szerdán egy robbanóanyagot szállító orosz rakétát lőttek le az ország középső része felett. A finn légierő biztonságosan elfogta a veszélyt.",
-     "Mark Rutte, a katonai szövetség főtitkára veszélyes incidensnek nevezte a történteket."
+     "Az izraeli fegyveres erők közlése szerint a támadásban Bilal Abu Issát, a szervezet vezérkari főnökét vették célba. A célpont a Hezbollah katonai szárnyának vezetője volt.",
+     "A szervezet nem adott ki azonnali nyilatkozatot a történtekkel kapcsolatban."
     ],
     "views": [
      {
-      "outlet": "bbc",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "outlet": "haaretz",
+      "author": "Yaniv Kubovich",
+      "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
       "sentences": [
-       "Finnország védelmi minisztere kijelentette, hogy komolyan veszik a gyanús területi sérülést, és vizsgálatot indítottak."
+       "A Haaretz jelentése szerint a csapás Libanon északi részén, a Bekaa-völgyben történt, és a hadsereg felkészült a lehetséges válaszlépésekre."
       ]
      },
      {
-      "outlet": "thehill",
-      "author": "Ford McCracken",
-      "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-      "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+      "outlet": "axios",
+      "author": "Barak Ravid",
+      "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
       "sentences": [
-       "A The Hill cikke úgy fogalmaz, hogy európai vezetők állnak Finnország mögött, amely az első ilyen incursion az országban."
+       "Az Axios cikkéből kiderül, hogy ez a legjelentősebb akció az új izraeli kormány hivatalbavalépése óta, és Bilal Abu Issa 2025 novemberében vette át a katonai szárny irányítását."
       ]
      },
      {
-      "outlet": "aljazeera",
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "outlet": "independent",
+      "author": "Sally Abou Aljoud, Abby Sewell",
+      "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+      "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
       "sentences": [
-       "Az Al Jazeera jelentése szerint a legfrissebb incidensek aggodalmat keltenek abban a tekintetben, hogy a háború átterjedhet a NATO-országokra."
+       "A The Independent úgy írja, hogy a támadás a Mount Lebanon területén, Bejrút közelében zajlott, ami a fővároshoz eddig a legközelebbi akció volt az elmúlt hónapokban."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "sentences": [
+       "A libanoni biztonsági források legalább egy halálos áldozatról számoltak be, és további áldozatok lehetőségét is jelezték."
       ]
      }
     ],
     "check": {
-     "sentences": 11,
-     "dropped": 1,
+     "sentences": 10,
+     "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T22:45:10.542Z",
+    "generatedAt": "2026-12-27T02:28:45.073Z",
+    "basedOn": 10
+   }
+  },
+  {
+   "id": "s-6c73bd8ab2",
+   "group": "world",
+   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "latest": "2026-12-26T23:31:05.000Z",
+   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "japantimes",
+     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+     "published": "2026-12-26T01:43:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+     "published": "2026-12-26T05:15:53.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "US warship spotted off Cuban coast",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+     "published": "2026-12-26T10:48:12.000Z"
+    },
+    {
+     "outlet": "fox",
+     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+     "published": "2026-12-26T13:32:25.000Z"
+    },
+    {
+     "outlet": "nbc",
+     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+     "published": "2026-12-26T16:37:42.000Z",
+     "author": "Freddie Clayton, Gabrielle Khoriaty"
+    },
+    {
+     "outlet": "time",
+     "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+     "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+     "published": "2026-12-26T16:41:32.000Z",
+     "author": "Rebecca Schneid"
+    },
+    {
+     "outlet": "scmp",
+     "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+     "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+     "published": "2026-12-26T19:13:34.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "US warship spotted off Cuba coast sparks military strike fears",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+     "published": "2026-12-26T23:31:05.000Z",
+     "author": "Leila Miller"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Amerikai hadihajót láttak Kuba partjainál",
+    "lede": "Egy amerikai hadihajót filmeztek le Kuba partjainál, ami feszültséget keltett a térségben.",
+    "framing": "same",
+    "why": "A kubai lakosságot aggodalommal töltik el a katonai események.",
+    "terms": [
+     {
+      "term": "déli parancsnokság",
+      "surface": "déli parancsnokság",
+      "explanation": "Egy katonai szervezet, amely egy adott régióért felelős.",
+      "inContext": "Az amerikai déli parancsnokság irányítja a térségben zajló gyakorlatokat."
+     }
+    ],
+    "body": [
+     "A Hershel Woody Williams nevű hadihajót körülbelül tizenkét kilométerre látták a kubai partoktól. A járművet egy tengerjáró hajóról vették videóra.",
+     "Az amerikai hadsereg tengeri és kétéltű gyakorlatokat hajt végre a térségben."
+    ],
+    "views": [
+     {
+      "outlet": "japantimes",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+      "sentences": [
+       "A The Japan Times szerint a hajó megjelenése felerősítette a katonai csapástól való félelmeket karácsony előtt."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+      "sentences": [
+       "A The Hindu beszámolója szerint a hajókövetési adatok azt mutatták, hogy az amerikai jármű az MS Volendam tengerjáró mellett haladt el.",
+       "A lap jelzése alapján a Reuters archív képek segítségével azonosította a hajó tatját és fedélzetét."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "US warship spotted off Cuban coast",
+      "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+      "sentences": [
+       "A France 24 úgy tudja, hogy a Donald Trump elnök vezette kormányzat korábban már utalt lehetséges katonai lépésekre, de azt nem részletezte, hogyan irányítaná az országot egy sikeres beavatkozás után."
+      ]
+     },
+     {
+      "outlet": "fox",
+      "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+      "sentences": [
+       "A fedélzetén legalább négy helikopter is látható volt.",
+       "A Fox News jelentése szerint a hajót a Playa Covarrubias közelében rögzítették karácsonyeste."
+      ]
+     },
+     {
+      "outlet": "time",
+      "author": "Rebecca Schneid",
+      "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+      "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+      "sentences": [
+       "A TIME cikkében szereplő információ szerint Kuba ENSZ-nagykövete kijelentette, hogy az ország kész megvédeni magát, de diplomatikus megoldásra törekszik."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+      "sentences": [
+       "A washingtoni déli parancsnokság közlése szerint a gyakorlatok a Guantánamo-öböl közelében zajlanak."
+      ]
+     },
+     {
+      "outlet": "independent",
+      "author": "Leila Miller",
+      "title": "US warship spotted off Cuba coast sparks military strike fears",
+      "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+      "sentences": [
+       "A The Independent úgy írja, hogy a feszültség hónapok óta fokozódik Washington intézkedései miatt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 14,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T02:28:57.430Z",
     "basedOn": 8
    }
   },
@@ -2218,6 +2399,124 @@
    }
   },
   {
+   "id": "s-f345eca18a",
+   "group": "world",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "latest": "2026-12-26T21:25:48.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+     "published": "2026-12-25T22:54:57.000Z",
+     "author": "Jane Clinton"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+     "published": "2026-12-26T00:31:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+     "published": "2026-12-26T02:33:22.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Suspected Russian plane near Porvoo",
+     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+     "published": "2026-12-26T09:31:29.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+     "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+     "published": "2026-12-26T19:39:27.000Z",
+     "author": "Ford McCracken"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Poland and Finland report new Russian military airspace violations",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "published": "2026-12-26T21:25:48.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "A NATO erősíti védelmét egy Finnország felett lelőtt rakéta után",
+    "lede": "A NATO erősíteni fogja keleti határainak védelmét, miután Finnországban egy Oroszországból származó rakétát lőttek le.",
+    "framing": "same",
+    "why": "A NATO a keleti határ menti biztonság fokozásáról döntött a légtérsértések miatt.",
+    "terms": [
+     {
+      "term": "főtitkár",
+      "surface": "főtitkár",
+      "explanation": "Egy nemzetközi szervezet vagy párt élén álló vezető tisztségviselő.",
+      "inContext": "Mark Rutte, a NATO főtitkára nyilatkozott az incidensről.",
+      "example": "A szervezet adminisztratív irányítója."
+     }
+    ],
+    "background": [
+     {
+      "text": "Porvoo Finnország második legrégibb városa.",
+      "kind": "wikipedia",
+      "title": "Porvoo",
+      "url": "https://hu.wikipedia.org/wiki/Porvoo"
+     }
+    ],
+    "body": [
+     "Finnország védelmi minisztériuma bejelentette, hogy egy orosz katonai repülőgépet észleltek a Finn-öböl felett Porvoo déli városa közelében. Az eset néhány órával azután történt, hogy Alexander Stubb elnök közölte: szerdán egy robbanóanyagot szállító orosz rakétát lőttek le az ország középső része felett. A finn légierő biztonságosan elfogta a veszélyt.",
+     "Mark Rutte, a katonai szövetség főtitkára veszélyes incidensnek nevezte a történteket."
+    ],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "Finnország védelmi minisztere kijelentette, hogy komolyan veszik a gyanús területi sérülést, és vizsgálatot indítottak."
+      ]
+     },
+     {
+      "outlet": "thehill",
+      "author": "Ford McCracken",
+      "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+      "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+      "sentences": [
+       "A The Hill cikke úgy fogalmaz, hogy európai vezetők állnak Finnország mögött, amely az első ilyen incursion az országban."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera jelentése szerint a legfrissebb incidensek aggodalmat keltenek abban a tekintetben, hogy a háború átterjedhet a NATO-országokra."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 11,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T22:45:10.542Z",
+    "basedOn": 8
+   }
+  },
+  {
    "id": "s-f8ff97e180",
    "group": "world",
    "title": "At least 14 die in retirement home fire in Brazil",
@@ -2264,7 +2563,7 @@
     },
     {
      "outlet": "fox",
-     "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+     "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
      "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
      "published": "2026-12-26T21:17:32.000Z"
     }
@@ -2316,6 +2615,246 @@
    }
   },
   {
+   "id": "s-c45ba2ee51",
+   "group": "world",
+   "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
+   "latest": "2026-12-27T02:05:49.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "kyivindependent",
+     "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
+     "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/",
+     "published": "2026-12-25T11:15:31.000Z",
+     "author": "Yuliia Taradiuk"
+    },
+    {
+     "outlet": "nbc",
+     "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "published": "2026-12-25T11:20:31.000Z",
+     "author": "Freddie Clayton"
+    },
+    {
+     "outlet": "fox",
+     "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+     "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+     "published": "2026-12-25T15:27:46.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Russia restarts strikes across Ukraine",
+     "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+     "published": "2026-12-26T14:18:37.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "published": "2026-12-27T02:05:49.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz támadások indultak Ukrajnában a karácsonyi tűzszünet lejárta után",
+    "lede": "Oroszország újabb támadásokat hajtott végre Ukrajna területén a karácsonyi tűzszünet lejárta után.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A harcoló felek közötti fegyveres küzdelem ideiglenes felfüggesztése.",
+      "inContext": "A kétnapos karácsonyi tűzszünet lejárta után Oroszország újabb támadásokat indított.",
+      "example": "A felek a béketárgyalások idejére háromnapos tűzszünetben állapodtak meg."
+     },
+     {
+      "term": "tüzérség",
+      "surface": "tüzérség",
+      "explanation": "Nehézfegyvereket, például ágyúkat és rakétavetőket használó katonai egység vagy fegyvernem.",
+      "inContext": "Az orosz erők tüzérséget is bevetettek a frontvonal mentén.",
+      "example": "A tüzérség eltalálta az ellenség állásait a hegyekben."
+     }
+    ],
+    "background": [
+     {
+      "text": "Herszon város Ukrajna déli részén, a Dnyeper torkolatánál található, és jelentős kereskedelmi központ.",
+      "kind": "wikipedia",
+      "title": "Herszon",
+      "url": "https://hu.wikipedia.org/wiki/Herszon"
+     },
+     {
+      "text": "A település folyami és tengeri kikötővel is rendelkezik.",
+      "kind": "wikipedia",
+      "title": "Herszon",
+      "url": "https://hu.wikipedia.org/wiki/Herszon"
+     }
+    ],
+    "body": [
+     "A kétnapos karácsonyi fegyverszünet véget ért. Az ukrán fővárost, Kijevet is elérték a rakéta- és dróntámadások. Herszonban egy lakóépületet is találat ért, és országszerte halálos áldozatokról is érkeztek jelentések."
+    ],
+    "views": [
+     {
+      "outlet": "kyivindependent",
+      "author": "Yuliia Taradiuk",
+      "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
+      "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/",
+      "sentences": [
+       "A Kyiv Independent cikke szerint a támadásokban két ember meghalt és tíz megsérült az ország különböző pontjain.",
+       "A helyszínen nyilatkozó egyik lakos arra hívta fel a figyelmet, hogy a fegyverszünet ellenére is folytatódtak a csapások."
+      ]
+     },
+     {
+      "outlet": "nbc",
+      "author": "Freddie Clayton",
+      "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+      "sentences": [
+       "Az NBC News beszámolója arról ír, hogy a harcok felújulása meghiúsította a tűzszünet meghosszabbításával kapcsolatos reményeket."
+      ]
+     },
+     {
+      "outlet": "fox",
+      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+      "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+      "sentences": [
+       "A Fox News úgy tudja, hogy Oroszország és Ukrajna egymást tette felelőssé a dróntámadásokért.",
+       "Volodimir Zelenszkij elnök tájékoztatása alapján az orosz erők drónokat, tüzérséget és lőfegyvereket is bevetettek a frontvonal mentén."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Russia restarts strikes across Ukraine",
+      "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "sentences": [
+       "A France 24 közlése szerint az éjszakai kijevi csapásokban legalább egy ember életét vesztette és tizenhárman megsérültek.",
+       "A jelentés hozzáteszi, hogy Volodimir Zelenszkij az egész ünnepi időszakra kérte volna a fegyvernyugvás meghosszabbítását."
+      ]
+     },
+     {
+      "outlet": "cbs",
+      "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+      "sentences": [
+       "A CBS News a kijevi polgármesterre hivatkozva számolt be a fővárost érő rakétatámadásról."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 14,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T02:28:13.633Z",
+    "basedOn": 5
+   }
+  },
+  {
+   "id": "s-bacffbe693",
+   "group": "world",
+   "title": "Polish army says airspace breached by Russian drone",
+   "latest": "2026-12-26T23:04:00.000Z",
+   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "france24",
+     "title": "Polish army says airspace breached by Russian drone",
+     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "published": "2026-12-26T06:05:34.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Russian drone violates Polish airspace before crashing, officials say",
+     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+     "published": "2026-12-26T20:18:39.000Z",
+     "author": "Lachlan Hyatt"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Poland says Russian drone crashed on its territory",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+     "published": "2026-12-26T22:15:27.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Ukraine-Russia war latest: Poland says Russian drone violated its airspace",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+     "published": "2026-12-26T22:53:09.000Z",
+     "author": "Namita Singh, Alex Croft"
+    },
+    {
+     "outlet": "japantimes",
+     "title": "Poland says Russian drone crashed on its territory",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/poland-russian-drone-crash/",
+     "published": "2026-12-26T23:04:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz drón sértette meg a lengyel légteret szombaton",
+    "lede": "Szombaton orosz drón sértette meg a lengyel légteret a lengyel hadsereg bejelentése szerint.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "légtér",
+      "surface": "légteret",
+      "explanation": "Egy ország felségterülete feletti légréteg, amelybe engedély nélkül tilos belépni.",
+      "inContext": "Az orosz drón szombaton sértette meg a lengyel légteret.",
+      "example": "A repülőgépeknek be kell tartaniuk a kijelölt útvonalakat a légtérben."
+     },
+     {
+      "term": "elektronikus hadviselés",
+      "surface": "elektronikus hadviselési",
+      "explanation": "Olyan katonai tevékenység, amely rádióhullámok és elektronikus eszközök segítségével zavarja meg az ellenséges rendszereket.",
+      "inContext": "Az ukrán légvédelem elektronikus hadviselési intézkedései miatt térhetett el a drón a pályájától.",
+      "example": "A hadsereg elektronikus eszközzel zavarja meg a közeledő drónok jelét."
+     }
+    ],
+    "body": [
+     "Az eset előzményeként Oroszország légitámadásokat hajtott végre Ukrajna fővárosa, Kijev ellen. A lengyel műveleti parancsnokság tájékoztatása alapján az inszert az ukrán légvédelem elektronikus hadviselési intézkedései miatt térhetett el a pályájától."
+    ],
+    "views": [
+     {
+      "outlet": "france24",
+      "title": "Polish army says airspace breached by Russian drone",
+      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "sentences": [
+       "A France 24 beszámolója szerint a Kijevet ért orosz csapások legalább egy halálos áldozatot és tizenhárom sérültet követeltek egy negyvennyolc órás karácsonyi tűzszünet lejárta után."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Poland says Russian drone crashed on its territory",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "sentences": [
+       "A South China Morning Post cikkében említést tesz arról, hogy Finnországtól Romániáig történtek légtérsértések, és pénteken Finnország közölte, hogy egy általa lelőtt tárgy nagy valószínűséggel orosz cirkálórakéta volt."
+      ]
+     },
+     {
+      "outlet": "independent",
+      "author": "Namita Singh, Alex Croft",
+      "title": "Ukraine-Russia war latest: Poland says Russian drone violated its airspace",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+      "sentences": [
+       "A The Independent írása szerint a lengyel védelmi miniszter úgy nyilatkozott, hogy a drón repülési útvonalát valószínűleg Ukrajna zavarta meg."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 6,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T02:28:22.224Z",
+    "basedOn": 5
+   }
+  },
+  {
    "id": "s-1a63a2680d",
    "group": "world",
    "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
@@ -2340,12 +2879,6 @@
      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
      "published": "2026-12-26T10:48:00.000Z"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
-     "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
-     "published": "2026-12-26T12:09:19.000Z"
     },
     {
      "outlet": "abcnews",
@@ -2430,669 +2963,211 @@
    }
   },
   {
-   "id": "s-6c73bd8ab2",
+   "id": "s-460193e836",
    "group": "world",
-   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-   "latest": "2026-12-26T19:13:34.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+   "latest": "2026-12-27T01:52:53.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "japantimes",
-     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
-     "published": "2026-12-26T01:43:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-     "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
-     "published": "2026-12-26T05:15:53.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "US warship spotted off Cuban coast",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-     "published": "2026-12-26T10:48:12.000Z"
-    },
-    {
-     "outlet": "fox",
-     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
-     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
-     "published": "2026-12-26T13:32:25.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "US warship spotted off Cuba coast sparks military strike fears",
-     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
-     "published": "2026-12-26T17:36:44.000Z",
-     "author": "Leila Miller"
-    },
-    {
-     "outlet": "scmp",
-     "title": "US military tight-lipped after warship spotted off Cuba’s coast",
-     "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
-     "published": "2026-12-26T19:13:34.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Amerikai hadihajót láttak Kuba partjainál",
-    "lede": "Egy amerikai hadihajót filmeztek le Kuba partjainál, ami feszültséget keltett a szigetországban.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "hadihajó",
-      "surface": "hadihajó",
-      "explanation": "Katonai feladatokra tervezett, fegyverekkel felszerelt hajó, amely a haditengerészet része.",
-      "inContext": "Egy amerikai hadihajót észleltek Kuba közelében, ami miatt katonai akcióktól tartanak a helyiek.",
-      "example": "A rombolók és a repülőgép-hordozók is ebbe a kategóriába tartoznak."
-     }
-    ],
-    "body": [],
-    "views": [
-     {
-      "outlet": "hindu",
-      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-      "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
-      "sentences": [
-       "A cikk szerint a hajókövetési adatok azt mutatják, hogy az amerikai jármű egy MS Volendam nevű utasszállító mellett haladt el, és a felvételt erről a hajóról rögzítették.",
-       "A Reuters archív képek alapján azonosította a hadihajó tatját és fedélzetét."
-      ]
-     },
-     {
-      "outlet": "france24",
-      "title": "US warship spotted off Cuban coast",
-      "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-      "sentences": [
-       "A France 24 beszámolója alapján a hajót tizenkét kilométerre észlelték a partoktól, és a fellépés lehetősége spekulációkat szült a kommunista vezetésű szigeten."
-      ]
-     },
-     {
-      "outlet": "fox",
-      "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
-      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
-      "sentences": [
-       "A Fox News úgy tudja, hogy a járművet a Playa Covarrubias közelében filmezték le szenteste, és legalább négy helikopter volt rajta."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
-      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
-      "sentences": [
-       "Az amerikai déli parancsnokság közlése szerint a térségben tengeri és kétéltű kiképzési események zajlanak a Karib-tengeren.",
-       "A lap úgy írja, hogy az amerikai hadsereg szűkszavúan nyilatkozott, és a gyakorlatok Guantánamo Bay térségét is érintik."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T22:45:39.292Z",
-    "basedOn": 6
-   }
-  },
-  {
-   "id": "s-215d876de1",
-   "group": "world",
-   "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-   "latest": "2026-12-26T19:04:00.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "japantimes",
-     "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-     "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-     "published": "2026-12-25T06:26:00.000Z"
-    },
-    {
-     "outlet": "npr",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "published": "2026-12-25T10:56:42.000Z",
-     "author": "The Associated Press"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-     "published": "2026-12-26T15:50:00.000Z"
-    },
-    {
-     "outlet": "nbc",
-     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-     "published": "2026-12-26T16:37:42.000Z",
-     "author": "Freddie Clayton, Gabrielle Khoriaty"
-    },
-    {
-     "outlet": "time",
-     "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
-     "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
-     "published": "2026-12-26T16:41:32.000Z",
-     "author": "Rebecca Schneid"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Can the US block China’s access to AI chips?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-     "published": "2026-12-26T19:04:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Trump aláírja a Kína elleni chipkorlátozási törvényt",
-    "lede": "Donald Trump amerikai elnök bejelentette, hogy aláírja a Kína számítástechnikai chipjeinek elérését korlátozó törvényjavaslatot.",
-    "framing": "same",
-    "why": "A döntés korlátozza Kína hozzáférését a fejlett amerikai számítástechnikai csipekhez, és új kereskedelmi feszültségeket kelthet.",
-    "terms": [
-     {
-      "term": "chip",
-      "surface": "csipek",
-      "explanation": "Mikrocsip vagy félvezető, amely elektronikus eszközök, például számítógépek és telefonok működéséhez szükséges alkatrész.",
-      "inContext": "Az amerikai törvény korlátozza Kína hozzáférését a fejlett számítástechnikai csipekhez.",
-      "example": "Okostelefonok és autók vezérlésére is használják."
-     },
-     {
-      "term": "export",
-      "surface": "exportjának",
-      "explanation": "Termékek kivitele egy adott országból egy másik országba kereskedelmi céllal.",
-      "inContext": "A jogszabály szűkíti a fejlett amerikai csipek exportját Peking felé.",
-      "example": "Amikor egy ország gépkocsikat ad el külföldre."
-     }
-    ],
-    "body": [
-     "A jogszabály célja a fejlett amerikai csipek exportjának szűkítése Peking felé. Az amerikai elnök a jogszabály által biztosított elnöki diszkréciót használja majd fel annak eldöntésére, hogy mely csipeket értékesítik."
-    ],
-    "views": [
-     {
-      "outlet": "japantimes",
-      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-      "sentences": [
-       "A The Japan Times beszámolója szerint a fejlemény megújult kereskedelmi feszültségeket vet előre a két gazdasági nagyhatalom között, miközben Peking ellenintézkedésekkel fenyegetőzik."
-      ]
-     },
-     {
-      "outlet": "cbs",
-      "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-      "sentences": [
-       "A CBS News cikkéből az is kiderül, hogy a lépéssel párhuzamosan a Pentagon katonai akció lehetőségét vizsgálja Kuba vonatkozásában."
-      ]
-     },
-     {
-      "outlet": "time",
-      "author": "Rebecca Schneid",
-      "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
-      "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
-      "sentences": [
-       "Rebecca Schneid jelentése szerint Kuba ENSZ-nagykövete úgy nyilatkozott, hogy az ország kész megvédeni magát, de diplomatikus megoldásra törekszik."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:20.036Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-ab77309c84",
-   "group": "world",
-   "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
-   "latest": "2026-12-26T22:40:34.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "haaretz",
-     "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
-     "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
-     "published": "2026-12-26T20:05:33.000Z",
-     "author": "Yaniv Kubovich"
-    },
-    {
-     "outlet": "independent",
-     "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
-     "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
-     "published": "2026-12-26T21:15:35.000Z",
-     "author": "Sally Abou Aljoud, Abby Sewell"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-     "published": "2026-12-26T21:37:24.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-     "published": "2026-12-26T22:32:03.000Z"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-     "published": "2026-12-26T22:40:34.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Izraeli légcsapás ért egy libanoni célpontot",
-    "lede": "Az izraeli hadsereg légcsapást mért a Hezbollah katonai vezetőjére Libanonban.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "katonai vezető",
-      "surface": "katonai vezetőjére",
-      "explanation": "Egy fegyveres szervezet legfőbb irányítója.",
-      "inContext": "A támadás célpontja a Hezbollah katonai vezetője volt.",
-      "example": "A hadsereg vezetője irányítja a katonai műveleteket."
-     }
-    ],
-    "background": [
-     {
-      "text": "A Hezbollah libanoni székhelyű, síita iszlamista politikai és katonai-ellenállási szervezet.",
-      "kind": "wikipedia",
-      "title": "Hezbollah",
-      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
-     },
-     {
-      "text": "A csoportot az Egyesült Államok, Izrael és több más ország terrorista szervezetnek tekinti.",
-      "kind": "wikipedia",
-      "title": "Hezbollah",
-      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
-     }
-    ],
-    "body": [
-     "Az izraeli katonai vezetés közlése szerint a célpont Bilal Abu Issa volt. A hadsereg tájékoztatása alapján a férfi körülbelül egy éve töltötte be ezt a tisztséget."
-    ],
-    "views": [
-     {
-      "outlet": "haaretz",
-      "author": "Yaniv Kubovich",
-      "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
-      "sentences": [
-       "A Haaretz beszámolója szerint a támadás Libanon északi részén, a Bekaa-völgyben történt egy rejtekhelyen. A cikk meglíti, hogy a katonák felkészültek a lehetséges válaszlépésekre, de új vészhelyzeti irányelveket nem adtak ki."
-      ]
-     },
-     {
-      "outlet": "independent",
-      "author": "Sally Abou Aljoud, Abby Sewell",
-      "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
-      "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
-      "sentences": [
-       "The Independent arról ír, hogy a csapás a Mount Lebanon területén, Bejrút közelében volt, ami az elmúlt hónapok legközelebbi támadása a libanoni fővároshoz."
-      ]
-     },
-     {
-      "outlet": "cbs",
-      "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-      "sentences": [
-       "A CBS News jelentése szerint a légitámadás szombaton történt a libanoni fővárostól, Bejrúttól délre."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-      "sentences": [
-       "A South China Morning Post információi alapján libanoni biztonsági források legalább egy halottról számoltak be, és további áldozatok is lehetnek. A lap hozzáteszi, hogy a Hezbollah még nem adott ki közleményt."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T22:45:20.195Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-b619ef4050",
-   "group": "world",
-   "title": "Israeli military says it struck senior Hezbollah member",
-   "latest": "2026-12-26T22:26:50.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "hindu",
-     "title": "Israeli military says it struck senior Hezbollah member",
-     "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-     "published": "2026-12-26T20:04:11.000Z"
-    },
-    {
-     "outlet": "axios",
-     "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
-     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
-     "published": "2026-12-26T21:05:49.000Z",
-     "author": "Barak Ravid"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T21:38:10.000Z"
-    },
     {
      "outlet": "washpost",
-     "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
-     "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
-     "published": "2026-12-26T22:24:46.000Z",
-     "author": "Lior Soroka, Mohamad El Chamaa"
+     "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+     "published": "2026-12-26T22:39:44.000Z",
+     "author": "Gerry Shih, Lior Soroka"
     },
     {
-     "outlet": "nyt",
-     "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-     "published": "2026-12-26T22:26:50.000Z",
-     "author": "Alan Yuhas, Abdi Latif Dahir"
+     "outlet": "aljazeera",
+     "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+     "published": "2026-12-26T23:26:07.000Z"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "Netanyahu-backed protests against new Israeli government turn violent again",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/netanyahu-backed-protests-against-new-israeli-government-turn-violent-again_6813721_4.html",
+     "published": "2026-12-26T23:38:47.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "published": "2026-12-27T01:52:53.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Izraeli légcsapás célozta a Hezbollah vezető katonai parancsnokát Libanonban",
-    "lede": "Az izraeli fegyveres erők légcsapást hajtottak végre Libanonban egy magas rangú Hezbollah-parancsnok ellen.",
+    "headline": "Tüntetés és összecsapások Tel-Avivban az új izraeli kormány ellen",
+    "lede": "Benjamin Netanjahu felhívására ezrek tüntettek az új izraeli kormány ellen Tel-Avivban, ami erőszakos összecsapásokba torkollott a biztonsági erőkkel.",
     "framing": "same",
     "terms": [
      {
-      "term": "légcsapás",
-      "surface": "légcsapást",
-      "explanation": "Katonai célpontok elleni támadás repülőgéppel vagy drónnal.",
-      "inContext": "Az izraeli fegyveres erők légcsapást hajtottak végre Libanonban egy magas rangú Hezbollah-parancsnok ellen.",
-      "example": "A vadászgépek lebombázták a megjelölt épületet."
+      "term": "biztonsági erők",
+      "surface": "biztonsági erőkkel",
+      "explanation": "Egy állam fegyveres szervezetei, amelyek a rendet és a közbiztonságot védik.",
+      "inContext": "A tüntetők összecaptak a biztonsági erőkkel Tel-Avivban.",
+      "example": "A rendőrség és a csendőrség is a biztonsági erők részét képezi."
      },
      {
-      "term": "vezérkari főnök",
-      "surface": "vezérkari főnökeként",
-      "explanation": "A fegyveres erők legmagasabb rangú hivatásos katonai vezetője.",
-      "inContext": "A célpont Bilal Abu Issa volt, akit a szervezet vezérkari főnökeként azonosítottak.",
-      "example": "A vezérkari főnök irányítja a hadsereg napi munkáját."
+      "term": "tüntetés",
+      "surface": "tüntettek",
+      "explanation": "Szervezett csoportos tiltakozás valamilyen politikai vagy társadalmi ügy mellett vagy ellen.",
+      "inContext": "Ezrek tüntettek az új izraeli kormány ellen Tel-Avivban.",
+      "example": "Az emberek az utcára vonulnak, hogy kifejezzék elégedetlenségüket."
      }
     ],
     "background": [
      {
-      "text": "A Hezbollah libanoni székhelyű, síita iszlamista szervezet, amelynek katonai szárnya is van.",
+      "text": "Tel-Aviv-Jaffa Izrael második legnagyobb városa, amely a Földközi-tenger partján fekszik, és az ország gazdasági, valamint kulturális központja.",
       "kind": "wikipedia",
-      "title": "Hezbollah",
-      "url": "https://hu.wikipedia.org/wiki/Hezbollah"
+      "title": "Tel-Aviv",
+      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
      },
      {
-      "text": "Gadi Ejzenkot izraeli tábornok és politikus, aki 2026 óta tölti be a miniszterelnöki tisztséget.",
+      "text": "Gadi Ejzenkot izraeli tábornok és politikus, aki korábban a vezérkari főnöki tisztséget is betöltötte.",
       "kind": "wikipedia",
       "title": "Gadi Ejzenkot",
       "url": "https://hu.wikipedia.org/wiki/Gadi_Ejzenkot"
      }
     ],
     "body": [
-     "A célpont Bilal Abu Issa volt, akit a szervezet vezérkari főnökeként azonosítottak. A támadás azóta a legjelentősebb katonai akció, amióta az új izraeli kormány hivatalba lépett ebben a hónapban. Az akció Gadi Eisenkot miniszterelnöksége alatt történt."
+     "A demonstrálók áttörték a biztonsági kordonokat, és összecaptak a hatóságokkal Tel-Avivban. A rendőrségi adatok szerint harmincegy egyenruhás megsérült a tömegoszlatás során. A hatóságok huszonkilenc embert őrizetbe vettek a zavargások alatt."
     ],
     "views": [
      {
-      "outlet": "hindu",
-      "title": "Israeli military says it struck senior Hezbollah member",
-      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-      "sentences": [
-       "The Hindu jelentése szerint a csapást a Mount Lebanon területén hajtották végre, ami a fővároshoz legközelebbi ilyen eset a felek júniusi tűzszüneti megállapodása óta."
-      ]
-     },
-     {
-      "outlet": "axios",
-      "author": "Barak Ravid",
-      "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
-      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
-      "sentences": [
-       "Axios cikke két izraeli tisztségviselőre hivatkozva arról ír, hogy a parancsnok 2025 novemberében vette át a katonai szárny irányítását, és egyelőre nem tudni, hogy életét vesztette-e a szombati támadásban."
-      ]
-     },
-     {
       "outlet": "washpost",
-      "author": "Lior Soroka, Mohamad El Chamaa",
-      "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
-      "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+      "author": "Gerry Shih, Lior Soroka",
+      "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
       "sentences": [
-       "The Washington Post szerzői úgy számolnak be, hogy a támadás egy bejrúti külvárosban történt."
+       "A The Washington Post cikke szerint legkevesebb tizenhárom rendőr sérült meg az összecsapásokban, és egyes tisztségviselők aggodalmukat fejezték ki Netanjahu magatartása miatt."
       ]
      },
      {
-      "outlet": "nyt",
-      "author": "Alan Yuhas, Abdi Latif Dahir",
-      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "outlet": "lemonde",
+      "title": "Netanyahu-backed protests against new Israeli government turn violent again",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/netanyahu-backed-protests-against-new-israeli-government-turn-violent-again_6813721_4.html",
       "sentences": [
-       "The New York Times információi alapján az érintett fegyveres csoport nem kommentálta azonnal a történteket."
+       "A Le Monde úgy számolt be, hogy a tüntetők tüzet gyújtottak, és a tiltakozás Gadi Ejzenkot miniszterelnök ellen irányult."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "sentences": [
+       "A The Guardian jelentése szerint a tömeg egy része a fő autópályára is kiszabadult, Gadi Ejzenkot pedig veszélyes uszításról beszélt."
       ]
      }
     ],
     "check": {
-     "sentences": 10,
+     "sentences": 9,
      "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T22:45:29.400Z",
-    "basedOn": 5
+    "generatedAt": "2026-12-27T02:28:33.929Z",
+    "basedOn": 4
    }
   },
   {
-   "id": "s-d3fba30fef",
+   "id": "s-93ce509371",
    "group": "world",
-   "title": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-   "latest": "2026-12-26T17:51:00.000Z",
-   "firstSeen": "2026-12-25T20:49:41.407Z",
+   "title": "Israel Police to detain violent masked protesters at anti-government rallies",
+   "latest": "2026-12-27T01:37:04.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "kyivindependent",
-     "title": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-     "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
-     "published": "2026-12-25T09:10:58.000Z",
-     "author": "Yuliia Taradiuk"
+     "outlet": "haaretz",
+     "title": "Israel Police to detain violent masked protesters at anti-government rallies",
+     "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-25/ty-article/.premium/police-to-detain-violent-masked-protesters-in-anti-government-protests/000001a2-ae5b-d289-adf2-ef5b1b250000",
+     "published": "2026-12-25T19:21:16.000Z",
+     "author": "Josh Breiner"
     },
     {
-     "outlet": "nbc",
-     "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
-     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-     "published": "2026-12-25T11:20:31.000Z",
-     "author": "Freddie Clayton"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "published": "2026-12-26T15:53:03.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-     "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-     "published": "2026-12-26T16:58:49.000Z"
+     "outlet": "hindu",
+     "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+     "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+     "published": "2026-12-26T11:52:26.000Z"
     },
     {
      "outlet": "nyt",
-     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-     "published": "2026-12-26T17:51:00.000Z",
-     "author": "Andrew E. Kramer, Lars Dolder"
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "published": "2026-12-26T13:32:54.000Z",
+     "author": "Natan Odenheimer, Leo Sands"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Clashes erupt at anti-government protests in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+     "published": "2026-12-27T01:37:04.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Orosz rakétatámadás érte Kijevet a tűzszünet lejárta után",
-    "lede": "Oroszország rakétatámadást indított Kijev ellen a negyvennyolc órás karácsonyi tűzszünet lejárta után.",
-    "framing": "same",
-    "why": "A támadás következtében lakosok sérültek meg, és kimaradt az ivóvíz- valamint az áramszolgáltatás Kijevben.",
+    "headline": "Újabb kormányellenes tüntetések Izraelben",
+    "lede": "Izraelben tüntetéseket tartottak a kormánnyal szemben, egy héttel az erőszakos összecsapások után.",
+    "framing": "differ",
     "terms": [
      {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "Ideiglenes fegyvernyugvés a harcban álló felek között.",
-      "inContext": "A felek által betartott, negyvennyolc órás karácsonyi szünet volt.",
-      "example": "A felek megállapodnak abban, hogy karácsonykor két napig nem lőnek egymásra."
-     },
-     {
-      "term": "vezérkar",
-      "surface": "vezérkar",
-      "explanation": "A fegyveres erők legfőbb katonai irányító és tervező testülete.",
-      "inContext": "Az ukrán katonai szervek adtak tájékoztatást a támadásokról.",
-      "example": "A katonai vezetők összeülnek, hogy megtervezzék a következő napok feladatait."
+      "term": "kormányellenes tüntetés",
+      "surface": "kormányellenes",
+      "explanation": "A hatalmon lévő kormány politikája elleni nyilvános tiltakozás, amelyen az elégedetlen polgárok kifejezik nemtetszésüket.",
+      "inContext": "A tüntetések résztvevői az izraeli kormány és annak intézkedései ellen emelték fel a szavukat.",
+      "example": "Amikor a lakosság egy része a magas adók vagy egy új törvény ellen vonul az utcára."
      }
     ],
     "body": [
-     "A fegyvernyugvés vége utáni órákban robbanások rázták meg az ukrán fővárost. A támadás következtében legalább tizenegy ember megsérült. A csapások nyomán a kijevi lakosok egy része áram- és vízellátás nélkül maradt. Vitalij Klicsko polgármester arra kérte a lakosokat, hogy húzódjanak óvóhelyekre."
+     "Benjamin Netanjahu korábbi miniszterelnök elítélte az erőszakot a korábbi megmozdulásokon."
     ],
     "views": [
      {
-      "outlet": "kyivindependent",
-      "author": "Yuliia Taradiuk",
-      "title": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-      "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
+      "outlet": "haaretz",
+      "author": "Josh Breiner",
+      "title": "Israel Police to detain violent masked protesters at anti-government rallies",
+      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-25/ty-article/.premium/police-to-detain-violent-masked-protesters-in-anti-government-protests/000001a2-ae5b-d289-adf2-ef5b1b250000",
       "sentences": [
-       "A Kyiv Independent ukrán vezérkarra hivatkozó cikke szerint az ellenség a kinyilvánított tűzszünet ellenére is folytatta a támadásokat és a 101 offenzívát hajtott végre az ukrán erők ellen."
+       "A Haaretz cikke szerint az izraeli rendőrség őrizetbe veszi az erőszakos, álarcos tüntetőket a kormányellenes megmozdulásokon."
       ]
      },
      {
-      "outlet": "nbc",
-      "author": "Freddie Clayton",
-      "title": "Russia attacks Ukraine after Christmas ceasefire ends, mayor says",
-      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+      "outlet": "hindu",
+      "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
       "sentences": [
-       "Az NBC News úgy írja, hogy a tűzszünet nagyrészt kitartott a péntek esti lejárta előtt, de nem mutatkoztak jelek a meghosszabbítására."
+       "A The Hindu beszámolója szerint Netanjahu azzal is vádolja az új kormányt, hogy azt a terrorizmus támogatói irányítják, akik véget vetnének a zsidó államnak."
+      ]
+     },
+     {
+      "outlet": "nyt",
+      "author": "Natan Odenheimer, Leo Sands",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "sentences": [
+       "A cikk megjegyzi, hogy a demonstrációk gyakran az arab kisebbséget célozták meg és erőszakba torkollottak."
+      ]
+     },
+     {
+      "outlet": "lemonde",
+      "title": "Netanyahu calls new anti-government protest one week after violent clashes",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/26/netanyahu-calls-new-anti-government-protest-one-week-after-violent-clashes_6813391_4.html",
+      "sentences": [
+       "A Le Monde úgy írja, hogy a volt kormányfő törvénytelennek nevezte az utódja, Gadi Eisenkot koalícióját az arab-izraeli kisebbségi pártok részvétele miatt."
       ]
      }
     ],
     "check": {
-     "sentences": 9,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T07:12:12.860Z",
-    "basedOn": 10
-   }
-  },
-  {
-   "id": "s-ac01f83a95",
-   "group": "world",
-   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-   "latest": "2026-12-26T16:00:00.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "published": "2026-12-24T23:59:05.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Pope Calls for Peace During Christmas Eve Mass",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-     "published": "2026-12-25T01:34:38.000Z",
-     "author": "Ishani Desai"
-    },
-    {
-     "outlet": "time",
-     "title": "Christmas in Kyiv",
-     "url": "https://time.com/article/2026/12/24/christmas-kyiv-ukraine-russia-war-putin/",
-     "published": "2026-12-25T11:00:00.000Z",
-     "author": "Kristina Berdynskykh"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-     "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-     "published": "2026-12-25T14:19:27.000Z"
-    },
-    {
-     "outlet": "thehill",
-     "title": "End the economic war on Iran too",
-     "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-     "published": "2026-12-26T16:00:00.000Z",
-     "author": "Michael Galant"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Donald Trump és a pápa is nyilatkozott szenteste",
-    "lede": "Donald Trump szenteste nyilatkozott az Egyesült Államokban, míg a pápa misét tartott a Vatikánban.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "szenteste",
-      "surface": "szenteste",
-      "explanation": "December 24-e, karácsony előestéje.",
-      "inContext": "Donald Trump szenteste nyilatkozott.",
-      "example": "Szenteste minden évben összeül a család."
-     }
-    ],
-    "background": [
-     {
-      "text": "Donald John Trump amerikai üzletember és politikus, aki 2017 és 2021 között, valamint 2025 óta az Egyesült Államok elnöke.",
-      "kind": "wikipedia",
-      "title": "Donald Trump",
-      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
-     },
-     {
-      "text": "A Guantánamói-öböl Kuba szigetének délkeleti végén található természetes kikötőhely.",
-      "kind": "wikipedia",
-      "title": "Guantánamói-öböl",
-      "url": "https://hu.wikipedia.org/wiki/Guant%C3%A1nam%C3%B3i-%C3%B6b%C3%B6l"
-     }
-    ],
-    "body": [
-     "A pápa a Szent Péter-bazilikában tartott misét szenteste."
-    ],
-    "views": [
-     {
-      "outlet": "fox",
-      "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-      "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-      "sentences": [
-       "Donald Trump amerikai elnök Kuba helyzetéről és Iránról is beszélt szenteste.",
-       "A Fox News jelentése szerint Donald Trump elbukott nemzetnek nevezte Kubát, és figyelmeztette Iránt."
-      ]
-     },
-     {
-      "outlet": "cbs",
-      "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-      "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-      "sentences": [
-       "A CBS News beszámolója szerint a katolikus egyházfő a misén a mesterséges intelligencia emberiségre jelentett veszélyeire is figyelmeztetett."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
+     "sentences": 8,
      "dropped": 2,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:29.077Z",
+    "generatedAt": "2026-12-26T14:26:15.368Z",
     "basedOn": 4
    }
   },
@@ -3202,110 +3277,6 @@
    }
   },
   {
-   "id": "s-1bdf49ffdf",
-   "group": "world",
-   "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-   "latest": "2026-12-26T15:45:54.000Z",
-   "firstSeen": "2026-12-25T20:49:41.407Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "abcnews",
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-     "published": "2026-12-25T16:11:06.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
-     "published": "2026-12-25T19:51:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-     "published": "2026-12-26T02:29:53.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-     "published": "2026-12-26T15:43:43.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "published": "2026-12-26T15:45:54.000Z",
-     "author": "Yonette Joseph"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Halálos tömegproletárrémület egy nigériai jótékonysági rendezvényen",
-    "lede": "Tizenkilenc ember vesztette életét egy karácsonyi jótékonysági rendezvényen történt tolongásban Nigériában.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "tömegpánik",
-      "surface": "tolongás",
-      "explanation": "Olyan helyzet, amikor egy tömegben hirtelen kitör a pánik, és az emberek menekülés közben egymást tapossák.",
-      "inContext": "A tolongás következtében tizenkilencen meghaltak és tizenketten megsérültek.",
-      "example": "Koncerteken vagy sporteseményeken fordulhat elő, ha a kijáratok túl szűkek."
-     }
-    ],
-    "background": [
-     {
-      "text": "Calabar városa Nigéria délkeleti részén fekszik, és Cross River szövetségi állam székhelye.",
-      "kind": "wikipedia",
-      "title": "Calabar",
-      "url": "https://hu.wikipedia.org/wiki/Calabar"
-     }
-    ],
-    "body": [
-     "A tragédia Calabar városában történt, amikor a tömeg élelmiszert és egyéb csomagokat várt. A rendőrség tájékoztatása szerint további tizenkét ember megsérült a helyszínen. Az eseményt egy szenátor szervezte."
-    ],
-    "views": [
-     {
-      "outlet": "aljazeera",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "sentences": [
-       "Az Amnesty International nigériai szervezete vizsgálatot követel a halálos kimenetelű tömegbaleset miatt, miközben nő a szegénység és az élelmezésbizonytalanság."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-      "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-      "sentences": [
-       "A rendőrségi szóvivő, Sunday Eitokpah közlése szerint az eseménynek otthont adó helyszín a City Boy Movement titkársága volt.",
-       "A City Boy Movement egy ifjúsági csoport, amely az elnök újraválasztását támogatja."
-      ]
-     },
-     {
-      "outlet": "nyt",
-      "author": "Yonette Joseph",
-      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-      "sentences": [
-       "A rendőrség vizsgálatot indított annak tisztázására, hogy mi váltotta ki a tolongást."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T01:04:21.838Z",
-    "basedOn": 5
-   }
-  },
-  {
    "id": "s-0f80ff5151",
    "group": "world",
    "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
@@ -3399,101 +3370,214 @@
    }
   },
   {
-   "id": "s-8d64882db5",
+   "id": "s-fde87977c7",
    "group": "world",
-   "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-   "latest": "2026-12-26T19:35:39.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "title": "Dominican Republic Says It Seized Diesel Fuel Headed for Cuba",
+   "latest": "2026-12-27T01:54:14.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "hindu",
-     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-     "published": "2026-12-26T13:19:54.000Z"
+     "outlet": "bloomberg",
+     "title": "Dominican Republic Says It Seized Diesel Fuel Headed for Cuba",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-26/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba",
+     "published": "2026-12-26T23:00:39.000Z",
+     "author": "Manuela Tobias"
     },
     {
      "outlet": "aljazeera",
-     "title": "Hezbollah supporters block Beirut airport road as protests resume",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-     "published": "2026-12-26T15:42:01.000Z"
+     "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+     "published": "2026-12-27T00:00:02.000Z"
     },
     {
-     "outlet": "bbc",
-     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T18:27:47.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-     "published": "2026-12-26T19:35:39.000Z"
+     "outlet": "abcnews",
+     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
+     "published": "2026-12-27T01:54:14.000Z"
     }
    ]
   },
   {
-   "id": "s-c45ba2ee51",
+   "id": "s-2f827eb394",
    "group": "world",
-   "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-   "latest": "2026-12-26T14:18:37.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "title": "At least 74 injured as pro-Netanyahu protesters clash with police",
+   "latest": "2026-12-27T00:40:13.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "kyivindependent",
-     "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-     "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/",
-     "published": "2026-12-25T11:15:31.000Z",
-     "author": "Yuliia Taradiuk"
+     "outlet": "sky",
+     "title": "At least 74 injured as pro-Netanyahu protesters clash with police",
+     "url": "https://news.sky.com/story/at-least-74-injured-as-pro-netanyahu-protesters-clash-with-israeli-police-13627765",
+     "published": "2026-12-26T23:42:00.000Z"
     },
     {
-     "outlet": "fox",
-     "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-     "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
-     "published": "2026-12-25T15:27:46.000Z"
+     "outlet": "abcau",
+     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "published": "2026-12-27T00:38:00.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T00:40:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1bdf49ffdf",
+   "group": "world",
+   "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+   "latest": "2026-12-26T15:45:54.000Z",
+   "firstSeen": "2026-12-25T20:49:41.407Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "abcnews",
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+     "published": "2026-12-25T16:11:06.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "published": "2026-12-25T19:51:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+     "published": "2026-12-26T02:29:53.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+     "published": "2026-12-26T15:45:54.000Z",
+     "author": "Yonette Joseph"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Halálos tömegproletárrémület egy nigériai jótékonysági rendezvényen",
+    "lede": "Tizenkilenc ember vesztette életét egy karácsonyi jótékonysági rendezvényen történt tolongásban Nigériában.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tömegpánik",
+      "surface": "tolongás",
+      "explanation": "Olyan helyzet, amikor egy tömegben hirtelen kitör a pánik, és az emberek menekülés közben egymást tapossák.",
+      "inContext": "A tolongás következtében tizenkilencen meghaltak és tizenketten megsérültek.",
+      "example": "Koncerteken vagy sporteseményeken fordulhat elő, ha a kijáratok túl szűkek."
+     }
+    ],
+    "background": [
+     {
+      "text": "Calabar városa Nigéria délkeleti részén fekszik, és Cross River szövetségi állam székhelye.",
+      "kind": "wikipedia",
+      "title": "Calabar",
+      "url": "https://hu.wikipedia.org/wiki/Calabar"
+     }
+    ],
+    "body": [
+     "A tragédia Calabar városában történt, amikor a tömeg élelmiszert és egyéb csomagokat várt. A rendőrség tájékoztatása szerint további tizenkét ember megsérült a helyszínen. Az eseményt egy szenátor szervezte."
+    ],
+    "views": [
+     {
+      "outlet": "aljazeera",
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "sentences": [
+       "Az Amnesty International nigériai szervezete vizsgálatot követel a halálos kimenetelű tömegbaleset miatt, miközben nő a szegénység és az élelmezésbizonytalanság."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+      "sentences": [
+       "A rendőrségi szóvivő, Sunday Eitokpah közlése szerint az eseménynek otthont adó helyszín a City Boy Movement titkársága volt.",
+       "A City Boy Movement egy ifjúsági csoport, amely az elnök újraválasztását támogatja."
+      ]
+     },
+     {
+      "outlet": "nyt",
+      "author": "Yonette Joseph",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "sentences": [
+       "A rendőrség vizsgálatot indított annak tisztázására, hogy mi váltotta ki a tolongást."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T01:04:21.838Z",
+    "basedOn": 5
+   }
+  },
+  {
+   "id": "s-c89fbb4aa1",
+   "group": "world",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "latest": "2026-12-26T23:44:34.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T13:05:14.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+     "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+     "published": "2026-12-26T23:28:25.000Z",
+     "author": "Dmytro Basmat"
     },
     {
      "outlet": "nbc",
      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-     "published": "2026-12-26T11:17:02.000Z",
-     "author": "Freddie Clayton"
-    },
-    {
-     "outlet": "france24",
-     "title": "Russia restarts strikes across Ukraine",
-     "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-     "published": "2026-12-26T14:18:37.000Z"
+     "url": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
+     "published": "2026-12-26T23:44:34.000Z"
     }
    ]
   },
   {
-   "id": "s-bacffbe693",
+   "id": "s-8893567b16",
    "group": "world",
-   "title": "Polish army says airspace breached by Russian drone",
-   "latest": "2026-12-26T22:15:27.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+   "latest": "2026-12-26T23:04:00.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
    "category": "Világ",
    "reports": [
     {
+     "outlet": "hindu",
+     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+     "published": "2026-12-26T15:40:25.000Z"
+    },
+    {
      "outlet": "france24",
-     "title": "Polish army says airspace breached by Russian drone",
-     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-     "published": "2026-12-26T06:05:34.000Z"
+     "title": "Israeli strikes on Gaza kill at least 11, including child",
+     "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+     "published": "2026-12-26T18:17:40.000Z"
     },
     {
-     "outlet": "kyivindependent",
-     "title": "Russian drone violates Polish airspace before crashing, officials say",
-     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-     "published": "2026-12-26T20:18:39.000Z",
-     "author": "Lachlan Hyatt"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Poland says Russian drone crashed on its territory",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
-     "published": "2026-12-26T22:15:27.000Z"
+     "outlet": "japantimes",
+     "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-gaza-kill-top-hamas-official/",
+     "published": "2026-12-26T23:04:00.000Z"
     }
    ]
   },
@@ -3526,30 +3610,24 @@
    ]
   },
   {
-   "id": "s-8893567b16",
+   "id": "s-3768f0e7b5",
    "group": "world",
-   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-   "latest": "2026-12-26T18:17:40.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+   "latest": "2026-12-27T01:53:44.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
+     "outlet": "scmp",
+     "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+     "published": "2026-12-26T17:21:52.000Z"
+    },
+    {
      "outlet": "aljazeera",
-     "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-     "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-     "published": "2026-12-26T13:13:59.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-     "published": "2026-12-26T15:40:25.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Israeli strikes on Gaza kill at least 11, including child",
-     "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-     "published": "2026-12-26T18:17:40.000Z"
+     "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+     "published": "2026-12-27T01:53:44.000Z"
     }
    ]
   },
@@ -3579,6 +3657,29 @@
      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
      "published": "2026-12-26T16:23:08.000Z",
      "author": "William Christou"
+    }
+   ]
+  },
+  {
+   "id": "s-18bed7858e",
+   "group": "world",
+   "title": "Arab taxi driver attacked with tear gas in Haifa: 'We live in fear'",
+   "latest": "2026-12-27T00:12:17.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "haaretz",
+     "title": "Arab taxi driver attacked with tear gas in Haifa: 'We live in fear'",
+     "url": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/arab-taxi-driver-tear-gassed-in-haifa-as-attacks-mount-we-live-in-fear/000001a2-b30b-d43f-a1ae-b3efc5c40000",
+     "published": "2026-12-26T20:32:57.000Z",
+     "author": "Adi Hashmonai"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Arab bus driver attacked by group of yeshiva Jews",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+     "published": "2026-12-27T00:12:17.000Z"
     }
    ]
   },
@@ -3613,93 +3714,26 @@
    ]
   },
   {
-   "id": "s-09788570c3",
+   "id": "s-06e3baaa88",
    "group": "world",
-   "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-   "latest": "2026-12-26T15:13:38.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "title": "Wave of U.S. military aircraft positioning near Cuba",
+   "latest": "2026-12-27T00:07:02.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "france24",
-     "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-     "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
-     "published": "2026-12-26T09:27:39.000Z"
+     "outlet": "japantimes",
+     "title": "Wave of U.S. military aircraft positioning near Cuba",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
+     "published": "2026-12-26T23:03:00.000Z"
     },
     {
-     "outlet": "lemonde",
-     "title": "Thousands protest in Bangladesh as ousted PM Hasina to return from exile",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html",
-     "published": "2026-12-26T13:56:19.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-     "published": "2026-12-26T15:13:38.000Z"
+     "outlet": "abcau",
+     "title": "US military repositions key aircraft near Cuba",
+     "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+     "published": "2026-12-27T00:07:02.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Tüntetések kezdődtek Bangladesben Hasina volt miniszterelnök visszatérési tervei miatt",
-    "lede": "Több ezren tüntettek Bangladesben, miután a hatalmától megfosztott Sheikh Hasina visszatérést tervez az országa száműzetésből.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "száműzetés",
-      "surface": "száműzetés",
-      "explanation": "Olyan helyzet, amikor egy személy kénytelen elhagyni a hazáját, és tiltják a visszatérését.",
-      "inContext": "Sheikh Hasina a száműzetésből tervezi a visszatérését Bangladesbe.",
-      "example": "Amikor egy politikust elüldöznek a hatalomból, gyakran külföldre menekül."
-     }
-    ],
-    "background": [
-     {
-      "text": "Banglades egy független ország Dél-Ázsiában, amely Indiával és Mianmarral határos.",
-      "kind": "wikipedia",
-      "title": "Banglades",
-      "url": "https://hu.wikipedia.org/wiki/Banglades"
-     },
-     {
-      "text": "A terület a Föld egyik legsűrűbben lakott és legnépesebb országa.",
-      "kind": "wikipedia",
-      "title": "Banglades",
-      "url": "https://hu.wikipedia.org/wiki/Banglades"
-     }
-    ],
-    "body": [
-     "A politikus pártja, az Awami League bejelentette a visszatérési szándékot."
-    ],
-    "views": [
-     {
-      "outlet": "aljazeera",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "sentences": [
-       "A megmozdulásokon a rendőrség adatai szerint tizenötezer támogató gyűlt össze.",
-       "Egyes résztvevők útvonalakat zártak el és Molotov-koktélokat dobtak.",
-       "Az Al Jazeera beszámolója részletezi a rendőrségi becslést a tizenötezer tüntetőről, valamint említi az útblokádokat és a Molotov-koktélok dobálását."
-      ]
-     },
-     {
-      "outlet": "lemonde",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina to return from exile",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html",
-      "sentences": [
-       "A Le Monde úgy írja, hogy Sheikh Hasina emberiség elleni bűncselekmények miatt halálos ítélettel néz szembe, és a pártja hívta össze a tömeget a hétfői érkezésre."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T14:26:25.366Z",
-    "basedOn": 3
-   }
+   ]
   },
   {
    "id": "s-cb5e4ce3d2",
@@ -3731,53 +3765,25 @@
    ]
   },
   {
-   "id": "s-1cae1cf221",
+   "id": "s-b636d2b237",
    "group": "world",
-   "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
-   "latest": "2026-12-26T14:30:37.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "title": "Thousands without heating in Kyiv as Russia resumes strikes",
+   "latest": "2026-12-26T23:12:00.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
+    {
+     "outlet": "euractiv",
+     "title": "Thousands without heating in Kyiv as Russia resumes strikes",
+     "url": "https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/",
+     "published": "2026-12-26T07:23:02.000Z",
+     "author": "Tony Wesolowsky"
+    },
     {
      "outlet": "japantimes",
-     "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-     "published": "2026-12-26T03:57:00.000Z"
-    },
-    {
-     "outlet": "dw",
-     "title": "North Korea's Kim opens ski resort in tourism drive",
-     "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-26T13:47:00.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-     "published": "2026-12-26T14:30:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-60e2472c8c",
-   "group": "world",
-   "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-   "latest": "2026-12-26T22:26:32.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "fox",
-     "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-     "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-     "published": "2026-12-26T18:57:04.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-     "published": "2026-12-26T22:26:32.000Z",
-     "author": "Namita Singh, Alex Croft"
+     "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+     "published": "2026-12-26T23:12:00.000Z"
     }
    ]
   },
@@ -3833,99 +3839,6 @@
    ]
   },
   {
-   "id": "s-93ce509371",
-   "group": "world",
-   "title": "Israel Police to detain violent masked protesters at anti-government rallies",
-   "latest": "2026-12-26T13:32:54.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "haaretz",
-     "title": "Israel Police to detain violent masked protesters at anti-government rallies",
-     "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-25/ty-article/.premium/police-to-detain-violent-masked-protesters-in-anti-government-protests/000001a2-ae5b-d289-adf2-ef5b1b250000",
-     "published": "2026-12-25T19:21:16.000Z",
-     "author": "Josh Breiner"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
-     "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
-     "published": "2026-12-26T11:52:26.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "What to Know About the Anti-Government Protests in Israel",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-     "published": "2026-12-26T13:32:54.000Z",
-     "author": "Natan Odenheimer, Leo Sands"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Újabb kormányellenes tüntetések Izraelben",
-    "lede": "Izraelben tüntetéseket tartottak a kormánnyal szemben, egy héttel az erőszakos összecsapások után.",
-    "framing": "differ",
-    "terms": [
-     {
-      "term": "kormányellenes tüntetés",
-      "surface": "kormányellenes",
-      "explanation": "A hatalmon lévő kormány politikája elleni nyilvános tiltakozás, amelyen az elégedetlen polgárok kifejezik nemtetszésüket.",
-      "inContext": "A tüntetések résztvevői az izraeli kormány és annak intézkedései ellen emelték fel a szavukat.",
-      "example": "Amikor a lakosság egy része a magas adók vagy egy új törvény ellen vonul az utcára."
-     }
-    ],
-    "body": [
-     "Benjamin Netanjahu korábbi miniszterelnök elítélte az erőszakot a korábbi megmozdulásokon."
-    ],
-    "views": [
-     {
-      "outlet": "haaretz",
-      "author": "Josh Breiner",
-      "title": "Israel Police to detain violent masked protesters at anti-government rallies",
-      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-25/ty-article/.premium/police-to-detain-violent-masked-protesters-in-anti-government-protests/000001a2-ae5b-d289-adf2-ef5b1b250000",
-      "sentences": [
-       "A Haaretz cikke szerint az izraeli rendőrség őrizetbe veszi az erőszakos, álarcos tüntetőket a kormányellenes megmozdulásokon."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
-      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
-      "sentences": [
-       "A The Hindu beszámolója szerint Netanjahu azzal is vádolja az új kormányt, hogy azt a terrorizmus támogatói irányítják, akik véget vetnének a zsidó államnak."
-      ]
-     },
-     {
-      "outlet": "nyt",
-      "author": "Natan Odenheimer, Leo Sands",
-      "title": "What to Know About the Anti-Government Protests in Israel",
-      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-      "sentences": [
-       "A cikk megjegyzi, hogy a demonstrációk gyakran az arab kisebbséget célozták meg és erőszakba torkollottak."
-      ]
-     },
-     {
-      "outlet": "lemonde",
-      "title": "Netanyahu calls new anti-government protest one week after violent clashes",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/26/netanyahu-calls-new-anti-government-protest-one-week-after-violent-clashes_6813391_4.html",
-      "sentences": [
-       "A Le Monde úgy írja, hogy a volt kormányfő törvénytelennek nevezte az utódja, Gadi Eisenkot koalícióját az arab-izraeli kisebbségi pártok részvétele miatt."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 8,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T14:26:15.368Z",
-    "basedOn": 4
-   }
-  },
-  {
    "id": "s-b6c9b76cc2",
    "group": "world",
    "title": "2 women killed in Saudi capital by debris from intercepted missile",
@@ -3949,19 +3862,18 @@
    ]
   },
   {
-   "id": "s-74ab7bff1d",
+   "id": "s-5917d25083",
    "group": "world",
-   "title": "Man kills woman and three children under 12 in Christmas massacre at Florida home",
+   "title": "Four killed, including three children, in stabbing in Florida apartment",
    "latest": "2026-12-26T20:24:59.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "independent",
-     "title": "Man kills woman and three children under 12 in Christmas massacre at Florida home",
-     "url": "https://www.independent.co.uk/news/world/americas/four-dead-christmas-stabbing-family-children-b3108678.html",
-     "published": "2026-12-26T18:42:04.000Z",
-     "author": "Louise Boyle"
+     "outlet": "hindu",
+     "title": "Four killed, including three children, in stabbing in Florida apartment",
+     "url": "https://www.thehindu.com/news/international/florida-apartment-stabbing-many-killed/article71860228.ece",
+     "published": "2026-12-26T19:22:08.000Z"
     },
     {
      "outlet": "scmp",
@@ -3970,6 +3882,113 @@
      "published": "2026-12-26T20:24:59.000Z"
     }
    ]
+  },
+  {
+   "id": "s-8d64882db5",
+   "group": "world",
+   "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+   "latest": "2026-12-26T19:35:39.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+     "published": "2026-12-26T13:19:54.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+     "published": "2026-12-26T19:35:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-215d876de1",
+   "group": "world",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "latest": "2026-12-26T19:04:00.000Z",
+   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "npr",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "published": "2026-12-25T10:56:42.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Can the US block China’s access to AI chips?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+     "published": "2026-12-26T19:04:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Trump aláírja a Kína elleni chipkorlátozási törvényt",
+    "lede": "Donald Trump amerikai elnök bejelentette, hogy aláírja a Kína számítástechnikai chipjeinek elérését korlátozó törvényjavaslatot.",
+    "framing": "same",
+    "why": "A döntés korlátozza Kína hozzáférését a fejlett amerikai számítástechnikai csipekhez, és új kereskedelmi feszültségeket kelthet.",
+    "terms": [
+     {
+      "term": "chip",
+      "surface": "csipek",
+      "explanation": "Mikrocsip vagy félvezető, amely elektronikus eszközök, például számítógépek és telefonok működéséhez szükséges alkatrész.",
+      "inContext": "Az amerikai törvény korlátozza Kína hozzáférését a fejlett számítástechnikai csipekhez.",
+      "example": "Okostelefonok és autók vezérlésére is használják."
+     },
+     {
+      "term": "export",
+      "surface": "exportjának",
+      "explanation": "Termékek kivitele egy adott országból egy másik országba kereskedelmi céllal.",
+      "inContext": "A jogszabály szűkíti a fejlett amerikai csipek exportját Peking felé.",
+      "example": "Amikor egy ország gépkocsikat ad el külföldre."
+     }
+    ],
+    "body": [
+     "A jogszabály célja a fejlett amerikai csipek exportjának szűkítése Peking felé. Az amerikai elnök a jogszabály által biztosított elnöki diszkréciót használja majd fel annak eldöntésére, hogy mely csipeket értékesítik."
+    ],
+    "views": [
+     {
+      "outlet": "japantimes",
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "sentences": [
+       "A The Japan Times beszámolója szerint a fejlemény megújult kereskedelmi feszültségeket vet előre a két gazdasági nagyhatalom között, miközben Peking ellenintézkedésekkel fenyegetőzik."
+      ]
+     },
+     {
+      "outlet": "cbs",
+      "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+      "sentences": [
+       "A CBS News cikkéből az is kiderül, hogy a lépéssel párhuzamosan a Pentagon katonai akció lehetőségét vizsgálja Kuba vonatkozásában."
+      ]
+     },
+     {
+      "outlet": "time",
+      "author": "Rebecca Schneid",
+      "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+      "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+      "sentences": [
+       "Rebecca Schneid jelentése szerint Kuba ENSZ-nagykövete úgy nyilatkozott, hogy az ország kész megvédeni magát, de diplomatikus megoldásra törekszik."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-26T19:05:20.036Z",
+    "basedOn": 5
+   }
   },
   {
    "id": "s-d476308561",
@@ -4017,204 +4036,146 @@
    ]
   },
   {
-   "id": "s-c2d84e6c05",
+   "id": "s-ac5a252ac5",
    "group": "world",
-   "title": "Ivory Coast opposition party temporarily suspended over leadership row, media reports",
-   "latest": "2026-12-26T17:37:51.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
+   "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
+   "latest": "2026-12-27T02:26:44.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "africanews",
-     "title": "Ivory Coast opposition party temporarily suspended over leadership row, media reports",
-     "url": "http://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/",
-     "published": "2026-12-25T19:42:11.000Z",
-     "author": "Rédaction Africanews"
-    },
-    {
-     "outlet": "bloomberg",
-     "title": "Ivory Coast Court Halts Activities of Top Opposition Party",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
-     "published": "2026-12-26T17:37:51.000Z",
-     "author": "Kamailoudini Tagba"
-    }
-   ]
-  },
-  {
-   "id": "s-ff4568b1a2",
-   "group": "world",
-   "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
-   "latest": "2026-12-26T16:59:03.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "abcnews",
-     "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
-     "url": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
-     "published": "2026-12-26T16:50:29.000Z"
-    },
     {
      "outlet": "scmp",
-     "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
-     "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
-     "published": "2026-12-26T16:59:03.000Z"
+     "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379426/china-delivery-rider-adopts-lost-dog-makes-it-viral-owner-demands-pet-back-share-profits",
+     "published": "2026-12-27T02:26:44.000Z",
+     "author": "Zoey Zhang"
     }
    ]
   },
   {
-   "id": "s-69a78c250b",
+   "id": "s-23ab5cbd59",
    "group": "world",
-   "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
-   "latest": "2026-12-26T16:55:29.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "africanews",
-     "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
-     "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
-     "published": "2026-12-26T10:42:39.000Z",
-     "author": "Rédaction Africanews"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-     "published": "2026-12-26T16:55:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fcbdce845e",
-   "group": "world",
-   "title": "King Charles III leads royal family at Sandringham Christmas service",
-   "latest": "2026-12-26T15:41:59.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "King Charles III leads royal family at Sandringham Christmas service",
-     "url": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
-     "published": "2026-12-25T15:00:53.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "King Charles wins Christmas Day TV ratings battle",
-     "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-     "published": "2026-12-26T15:41:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-123765456f",
-   "group": "world",
-   "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-   "latest": "2026-12-26T15:32:40.000Z",
-   "firstSeen": "2026-12-26T19:04:20.132Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "japantimes",
-     "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-     "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-     "published": "2026-12-26T04:43:00.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
-     "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
-     "published": "2026-12-26T15:32:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-21a2bc97f1",
-   "group": "world",
-   "title": "Live: Aussies looking to steady ship on day two at MCG",
-   "latest": "2026-12-26T22:42:23.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
+   "latest": "2026-12-27T02:16:06.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "abcau",
-     "title": "Live: Aussies looking to steady ship on day two at MCG",
-     "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
-     "published": "2026-12-26T22:42:23.000Z",
-     "author": "Chris De Silva, Henry Hanson"
+     "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
+     "url": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
+     "published": "2026-12-27T02:16:06.000Z"
     }
    ]
   },
   {
-   "id": "s-7945a44772",
+   "id": "s-06e4cbd50d",
    "group": "world",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "latest": "2026-12-26T22:42:03.000Z",
-   "firstSeen": "2026-12-26T22:44:41.680Z",
+   "title": "100 arrested, 31 officers wounded as Tel Aviv pro-Netanyahu rally erupts into riots",
+   "latest": "2026-12-27T02:04:50.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "nyt",
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "published": "2026-12-26T22:42:03.000Z",
-     "author": "Aaron Boxerman, Natan Odenheimer"
+     "outlet": "haaretz",
+     "title": "100 arrested, 31 officers wounded as Tel Aviv pro-Netanyahu rally erupts into riots",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000",
+     "published": "2026-12-27T02:04:50.000Z",
+     "author": "Bar Peleg"
+    }
+   ]
+  },
+  {
+   "id": "s-e351fd0bf6",
+   "group": "world",
+   "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+   "latest": "2026-12-27T01:57:17.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+     "published": "2026-12-27T01:57:17.000Z",
+     "author": "Stephanie Convery"
+    }
+   ]
+  },
+  {
+   "id": "s-151caa6c89",
+   "group": "world",
+   "title": "18,000 customers potentially impacted by Electrolux credit card-skimming code",
+   "latest": "2026-12-27T01:41:29.000Z",
+   "firstSeen": "2026-12-27T02:27:52.600Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "abcau",
+     "title": "18,000 customers potentially impacted by Electrolux credit card-skimming code",
+     "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+     "published": "2026-12-27T01:41:29.000Z",
+     "author": "Scout Wallen"
     }
    ]
   }
  ],
  "daily": {
   "v": 1,
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T19:04:20.132Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T02:27:52.600Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
    {
-    "text": "Egy finn vadászgép szerdán lelőtt egy pilóta nélküli repülő tárgyat. Alexander Stubb elnök közlése szerint a robbanóanyagot tartalmazó tárgy nagy valószínűséggel orosz cirkálórakéta volt.",
-    "storyId": "s-43afb866fd",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
+    "text": "Állampolgári bejelentés érkezett a kormányhoz egy karácsonyi videós megnyilvánulás miatt.",
+    "storyId": "s-d8d864605e",
+    "url": "http://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/"
    },
    {
-    "text": "Bóka János frakcióvezető nyilatkozata szerint a Fidesz-frakció egyre jobban néz ki. A politikus kijelentette, hogy 2027 az ő évük lesz.",
-    "storyId": "s-47c11db83c",
-    "url": "https://444.hu/2026/12/26/boka-janos-megvagyunk-itt-vagyunk-es-a-fidesz-frakcio-egyre-jobban-nez-ki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+    "text": "Súlyos szabálysértéseket tártak fel a Bajcsy-Zsilinszky Kórházban történt haláleset első vizsgálatai. Az egészségügyi miniszter közlése szerint meghallgatják az érintetteket és a szemtanúkat.",
+    "storyId": "s-dc59aa847a",
+    "url": "https://444.hu/2026/12/26/hegedus-zsolt-sulyos-szabalysertesekre-utalnak-a-bajcsy-zsilinszky-korhazban-tortent-tragedia-elso-vizsgalatai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    },
    {
-    "text": "Orosz katonai repülőgép sértette meg a finn légteret. A hatóságok vizsgálatot indítottak az ügyben.",
-    "storyId": "s-824138acf8",
-    "url": "https://www.origo.hu/kulpol/2026/12/orosz-katonai-repulogep-sertette-meg-finnorszag-legteret"
-   },
-   {
-    "text": "Orosz rakéták csapódtak be Kijevbe a negyvennyolc órás karácsonyi tűzszünet lejárta után. A támadások következtében egy ember meghalt és tizenhárman megsérültek.",
+    "text": "Orosz rakéták csapódtak be Kijevbe a negyvennyolc órás karácsonyi tűzszünet lejárta után. A támadásban egy ember meghalt, tizenhárman pedig megsérültek a fővárosban.",
     "storyId": "s-db3dde1ede",
     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
    },
    {
-    "text": "A Boko Haram támadása ötvenhat csádi katona halálát okozta a Csád-tó térségében. Az összecsapásban száznegyvenöt katona megsérült, míg a hadsereg közlése szerint több mint kétszáz fegyveres is meghalt.",
-    "storyId": "s-2d1078a639",
-    "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+    "text": "Az izraeli hadsereg légitámadást hajtott végre Libanonban. A csapás célpontja a Hezbollah katonai vezetője, Bilal Abu Issza volt.",
+    "storyId": "s-ab77309c84",
+    "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000"
    },
    {
-    "text": "Meghaladta a hétezer főt az elhunytak száma a Kongói Demokratikus Köztársaságban zajló ebolajárványban. Ezt a kormányzati adatok mutatták ki.",
-    "storyId": "s-1a63a2680d",
-    "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+    "text": "Bóka János frakcióvezető nyilatkozata szerint a Fidesz-frakció egyre jobban néz ki, és 2027 az ő évük lesz.",
+    "storyId": "s-47c11db83c",
+    "url": "https://444.hu/2026/12/26/boka-janos-megvagyunk-itt-vagyunk-es-a-fidesz-frakcio-egyre-jobban-nez-ki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "text": "Egy finn vadászgép lelőtt egy pilóta nélküli repülő tárgyat Finnországban. Alexander Stubb elnök közlése szerint a tárgy nagy valószínűséggel orosz cirkálórakéta volt.",
+    "storyId": "s-43afb866fd",
+    "url": "https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/"
+   },
+   {
+    "text": "Amerikai hadihajót filmeztek le Kuba partjainál. A járművet körülbelül tizenkét kilométerre látták a szárazföldtől.",
+    "storyId": "s-6c73bd8ab2",
+    "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/"
    }
   ],
   "basedOn": [
-   "s-43afb866fd",
+   "s-d8d864605e",
    "s-dc59aa847a",
-   "s-47c11db83c",
-   "s-824138acf8",
    "s-db3dde1ede",
-   "s-2d1078a639",
-   "s-1a63a2680d",
-   "s-f8ff97e180"
+   "s-ab77309c84",
+   "s-47c11db83c",
+   "s-43afb866fd",
+   "s-6c73bd8ab2",
+   "s-2d1078a639"
   ],
   "check": {
    "items": 7,
-   "dropped": 1,
+   "dropped": 0,
    "verified": true
   }
  }
