@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DK",
- "generatedAt": "2026-12-26T14:27:04.696Z",
- "translatedAt": "2026-12-26T14:27:04.696Z",
+ "generatedAt": "2026-12-27T16:36:59.214Z",
+ "translatedAt": "2026-12-27T16:36:59.214Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -74,10 +74,82 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-af8cad8f90",
-   "titleHu": "Állampolgársági csalás gyanúja Dániában",
-   "summaryHu": "A dán bevándorlási és integrációs minisztérium 18 gyanús esetet jelentett az állampolgársági csalások ügyében. 2022 márciusa óta hat ember veszítette el a dán állampolgárságát bírósági döntés nyomán.",
+   "id": "s-8a6206ec15",
+   "titleHu": "A motionsfradrag bevezetése plusz munkaerőt igényel a Skattestyrelsenél",
+   "summaryHu": "A kormány motionsfradrága extra erőforrásokat követel a Skattestyrelsenektől, amely vikarokat is alkalmaz.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T13:02:03.000Z",
+   "reports": [
+    {
+     "outlet": "dk-politiken",
+     "title": "Motionsfradrag kræver to årsværk",
+     "url": "https://politiken.dk/danmark/art11112841/Motionsfradrag-kr%C3%A6ver-to-%C3%A5rsv%C3%A6rk",
+     "published": "2026-12-27T13:02:03.000Z"
+    },
+    {
+     "outlet": "dk-borsen",
+     "title": "Motionsfradrag koster Skattestyrelsen to årsværk",
+     "url": "https://borsen.dk/nyheder/politik/motionsfradrag-koster-skattestyrelsen-to-arsvaerk",
+     "published": "2026-12-27T12:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fe9d34c41c",
+   "titleHu": "A Fødevarestyrelsen dolgozói bírálják a hivatal kezelését a Danish Agro-ügyben",
+   "summaryHu": "A Fødevarestyrelsen alkalmazottai független vizsgálatot követelnek a hivatal Danish Agro-ügyben nyújtott kezeléséről, mivel a jelenlegi vizsgálat elégtelen.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T12:25:41.000Z",
+   "reports": [
+    {
+     "outlet": "dk-politiken",
+     "title": "»Der er en kultur, hvor man vægter hensynet til de store virksomheder højere end fødevaresikkerheden«",
+     "url": "https://politiken.dk/danmark/art11112497/%C2%BBDer-er-en-kultur-hvor-man-v%C3%A6gter-hensynet-til-de-store-virksomheder-h%C3%B8jere-end-f%C3%B8devaresikkerheden%C2%AB",
+     "published": "2026-12-27T12:25:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f866d5151b",
+   "titleHu": "Jens-Frederik Nielsen négyszer visszautasította Donald Trumpot",
+   "summaryHu": "Grönland kormányfője négyszer utasította el, hogy beszéljen az Amerikai Egyesült Államok elnökével a feszült helyzetben.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-27T10:31:47.000Z",
+   "reports": [
+    {
+     "outlet": "dk-borsen",
+     "title": "Grønlands regeringsleder har afvist Trump fire gange",
+     "url": "https://borsen.dk/nyheder/politik/gronlands-regeringsleder-har-afvist-trump-fire-gange",
+     "published": "2026-12-27T10:31:47.000Z"
+    },
+    {
+     "outlet": "dk-politiken",
+     "title": "Jens-Frederik Nielsen: Jeg har afvist samtale med Trump fire gange",
+     "url": "https://politiken.dk/internationalt/art11082299/Jens-Frederik-Nielsen-Jeg-har-afvist-samtale-med-Trump-fire-gange",
+     "published": "2026-12-27T09:38:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-47b922868a",
+   "titleHu": "Új egység alakul a grönlandi felderítés erősítésére",
+   "summaryHu": "A dán és a grönlandi kormány megállapodott arról, hogy halászokat és vadászokat alkalmaznak megfigyelésre Kelet-Grönlandon.",
    "topic": "Belpolitika",
+   "latest": "2026-12-26T15:09:47.000Z",
+   "reports": [
+    {
+     "outlet": "dk-dr",
+     "title": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
+     "url": "https://www.dr.dk/nyheder/politik/ny-enhed-af-groenlandske-rangers-skal-styrke-forsvaret",
+     "published": "2026-12-26T15:09:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-af8cad8f90",
+   "titleHu": "Tizennyolc gyanús állampolgársági csalási ügy Dániában",
+   "summaryHu": "Hat ember veszítette el a dán állampolgárságát bírósági döntések nyomán 2022 márciusa óta, a minisztérium pedig további tizennyolc esetet jelentett.",
+   "topic": "Igazságügy",
    "latest": "2026-12-26T07:59:17.000Z",
    "reports": [
     {
@@ -241,80 +313,6 @@
      "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
      "url": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
      "published": "2026-12-24T18:35:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f760dcc90c",
-   "titleHu": "Adatszivárgás érte a Sunset Boulevard gyorsetteremlánc ügyfeleit",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T06:28:02.000Z",
-   "reports": [
-    {
-     "outlet": "dk-cphpost",
-     "title": "IT vendor breach hits 32,000 Sunset Boulevard customers",
-     "url": "https://cphpost.dk/2026-12-24/news/round-up/it-vendor-breach-hits-32000-sunset-boulevard-customers/",
-     "published": "2026-12-24T06:28:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c5e2cbbc60",
-   "titleHu": "A pártok a legnagyobb termelőkhöz juttatták a mezőgazdasági támogatásokat",
-   "summaryHu": "Szinte az összes párt mögötte állt annak, hogy Dánia 2021-ben az EU-ban egyedüliként nem csoportosította át a mezőgazdasági támogatásokat a kisgazdaságokhoz, hanem a cukor- és burgonyaliszt-nagytermelőknek adta a zöld támogatásokat.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T05:55:31.000Z",
-   "reports": [
-    {
-     "outlet": "dk-politiken",
-     "title": "Selv Enhedslisten var med: Sådan endte landbrugsstøtten med at gå til de største",
-     "url": "https://politiken.dk/danmark/art11076927/S%C3%A5dan-endte-landbrugsst%C3%B8tten-med-at-g%C3%A5-til-de-st%C3%B8rste",
-     "published": "2026-12-24T05:55:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f015680590",
-   "titleHu": "Hat hónappal meghosszabbítják a kereskedelmi fegyverszünetet",
-   "summaryHu": "Az Egyesült Államok és Kína megállapodott a kereskedelmi háborúban kötött fegyverszünet fél évvel történő meghosszabbításáról, július 10-ig.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-23T21:03:01.000Z",
-   "reports": [
-    {
-     "outlet": "dk-borsen",
-     "title": "USA og Kina enige om forlængelse af handelsvåbenhvile i seks måneder",
-     "url": "https://borsen.dk/nyheder/udland/usa-og-kina-enige-om-forlaengelse-af-handelsvabenhvile-i-seks-maneder",
-     "published": "2026-12-23T21:03:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9922d5489b",
-   "titleHu": "Új kormányalakítási kísérlet Szerbiában",
-   "summaryHu": "Két hónappal a választások után a volt jegybankelnök kap megbízást a kormányalakításra Szerbiában.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-23T19:26:59.000Z",
-   "reports": [
-    {
-     "outlet": "dk-borsen",
-     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-     "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
-     "published": "2026-12-23T19:26:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-39a216b48c",
-   "titleHu": "A Fødevarestyrelsen figyelmeztetése szerint a sertéseladás törvénybe ütközhetett",
-   "summaryHu": "Folketingets formand elismeri, hogy sertéseket adott el magánszemélyeknek, amikor sertéstelepet vezetett Skærbækben. A Fødevarestyrelsen arra figyelmeztet, hogy a háztáji értékesítés gyakran jogellenes.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T15:37:31.000Z",
-   "reports": [
-    {
-     "outlet": "dk-dr",
-     "title": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
-     "url": "https://www.dr.dk/nyheder/politik/i-vaerste-fald-en-strafferamme-paa-aars-faengsel-frandsens-grisesalg-kan-have-vaeret-i-strid-med",
-     "published": "2026-12-23T15:37:31.000Z"
     }
    ]
   }

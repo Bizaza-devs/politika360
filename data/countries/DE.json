@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DE",
- "generatedAt": "2026-12-26T14:27:04.696Z",
- "translatedAt": "2026-12-26T14:27:04.696Z",
+ "generatedAt": "2026-12-27T16:36:59.214Z",
+ "translatedAt": "2026-12-27T16:36:59.214Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -108,6 +108,78 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-cb0e10a3df",
+   "titleHu": "A Zöldek frakcióközi szavazást kezdeményeznek az AfD betiltásáról",
+   "summaryHu": "A Zöldek pártja a frakcióhatárokon átívelő szavazást akar előkészíteni a Bundestagban az AfD elleni vizsgálatról. Ez a lépés megterhelheti a kormányzkoalíciót.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T12:56:00.000Z",
+   "reports": [
+    {
+     "outlet": "de-spiegel",
+     "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "url": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss",
+     "published": "2026-12-27T12:56:00.000Z"
+    },
+    {
+     "outlet": "de-zeit",
+     "title": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag-bundesrat-parteienfinanzierung-gxe",
+     "published": "2026-12-27T06:25:41.000Z"
+    },
+    {
+     "outlet": "de-faz",
+     "title": "Deutschland Liveblog: Grüne wollen im Bundestag über AfD-Prüfung entscheiden",
+     "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-gruene-wollen-im-bundestag-ueber-afd-pruefung-entscheiden-faz-110093143.html",
+     "published": "2026-12-27T07:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0e88c0981e",
+   "titleHu": "Az NDK áldozatainak megbízottja az emlékezetkultúra veszélyeztetésére figyelmeztet",
+   "summaryHu": "Zupke, az NDK áldozatainak megbízottja attól tart, hogy Szász-Anhalt államban támadások érhetik az emlékezetkultúrát az AfD kormányzása alatt. Védelmi intézkedéseket tervez bevezetni.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T12:29:14.000Z",
+   "reports": [
+    {
+     "outlet": "de-zeit",
+     "title": "SED-Opferbeauftragte: SED-Opferbeauftragte sieht Erinnerungskultur von AfD bedroht",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/evelyn-zupke-sed-opferbeauftragte-erinnerungskultur-afd-sachsen-anhalt-gxe",
+     "published": "2026-12-27T12:29:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-28c58b322d",
+   "titleHu": "Az orvosok szövetsége tűzijátéktiltást követel tartományi szinten",
+   "summaryHu": "Mivel országos szilveszteri tilalom nem várható, a Német Orvosi Kamara elnöke arra sürgeti a tartományokat, hogy saját hatáskörben tiltsák meg a tűzijátékok használatát.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T11:02:27.000Z",
+   "reports": [
+    {
+     "outlet": "de-tagesschau",
+     "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+     "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+     "published": "2026-12-27T11:02:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8a8043deb3",
+   "titleHu": "A törvényes egészségbiztosítók elégedetlenek a szakorvosi időpontok garanciájával",
+   "summaryHu": "Linnemann egészségügyi miniszter azt akarja elérni, hogy a kötelező biztosítással rendelkezők sürgős esetben hét munkanapon belül jussanak szakorvosi időponthoz. A törvényes egészségbiztosítók szövetsége ezt nem tartja elegendőnek.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T09:13:39.000Z",
+   "reports": [
+    {
+     "outlet": "de-tagesschau",
+     "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+     "published": "2026-12-27T09:13:39.000Z"
+    }
+   ]
+  },
   {
    "id": "s-6c4ad156e8",
    "titleHu": "A nyilvános körözési gyakorlat megszüntetését követelik a parlamentben",
@@ -243,189 +315,6 @@
      "title": "Sachsen-Anhalt: AfD-Justizministerium bestreitet Einflussnahme auf Justiz",
      "url": "https://www.zeit.de/politik/deutschland/2026-12/justizministerium-sachsen-anhalt-afd-bennet-braemer-richterbund-felix-alexander-cassel-bestenauslese",
      "published": "2026-12-25T00:29:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bfc9b4bbf4",
-   "titleHu": "Bírálják a betegpénztárak eljárását a tartósan betegekkel szemben",
-   "summaryHu": "Orvosok és szociális szövetségek kritizálják, hogy a biztosítók egyre gyakrabban keresik meg a hosszabb ideje beteg állományban lévőket.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T14:25:44.000Z",
-   "reports": [
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "„Das sind keine Faulenzer“: Hausärzte kritisieren Druck der Kassen bei Beziehern von Krankengeld durch Anrufe",
-     "url": "https://www.tagesspiegel.de/politik/das-sind-keine-faulenzer-hausarzte-kritisieren-druck-der-kassen-bei-beziehern-von-krankengeld-durch-anrufe-16451843.html",
-     "published": "2026-12-24T14:25:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fe28c7be55",
-   "titleHu": "Szász-Anhalt felfüggeszti a fegyverek elvételét a párt tagjaitól",
-   "summaryHu": "A hatóságoknak szüneteltetniük kell az eljárásokat az Alternatíva Németországért tagjainak fegyverengedélye visszavonásáról.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-24T12:33:00.000Z",
-   "reports": [
-    {
-     "outlet": "de-spiegel",
-     "title": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder - Erlass an Behörden",
-     "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-erlass-an-behoerden-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss",
-     "published": "2026-12-24T12:33:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-19b853a3a7",
-   "titleHu": "Átalakítják a Demokratie leben támogatási programot",
-   "summaryHu": "Karin Prien szövetségi családügyi miniszter átalakítja a Demokratie leben programot a nagyobb átláthatóság érdekében, ami miatt sok eddig támogatott projekt kiesik az új feltételek miatt.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T08:11:13.000Z",
-   "reports": [
-    {
-     "outlet": "de-ntv",
-     "title": "40 neue Projekte dabei: Prien erklärt Umbau von \"Demokratie leben\" zum Erfolg",
-     "url": "https://www.n-tv.de/politik/Prien-erklaert-Umbau-von-Demokratie-leben-zum-Erfolg-id31677323.html",
-     "published": "2026-12-24T08:11:13.000Z"
-    },
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
-     "url": "https://www.tagesspiegel.de/politik/dpa-zivilgesellschaft-umbau-bei-demokratie-leben-vier-von-zehn-projekten-neu-16450955.html",
-     "published": "2026-12-24T04:02:17.000Z"
-    },
-    {
-     "outlet": "de-stern",
-     "title": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
-     "url": "https://www.stern.de/politik/deutschland/zivilgesellschaft--umbau-bei--demokratie-leben---vier-von-zehn-projekten-neu-38741082.html",
-     "published": "2026-12-24T04:00:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-99a137b43d",
-   "titleHu": "A Zöldek a családi pótlék csúszása miatti garanciát követelnek",
-   "summaryHu": "A gyermekenkénti nyolc eurós családi pótlék emelését nem iktatták törvénybe év végéig, ezért a Zöldek követelik a kifizetések elmaradásának pótlását.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T07:49:29.000Z",
-   "reports": [
-    {
-     "outlet": "de-welt",
-     "title": "„Es braucht eine verbindliche Zusage“ – Grüne kritisieren verspätete Kindergeld-Erhöhung",
-     "url": "https://www.welt.de/politik/article6b2cc65b5a25007e0a369f5b/anstieg-auf-267-euro-je-kind-es-braucht-eine-verbindliche-zusage-gruene-kritisieren-verspaetete-kindergeld-erhoehung.html",
-     "published": "2026-12-24T07:49:29.000Z"
-    },
-    {
-     "outlet": "de-stern",
-     "title": "Familien: Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
-     "url": "https://www.stern.de/politik/deutschland/familien--kindergeld-erhoehung-verspaetet---gruene-verlangen-zusage-38741398.html",
-     "published": "2026-12-24T07:05:04.000Z"
-    },
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "Familien: Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
-     "url": "https://www.tagesspiegel.de/politik/dpa-familien-kindergeld-erhohung-verspatet-grune-verlangen-zusage-16451114.html",
-     "published": "2026-12-24T07:06:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3229ada526",
-   "titleHu": "Horst Seehofer bírálja Friedrich Merz politikáját",
-   "summaryHu": "Horst Seehofer volt CSU-elnök csalódottságát fejezte ki a kancellár politikájával kapcsolatban, és szavahihetetlenséggel, valamint kevés cselekvéssel vádolta meg.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T07:29:12.000Z",
-   "reports": [
-    {
-     "outlet": "de-zeit",
-     "title": "Horst Seehofer: Ex-CSU-Chef Seehofer wirft Kanzler Merz »Wortbrüche« vor",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/horst-seehofer-friedrich-merz-cdu-kanzler-kritik-podcast-gxe",
-     "published": "2026-12-24T07:29:12.000Z"
-    },
-    {
-     "outlet": "de-spiegel",
-     "title": "Horst Seehofer ist enttäuscht von Friedrich Merz",
-     "url": "https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss",
-     "published": "2026-12-24T06:47:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e3468f482f",
-   "titleHu": "Visszavonta a migrációs vitákhoz kiadott tippeket a migrációs hivatal",
-   "summaryHu": "A Szövetségi Migrációs és Menekültügyi Hivatal visszavonta a karácsonyi politikai vitákhoz kiadott útmutatóját, miután az bírálatokat kapott.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T07:13:29.000Z",
-   "reports": [
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "Er enthielt drei Gesprächsregeln: Bamf zieht „Spickzettel“ für Diskussionen über Migration zurück",
-     "url": "https://www.tagesspiegel.de/politik/dpa-bamf-zieht-spickzettel-fur-diskussionen-uber-migration-zuruck-16451086.html",
-     "published": "2026-12-24T07:13:29.000Z"
-    },
-    {
-     "outlet": "de-zeit",
-     "title": "Bundesamt für Migration und Flüchtlinge: Bamf zieht »Spickzettel« für Migrationsdiskussionen zurück",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/bamf-instagram-spickzettel-weihnachtsgespraeche-asylant-gxe",
-     "published": "2026-12-24T06:36:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e2a0a89a14",
-   "titleHu": "Aggodalmat keltett a szász-anhalti igazságügyi miniszter személyi döntése",
-   "summaryHu": "A Német Bírák Szövetsége aggodalmának adott hangot Sachsen-Anhalt igazságügyi miniszterének személyi döntései miatt, miután a tárcavezető büntetett előéletű személyt nevezett ki hivatalába.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-24T06:54:29.000Z",
-   "reports": [
-    {
-     "outlet": "de-ntv",
-     "title": "Kritik nach Personalentscheidung: AfD-Justizminister löst Sorgenfalten bei Richterbund aus",
-     "url": "https://www.n-tv.de/politik/AfD-Justizminister-loest-Sorgenfalten-bei-Richterbund-aus-id31677295.html",
-     "published": "2026-12-24T06:54:29.000Z"
-    },
-    {
-     "outlet": "de-zeit",
-     "title": "Sachsen-Anhalt: Richterbund fordert Erklärung von AfD-Justizminister",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/bennet-braemer-afd-justizminister-sachsen-anhalt-richterbund-erklaerung-bueroleiter-vorstrafe",
-     "published": "2026-12-24T00:31:50.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-53fe29d023",
-   "titleHu": "Steinmeier karácsonyi beszédében a hála fontosságára hívta fel a figyelmet",
-   "summaryHu": "Utolsó karácsonyi beszédében a német szövetségi elnök a hála jelentőségét hangsúlyozta, és köszönetet mondott a közjóért dolgozóknak.",
-   "topic": "Társadalom",
-   "latest": "2026-12-23T23:01:20.000Z",
-   "reports": [
-    {
-     "outlet": "de-tagesschau",
-     "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
-     "published": "2026-12-23T23:01:20.000Z"
-    },
-    {
-     "outlet": "de-faz",
-     "title": "Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut",
-     "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html",
-     "published": "2026-12-23T23:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-797adbe5b2",
-   "titleHu": "Csökkennek a határellenőrzések Németországban",
-   "summaryHu": "Januártól Németországban csökkennek az állandó határellenőrzések, és nagyobb hangsúlyt fektetnek a mobil ellenőrzésekre, amit Lengyelország pozitívan fogadott.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T17:38:26.000Z",
-   "reports": [
-    {
-     "outlet": "de-tagesschau",
-     "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-     "published": "2026-12-23T17:38:26.000Z"
     }
    ]
   }

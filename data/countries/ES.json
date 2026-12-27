@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "ES",
- "generatedAt": "2026-12-26T14:27:04.696Z",
- "translatedAt": "2026-12-26T14:27:04.696Z",
+ "generatedAt": "2026-12-27T16:36:59.214Z",
+ "translatedAt": "2026-12-27T16:36:59.214Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -83,6 +83,203 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-85b5f36f24",
+   "titleHu": "Közös szenátusi frakciót alakított az ERC, az EH Bildu és a BNG",
+   "summaryHu": "A nacionalista tömörülések Nations per la Soberanía néven hoztak létre frakciót, amellyel a harmadik legnagyobb képviselettel rendelkező erővé váltak a felsőházban.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T15:42:31.000Z",
+   "reports": [
+    {
+     "outlet": "es-elmundo",
+     "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+     "url": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
+     "published": "2026-12-27T11:47:13.000Z"
+    },
+    {
+     "outlet": "es-lavanguardia",
+     "title": "ERC, EH Bildu y BNG cierran un acuerdo para constituir un grupo conjunto en el Senado",
+     "url": "https://www.lavanguardia.com/politica/20261227/11717622/erc-eh-bildu-bng-cierran-acuerdo-constituir-grupo-conjunto-senado.html",
+     "published": "2026-12-27T11:07:48.000Z"
+    },
+    {
+     "outlet": "es-eldiario",
+     "title": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+     "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+     "published": "2026-12-27T09:08:47.000Z"
+    },
+    {
+     "outlet": "es-elindependiente",
+     "title": "ERC, Bildu y BNG unen fuerzas en el Senado y conforman un grupo soberanista frente a la mayoría de PP y Vox",
+     "url": "https://www.elindependiente.com/espana/2026/12/27/erc-bildu-bng-senado-grupo-propio-frente-gobierno-pp-vox/",
+     "published": "2026-12-27T10:21:27.000Z"
+    },
+    {
+     "outlet": "es-abc",
+     "title": "Los socios de Adelante Andalucía allanan la entrada de Bildu en el Senado",
+     "url": "https://www.abc.es/espana/andalucia/socios-adelante-andalucia-allanan-entrada-bildu-senado-20261227121909-nts.html",
+     "published": "2026-12-27T15:42:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-03d2dde37b",
+   "titleHu": "Jelentősen drágult az építési telek Spanyolországban",
+   "summaryHu": "A lakásügyi adatok szerint a városi telkek átlagos négyzetméterára 22,7 százalékkal emelkedett a harmadik negyedévben.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T14:22:13.000Z",
+   "reports": [
+    {
+     "outlet": "es-theobjective",
+     "title": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+     "url": "https://theobjective.com/economia/2026-12-27/precio-medio-suelo-urbano-aumento/",
+     "published": "2026-12-27T14:22:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d053ecfcf1",
+   "titleHu": "Feijóo a királyi konzultációt bojkottáló pártoknak: A figyelmen kívül hagyásban nincs érdem",
+   "summaryHu": "Alberto Núñez Feijóo rossz nevelésnek nevezte, hogy egyes formációk nem vesznek részt a király konzultációs körén, és álláspontjuk újragondolására szólította fel őket.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T12:21:56.000Z",
+   "reports": [
+    {
+     "outlet": "es-eldiario",
+     "title": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+     "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
+     "published": "2026-12-27T12:21:56.000Z"
+    },
+    {
+     "outlet": "es-elindependiente",
+     "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que lo reconsideren: \"No hay épica en la desconsideración\"",
+     "url": "https://www.elindependiente.com/espana/2026/12/27/feijoo-fuerzas-soberanistas-ronda-consultas-rey-investidura/",
+     "published": "2026-12-27T10:57:01.000Z"
+    },
+    {
+     "outlet": "es-elmundo",
+     "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+     "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+     "published": "2026-12-27T11:06:39.000Z"
+    },
+    {
+     "outlet": "es-lavanguardia",
+     "title": "Feijóo invoca el “respeto institucional” y pide a los partidos que “reconsideren” su plante al Rey",
+     "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+     "published": "2026-12-27T10:32:17.000Z"
+    },
+    {
+     "outlet": "es-europapress",
+     "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
+     "published": "2026-12-27T10:11:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9014567bb8",
+   "titleHu": "Volt miniszterek börtönbüntetése határozta meg a 2026-os igazságügyi krónikát",
+   "summaryHu": "Jose Luis Ábalos és Jorge Fernández Díaz volt miniszterek elítélése volt az év legfontosabb igazságügyi eseménye.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T10:59:58.000Z",
+   "reports": [
+    {
+     "outlet": "es-europapress",
+     "title": "Las condenas de cárcel a los exministros Ábalos y Fernández Díaz, protagonistas de la crónica judicial de 2026",
+     "url": "https://www.europapress.es/nacional/noticia-condenas-carcel-exministros-abalos-fernandez-diaz-protagonistas-cronica-judicial-2026-20261227115958.html",
+     "published": "2026-12-27T10:59:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dc6203b16c",
+   "titleHu": "Az európai költségvetési tárgyalások információinak eltitkolásával vádolja a kormányt a Néppárt",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T10:44:57.000Z",
+   "reports": [
+    {
+     "outlet": "es-europapress",
+     "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
+     "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+     "published": "2026-12-27T10:44:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5b129c5bcd",
+   "titleHu": "A Kongresszus kisebb frakcióinak támogatását csökkentené a Néppárt és a Vox",
+   "summaryHu": "A Néppárt és a Vox a Kongresszusi Iroda ülésén a képviselőcsoportoknak járó fix összegek csökkentését javasolta.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T05:01:40.000Z",
+   "reports": [
+    {
+     "outlet": "es-infolibre",
+     "title": "El tijeretazo de PP y Vox golpearía a los grupos pequeños del Congreso",
+     "url": "https://www.infolibre.es/politica/tijeretazo-pp-vox-golpearia-grupos-pequenos-congreso_1_2243307.html",
+     "published": "2026-12-27T05:01:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2e6a6ae57c",
+   "titleHu": "Marokkóra és a kormány válaszlépéseire irányul a ceutai roham vizsgálata",
+   "summaryHu": "Tardón bírónő a vizsgálatot a marokkói hatóságok és a spanyol kormány esetleges mulasztásainak irányába tereli.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-27T05:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "es-lavanguardia",
+     "title": "Las pesquisas sobre el asalto de Ceuta ponen el foco en Marruecos y la respuesta de Sánchez",
+     "url": "https://www.lavanguardia.com/politica/20261227/11717253/pesquisas-sobre-asalto-ceuta-ponen-foco-marruecos-sanchez.html",
+     "published": "2026-12-27T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5b99f24ba9",
+   "titleHu": "A Vox szerint még korai határidőt szabni a kormányalakítási megállapodáshoz",
+   "summaryHu": "A Néppárt új elnököt és ötéves költségvetési elkötelezettséget szeretne, de a Vox egyelőre nem határoz meg időkeretet a kormányba lépésről.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T04:30:01.000Z",
+   "reports": [
+    {
+     "outlet": "es-elpais",
+     "title": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
+     "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+     "published": "2026-12-27T04:30:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f93a362730",
+   "titleHu": "A Muszlim Testvériség spanyolországi beszivárgását leplezte le egy valenciai terrorellenes művelet",
+   "summaryHu": "Spanyolország több európai országhoz hasonlóan az iszlamista szervezet finanszírozási hálózatát vizsgálja.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-27T01:47:37.000Z",
+   "reports": [
+    {
+     "outlet": "es-elmundo",
+     "title": "La operación antiterrorista de Valencia destapa cómo los Hermanos Musulmanes se han infiltrado en España y toda la UE para financiar a Hamas",
+     "url": "https://www.elmundo.es/espana/2026/12/27/6b2fa45fe4d4d8c8368b4584.html",
+     "published": "2026-12-27T01:47:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4d9b5ee0a0",
+   "titleHu": "A Legfelsőbb Bíróság megerősítette a beleegyezés hiányát a Luis Rubiales-ügyben",
+   "summaryHu": "A bíróság ítéletében rögzítette, hogy a Jenni Hermoso elleni csóknak szexuális összetevője volt, és a volt elnök tudatában volt cselekedete jellemének.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-26T20:29:40.000Z",
+   "reports": [
+    {
+     "outlet": "es-eldiario",
+     "title": "El Supremo advierte a los Rubiales del mundo: la efusividad o la cordialidad no permiten obviar el consentimiento sexual",
+     "url": "https://www.eldiario.es/politica/supremo-advierte-rubiales-mundo-efusividad-cordialidad-no-permiten-obviar-consentimiento-sexual_1_13757819.html",
+     "published": "2026-12-26T20:29:40.000Z"
+    }
+   ]
+  },
   {
    "id": "s-48cbf28f38",
    "titleHu": "Meghalt egy nő gázszivárgás miatt Jaénban",
@@ -257,21 +454,6 @@
      "title": "Ikea, víctima de un ciberataque: \"Desconfía de los mensajes inesperados sobre pedidos, reembolsos, garantías o entregas\"",
      "url": "https://www.elindependiente.com/economia/2026/12/25/ikea-victima-de-un-ciberataque-desconfia-de-los-mensajes-inesperados-sobre-pedidos-reembolsos-garantias-o-entregas/",
      "published": "2026-12-25T09:55:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1924769cff",
-   "titleHu": "Ingatlanbefektető finanszírozhatta Alvise pártját",
-   "summaryHu": "Egy rendőrségi jelentés szerint Mariano Schoendorff adhatott pénzt az európai parlamenti kampányra.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-23T20:38:38.000Z",
-   "reports": [
-    {
-     "outlet": "es-eldiario",
-     "title": "La Policía sospecha que un gran empresario inmobiliario financió a Alvise para tener \"influencia\" en el Parlamento Europeo",
-     "url": "https://www.eldiario.es/politica/policia-sospecha-gran-empresario-inmobiliario-financio-alvise-influencia-parlamento-europeo_1_13756630.html",
-     "published": "2026-12-23T20:38:38.000Z"
     }
    ]
   }
