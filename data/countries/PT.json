@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2026-12-27T09:24:11.652Z",
- "translatedAt": "2026-12-27T09:24:11.652Z",
+ "generatedAt": "2026-12-28T08:00:21.319Z",
+ "translatedAt": "2026-12-28T08:00:21.319Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -81,8 +81,135 @@
    "url": "https://zap.aeiou.pt"
   }
  ],
- "failed": [],
+ "failed": [
+  "pt-visao",
+  "pt-negocios"
+ ],
  "stories": [
+  {
+   "id": "s-949f99f1ad",
+   "titleHu": "Újabb sztrájk kezdődött a lisszaboni köztisztasági dolgozók körében",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T07:37:58.000Z",
+   "reports": [
+    {
+     "outlet": "pt-expresso",
+     "title": "Trabalhadores da higiene urbana em Lisboa voltam a cumprir nova greve até ao final do ano",
+     "url": "https://expresso.pt/sociedade/2026-12-28-trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano-7e16b9aa",
+     "published": "2026-12-28T07:36:17.000Z"
+    },
+    {
+     "outlet": "pt-cnnportugal",
+     "title": "Greve na higiene urbana de Lisboa pode condicionar recolha do lixo até 3 de janeiro",
+     "url": "https://cnnportugal.iol.pt/greve-lisboa/higiene-urbana/greve-na-higiene-urbana-de-lisboa-pode-condicionar-recolha-do-lixo-ate-3-de-janeiro/20271228/6b3209170cf29f111c0f842d",
+     "published": "2026-12-28T07:00:39.000Z"
+    },
+    {
+     "outlet": "pt-jornaleconomico",
+     "title": "Trabalhadores da higiene urbana em Lisboa voltam a cumprir nova greve até ao final do ano",
+     "url": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano/",
+     "published": "2026-12-28T07:37:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0fc63f9a22",
+   "titleHu": "Amerikai katonai csapás Kuba ellen",
+   "summaryHu": "Donald Trump bejelentette, hogy az Egyesült Államok offenzívát indított Kuba ellen a drón- és rakétaprogram megszüntetése érdekében.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-28T07:36:15.000Z",
+   "reports": [
+    {
+     "outlet": "pt-eco",
+     "title": "Estados Unidos lançam \"ataque de precisão\" contra Cuba",
+     "url": "https://eco.sapo.pt/2026/12/28/eua-lancam-ataque-de-precisao-contra-cuba/",
+     "published": "2026-12-28T07:29:16.000Z"
+    },
+    {
+     "outlet": "pt-dn",
+     "title": "EUA lançam \"ataque de precisão\" contra Cuba, anuncia Trump",
+     "url": "https://www.dn.pt/internacional/eua-lanam-ataque-de-preciso-contra-cuba-anuncia-trump",
+     "published": "2026-12-28T07:36:15.000Z"
+    },
+    {
+     "outlet": "pt-cnnportugal",
+     "title": "Trump afirma que EUA lançaram ataque de precisão contra Cuba",
+     "url": "https://cnnportugal.iol.pt/ataque-a-cuba/donald-trump/trump-diz-que-eua-iniciaram-ataque-a-cuba/20271228/6b320d630cf294b9345ef4f2",
+     "published": "2026-12-28T07:18:59.000Z"
+    },
+    {
+     "outlet": "pt-expresso",
+     "title": "EUA atacam Cuba, Trump ameaça com ofensiva \"muito mais poderosa\"",
+     "url": "https://expresso.pt/eua/2026-12-28-eua-atacam-cuba-trump-ameaca-com-ofensiva-muito-mais-poderosa-24116424",
+     "published": "2026-12-28T07:35:34.000Z"
+    },
+    {
+     "outlet": "pt-observador",
+     "title": "Trump anuncia um \"ataque de precisão\" contra Cuba",
+     "url": "https://observador.pt/liveblogs/lavrov-diz-que-russia-nao-vai-aceitar-um-cessar-fogo-permanente-com-a-ucrania/",
+     "published": "2026-12-28T07:01:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b3a9e0480d",
+   "titleHu": "Ezer napja kormányoz a miniszterelnök",
+   "summaryHu": "Luís Montenegro a kormányzás ezer napját ünnepelte, kiemelve a pozitív eredményeket.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T07:17:15.000Z",
+   "reports": [
+    {
+     "outlet": "pt-observador",
+     "title": "7h. Primeiro-ministro assinala mil dias de governação da AD",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2606/",
+     "published": "2026-12-28T07:17:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4c0e3c25d4",
+   "titleHu": "Kétmillió eurós támogatást kapott a költségvetésből egy bevételek nélküli alap",
+   "summaryHu": "A távközlési szabályozó által kezelt alap tíz hónapja működési bevételek nélkül, a pénzügyminisztérium mégis pénzt különített el számára.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-28T07:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-cnnportugal",
+     "title": "Orçamento do Estado. Governo atribui dois milhões de euros a um fundo sem receitas e em incumprimento há dez meses",
+     "url": "https://cnnportugal.iol.pt/orcamento-do-estado/oe2027/orcamento-do-estado-governo-atribui-dois-milhoes-de-euros-a-um-fundo-sem-receitas-e-em-incumprimento-ha-dez-meses/20271228/6b2917f70cf29f111c0f793b",
+     "published": "2026-12-28T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-66f877f1a6",
+   "titleHu": "Lezárták a haditengerészet szerződéseivel kapcsolatos ügyet",
+   "summaryHu": "Gouveia e Melo volt vezérkari főnök sajnálatát fejezte ki, amiért nevét politikai célokra használták fel az elnökválasztási kampányban.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T06:45:13.000Z",
+   "reports": [
+    {
+     "outlet": "pt-observador",
+     "title": "Gouveia e Melo: arquivado caso dos 57 contratos da Marinha",
+     "url": "https://observador.pt/liveblogs/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano/",
+     "published": "2026-12-28T06:45:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8847f59c36",
+   "titleHu": "Kiberbiztonsági válságstábot aktivált az ország",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T18:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-theportugalnews",
+     "title": "Portugal activates cybersecurity crisis unit amid surge in cyberattacks",
+     "url": "https://www.theportugalnews.com/news/2026-12-27/portugal-activates-cybersecurity-crisis-unit-amid-surge-in-cyberattacks/1136673",
+     "published": "2026-12-27T18:01:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-c0979dd956",
    "titleHu": "Kétnapos sztrájkba kezdtek a Ryanair földi kiszolgáló munkatársai Portugáliában",
@@ -221,87 +348,6 @@
      "title": "Lisbon rubbish collection disrupted by festive season strikes",
      "url": "https://www.portugalresident.com/lisbon-rubbish-collection-disrupted-by-festive-season-strikes/",
      "published": "2026-12-25T10:00:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fa56a1c805",
-   "titleHu": "António José Seguro kihirdette a költségvetést, de három norma felülvizsgálatát kérte",
-   "summaryHu": "António José Seguro köztársasági elnök kihirdette a 2027-es állami költségvetést, ugyanakkor az Alkotmánybírósághoz fordult három norma ellenőrzését kérve.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T21:22:00.000Z",
-   "reports": [
-    {
-     "outlet": "pt-publicopolitika",
-     "title": "Seguro promulga Orçamento. E Harry Potter regressa a Hogwarts",
-     "url": "https://www.publico.pt/2026/12/24/politica/podcast/seguro-promulga-orcamento-harry-potter-regressa-hogwarts-2199378",
-     "published": "2026-12-24T05:30:00.000Z"
-    },
-    {
-     "outlet": "pt-publico",
-     "title": "Mais leve, Marcelo elogia previsibilidade do Orçamento: “Já basta o mundo como está”",
-     "url": "https://www.publico.pt/2026/12/24/politica/reportagem/leve-marcelo-elogia-previsibilidade-orcamento-ja-basta-mundo-2199426",
-     "published": "2026-12-24T21:22:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1bf5ba8f23",
-   "titleHu": "Az elnök kihirdette az iskolák és kórházak közelében engedélyezett vadászatról szóló törvényt",
-   "summaryHu": "António José Seguro köztársasági elnök kihirdette a vadászati tevékenység jogi keretét módosító diplomát, amely iskolák és kórházak 250 méteres körzetében engedélyezi a vadászatot a vaddisznók állományának ellenőrzésére.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T20:14:52.000Z",
-   "reports": [
-    {
-     "outlet": "pt-zap",
-     "title": "Caça passa a ser permitida a 250 metros de escolas e hospitais para controlar javalis",
-     "url": "https://zap.aeiou.pt/caca-passa-a-ser-permitida-a-250-metros-de-escolas-e-hospitais-para-controlar-javalis-782340",
-     "published": "2026-12-24T20:14:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5b568e6181",
-   "titleHu": "A Mistral AI számítástechnikai infrastruktúra kiépítését vizsgálja Portugáliában",
-   "summaryHu": "A francia Mistral AI vállalat érdeklődést mutatott számítástechnikai infrastruktúra portugáliai telepítése iránt, valamint arra, hogy csatlakozzon az európai mesterségesintelligencia-gigagyár pályázatához.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T18:03:00.000Z",
-   "reports": [
-    {
-     "outlet": "pt-theportugalnews",
-     "title": "Mistral AI evaluates investment in computing infrastructure in Portugal",
-     "url": "https://www.theportugalnews.com/news/2026-12-24/mistral-ai-evaluates-investment-in-computing-infrastructure-in-portugal/1136202",
-     "published": "2026-12-24T18:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-712f93bd62",
-   "titleHu": "A kormány 550 igazságügyi tisztviselő felvételét hagyta jóvá",
-   "summaryHu": "A pénzügyminiszter jóváhagyta az 550 igazságügyi tisztviselő felvételét, és az igazságügyi tárca tájékoztatása szerint megkezdődtek a pályázatok előkészületei.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T14:38:40.000Z",
-   "reports": [
-    {
-     "outlet": "pt-eco",
-     "title": "Governo autoriza recrutamento de 550 oficiais de justiça",
-     "url": "https://eco.sapo.pt/2026/12/24/governo-autoriza-recrutamento-de-550-oficiais-de-justica/",
-     "published": "2026-12-24T14:38:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0067fb6bd6",
-   "titleHu": "Helyreállt a Caixa Geral de Depositos online banki szolgáltatása kibertámadás után",
-   "summaryHu": "A Caixa Geral de Depositos helyreállította a hozzáférést a mobilalkalmazásához és a Caixadirecta online banki platformjához csütörtök reggel, miután egy kibertámadás zavart okozott.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T09:56:18.000Z",
-   "reports": [
-    {
-     "outlet": "pt-portugalresident",
-     "title": "Update: CGD restores online banking following cyberattack",
-     "url": "https://www.portugalresident.com/caixa-geral-de-depositos-cyberattack-online-banking-christmas-eve/",
-     "published": "2026-12-24T09:56:18.000Z"
     }
    ]
   }

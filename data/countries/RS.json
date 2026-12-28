@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "RS",
- "generatedAt": "2026-12-27T09:24:11.652Z",
- "translatedAt": "2026-12-27T09:24:11.652Z",
+ "generatedAt": "2026-12-28T08:00:21.319Z",
+ "translatedAt": "2026-12-28T08:00:21.319Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -66,8 +66,117 @@
    "url": "https://szmsz.press"
   }
  ],
- "failed": [],
+ "failed": [
+  "rs-masina"
+ ],
  "stories": [
+  {
+   "id": "s-6d471af149",
+   "titleHu": "Radomir Saičić nyerte a szerbiai elnökválasztást",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T07:57:12.000Z",
+   "reports": [
+    {
+     "outlet": "rs-n1",
+     "title": "(BLOG) Srbija posle predsedničkih izbora: Saičić ubedljivo pobedio, izlaznost 33 odsto",
+     "url": "https://n1info.rs/vesti/rezultati-predsednickih-izbora-2026-saicic-pobedio-izlaznost-33-odsto-najnovije-vesti-blog/",
+     "published": "2026-12-28T07:57:12.000Z"
+    },
+    {
+     "outlet": "rs-politika",
+     "title": "Најмања излазност на председничкиом изборима од увођења вишестраначја",
+     "url": "https://www.politika.rs/scc/clanak/815156/najmanja-izlaznost-na-predsednickiom-izborima-od-uvodenja-visestranacja",
+     "published": "2026-12-28T07:57:00.000Z"
+    },
+    {
+     "outlet": "rs-blic",
+     "title": "Na predsedničkim izborima 2026. najmanja izlaznost od uvođenja višestranačja",
+     "url": "https://www.blic.rs/vesti/politika/izlaznost-na-predsednickim-izborima-2026-najmanja-od-uvodjenja-visestranacja/pgwjb8q",
+     "published": "2026-12-28T07:53:33.000Z"
+    },
+    {
+     "outlet": "rs-kurir",
+     "title": "OGLASIO SE RIK: Na osnovu 8.194 obrađena biračka mesta, Saičić osvojio 84,75 odsto glasova",
+     "url": "https://www.kurir.rs/vesti/politika/10204578/rik-na-osnovu-8-194-obradjena-biracka-mesta-saicic-osvojio-84-75-odsto-glasova",
+     "published": "2026-12-28T06:21:37.000Z"
+    },
+    {
+     "outlet": "rs-novosti",
+     "title": "SAIČIĆ DOBIO 560.000 MANjE NEGO STUDENTSKA LISTA PRE 2 MESECA: RIK objavio podatke na osnovu 8.195 obrađena biračka mesta",
+     "url": "https://www.novosti.rs/vesti/politika/1684854/saicic-dobio-560-000-manje-nego-studentska-lista-pre-2-meseca-rik-objavio-podatke-osnovu-8-195-obradjena-biracka-mesta",
+     "published": "2026-12-28T07:27:00.000Z"
+    },
+    {
+     "outlet": "rs-telegraf",
+     "title": "Na predsedničkim izborima najmanja izlaznost od uvođenja višestranačja",
+     "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459418-na-predsednickim-izborima-najmanja-izlaznost-od-uvodjenja-visestranacja",
+     "published": "2026-12-28T07:52:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-58abb09db8",
+   "titleHu": "Az Egyesült Államok hatalmas erővel válaszol minden kubai odmazdára",
+   "summaryHu": "Pit Hegset amerikai védelmi miniszter kijelentette, hogy az Egyesült Államok hatalmas erővel fog válaszolni Kuba minden esetleges válaszlépésére.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-28T07:56:00.000Z",
+   "reports": [
+    {
+     "outlet": "rs-telegraf",
+     "title": "Hegset zapretio Kubi nakon američkog napada: \"Svaka odmazda biće dočekana ogromnom silom\"",
+     "url": "https://www.telegraf.rs/vesti/svet/4459419-hegset-zapretio-kubi-nakon-americkog-napada-svaka-odmazda-bice-docekana-ogromnom-silom",
+     "published": "2026-12-28T07:54:27.000Z"
+    },
+    {
+     "outlet": "rs-politika",
+     "title": "Хегсет: На сваку одмазду Кубе одговорићемо надмоћном силом",
+     "url": "https://www.politika.rs/scc/clanak/815155/hegset-na-svaku-odmazdu-kube-odgovoricemo-nadmocnom-silom",
+     "published": "2026-12-28T07:56:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-988b83273d",
+   "titleHu": "Ma este hozza nyilvánosságra a RIK a választási eredményeket",
+   "summaryHu": "Tanasije Marinković, a Köztársasági Választási Bizottság tagja bejelentette, hogy a szervezet ma este hozza nyilvánosságra az elnökválasztás előzetes eredményeiről szóló jelentést.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T07:53:32.000Z",
+   "reports": [
+    {
+     "outlet": "rs-novars",
+     "title": "Marinković: RIK će večeras objaviti preliminarni izveštaj o rezultatima predsedničkih izbora",
+     "url": "https://nova.rs/vesti/politika/marinkovic-rik-ce-veceras-objaviti-preliminarni-izvestaj-o-rezultatima-predsednickih-izbora/",
+     "published": "2026-12-28T07:50:34.000Z"
+    },
+    {
+     "outlet": "rs-danas",
+     "title": "Marinković: RIK će večeras objaviti preliminarni izveštaj o rezultatima predsedničkih izbora",
+     "url": "https://www.danas.rs/vesti/politika/izbori26/marinkovic-rik-ce-veceras-objaviti-preliminarni-izvestaj-o-rezultatima-predsednickih-izbora/",
+     "published": "2026-12-28T07:53:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2e96de9df7",
+   "titleHu": "Nyilvánosságra hozták Zagorka Dolovac vagyonbevallását",
+   "summaryHu": "Zagorka Dolovac legfőbb köztársasági ügyész három jövedelemforrást, két lakóingatlant és egy 2025-ös Audi A3-as személygépkocsit jelentett be a Korrupciómegelőzési Ügynökségnél.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T07:41:00.000Z",
+   "reports": [
+    {
+     "outlet": "rs-novosti",
+     "title": "PRIMANjA PREKO 760.000 DINARA MESEČNO: Objavljena imovinska karte Zagorke Dolovac",
+     "url": "https://www.novosti.rs/vesti/politika/1684858/primanja-preko-760-000-dinara-mesecno-objavljena-imovinska-karte-zagorke-dolovac",
+     "published": "2026-12-28T07:41:00.000Z"
+    },
+    {
+     "outlet": "rs-blic",
+     "title": "Primanja preko 760.000 dinara mesečno, dva stana i Audi A3: Ovo je imovinska karta Zagorke Dolovac",
+     "url": "https://www.blic.rs/vesti/politika/imovinska-karta-zagorke-dolovac-mesecno-prime-preko-760000-dinara-evo-sta-sve/sjyblkd",
+     "published": "2026-12-28T07:08:44.000Z"
+    }
+   ]
+  },
   {
    "id": "s-568492b232",
    "titleHu": "Megkezdődtek az elnökválasztások Szerbiában",
@@ -466,125 +575,6 @@
      "title": "Azbesztveszély Baričban – A Batut Intézet figyelmeztet: távolodjanak el, hagyják abba a munkát, és ne próbálják meg saját kezűleg eltávolítani!",
      "url": "https://pannonrtv.com/rovatok/tarsadalom/azbesztveszely-baricban-batut-intezet-figyelmeztet-tavolodjanak-el-hagyjak-abba",
      "published": "2026-12-25T15:26:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5fa5e07826",
-   "titleHu": "Donald Trump kétségbe vonta az orosz felelősséget a bariči robbanásokért",
-   "summaryHu": "Az amerikai elnök kijelentette, hogy huszonnégy órán belül többet fognak tudni a szerbiai robbanások okáról, és kérdést vetett fel Oroszország érintettségével kapcsolatban.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-25T07:35:13.000Z",
-   "reports": [
-    {
-     "outlet": "rs-n1",
-     "title": "Tramp dovodi u pitanje rusku umešanost u eksplozije u Bariču: \"SAD će za 24 sata znati više o uzroku\"",
-     "url": "https://n1info.rs/vesti/tramp-dovodi-u-pitanje-rusku-umesanost-u-eksplozije-u-baricu/",
-     "published": "2026-12-25T07:35:13.000Z"
-    },
-    {
-     "outlet": "rs-novars",
-     "title": "Tramp dovodi u pitanje sumnje da je ruska sabotaža iza eksplozije u fabrici u Bariču: Zašto bi to bila Rusija?",
-     "url": "https://nova.rs/vesti/svet/tramp-dovodi-u-pitanje-sumnje-da-je-ruska-sabotaza-iza-eksplozije-u-fabrici-u-baricu-zasto-bi-to-bila-rusija/",
-     "published": "2026-12-25T07:30:44.000Z"
-    },
-    {
-     "outlet": "rs-blic",
-     "title": "\"ZNAĆEMO ISTINU O BARIČU U NAREDNA 24 SATA\" Pitali Trampa da li Rusija stoji iza eksplozija, odgovorio: \"Zašto baš Rusija? Srbija je dugo ratovala sa mnogima\"",
-     "url": "https://www.blic.rs/vesti/politika/tramp-o-eksploziji-u-prvoj-iskri-u-baricu-istinu-cemo-znati-za-24-sata/09nnp86",
-     "published": "2026-12-25T06:30:28.000Z"
-    },
-    {
-     "outlet": "rs-kurir",
-     "title": "TRAMPA PITALI O EKSPLOZIJI U BARIČU I MOGUĆNOSTI RUSKE SABOTAŽE! \"Zašto bi to bila Rusija... Znaće se sve u naredna 24 SATA\"",
-     "url": "https://www.kurir.rs/vesti/politika/10202125/donald-tramp-o-eksploziji-u-baricu-i-ruskoj-umesanosti",
-     "published": "2026-12-25T06:48:55.000Z"
-    },
-    {
-     "outlet": "rs-politika",
-     "title": "Трамп довео у питање наводе западних обавештајаца о руској саботажи у Баричу",
-     "url": "https://www.politika.rs/scc/clanak/814373/tramp-doveo-u-pitanje-navode-zapadnih-obavestajaca-o-ruskoj-sabotazi-u-baricu",
-     "published": "2026-12-25T07:25:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-921751093d",
-   "titleHu": "Nyolc sürgős intézkedést kér a Gazdasági Kamara a bariči vállalkozások számára",
-   "summaryHu": "A Prva Iskra gyárban történt robbanás több mint 300 mikro- és kisvállalkozás vagyonát pusztította el.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T07:25:59.000Z",
-   "reports": [
-    {
-     "outlet": "rs-telegraf",
-     "title": "\"Nećemo preživeti bez ozbiljne pomoći“: PKS traži osam hitnih mera za firme i privrednike iz Bariča",
-     "url": "https://biznis.telegraf.rs/info-biz/4458029-necemo-preziveti-bez-ozbiljne-pomoci-pks-trazi-osam-hitnih-mera-za-firme-i-privrednike-iz-barica",
-     "published": "2026-12-25T07:25:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2653238558",
-   "titleHu": "Megkezdődött a választási csendesség a szerbiai elnökválasztás előtt",
-   "topic": "Belpolitika",
-   "latest": "2026-12-25T07:07:19.000Z",
-   "reports": [
-    {
-     "outlet": "rs-vreme",
-     "title": "Počela izborna tišina uoči predsedničkih izbora: Šta je zabranjeno, a kolike su kazne",
-     "url": "https://vreme.com/vesti/izborna-tisina-kazne-krsenje-pravila/",
-     "published": "2026-12-25T07:07:19.000Z"
-    },
-    {
-     "outlet": "rs-blic",
-     "title": "U ponoć počela tišina uoči predsedničkih izbora, traje do nedelje u 20.00 sati",
-     "url": "https://www.blic.rs/vesti/politika/u-ponoc-pocela-tisina-uoci-predsednickih-izbora-traje-do-nedelje-u-2000-sati/9fet94f",
-     "published": "2026-12-25T06:12:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d9f5489762",
-   "titleHu": "Legkésőbb december 28-án megnyílhat a Morvai folyosó utolsó szakasza",
-   "summaryHu": "Aleksandar Vučić bejelentése szerint a tizenkét kilométer hosszú Vrba-Adrani szakasz nyílhat meg a forgalom előtt.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T22:48:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novosti",
-     "title": "NA RADOST GRAĐANIMA Poslednja deonica Moravskog koridora do 28. decembra! Vučić: To je čudo od autoputa",
-     "url": "https://www.novosti.rs/vesti/politika/1684007/radost-gradjanima-poslednja-deonica-moravskog-koridora-28-decembra-vucic-cudo-autoputa",
-     "published": "2026-12-24T22:48:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e17cfce31c",
-   "titleHu": "Január közepére alakulhat meg az új szerb kormány",
-   "summaryHu": "Aleksandar Baucal, a Hallgatói Lista parlamenti képviselője szerint reális, hogy addigra ismertté váljon a kabinet összetétele.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T20:28:51.000Z",
-   "reports": [
-    {
-     "outlet": "rs-vreme",
-     "title": "Baucal: Vlada do sredine januara",
-     "url": "https://vreme.com/izbori-2026/baucal-nova-vlada-januar/",
-     "published": "2026-12-24T20:28:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6db1f33231",
-   "titleHu": "Felfüggesztették a közérdekű adatok védelméssének választási eljárását",
-   "summaryHu": "Aleksandar Čupić házelnök döntése értelmében leállították a tizennegyedik összehívású parlamentben megkezdett eljárást.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T20:28:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novosti",
-     "title": "BIĆE NOVI KONKURS: Čupić obustavio postupak izbora poverenika za informacije od javnog značaja",
-     "url": "https://www.novosti.rs/vesti/politika/1683988/aleksandar-cupic-poverenik-informacije-javnog-znacaja-obustavljen-konkurs",
-     "published": "2026-12-24T20:28:00.000Z"
     }
    ]
   }

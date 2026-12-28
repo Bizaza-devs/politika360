@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SI",
- "generatedAt": "2026-12-27T09:24:11.652Z",
- "translatedAt": "2026-12-27T09:24:11.652Z",
+ "generatedAt": "2026-12-28T08:00:21.319Z",
+ "translatedAt": "2026-12-28T08:00:21.319Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -76,8 +76,47 @@
    "url": "https://www.portalplus.si"
   }
  ],
- "failed": [],
+ "failed": [
+  "si-domovina",
+  "si-portalplus"
+ ],
  "stories": [
+  {
+   "id": "s-23930541b3",
+   "titleHu": "A Mediana közvélemény-kutatása szerint növekedett a kormány támogatottsága",
+   "summaryHu": "A Mediana felmérése alapján Janez Janša kormánya eddigi legmagasabb támogatottságát érte el ebben a mandátumban.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T07:15:00.000Z",
+   "reports": [
+    {
+     "outlet": "si-zurnal",
+     "title": "Anketa Mediane: Janši se v tem mandatu to do zdaj še ni zgodilo",
+     "url": "https://www.zurnal24.si/slovenija/anketa-mediane-vlada-janez-jansa-podpora-470557",
+     "published": "2026-12-28T06:22:00.000Z"
+    },
+    {
+     "outlet": "si-slovenskenovice",
+     "title": "Janša poskočil za kar pet mest, njegova vlada še nikoli v tem mandatu tako visoko! Kaj pa se dogaja z Golobom?",
+     "url": "https://slovenskenovice.delo.si/novice/slovenija/jansa-poskocil-za-kar-pet-mest-njegova-vlada-se-nikoli-v-tem-mandatu-tako-visoko-kaj-pa-se-dogaja-z-golobom",
+     "published": "2026-12-28T07:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d722700f7a",
+   "titleHu": "Aláírásokat gyűjtöttek az állatvédelmi törvény referendumához",
+   "summaryHu": "Az AniMa és a Lajka civil szervezet kétezer-ötszáz aláírást gyűjtött össze az állatvédelmi törvény novellájáról szóló népszavazási kezdeményezéshez.",
+   "topic": "Társadalom",
+   "latest": "2026-12-27T20:40:52.000Z",
+   "reports": [
+    {
+     "outlet": "si-rtv",
+     "title": "Nevladniki zbrali 2500 podpisov pod pobudo za referendum o zakonu o zaščiti živali",
+     "url": "https://www.rtvslo.si/slovenija/nevladniki-zbrali-2500-podpisov-pod-pobudo-za-referendum-o-zakonu-o-zasciti-zivali/804489",
+     "published": "2026-12-27T20:40:52.000Z"
+    }
+   ]
+  },
   {
    "id": "s-6ed6d8c0cb",
    "titleHu": "Három nagy gázszolgáltató emeli az árakat januártól",
@@ -246,66 +285,6 @@
      "title": "Nevladniki zbirajo podpise za referendum o zakonu o zaščiti živali",
      "url": "https://www.rtvslo.si/slovenija/nevladniki-zbirajo-podpise-za-referendum-o-zakonu-o-zasciti-zivali/804350",
      "published": "2026-12-25T09:18:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-aa5a21a9d3",
-   "titleHu": "A szlovén cégek csaknem harmincnyolc százaléka használ mesterséges intelligenciát",
-   "summaryHu": "Az Európai Unió vállalkozásainak átlagosan 32,5 százaléka alkalmaz mesterséges intelligenciát, amivel Szlovénia az átlag felett teljesít.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T07:18:17.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "Skokovita rast umetne inteligence, uporablja jo že tretjina podjetij v EU-ju",
-     "url": "https://www.rtvslo.si/slovenija/skokovita-rast-umetne-inteligence-uporablja-jo-ze-tretjina-podjetij-v-eu-ju/804343",
-     "published": "2026-12-25T07:18:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-435453d558",
-   "titleHu": "Kártevők miatt hívják vissza a lisztet a boltokból",
-   "summaryHu": "Mikrobiológiai kockázatok miatt vonják ki a forgalomból az Engrotuš által forgalmazott búzalisztet, amelyben élő és holt kártevőket találtak.",
-   "topic": "Társadalom",
-   "latest": "2026-12-25T06:31:06.000Z",
-   "reports": [
-    {
-     "outlet": "si-n1",
-     "title": "S trgovskih polic umaknili moko, v njej so našli žive in mrtve škodljivce",
-     "url": "https://n1info.si/novice/slovenija/s-trgovskih-polic-umaknili-moko-v-njej-so-nasli-zive-in-mrtve-skodljivce/",
-     "published": "2026-12-25T06:31:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c70775b57e",
-   "titleHu": "Új osztályt követel a versenyhatóság a médiakoncentrációk vizsgálatához",
-   "summaryHu": "A Javna agencija za varstvo konkurence szerint a meglévő szakemberállománnyal nem tudják ellátni a médiapiaci koncentrációk értékelését.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T15:54:59.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "AVK: Za ocenjevanje medijskih koncentracij potrebujemo nov oddelek. Milosavljević kritičen.",
-     "url": "https://www.rtvslo.si/slovenija/avk-za-ocenjevanje-medijskih-koncentracij-potrebujemo-nov-oddelek-milosavljevic-kriticen/804326",
-     "published": "2026-12-24T15:54:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-18406c0351",
-   "titleHu": "A köztársasági tér átfogó rendezését és állami irodákat tervez a kormány",
-   "summaryHu": "A kabinet felélesztette Edo Ravnikar építész elképzelését a ljubljanai Köztársasági tér átalakításáról, és pénzt különített el a magas toronyházak megvásárlására.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T15:03:59.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "Prenova Trga republike v Ljubljani – državne pisarne v stolpnicah in muzej osamosvojitve v Maxiju?",
-     "url": "https://www.rtvslo.si/slovenija/prenova-trga-republike-v-ljubljani-drzavne-pisarne-v-stolpnicah-in-muzej-osamosvojitve-v-maxiju/804320",
-     "published": "2026-12-24T15:03:59.000Z"
     }
    ]
   }

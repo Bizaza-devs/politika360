@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SE",
- "generatedAt": "2026-12-27T09:24:11.652Z",
- "translatedAt": "2026-12-27T09:24:11.652Z",
+ "generatedAt": "2026-12-28T08:00:21.319Z",
+ "translatedAt": "2026-12-28T08:00:21.319Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,8 +106,91 @@
    "url": "https://proletaren.se"
   }
  ],
- "failed": [],
+ "failed": [
+  "se-dagen"
+ ],
  "stories": [
+  {
+   "id": "s-1f15051378",
+   "titleHu": "Újabb gyanúsított a tallkrogeni kettős gyilkosság ügyében",
+   "summaryHu": "Egy harmadik személyt is őrizetbe vettek a tallkrogeni kettős gyilkosság ügyében. A bűncselekmény áldozata egy rendőrségi civil alkalmazott nő és a fia volt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T07:23:05.000Z",
+   "reports": [
+    {
+     "outlet": "se-expressen",
+     "title": "Tredje person anhållen för dubbelmordet",
+     "url": "https://www.expressen.se/nyheter/sverige/tredje-person--anhallen-for--dubbelmordet/",
+     "published": "2026-12-28T07:03:39.000Z"
+    },
+    {
+     "outlet": "se-tv4nyheter",
+     "title": "Tredje person anhållen för dubbelmordet i Tallkrogen",
+     "url": "https://www.tv4.se/artikel/5yIdi4dhlcH5lbPKoXBMrC/tredje-person-anhallen-foer-dubbelmordet-i-tallkrogen",
+     "published": "2026-12-28T07:23:05.000Z"
+    },
+    {
+     "outlet": "se-svd",
+     "title": "Tredje person anhållen efter dubbelmord",
+     "url": "https://www.svd.se/a/bkzPPq/tredje-person-anhallen-efter-dubbelmord?utm_medium=rss",
+     "published": "2026-12-28T07:08:09.000Z"
+    },
+    {
+     "outlet": "se-friatider",
+     "title": "Foxtrotspår utreds efter dubbelmordet i Tallkrogen",
+     "url": "https://www.friatider.se/foxtrotspar-utreds-efter-dubbelmordet-i-tallkrogen",
+     "published": "2026-12-27T18:20:46.000Z"
+    },
+    {
+     "outlet": "se-sr",
+     "title": "Ytterligare en person anhållen för dubbelmordet i Tallkrogen",
+     "url": "https://www.sverigesradio.se/artikel/9371999",
+     "published": "2026-12-28T06:29:00.000Z"
+    },
+    {
+     "outlet": "se-sydsvenskan",
+     "title": "Ytterligare en anhållen för dubbelmord",
+     "url": "https://www.sydsvenskan.se/sverige/ytterligare-en-anhallen-for-dubbelmord-i-stockholm/",
+     "published": "2026-12-28T07:03:13.000Z"
+    },
+    {
+     "outlet": "se-samnytt",
+     "title": "Mor och son ihjälskjutna i sitt hem - av gäng",
+     "url": "https://samnytt.se/en-av-de-doda-i-tallkrogen-var-polisanstalld-tva-anhallna-for-mord",
+     "published": "2026-12-27T14:32:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c9645b7f4a",
+   "titleHu": "Fkutatók figyelmeztetése a svéd önkormányzatok techfüggőségéről",
+   "summaryHu": "Több nagy techvállalat milliós nagyságrendű támogatást nyújt ösztöndíjakra, képzésekre és kutatásokra Svédországban.",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T06:42:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-sr",
+     "title": "Forskare varnar: Kommuner blir för beroende av techbolag",
+     "url": "https://www.sverigesradio.se/artikel/9371943",
+     "published": "2026-12-28T06:42:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-28f39046c7",
+   "titleHu": "Az ADHD-ellátás hiányosságai a svéd börtönökben",
+   "summaryHu": "A túlzsúfolt börtönök nehezítik az ADHD-val élők helyzetét, növelve a visszaesés kockázatát.",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T04:42:37.000Z",
+   "reports": [
+    {
+     "outlet": "se-dn",
+     "title": "Överfulla fängelser drabbar intagna med adhd",
+     "url": "https://www.dn.se/sverige/overfulla-fangelser-drabbar-intagna-med-adhd/",
+     "published": "2026-12-28T04:42:37.000Z"
+    }
+   ]
+  },
   {
    "id": "s-1a79e5ec6e",
    "titleHu": "Két halálos áldozat egy stockholmi lövöldözésben",
@@ -276,75 +359,6 @@
      "title": "Svenska AP-fonder kvar hos Blackrock trots fossilkritik",
      "url": "https://www.di.se/nyheter/svenska-ap-fonder-kvar-hos-blackrock-trots-fossilkritik/",
      "published": "2026-12-25T14:45:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-502ad853fd",
-   "titleHu": "Felezett a skottlossningar száma két év alatt",
-   "summaryHu": "A skottlossningar száma a felére esett vissza Svédországban két év alatt, amit Manne Gerell kriminológus meglepőnek nevez.",
-   "topic": "Társadalom",
-   "latest": "2026-12-25T06:55:26.000Z",
-   "reports": [
-    {
-     "outlet": "se-expressen",
-     "title": "Skjutningarna minskar: ”Förvånande\"",
-     "url": "https://www.expressen.se/nyheter/sverige/skjutningarna-minskar-forvanande/",
-     "published": "2026-12-25T06:46:50.000Z"
-    },
-    {
-     "outlet": "se-svd",
-     "title": "Skjutningarna rasar: ”Förvånande\"",
-     "url": "https://www.svd.se/a/pMpjKR/skjutningarna-rasar-forvanande?utm_medium=rss",
-     "published": "2026-12-25T06:41:24.000Z"
-    },
-    {
-     "outlet": "se-sydsvenskan",
-     "title": "Skjutningarna rasar i Sverige: ”Förvånande”",
-     "url": "https://www.sydsvenskan.se/sverige/skjutningarna-rasar-forvanande/",
-     "published": "2026-12-25T06:55:26.000Z"
-    },
-    {
-     "outlet": "se-aftonbladet",
-     "title": "Skjutningarna rasar: ”Förvånande\"",
-     "url": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande?utm_medium=rss",
-     "published": "2026-12-25T06:41:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-94a6016c68",
-   "titleHu": "Távozik a Svea Mining elnöke a razziát követően",
-   "summaryHu": "Mathieu Gosselin saját kérésére hagyja ott a Svea Mining elnöki posztját, amiről a cég jentett be julafton éjszakáján.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T14:55:56.000Z",
-   "reports": [
-    {
-     "outlet": "se-dagensindustri",
-     "title": "Efter razzian: Gruvbolagets ordförande hoppar av",
-     "url": "https://www.di.se/nyheter/efter-razzian-gruvbolagets-ordforande-hoppar-av/",
-     "published": "2026-12-24T14:55:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c491b6d641",
-   "titleHu": "Hitler-bábut helyeztek el a Centerpartiet irodájánál",
-   "summaryHu": "A Rojavakommittéerna aktivistcsoport egy Hitler-köszöntést mutató, Elisabeth Thand Ringqvistet ábrázoló skyltdockát helyezett el a párt irodája előtt, amit a rendőrség hets mot folkgrupp gyanújával utreder.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-24T12:35:43.000Z",
-   "reports": [
-    {
-     "outlet": "se-svt",
-     "title": "Polisen beslagtog skyltdocka – utreder hets mot folkgrupp",
-     "url": "https://www.svt.se/nyheter/inrikes/polisen-beslagtog-skyltdocka-utreder-hets-mot-folkgrupp",
-     "published": "2026-12-24T11:28:55.000Z"
-    },
-    {
-     "outlet": "se-friatider",
-     "title": "\"Årets julnasse\": Heilande Ringqvist-docka anmäls för hets mot folkgrupp",
-     "url": "https://www.friatider.se/arets-julnasse-heilande-ringqvist-docka-anmals-hets-mot-folkgrupp",
-     "published": "2026-12-24T12:35:43.000Z"
     }
    ]
   }

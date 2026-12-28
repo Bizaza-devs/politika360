@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IS",
- "generatedAt": "2026-12-27T09:24:11.652Z",
- "translatedAt": "2026-12-27T09:24:11.652Z",
+ "generatedAt": "2026-12-28T08:00:21.319Z",
+ "translatedAt": "2026-12-28T08:00:21.319Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -46,8 +46,141 @@
    "url": "https://www.icelandreview.com"
   }
  ],
- "failed": [],
+ "failed": [
+  "is-dv",
+  "is-icelandreview",
+  "is-icelandreviewnews"
+ ],
  "stories": [
+  {
+   "id": "s-f28ef2b5a3",
+   "titleHu": "Újabb gyanúsítottat vettek őrizetbe a stockholmi gyilkosság ügyében",
+   "summaryHu": "Svédországban őrizetbe vettek egy harmadik fiatalt is egy stockholmi bűncselekménnyel kapcsolatban, amelyben egy rendőrségi alkalmazott nő és a fia vesztette életét.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T07:54:47.000Z",
+   "reports": [
+    {
+     "outlet": "is-visir",
+     "title": "Þriðji drengurinn hand­tekinn",
+     "url": "https://www.visir.is/g/20262982805d/thridji-drengurinn-handtekinn",
+     "published": "2026-12-28T07:54:47.000Z"
+    },
+    {
+     "outlet": "is-morgunbladid",
+     "title": "Hin myrtu voru mæðgin",
+     "url": "https://www.mbl.is/frettir/erlent/2026/12/27/hin_myrtu_voru_maedgin/",
+     "published": "2026-12-27T22:13:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-06382067b1",
+   "titleHu": "Két halálraítéltet végeztek ki Japánban",
+   "summaryHu": "A japán hatóságok felakasztottak két elítéltet, köztük a 2016-os szagamiharai mészárlás elkövetőjét, aki tizenkilenc embert ölt meg egy intézményben.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T06:18:47.000Z",
+   "reports": [
+    {
+     "outlet": "is-morgunbladid",
+     "title": "Fjöldamorðingi tekinn af lífi í Japan",
+     "url": "https://www.mbl.is/frettir/erlent/2026/12/28/fjoldamordingi_tekinn_af_lifi_i_japan/",
+     "published": "2026-12-28T06:18:47.000Z"
+    },
+    {
+     "outlet": "is-ruv",
+     "title": "Tveir teknir af lífi með hengingu í Japan",
+     "url": "https://www.ruv.is/frettir/erlent/2026-12-28-tveir-teknir-af-lifi-med-hengingu-i-japan-497027/",
+     "published": "2026-12-28T03:46:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-59641c4d8a",
+   "titleHu": "Büntetőeljárás indult a Megaspeed ellen",
+   "summaryHu": "A vállalatot hamis adatok megadásával és mesterségesintelligencia-mikrocsipek Kínába történő eladásával gyanúsítják.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-28T06:14:34.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Málshöfðun gegn Megaspeed",
+     "url": "https://www.ruv.is/frettir/erlent/2026-12-28-malshofdun-gegn-megaspeed-497030/",
+     "published": "2026-12-28T06:14:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c85a640795",
+   "titleHu": "Amerikai törvényhozók ellenzik a katonai beavatkozást Kúbában",
+   "summaryHu": "Demokrata és republikánus párti politikusok egyaránt aggodalmukat fejezték ki amiatt, hogy az elnök újabb háborúba sodorhatja az országot.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-28T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Lýsa sig mótfallna hernaðaríhlutun á Kúbu",
+     "url": "https://www.ruv.is/frettir/erlent/2026-12-28-lysa-sig-motfallna-hernadarihlutun-a-kubu-497029/",
+     "published": "2026-12-28T05:43:17.000Z"
+    },
+    {
+     "outlet": "is-morgunbladid",
+     "title": "Bjóðast til að miðla málum",
+     "url": "https://www.mbl.is/frettir/erlent/2026/12/28/bjodast_til_ad_midla_malum/",
+     "published": "2026-12-28T06:00:00.000Z"
+    },
+    {
+     "outlet": "is-visir",
+     "title": "Vara gegn á­rás á Kúbu",
+     "url": "https://www.visir.is/g/20262982725d/vara-gegn-aras-a-kubu",
+     "published": "2026-12-27T21:32:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2d38ed73bb",
+   "titleHu": "Pénzküldési tilalmat vezet be Szomáliába az Amerikai Egyesült Államok",
+   "summaryHu": "Donald Trump bejelentése alapján elnöki rendelettel tiltják meg a Szomáliába irányuló átutalásokat a jóléti rendszerből eltulajdonított összegek miatt.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-27T22:08:57.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Trump hyggst banna peningasendingar til Sómalíu",
+     "url": "https://www.ruv.is/frettir/erlent/2026-12-27-trump-hyggst-banna-peningasendingar-til-somaliu-497021/",
+     "published": "2026-12-27T22:08:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dac5727cc1",
+   "titleHu": "Felbontották a raforkusamningi megállapodást a bakkai iparterületen",
+   "summaryHu": "A Landsvirkjun és a PCC Sílikon megszüntette villamosenergia-szerződését, így a felszabaduló energiáért megkezdődött a verseny.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-27T18:25:05.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Orkukapphlaupið á Bakka stendur sem hæst",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-27-orkukapphlaupid-a-bakka-stendur-sem-haest-496810/",
+     "published": "2026-12-27T18:25:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f7c880b3b0",
+   "titleHu": "Száz embert őrizetbe vettek a kormányellenes tüntetéseken Izraelben",
+   "summaryHu": "Az izraeli rendőrség közlése szerint száz embert tartóztattak le a Tel-Avivban kivirkadt zavargásokban, amelyek során harmincegy rendőr is megsérült.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-27T10:48:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-heimildin",
+     "title": "100 handteknir eftir mótmæli gegn ríkisstjórninni í Ísrael",
+     "url": "https://heimildin.is/fkvg9/100-handteknir-eftir-motmaeli-gegn-rikisstjorninni-i-israel/?utm_medium=rss",
+     "published": "2026-12-27T10:48:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-9e23bc556e",
    "titleHu": "Megeltek a lökösök a fővárosi rendőrségen",
@@ -177,71 +310,6 @@
      "title": "Westman Islands Ferry Rerouted as Council Pushes for Reliable Winter Service",
      "url": "https://www.icelandreview.com/news/westman-islands-ferry-contract-winter-transport-december-2026/",
      "published": "2026-12-25T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c88725e995",
-   "titleHu": "Ketten indulnak a skálholti szentelési püspöki tisztségért",
-   "summaryHu": "A választást január 14. és 19. között tartják, a jelöltek Arna Gretardottir és Sveinn Valgeirsson lelkészek.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T20:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Tvö í kjöri um vígslubiskup",
-     "url": "https://www.mbl.is/frettir/innlent/2026/12/24/tvo_i_kjori_um_vigslubiskup/",
-     "published": "2026-12-24T20:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f04b1363a6",
-   "titleHu": "Áradás rombolt le egy istállót Vik in Myrdalban",
-   "summaryHu": "A tenger átcsapott az új árvízvédelmi gátakon a településen, és elöntött egy épületet is.",
-   "topic": "Társadalom",
-   "latest": "2026-12-24T14:36:08.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Hesthús eyðilagðist þegar sjórinn fór yfir nýja flóðvörn",
-     "url": "https://www.ruv.is/frettir/innlent/2026-12-24-hesthus-eydilagdist-thegar-sjorinn-for-yfir-nyja-flodvorn-496892/",
-     "published": "2026-12-24T14:36:08.000Z"
-    },
-    {
-     "outlet": "is-visir",
-     "title": "Uggandi yfir stöðunni",
-     "url": "https://www.visir.is/g/20262982184d/uggandi-yfir-stodunni",
-     "published": "2026-12-24T13:14:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7e9a37724f",
-   "titleHu": "Emelkednek az adókedvezmények és a küszöbök Izlandon",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T13:00:44.000Z",
-   "reports": [
-    {
-     "outlet": "is-icelandreview",
-     "title": "Iceland Raises Personal Tax Credit and Income Tax Thresholds by 5.2%",
-     "url": "https://www.icelandreview.com/news/iceland-income-tax-2027-personal-credit-brackets/",
-     "published": "2026-12-24T13:00:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c249bc8870",
-   "titleHu": "Újabb adatközpont épülhet Izlandon",
-   "summaryHu": "Fjardabyggd önkormányzata szándéknyilatkozatot írt alá egy legfeljebb 60 megawattos adatközpontról az Arctic Data Interconnection vállalattal.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-24T11:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-heimildin",
-     "title": "Ný gagnaver gætu þurft á við fimm Þeistareykjavirkjanir",
-     "url": "https://heimildin.is/qm9mk/ny-gagnaver-gaetu-thurft-a-vid-fimm-theistareykjavirkjanir/?utm_medium=rss",
-     "published": "2026-12-24T11:00:00.000Z"
     }
    ]
   }
