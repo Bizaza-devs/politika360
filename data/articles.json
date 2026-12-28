@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-27T20:58:22.104Z",
+ "generatedAt": "2026-12-28T00:55:57.371Z",
  "windowHours": 48,
  "outlets": [
   {
@@ -356,6 +356,13 @@
      "published": "2026-12-27T20:13:00.000Z"
     },
     {
+     "outlet": "24hu",
+     "title": "Fölényesen győzhetett az egyetemisták által támogatott jelölt a szerbiai elnökválasztáson",
+     "url": "https://24.hu/kulfold/2026/12/27/szerbiai-valasztas-koztarsasagi-elnok-radomir-saicic/",
+     "published": "2026-12-27T20:44:16.000Z",
+     "author": "Varga Zsuzsa"
+    },
+    {
      "outlet": "origo",
      "title": "Fölényes győzelmet arathatott Radomir Saicic, új államfőt választott Szerbia",
      "url": "https://www.origo.hu/kulpol/2026/12/szerbia-elnokvalasztas-radomir-saicic-eredmeny",
@@ -429,109 +436,6 @@
     },
     "model": "gemini-3.5-flash-lite",
     "generatedAt": "2026-12-27T20:58:39.184Z",
-    "basedOn": 4
-   }
-  },
-  {
-   "id": "s-fe4637ebed",
-   "group": "hu",
-   "title": "Alacsony a részvétel a szerbiai elnökválasztáson",
-   "latest": "2026-12-27T20:44:16.000Z",
-   "firstSeen": "2026-12-27T09:21:53.491Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Alacsony a részvétel a szerbiai elnökválasztáson",
-     "url": "https://magyarhirlap.hu/kronika/20261227-alacsony-a-reszvetel-a-szerbiai-elnokvalasztason",
-     "published": "2026-12-27T14:06:00.000Z"
-    },
-    {
-     "outlet": "origo",
-     "title": "Több mint húsz éve nem volt ilyen alacsony a választási részvétel Szerbiában – negatív rekord születhet",
-     "url": "https://www.origo.hu/kulpol/2026/12/szerbia-elnokvalasztas-reszvetel-negativ-rekord",
-     "published": "2026-12-27T17:20:46.000Z"
-    },
-    {
-     "outlet": "euronews",
-     "title": "Alacsony részvételi aránnyal zajlott a szerbiai elnökválasztás",
-     "url": "https://hu.euronews.com/2026/12/27/alacsony-reszveteli-arannyal-zajlott-a-szerbiai-elnokvalasztas",
-     "published": "2026-12-27T19:32:01.000Z"
-    },
-    {
-     "outlet": "24hu",
-     "title": "Lezárult az elnökválasztás Szerbiában",
-     "url": "https://24.hu/kulfold/2026/12/27/szerbiai-valasztas-koztarsasagi-elnok-radomir-saicic/",
-     "published": "2026-12-27T20:44:16.000Z",
-     "author": "Varga Zsuzsa"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Alacsony részvétellel zárult az elnökválasztás Szerbiában",
-    "lede": "Alacsony részvéttel zajlott le az elnökválasztás Szerbiában.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "elnökválasztás",
-      "surface": "elnökválasztás",
-      "explanation": "Olyan politikai folyamat, amely során az állampolgárok megválasztják az ország államfőjét.",
-      "inContext": "Szerbiában előrehozott elnökválasztást tartottak az államfő lemondása miatt.",
-      "example": "Az elnökválasztáson a szavazók adhatják le a voksukat a jelöltekre."
-     }
-    ],
-    "background": [
-     {
-      "text": "Szerbia délkelet-európai állam.",
-      "kind": "wikipedia",
-      "title": "Szerbia",
-      "url": "https://hu.wikipedia.org/wiki/Szerbia"
-     },
-     {
-      "text": "Aleksandar Vučić szerb politikus, aki 2017 és 2026 között volt köztársasági elnök.",
-      "kind": "wikipedia",
-      "title": "Aleksandar Vučić",
-      "url": "https://hu.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
-     }
-    ],
-    "body": [],
-    "views": [
-     {
-      "outlet": "magyarhirlap",
-      "title": "Alacsony a részvétel a szerbiai elnökválasztáson",
-      "url": "https://magyarhirlap.hu/kronika/20261227-alacsony-a-reszvetel-a-szerbiai-elnokvalasztason",
-      "sentences": [
-       "Délig a választásra jogosultak 12,32 százaléka adta le a voksát.",
-       "A Magyar Hírlap cikke a déli adatokra hivatkozva számolt be az alacsony részvételről."
-      ]
-     },
-     {
-      "outlet": "origo",
-      "title": "Több mint húsz éve nem volt ilyen alacsony a választási részvétel Szerbiában – negatív rekord születhet",
-      "url": "https://www.origo.hu/kulpol/2026/12/szerbia-elnokvalasztas-reszvetel-negativ-rekord",
-      "sentences": [
-       "Az Origo úgy írja, hogy több mint húsz éve nem volt ilyen alacsony a választási részvétel az országban, és negatív rekord születhet.",
-       "A cikk szerint jóval kevesebben szavaznak, mint négy évvel ezelőtt."
-      ]
-     },
-     {
-      "outlet": "euronews",
-      "title": "Alacsony részvételi aránnyal zajlott a szerbiai elnökválasztás",
-      "url": "https://hu.euronews.com/2026/12/27/alacsony-reszveteli-arannyal-zajlott-a-szerbiai-elnokvalasztas",
-      "sentences": [
-       "Az előrehozott elnökválasztást azért írták ki, mert az addigi államfő szeptemberben lemondott tisztségéről.",
-       "Az Euronews beszámolója szerint az elnövet azért kellett megválasztani, mert Aleksandar Vucic szeptemberben lemondott, hogy miniszterelnök-jelöltként indulhasson az októberi előrehozott parlamenti választáson."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 11,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T20:59:12.365Z",
     "basedOn": 4
    }
   },
@@ -652,6 +556,96 @@
    ]
   },
   {
+   "id": "s-fe4637ebed",
+   "group": "hu",
+   "title": "Alacsony a részvétel a szerbiai elnökválasztáson",
+   "latest": "2026-12-27T17:20:46.000Z",
+   "firstSeen": "2026-12-27T09:21:53.491Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "magyarhirlap",
+     "title": "Alacsony a részvétel a szerbiai elnökválasztáson",
+     "url": "https://magyarhirlap.hu/kronika/20261227-alacsony-a-reszvetel-a-szerbiai-elnokvalasztason",
+     "published": "2026-12-27T14:06:00.000Z"
+    },
+    {
+     "outlet": "origo",
+     "title": "Több mint húsz éve nem volt ilyen alacsony a választási részvétel Szerbiában – negatív rekord születhet",
+     "url": "https://www.origo.hu/kulpol/2026/12/szerbia-elnokvalasztas-reszvetel-negativ-rekord",
+     "published": "2026-12-27T17:20:46.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Alacsony részvétellel zárult az elnökválasztás Szerbiában",
+    "lede": "Alacsony részvéttel zajlott le az elnökválasztás Szerbiában.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "elnökválasztás",
+      "surface": "elnökválasztás",
+      "explanation": "Olyan politikai folyamat, amely során az állampolgárok megválasztják az ország államfőjét.",
+      "inContext": "Szerbiában előrehozott elnökválasztást tartottak az államfő lemondása miatt.",
+      "example": "Az elnökválasztáson a szavazók adhatják le a voksukat a jelöltekre."
+     }
+    ],
+    "background": [
+     {
+      "text": "Szerbia délkelet-európai állam.",
+      "kind": "wikipedia",
+      "title": "Szerbia",
+      "url": "https://hu.wikipedia.org/wiki/Szerbia"
+     },
+     {
+      "text": "Aleksandar Vučić szerb politikus, aki 2017 és 2026 között volt köztársasági elnök.",
+      "kind": "wikipedia",
+      "title": "Aleksandar Vučić",
+      "url": "https://hu.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
+     }
+    ],
+    "body": [],
+    "views": [
+     {
+      "outlet": "magyarhirlap",
+      "title": "Alacsony a részvétel a szerbiai elnökválasztáson",
+      "url": "https://magyarhirlap.hu/kronika/20261227-alacsony-a-reszvetel-a-szerbiai-elnokvalasztason",
+      "sentences": [
+       "Délig a választásra jogosultak 12,32 százaléka adta le a voksát.",
+       "A Magyar Hírlap cikke a déli adatokra hivatkozva számolt be az alacsony részvételről."
+      ]
+     },
+     {
+      "outlet": "origo",
+      "title": "Több mint húsz éve nem volt ilyen alacsony a választási részvétel Szerbiában – negatív rekord születhet",
+      "url": "https://www.origo.hu/kulpol/2026/12/szerbia-elnokvalasztas-reszvetel-negativ-rekord",
+      "sentences": [
+       "Az Origo úgy írja, hogy több mint húsz éve nem volt ilyen alacsony a választási részvétel az országban, és negatív rekord születhet.",
+       "A cikk szerint jóval kevesebben szavaznak, mint négy évvel ezelőtt."
+      ]
+     },
+     {
+      "outlet": "euronews",
+      "title": "Alacsony részvételi aránnyal zajlott a szerbiai elnökválasztás",
+      "url": "https://hu.euronews.com/2026/12/27/alacsony-reszveteli-arannyal-zajlott-a-szerbiai-elnokvalasztas",
+      "sentences": [
+       "Az előrehozott elnökválasztást azért írták ki, mert az addigi államfő szeptemberben lemondott tisztségéről.",
+       "Az Euronews beszámolója szerint az elnövet azért kellett megválasztani, mert Aleksandar Vucic szeptemberben lemondott, hogy miniszterelnök-jelöltként indulhasson az októberi előrehozott parlamenti választáson."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 11,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T20:59:12.365Z",
+    "basedOn": 4
+   }
+  },
+  {
    "id": "s-d087edd062",
    "group": "hu",
    "title": "Pénzt kértek a csalók Lannert Judit nevében, feljelentést tett a miniszter",
@@ -671,6 +665,23 @@
      "title": "A Tisza miniszterének nevében próbáltak pénzt kicsalni, feljelentést tett Lannert Judit",
      "url": "https://magyarnemzet.hu/belfold/2026/12/a-tisza-miniszterenek-neveben-probaltak-penzt-kicsalni-feljelentest-tett-lannert-judit?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-27T15:24:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6ece9ee149",
+   "group": "hu",
+   "title": "Vége a dohányellátó monopóliumának",
+   "latest": "2026-12-27T20:57:17.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
+   "category": "Magyarország",
+   "reports": [
+    {
+     "outlet": "24hu",
+     "title": "Vége a dohányellátó monopóliumának",
+     "url": "https://24.hu/belfold/2026/12/27/megszunik-a-dohanyellatasi-monopolium/",
+     "published": "2026-12-27T20:57:17.000Z",
+     "author": "Mozga Timea"
     }
    ]
   },
@@ -730,6 +741,22 @@
    ]
   },
   {
+   "id": "s-4662481efc",
+   "group": "hu",
+   "title": "Radomir Saičić lett Szerbia új elnöke: az előzetes adatok szerint a leadott szavazatok 83,7 százaléka az övé",
+   "latest": "2026-12-27T19:32:01.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronews",
+     "title": "Radomir Saičić lett Szerbia új elnöke: az előzetes adatok szerint a leadott szavazatok 83,7 százaléka az övé",
+     "url": "https://hu.euronews.com/2026/12/27/alacsony-reszveteli-arannyal-zajlott-a-szerbiai-elnokvalasztas",
+     "published": "2026-12-27T19:32:01.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-234747a503",
    "group": "hu",
    "title": "Újra lángba borulhat a Közel-Kelet: Izrael támadást indított Libanon ellen, a Hezbollah is megszólalt",
@@ -774,22 +801,6 @@
      "title": "Havas Henrik lényegében „lekádározta” Magyar Pétert",
      "url": "https://magyarnemzet.hu/belfold/2026/12/havas-henrik-lenyegeben-lekadarozta-magyar-petert?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
      "published": "2026-12-27T18:38:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0a0af6f567",
-   "group": "hu",
-   "title": "Vitézy Dávid: Ezért sárga-barna a budapesti villamosok festése",
-   "latest": "2026-12-27T18:28:07.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "24hu",
-     "title": "Vitézy Dávid: Ezért sárga-barna a budapesti villamosok festése",
-     "url": "https://24.hu/belfold/2026/12/27/vitezy-david-ezert-sarga-barna-a-budapesti-villamosok-festese/",
-     "published": "2026-12-27T18:28:07.000Z"
     }
    ]
   },
@@ -1229,90 +1240,6 @@
    ]
   },
   {
-   "id": "s-43af1dd5ce",
-   "group": "hu",
-   "title": "Csaló e-mailekben éltek vissza Lannert Judit oktatási és gyermekügyi miniszter nevével",
-   "latest": "2026-12-27T11:41:00.000Z",
-   "firstSeen": "2026-12-27T09:21:53.491Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Csaló e-mailekben éltek vissza Lannert Judit oktatási és gyermekügyi miniszter nevével",
-     "url": "https://magyarhirlap.hu/belfold/20261227-csalo-e-mailekben-eltek-vissza-lannert-judit-oktatasi-es-gyermekugyi-miniszter-nevevel",
-     "published": "2026-12-27T11:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e50ab6d004",
-   "group": "hu",
-   "title": "Több tucat rendőr sebesült meg Tel-Avivban",
-   "latest": "2026-12-27T11:11:00.000Z",
-   "firstSeen": "2026-12-27T09:21:53.491Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "magyarhirlap",
-     "title": "Több tucat rendőr sebesült meg Tel-Avivban",
-     "url": "https://magyarhirlap.hu/kulfold/20261227-tobb-tucat-rendor-sebesult-meg-tel-avivban",
-     "published": "2026-12-27T11:11:00.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Összecsapások és sérültek Tel-Avivban kormányellenes tüntetéseken",
-    "lede": "Tüntetések és zavargások zajlottak Tel-Avivban, amelyek során rendőrök is megsérültek.",
-    "framing": "differ",
-    "terms": [],
-    "background": [
-     {
-      "text": "Gadi Ejzenkot izraeli tábornok és politikus, aki kétezer-huszonhat óta az ország miniszterelnöke.",
-      "kind": "wikipedia",
-      "title": "Gadi Ejzenkot",
-      "url": "https://hu.wikipedia.org/wiki/Gadi_Ejzenkot"
-     },
-     {
-      "text": "Tel-Aviv-Jaffa Izrael második legnagyobb városa, amely a Földközi-tenger partján fekszik, és az ország gazdasági valamint kulturális központja.",
-      "kind": "wikipedia",
-      "title": "Tel-Aviv",
-      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
-     }
-    ],
-    "body": [
-     "Az események helyszíne Tel-Aviv volt. A tiltakozások során rendőrök sérültek meg."
-    ],
-    "views": [
-     {
-      "outlet": "magyarnemzet",
-      "title": "Zavargások Tel-Avivban: lovas rendőrökkel oszlatták Netanjahu híveit, 13-an megsérültek",
-      "url": "https://magyarnemzet.hu/kulfold/2026/12/zavargasok-tel-avivban-netanjahu-tuntetes-eisenkot?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "sentences": [
-       "A Magyar Nemzet szerint lovas rendőrökkel oszlatták Netanjahu híveit, és tizenhárman sérültek meg.",
-       "A cikk úgy írja, hogy Gadi Eisenkot miniszterelnök veszélyes uszításra és merényletek előkészületeire figyelmeztetett."
-      ]
-     },
-     {
-      "outlet": "magyarhirlap",
-      "title": "Több tucat rendőr sebesült meg Tel-Avivban",
-      "url": "https://magyarhirlap.hu/kulfold/20261227-tobb-tucat-rendor-sebesult-meg-tel-avivban",
-      "sentences": [
-       "A Magyar Hírlap arról számol be, hogy több tucat rendőr sebesült meg, és újabb erőszakos kormányellenes tömegtüntetések voltak."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 10,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T16:34:47.252Z",
-    "basedOn": 3
-   }
-  },
-  {
    "id": "s-743539cbf1",
    "group": "hu",
    "title": "Több mint három hónapos csúszás után januártól a patikákban is felírhatnak bizonyos gyógyszereket",
@@ -1341,22 +1268,6 @@
      "title": "Magyar Péter síelni utazik, január 2-án tér haza",
      "url": "https://hang.hu/belfold/magyar-peter-sielni-utazik-januar-2-an-ter-haza-194938",
      "published": "2026-12-27T10:36:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8506ede334",
-   "group": "hu",
-   "title": "Pénzt már kapott, most katonai segélyért lobbizik Brüsszelben egy újabb háborúzó ország",
-   "latest": "2026-12-27T10:33:44.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "EU",
-   "reports": [
-    {
-     "outlet": "magyarnemzet",
-     "title": "Pénzt már kapott, most katonai segélyért lobbizik Brüsszelben egy újabb háborúzó ország",
-     "url": "https://magyarnemzet.hu/kulfold/2026/12/jemen-eu-brusszel-katonai-segely-huszi-lazadok-kozel-kelet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-     "published": "2026-12-27T10:33:44.000Z"
     }
    ]
   },
@@ -1558,22 +1469,6 @@
    ]
   },
   {
-   "id": "s-140d357911",
-   "group": "hu",
-   "title": "Hét ember, akikkel XIV. Leó pápa egyházat akar kormányozni",
-   "latest": "2026-12-26T12:30:00.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "Magyarország",
-   "reports": [
-    {
-     "outlet": "hang",
-     "title": "Hét ember, akikkel XIV. Leó pápa egyházat akar kormányozni",
-     "url": "https://hang.hu/magyar-hang-plusz/het-ember-akikkel-xiv-leo-papa-egyhazat-akar-kormanyozni-194694",
-     "published": "2026-12-26T12:30:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-2838d1b3ee",
    "group": "hu",
    "title": "Magyar Péter: Ha 6:0-ra vezetsz megtehetnéd, hogy csak tili-tolizol, de ez nincs benne a versenysportban",
@@ -1654,195 +1549,10 @@
    ]
   },
   {
-   "id": "s-8c19df96d1",
-   "group": "world",
-   "title": "Thousands rally against Israel’s new government, sparking clashes with police",
-   "latest": "2026-12-27T19:00:00.000Z",
-   "firstSeen": "2026-12-27T09:21:53.491Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "japantimes",
-     "title": "Thousands rally against Israel’s new government, sparking clashes with police",
-     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
-     "published": "2026-12-27T01:12:00.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "published": "2026-12-27T07:17:21.000Z",
-     "author": "Aaron Boxerman, Natan Odenheimer"
-    },
-    {
-     "outlet": "dw",
-     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-27T08:44:00.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T09:13:58.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "At least 31 police officers injured as anti-government protests continue in Israel",
-     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
-     "published": "2026-12-27T09:39:34.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Pro-Netanyahu supporters clash with police, set fires",
-     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-     "published": "2026-12-27T09:51:51.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
-     "published": "2026-12-27T10:20:13.000Z"
-    },
-    {
-     "outlet": "haaretz",
-     "title": "First indictment filed against pro-Netanyahu protester for allegedly breaking police officer's rib",
-     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/first-indictment-filed-against-anti-govt-protester-for-assaulting-policeman/000001a2-b67a-def3-a5e7-feffbac00000",
-     "published": "2026-12-27T12:15:49.000Z",
-     "author": "Yair Foldes"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "Hundred arrested in Israeli riots against Eisenkot's government",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/hundred-arrested-in-israeli-anti-government-riots-against-eisenkot-s-government_6814084_4.html",
-     "published": "2026-12-27T13:29:07.000Z"
-    },
-    {
-     "outlet": "bloomberg",
-     "title": "Israel’s Eisenkot Vows Crackdown After Protests Leave 120 Injured",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured",
-     "published": "2026-12-27T13:41:42.000Z",
-     "author": "Dan Williams"
-    },
-    {
-     "outlet": "ft",
-     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-     "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-     "published": "2026-12-27T15:37:27.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
-     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-     "published": "2026-12-27T16:12:57.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
-     "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
-     "published": "2026-12-27T19:00:00.000Z",
-     "author": "Lior Soroka"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Összecsapások voltak Izraelben a kormánypárti tüntetéseken",
-    "lede": "Tüntetések zajlottak Izraelben, amelyek során összecsapások alakultak ki a demonstrálók és a rendőrség között.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "miniszterelnök",
-      "surface": "miniszterelnök",
-      "explanation": "A kormány vezetője, aki a végrehajtó hatalmat gyakorolja az országban.",
-      "inContext": "Gadi Eisenkot az új kormány megalakulása óta tölti be ezt a tisztséget Izraelben.",
-      "example": "A miniszterelnök új gazdasági intézkedéseket jelentett be."
-     },
-     {
-      "term": "tüntetés",
-      "surface": "tüntetések",
-      "explanation": "Emberek csoportos, nyilvános kiállása valamilyen politikai vagy társadalmi ügy mellett vagy ellen.",
-      "inContext": "A Benjamin Netanjahu által hívott demonstrációk torkollottak erőszakos összecsapásokba.",
-      "example": "A diákok a magasabb ösztöndíjakért szerveztek tüntetést."
-     }
-    ],
-    "background": [
-     {
-      "text": "Tel-Aviv-Jaffa Izrael második legnagyobb városa, amely a Földközi-tenger partján fekszik.",
-      "kind": "wikipedia",
-      "title": "Tel-Aviv",
-      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
-     },
-     {
-      "text": "A település az ország gazdasági és kulturális központja.",
-      "kind": "wikipedia",
-      "title": "Tel-Aviv",
-      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
-     }
-    ],
-    "body": [
-     "A demonstrációkon harmincegy rendőr megsérült. A megmozdulásokon körülbelül száz embert tartóztattak le. A tüntetéseket Benjamin Netanjahu hívta össze.",
-     "A kormányfő határozott fellépést ígért a tüntetéseken tapasztalt incidensek ellen."
-    ],
-    "views": [
-     {
-      "outlet": "nyt",
-      "author": "Aaron Boxerman, Natan Odenheimer",
-      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "sentences": [
-       "A The New York Times cikke szerint a résztvevők egy része arabellenes jelszavakat skandált, és Benjamin Netanjahu korábbi miniszterelnök felszólította a támogatóit riválisai kormányának ellenállására."
-      ]
-     },
-     {
-      "outlet": "france24",
-      "title": "Pro-Netanyahu supporters clash with police, set fires",
-      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-      "sentences": [
-       "A France 24 beszámolója szerint a tüntetők tüzeket is gyújtottak, Netanjahu pedig azzal vádolta utódját, hogy arab pártokkal együttműködve a terrorizmus pártolóival dolgozik együtt."
-      ]
-     },
-     {
-      "outlet": "haaretz",
-      "author": "Yair Foldes",
-      "title": "First indictment filed against pro-Netanyahu protester for allegedly breaking police officer's rib",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/first-indictment-filed-against-anti-govt-protester-for-assaulting-policeman/000001a2-b67a-def3-a5e7-feffbac00000",
-      "sentences": [
-       "A Haaretz cikke arról ír, hogy vádat emeltek egy tüntető ellen, aki a gyanú szerint egy rendőr bordáját törte el egy korábbi útlezárás során."
-      ]
-     },
-     {
-      "outlet": "ft",
-      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-      "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-      "sentences": [
-       "A Financial Times megjegyzi, hogy a tüntetésekkel egy időben egy légicsapásban megöltek egy Hezbollah-parancsnokot Beirut közelében."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
-      "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-      "sentences": [
-       "A The Hindu arról is ír, hogy a zavargásokban egy rendőrló is megsérült, valamint felgyújtottak egy rendőrségi járművet is."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 14,
-     "dropped": 2,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T20:59:27.073Z",
-    "basedOn": 13
-   }
-  },
-  {
    "id": "s-8a69b314ba",
    "group": "world",
    "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
-   "latest": "2026-12-27T18:18:58.000Z",
+   "latest": "2026-12-27T22:16:28.000Z",
    "firstSeen": "2026-12-27T09:21:53.491Z",
    "category": "Világ",
    "reports": [
@@ -1893,24 +1603,6 @@
      "author": "Sara Gharaibeh, Galit Altstein"
     },
     {
-     "outlet": "abcau",
-     "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
-     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
-     "published": "2026-12-27T13:01:09.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-     "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-     "published": "2026-12-27T13:03:18.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Hezbollah commander killed near Beirut",
-     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-     "published": "2026-12-27T13:36:18.000Z"
-    },
-    {
      "outlet": "hindu",
      "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
      "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
@@ -1929,6 +1621,19 @@
      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
      "published": "2026-12-27T18:18:58.000Z",
      "author": "Jason Burke"
+    },
+    {
+     "outlet": "sky",
+     "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+     "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+     "published": "2026-12-27T21:11:00.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
+     "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html",
+     "published": "2026-12-27T22:16:28.000Z",
+     "author": "Caspar Barnes"
     }
    ],
    "ai": {
@@ -2042,12 +1747,6 @@
      "author": "Yaniv Kubovich"
     },
     {
-     "outlet": "scmp",
-     "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-     "published": "2026-12-26T22:40:34.000Z"
-    },
-    {
      "outlet": "fox",
      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
      "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
@@ -2080,17 +1779,17 @@
      "published": "2026-12-27T07:07:59.000Z"
     },
     {
-     "outlet": "france24",
-     "title": "Hezbollah confirms death of chief of staff in Israeli strike",
-     "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
-     "published": "2026-12-27T09:31:58.000Z"
-    },
-    {
      "outlet": "independent",
      "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
      "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
      "published": "2026-12-27T11:45:00.000Z",
      "author": "Sally Abou Aljoud, Abby Sewell, Namita Singh"
+    },
+    {
+     "outlet": "france24",
+     "title": "Hezbollah commander killed near Beirut",
+     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+     "published": "2026-12-27T13:36:18.000Z"
     },
     {
      "outlet": "npr",
@@ -2105,12 +1804,6 @@
      "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
      "published": "2026-12-27T16:00:00.000Z",
      "author": "Mohamad El Chamaa"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-     "published": "2026-12-27T16:17:30.000Z"
     },
     {
      "outlet": "bbc",
@@ -2209,184 +1902,13 @@
    }
   },
   {
-   "id": "s-c45ba2ee51",
-   "group": "world",
-   "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
-   "latest": "2026-12-27T16:34:37.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bloomberg",
-     "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-     "published": "2026-12-26T01:32:40.000Z",
-     "author": "Olesia Safronova"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Russian missiles target Kyiv after Christmas truce ends",
-     "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-     "published": "2026-12-26T02:56:36.000Z"
-    },
-    {
-     "outlet": "npr",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "published": "2026-12-26T09:09:57.000Z",
-     "author": "The Associated Press"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
-     "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
-     "published": "2026-12-26T12:11:00.000Z"
-    },
-    {
-     "outlet": "fox",
-     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
-     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
-     "published": "2026-12-26T13:06:43.000Z"
-    },
-    {
-     "outlet": "ft",
-     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-     "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-     "published": "2026-12-26T13:23:33.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-     "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
-     "published": "2026-12-26T15:30:00.000Z",
-     "author": "Anastacia Galouchka"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Russia resumes strikes on Ukraine as holiday truce ends",
-     "url": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
-     "published": "2026-12-26T15:43:00.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T16:48:08.000Z"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-     "published": "2026-12-26T17:51:00.000Z",
-     "author": "Andrew E. Kramer, Lars Dolder"
-    },
-    {
-     "outlet": "nbc",
-     "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-     "url": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
-     "published": "2026-12-26T23:44:34.000Z"
-    },
-    {
-     "outlet": "kyivindependent",
-     "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
-     "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
-     "published": "2026-12-27T16:34:37.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Újabb orosz támadások érték Kijevet a karácsonyi tűzszünet lejárta után",
-    "lede": "Oroszország rakéta- és dróntámadásokat indított Kijev ellen, miután véget ért a negyvennyolc órás karácsonyi tűzszünet.",
-    "framing": "same",
-    "why": "A tűzszünet lejárta nyomán ismét kiújultak a harcok, ami áldozatokat követel és rombolja az infrastruktúrát.",
-    "terms": [
-     {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "A hadviselő felek által kötött ideiglenes megállapodás a harcok felfüggesztéséről.",
-      "inContext": "A karácsonyi időszakra szóló, negyvennyolc órás tűzszünet lejártával Oroszország újabb támadásokat indított.",
-      "example": "A felek huszonnégy órás tűzszünetet hirdettek a humanitárius segélyek szállítása érdekében."
-     }
-    ],
-    "body": [
-     "A megállapodást az Egyesült Államok közvetítette a felek között. A fegyvernyugvás december huszonötödikén, helyi idő szerint este tizenegy óra egy perckor járt le.",
-     "A lejárta utáni órákban orosz rakéták és drónok csapódtak be az ukrán fővárosban. A támadások következtében legkevesebb egy ember életét vesztette, és többen megsérültek. A hatóságok adatai szerint a sebesültek száma tizenhárom körül alakult. A csapások érintették az energiaellátási infrastruktúrát is."
-    ],
-    "views": [
-     {
-      "outlet": "abcnews",
-      "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-      "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-      "sentences": [
-       "Az ABC News szerint moszkvai és kijevi tisztségviselők kölcsönösen egymást vádolták a tűzszünet megsértésével."
-      ]
-     },
-     {
-      "outlet": "bloomberg",
-      "author": "Olesia Safronova",
-      "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-      "sentences": [
-       "A Bloomberg úgy tudja, hogy a fegyvernyugvást Donald Trump amerikai elnök közvetítette, és a támadások tíz ukrán régiót értek el Szergij Koretszkij miniszterelnök tájékoztatása alapján."
-      ]
-     },
-     {
-      "outlet": "france24",
-      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-      "sentences": [
-       "A France 24 arról is beszámolt, hogy a fővárosban robbanások hallatszottak, és Vitalij Klicsko polgármester óvóhelyre buzdította a lakosokat."
-      ]
-     },
-     {
-      "outlet": "washpost",
-      "author": "Anastacia Galouchka",
-      "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-      "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
-      "sentences": [
-       "A The Washington Post jelentése szerint a tűzszünet lejárta óta az ország egész területén legalább négyen meghaltak és huszonöten megsebesültek."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Poland says Russian drone crashed on its territory",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
-      "sentences": [
-       "A South China Morning Post arról is ír, hogy szombaton egy orosz drón zuhant le Lengyelország területén, miután korábban már más európai országok légterét is sértések érték."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 14,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T09:23:39.849Z",
-    "basedOn": 14
-   }
-  },
-  {
    "id": "s-63b46aa478",
    "group": "world",
-   "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-   "latest": "2026-12-27T20:43:18.000Z",
+   "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+   "latest": "2026-12-27T21:55:31.000Z",
    "firstSeen": "2026-12-27T16:34:19.163Z",
    "category": "Világ",
    "reports": [
-    {
-     "outlet": "aljazeera",
-     "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-     "published": "2026-12-27T15:21:37.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T15:37:15.000Z"
-    },
     {
      "outlet": "france24",
      "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
@@ -2413,13 +1935,6 @@
      "author": "Rédaction Africanews"
     },
     {
-     "outlet": "nyt",
-     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-     "published": "2026-12-27T16:44:42.000Z",
-     "author": "Lynsey Chutel"
-    },
-    {
      "outlet": "guardian",
      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
@@ -2437,6 +1952,25 @@
      "title": "At least 21 dead in stampede ahead of French rapper's concert",
      "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
      "published": "2026-12-27T20:43:18.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "published": "2026-12-27T21:06:46.000Z",
+     "author": "Lynsey Chutel"
+    },
+    {
+     "outlet": "hindu",
+     "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+     "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+     "published": "2026-12-27T21:55:12.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T21:55:31.000Z"
     }
    ],
    "ai": {
@@ -2517,10 +2051,1097 @@
    }
   },
   {
+   "id": "s-8c19df96d1",
+   "group": "world",
+   "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+   "latest": "2026-12-28T00:13:18.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "japantimes",
+     "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+     "published": "2026-12-27T01:12:00.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "published": "2026-12-27T07:17:21.000Z",
+     "author": "Aaron Boxerman, Natan Odenheimer"
+    },
+    {
+     "outlet": "dw",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-27T08:44:00.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T09:13:58.000Z"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+     "published": "2026-12-27T09:39:34.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Pro-Netanyahu supporters clash with police, set fires",
+     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+     "published": "2026-12-27T09:51:51.000Z"
+    },
+    {
+     "outlet": "haaretz",
+     "title": "First indictment filed against pro-Netanyahu protester for allegedly breaking police officer's rib",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/first-indictment-filed-against-anti-govt-protester-for-assaulting-policeman/000001a2-b67a-def3-a5e7-feffbac00000",
+     "published": "2026-12-27T12:15:49.000Z",
+     "author": "Yair Foldes"
+    },
+    {
+     "outlet": "hindu",
+     "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
+     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+     "published": "2026-12-27T16:12:57.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+     "published": "2026-12-28T00:13:18.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Összecsapások voltak Izraelben a kormányellenes tüntetéseken",
+    "lede": "Izraelben tüntetők csaptak össze a rendőrséggel Tel-Avivban, ami tömeges sérülésekhez és letartóztatásokhoz vezetett.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tüntetés",
+      "surface": "tüntetések",
+      "explanation": "Emberek csoportos tiltakozása egy politikai döntés vagy kormány ellen.",
+      "inContext": "A volt miniszterelnök hívei tüntetéseket szerveztek az új kormány ellen Izraelben.",
+      "example": "Amikor a diákok az iskolák összevonása ellen tiltakoznak az utcán."
+     },
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnök",
+      "explanation": "A kormány vezetője egy parlamenti rendszerű országban.",
+      "inContext": "Gádi Eizenkot lett Izrael új miniszterelnöke.",
+      "example": "A kabinet vezetője, aki irányítja a miniszterek munkáját."
+     }
+    ],
+    "background": [
+     {
+      "text": "Tel-Aviv-Jaffa Izrael második legnagyobb városa, amely a Földközi-tenger partján fekszik.",
+      "kind": "wikipedia",
+      "title": "Tel-Aviv",
+      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
+     },
+     {
+      "text": "A település az ország gazdasági és kulturális központja.",
+      "kind": "wikipedia",
+      "title": "Tel-Aviv",
+      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
+     }
+    ],
+    "body": [
+     "A demonstrációk során harmincegy rendőr sérült meg az összecsapásokban. A hatóságok mintegy száz embert vettek őrizetbe.",
+     "A tüntetéseket Benjamin Netanjahu volt miniszterelnök hívta össze."
+    ],
+    "views": [
+     {
+      "outlet": "japantimes",
+      "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+      "sentences": [
+       "The Japan Times arról számol be, hogy harmincegy rendőr sebesült meg és huszonkilenc tüntetőt vettek őrizetbe az összecsapások alatt."
+      ]
+     },
+     {
+      "outlet": "nyt",
+      "author": "Aaron Boxerman, Natan Odenheimer",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "sentences": [
+       "Netanjahu korábban arra buzdította támogatóit, hogy álljanak ellen az új kormánynak."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A tiltakozók egy része áttörte a kordonokat Tel-Aviv főútvonalán.",
+       "A BBC jelentése alapján rohamrendőrök villanógránátokat használtak, miután a demonstrálók átjutottak a barikádokon."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Pro-Netanyahu supporters clash with police, set fires",
+      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+      "sentences": [
+       "Gádi Eizenkot izraeli miniszterelnök rendkívüli ülést hívott össze az erőszak miatt."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
+      "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+      "sentences": [
+       "The Hindu című lap úgy tudja, hogy egy rendőrló is megsérült egy éles tárgy miatt, valamint felgyújtottak egy rendőrségi járművet."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 16,
+     "dropped": 4,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:56:19.800Z",
+    "basedOn": 9
+   }
+  },
+  {
+   "id": "s-003735a07e",
+   "group": "world",
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "latest": "2026-12-27T22:33:48.000Z",
+   "firstSeen": "2026-12-27T09:21:53.491Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "npr",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "published": "2026-12-27T07:31:29.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+     "published": "2026-12-27T07:44:54.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
+     "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
+     "published": "2026-12-27T16:23:40.000Z",
+     "author": "Polina Moroziuk"
+    },
+    {
+     "outlet": "france24",
+     "title": "Inside the student movement reshaping Serbia",
+     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+     "published": "2026-12-27T19:06:15.000Z"
+    },
+    {
+     "outlet": "dw",
+     "title": "Serbia's student movement declares victory in presidential election",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-27T20:31:00.000Z"
+    },
+    {
+     "outlet": "euractiv",
+     "title": "Saičić elected as Serbia’s president",
+     "url": "https://www.rapporteur.com/news/saicic-elected-as-serbias-president/",
+     "published": "2026-12-27T20:33:06.000Z",
+     "author": "Bruno Waterfield"
+    },
+    {
+     "outlet": "scmp",
+     "title": "After toppling Vucic, Serbia’s student movement declares presidential victory",
+     "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+     "published": "2026-12-27T20:36:36.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T21:08:48.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "published": "2026-12-27T22:33:48.000Z",
+     "author": "Nadeem Badshah"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Radomir Saičić nyerte a szerbiai elnökválasztást",
+    "lede": "Szerbiában elnökválasztást tartottak vasárnap, miután egy diákmozgalom korábban átvette a hatalmat.",
+    "framing": "same",
+    "why": "Radomir Saičić lett Szerbia új államfője.",
+    "terms": [
+     {
+      "term": "diákmozgalom",
+      "surface": "diákmozgalom",
+      "explanation": "Fiatalokból vagy diákokból álló csoport, amely politikai vagy társadalmi változások eléréséért szerveződik.",
+      "inContext": "Szerbiában a diákmozgalom vette át az irányítást és juttatta hatalomra a jelöltjét.",
+      "example": "Amikor az egyetemisták tüntetnek az oktatás megváltoztatásáért."
+     }
+    ],
+    "background": [
+     {
+      "text": "Radomir Saičić szerb vegyész, egyetemi tanár és politikus, aki a Belgrádi Egyetem Vegyészeti Karának professzora.",
+      "kind": "wikipedia",
+      "title": "Radomir Saičić",
+      "url": "https://hu.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
+     },
+     {
+      "text": "Aleksandar Vučić 2014 és 2017 között Szerbia miniszterelnöke, majd 2017-től 2026-ig köztársasági elnöke volt.",
+      "kind": "wikipedia",
+      "title": "Aleksandar Vučić",
+      "url": "https://hu.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
+     }
+    ],
+    "body": [
+     "A szavazást december 27-én rendezték meg. A diákmozgalom által támogatott Radomir Saičić győzelmet hirdetett. A választás két hónappal azután zajlott le, hogy a diákok parlamenti győzelmet arattak.",
+     "Radomir Saičić egyetemi tanár volt a jelölt. A szavazatok túlnyomó részét szerezte meg a diákmozgalom adatai szerint. A posztért Ivica Dačić is indult."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "After toppling Vucic, Serbia’s student movement declares presidential victory",
+      "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+      "sentences": [
+       "A South China Morning Post szerint Radomir Saičić 86,6 százalékot kapott, míg Ivica Dacic 9 százalékot ért el."
+      ]
+     },
+     {
+      "outlet": "bbc",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC úgy írja, hogy a CRTA előzetes adatai alapján Saičić a szavazatok 83,7 százalékát szerezte meg."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Nadeem Badshah",
+      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "sentences": [
+       "A Guardian azt közölte, hogy a fő ellenzék bojkottálta a versenyt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 13,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:57:13.839Z",
+    "basedOn": 9
+   }
+  },
+  {
+   "id": "s-91a303bf2f",
+   "group": "world",
+   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "latest": "2026-12-27T20:37:26.000Z",
+   "firstSeen": "2026-12-27T16:34:19.163Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "nbc",
+     "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "published": "2026-12-26T11:17:02.000Z",
+     "author": "Freddie Clayton"
+    },
+    {
+     "outlet": "fox",
+     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+     "published": "2026-12-26T13:06:43.000Z"
+    },
+    {
+     "outlet": "ft",
+     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+     "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+     "published": "2026-12-26T13:23:33.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+     "published": "2026-12-26T15:30:00.000Z",
+     "author": "Anastacia Galouchka"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Russia resumes strikes on Ukraine as holiday truce ends",
+     "url": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
+     "published": "2026-12-26T15:43:00.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+     "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+     "published": "2026-12-27T16:34:37.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+     "published": "2026-12-27T18:07:13.000Z",
+     "author": "Kim Barker"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+     "published": "2026-12-27T20:37:26.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Orosz légicsapások érték Ukrajnát a tűzszünet lejárta után",
+    "lede": "Orosz rakéták és drónok csapódtak be Ukrajnában a negyvennyolc órás tűzszünet pénteki lejárta után.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A harcban álló felek ideiglenes megállapodása a fegyveres küzdelem szüneteltetéséről.",
+      "inContext": "A felek egy negyvennyolc órás karácsonyi tűzszünetet tartottak, amelynek lejárta után Oroszország újabb csapásokat indított.",
+      "example": "A frontvonalon élők a tűzszünet óráiban juthatnak élelemhez."
+     },
+     {
+      "term": "ballisztikus rakéta",
+      "surface": "ballisztikus rakéta",
+      "explanation": "Olyan nagy hatótávolságú fegyver, amely a kilövés után a világűrbe emelkedve, majd zuhanórepüléssel éri el a célpontját.",
+      "inContext": "A fővárost és más ukrajnai területeket ballisztikus rakétákkal is támadták.",
+      "example": "A rakétavédelmi rendszerek a ballisztikus rakéták elfogására szolgálnak."
+     }
+    ],
+    "body": [
+     "A fővárosban, Kijevben is csapások történtek, ahol a helyi jelentések alapján áram- és vízellátási zavarok keletkeztek. Ukrán részről bejelentették azt is, hogy saját gyártású rakétákkal hajtottak végre csapást egy oroszországi üzem ellen."
+    ],
+    "views": [
+     {
+      "outlet": "fox",
+      "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+      "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+      "sentences": [
+       "A Fox News szerint a Kijevet ért halálos ballisztikus rakétatámadás egy órával a Trump közvetítette karácsonyi tűzszünet vége után történt, és Vitalij Klicsko kijevi polgármester is beszámolt róla."
+      ]
+     },
+     {
+      "outlet": "washpost",
+      "author": "Anastacia Galouchka",
+      "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+      "sentences": [
+       "A helyi hatóságok tájékoztatása szerint a támadásokban legkevesebb négy ember vesztette életét és huszonöten megsérültek."
+      ]
+     },
+     {
+      "outlet": "kyivindependent",
+      "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+      "sentences": [
+       "A Kyiv Independent úgy írja, hogy Volodimir Zelenszkij elnök szerint Oroszország újabb nagyszabású támadásokra készül az újévi tűzszünet előtt, emellett egy gyanús orosz drón Moldovában is lezuhant."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera arról is beszámol, hogy a jemenii Taiz városában a húszik tizennégy ballisztikus rakétát és drónt indítottak."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:56:31.478Z",
+    "basedOn": 8
+   }
+  },
+  {
+   "id": "s-44b3f0c3b4",
+   "group": "world",
+   "title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
+   "latest": "2026-12-27T21:17:24.000Z",
+   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bloomberg",
+     "title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
+     "published": "2026-12-27T17:11:06.000Z",
+     "author": "Sam Kim"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
+     "published": "2026-12-27T18:49:04.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Trump seeks to ban remittances from U.S. to Somalia",
+     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+     "published": "2026-12-27T19:09:32.000Z"
+    },
+    {
+     "outlet": "axios",
+     "title": "Trump wants to stop Americans from sending money to Somalia",
+     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+     "published": "2026-12-27T20:35:09.000Z",
+     "author": "Andrew Pantazi"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+     "published": "2026-12-27T20:45:19.000Z"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+     "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+     "published": "2026-12-27T21:11:21.000Z",
+     "author": "Tara Suter"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+     "published": "2026-12-27T21:17:24.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Trump pénzküldési tilalmat tervez Szomália felé",
+    "lede": "Donald Trump amerikai elnök vasárnap bejelentette, hogy rendelettel tiltaná meg a pénzátutalásokat az Egyesült Államokból Szomáliába.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "elnöki rendelet",
+      "surface": "elnöki rendelet",
+      "explanation": "Az államfő által kiadott olyan jogi eszköz, amely a törvényekhez hasonlóan kötelező érvényű lehet.",
+      "inContext": "Trump egy elnöki rendelet útján tiltaná meg az átutalásokat az Egyesült Államokból Szomáliába.",
+      "example": "Az elnök rendelettel rendel el rendkívüli intézkedéseket."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Amerikai Egyesült Államok független szövetségi köztársaság, amely ötven tagállamot és egy szövetségi kerületet foglal magában.",
+      "kind": "wikipedia",
+      "title": "Amerikai Egyesült Államok",
+      "url": "https://hu.wikipedia.org/wiki/Amerikai_Egyes%C3%BClt_%C3%81llamok"
+     }
+    ],
+    "body": [
+     "Az elnök közösségi oldalán úgy nyilatkozott, hogy a szomáliai közösség tagjai milliárd dollárnyi jóléti támogatást tulajdonítottak el. A bejelentés szerint a pénzek a bűnözők és terroristák kezébe kerülnek. A tervezett korlátozást egy elnöki rendelet útján kívánják bevezetni."
+    ],
+    "views": [
+     {
+      "outlet": "axios",
+      "author": "Andrew Pantazi",
+      "title": "Trump wants to stop Americans from sending money to Somalia",
+      "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+      "sentences": [
+       "Az Axios cikkében szereplő elemzés szerint az intézkedés megakadályozhatja a családok támogatását, és humanitárius válságot mélyíthet el Szomáliában."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera jelentése szerint az elnök bizonyítékok nélkül állítja, hogy az amerikai bevándorlók lopott jóléti alapokat küldenek fegyveres csoportoknak."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:57:23.267Z",
+    "basedOn": 7
+   }
+  },
+  {
+   "id": "s-45791cedb8",
+   "group": "world",
+   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "latest": "2026-12-28T00:31:23.000Z",
+   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "nbc",
+     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "published": "2026-12-27T10:23:45.000Z",
+     "author": "Freddie Clayton"
+    },
+    {
+     "outlet": "scmp",
+     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+     "published": "2026-12-27T17:42:39.000Z"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "US lawmakers warn against launching Cuba military action",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
+     "published": "2026-12-27T18:32:33.000Z"
+    },
+    {
+     "outlet": "npr",
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "published": "2026-12-27T21:12:10.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Lawmakers warn Trump against military action in Cuba",
+     "url": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/",
+     "published": "2026-12-28T00:10:00.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+     "published": "2026-12-28T00:31:23.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Amerikai törvényhozók figyelmeztetik Trumpot a Kuba elleni katonai akciótól",
+    "lede": "Amerikai törvényhozók óva intették Donald Trump elnököt a Kuba elleni katonai beavatkozástól a térségben tapasztalható amerikai katonai erősítések közepette.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "törvényhozó",
+      "surface": "törvényhozók",
+      "explanation": "Olyan személy, aki egy ország parlamentjének vagy kongresszusának tagjaként részt vesz a törvények megalkotásában.",
+      "inContext": "Az amerikai törvényhozók figyelmeztették az elnököt a katonai akció veszélyeire.",
+      "example": "A képviselők szavazással döntenek az új jogszabályokról."
+     }
+    ],
+    "background": [
+     {
+      "text": "Donald John Trump amerikai üzletember, multimilliárdos és politikus, aki 2017 és 2021 között, valamint 2025 óta az Amerikai Egyesült Államok elnöke.",
+      "kind": "wikipedia",
+      "title": "Donald Trump",
+      "url": "https://hu.wikipedia.org/wiki/Donald_Trump"
+     }
+    ],
+    "body": [
+     "Az Egyesült Államok hadihajója megjelent a szigetország partjainál. A demokraták és republikánusokból álló törvényhozók aggodalmukat fejezték ki a lehetséges támadás miatt. A térségben katonai eszközök felsorakozása és repülőgépek átcsoportosítása zajlik."
+    ],
+    "views": [
+     {
+      "outlet": "scmp",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+      "sentences": [
+       "A South China Morning Post beszámolója szerint a politikusok arra hívták fel a figyelmet, hogy a kongresszus jóváhagyása nélküli támadás törvénytelen lenne, és egy újabb költséges háborúba sodorhatná az országot az Iránnal februárban kezdődött konfliktus után."
+      ]
+     },
+     {
+      "outlet": "lemonde",
+      "title": "US lawmakers warn against launching Cuba military action",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
+      "sentences": [
+       "A Le Monde úgy értesült, hogy az amerikai sajtóban hetek óta olyan jelentések látnak napvilágot, amelyek szerint az elnök parancsot adhat a kommunista kubai kormány megdöntésére irányuló műveletre."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "sentences": [
+       "A France 24 tudósítása szerint Donald Trump a Fox Newsnak úgy nyilatkozott, hogy Washingtonnak esélye van Kuba felszabadítására, és aggodalmának adott hangot az ország növekvő drón- és rakétaarzenálja miatt."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 10,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:56:41.938Z",
+    "basedOn": 6
+   }
+  },
+  {
+   "id": "s-d524e02dbd",
+   "group": "world",
+   "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
+   "latest": "2026-12-28T00:26:05.000Z",
+   "firstSeen": "2026-12-27T16:34:19.163Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
+     "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
+     "published": "2026-12-27T03:18:28.000Z"
+    },
+    {
+     "outlet": "independent",
+     "title": "‘There will be no surrender’: Cuban president hits back at threat of US ‘aggression’",
+     "url": "https://www.independent.co.uk/news/world/americas/cuban-military-trump-cuba-diesel-ship-seized-b3108765.html",
+     "published": "2026-12-27T12:36:05.000Z",
+     "author": "Manuel Rueda"
+    },
+    {
+     "outlet": "france24",
+     "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+     "published": "2026-12-27T13:15:52.000Z"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+     "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+     "published": "2026-12-27T15:10:04.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+     "url": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
+     "published": "2026-12-27T20:30:00.000Z",
+     "author": "Violet Jira"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Cuban President Diaz-Canel says a US attack would be 'unjustifiable'",
+     "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+     "published": "2026-12-28T00:26:05.000Z",
+     "author": "Mira Bhakta"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Kuba elnöke visszautasította az Egyesült Államok fenyegetéseit",
+    "lede": "Miguel Díaz-Canel kubai elnök kijelentette, hogy országa nem fog meghajolni az amerikai agresszió előtt.",
+    "framing": "same",
+    "terms": [],
+    "body": [
+     "Miguel Díaz-Canel vasárnap nyilatkozatában hangsúlyozta, hogy egy esetleges katonai támadás jogtalan lenne. Az államfő hozzátette, hogy Kuba nem jelent fenyegetést a tengerentúli nagyhatalom számára. A két ország viszonya az utóbbi időszakban felerősödött amerikai katonai mozgások és gyakorlatok miatt romlott."
+    ],
+    "views": [
+     {
+      "outlet": "hindu",
+      "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
+      "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
+      "sentences": [
+       "A The Hindu beszámolója szerint az amerikai elnök úgy nyilatkozott, hogy senki sem tudja, egy katonai akció okozna-e változást a szigetország vezetésében."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+      "sentences": [
+       "A France 24 újságírója, Jack Pownall jelentése alapján a kubai vezető a Granma nevű állami lapnak nyilatkozott a kihívásokról."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 8,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:57:35.084Z",
+    "basedOn": 6
+   }
+  },
+  {
+   "id": "s-2892c51d13",
+   "group": "world",
+   "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+   "latest": "2026-12-28T00:09:28.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "cbs",
+     "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+     "published": "2026-12-26T15:50:00.000Z"
+    },
+    {
+     "outlet": "axios",
+     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+     "published": "2026-12-27T21:49:17.000Z",
+     "author": "Dan Primack"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+     "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+     "published": "2026-12-27T22:04:26.000Z",
+     "author": "Nayan Seth, Mark Magnier"
+    },
+    {
+     "outlet": "thehill",
+     "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
+     "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+     "published": "2026-12-27T22:55:46.000Z",
+     "author": "Mira Bhakta"
+    },
+    {
+     "outlet": "ft",
+     "title": "Trump says China export controls bill will become law without his signature",
+     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "published": "2026-12-27T23:35:47.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+     "published": "2026-12-28T00:09:28.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Trump nem írja alá a kínai chipexportot korlátozó törvényt",
+    "lede": "Donald Trump amerikai elnök vasárnap bejelentette, hogy nem írja alá a kínai chipkivitelt korlátozó jogszabályt, de hagyja hatályba lépni.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "jogszabály",
+      "surface": "jogszabály",
+      "explanation": "Állami szervek által alkotott, mindenki számára kötelező érvényű írott szabály.",
+      "inContext": "Az elnök nem írja alá a kongresszus által elfogadott törvényt, de az ennek ellenére hatályba lép.",
+      "example": "A parlament által elfogadott és a közlönyben kihirdetett törvény."
+     }
+    ],
+    "body": [
+     "Az elnök korábban ígéretet tett a csomag aláírására, de később feleslegesnek és veszélyesnek nevezte a törvényt. A jogszabály az Export Controls Modernization Act of 2026 nevet viseli, és a számítógépes chipek csempészése ellen készült. Donald Trump közösségi oldalán arról írt, hogy a csomag komoly károkat okozna az amerikai-kínai kapcsolatokban."
+    ],
+    "views": [
+     {
+      "outlet": "cbs",
+      "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+      "sentences": [
+       "A CBS News arról is beszámolt, hogy a Pentagon katonai lépéseket mérlegel Kubában."
+      ]
+     },
+     {
+      "outlet": "axios",
+      "author": "Dan Primack",
+      "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "sentences": [
+       "Az Axios cikke szerint a Fehér Ház belső üzenetei alapján attól tartanak, hogy a jogszabály világháborúhoz vezethet, mivel Kína megtámadhatja Tajvant."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "author": "Nayan Seth, Mark Magnier",
+      "title": "Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+      "sentences": [
+       "A South China Morning Post szerzői kiemelték, hogy az elnök szerint az Egyesült Államok már rendelkezik a szükséges jogi felhatalmazással a fejlett chipek védelmére."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 7,
+     "dropped": 0,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:56:52.805Z",
+    "basedOn": 6
+   }
+  },
+  {
+   "id": "s-8c19df96d1",
+   "group": "world",
+   "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+   "latest": "2026-12-28T00:11:00.000Z",
+   "firstSeen": "2026-12-27T09:21:53.491Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+     "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+     "published": "2026-12-26T11:52:26.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "published": "2026-12-26T13:32:54.000Z",
+     "author": "Natan Odenheimer, Leo Sands"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+     "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+     "published": "2026-12-27T19:00:00.000Z",
+     "author": "Lior Soroka"
+    },
+    {
+     "outlet": "nbc",
+     "title": "Anti-government protests in Israel turn violent as political crisis grows",
+     "url": "https://www.nbcnews.com/nightly-news/video/anti-government-protests-in-israel-turn-violent-as-political-crisis-grows-275927621656",
+     "published": "2026-12-27T23:46:44.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Eisenkot faces trouble in Israel amid more violent protests",
+     "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
+     "published": "2026-12-28T00:11:00.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Összecsapások voltak Izraelben a kormánypárti tüntetéseken",
+    "lede": "Tüntetések zajlottak Izraelben, amelyek során összecsapások alakultak ki a demonstrálók és a rendőrség között.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnök",
+      "explanation": "A kormány vezetője, aki a végrehajtó hatalmat gyakorolja az országban.",
+      "inContext": "Gadi Eisenkot az új kormány megalakulása óta tölti be ezt a tisztséget Izraelben.",
+      "example": "A miniszterelnök új gazdasági intézkedéseket jelentett be."
+     },
+     {
+      "term": "tüntetés",
+      "surface": "tüntetések",
+      "explanation": "Emberek csoportos, nyilvános kiállása valamilyen politikai vagy társadalmi ügy mellett vagy ellen.",
+      "inContext": "A Benjamin Netanjahu által hívott demonstrációk torkollottak erőszakos összecsapásokba.",
+      "example": "A diákok a magasabb ösztöndíjakért szerveztek tüntetést."
+     }
+    ],
+    "background": [
+     {
+      "text": "Tel-Aviv-Jaffa Izrael második legnagyobb városa, amely a Földközi-tenger partján fekszik.",
+      "kind": "wikipedia",
+      "title": "Tel-Aviv",
+      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
+     },
+     {
+      "text": "A település az ország gazdasági és kulturális központja.",
+      "kind": "wikipedia",
+      "title": "Tel-Aviv",
+      "url": "https://hu.wikipedia.org/wiki/Tel-Aviv"
+     }
+    ],
+    "body": [
+     "A demonstrációkon harmincegy rendőr megsérült. A megmozdulásokon körülbelül száz embert tartóztattak le. A tüntetéseket Benjamin Netanjahu hívta össze.",
+     "A kormányfő határozott fellépést ígért a tüntetéseken tapasztalt incidensek ellen."
+    ],
+    "views": [
+     {
+      "outlet": "nyt",
+      "author": "Aaron Boxerman, Natan Odenheimer",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "sentences": [
+       "A The New York Times cikke szerint a résztvevők egy része arabellenes jelszavakat skandált, és Benjamin Netanjahu korábbi miniszterelnök felszólította a támogatóit riválisai kormányának ellenállására."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Pro-Netanyahu supporters clash with police, set fires",
+      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+      "sentences": [
+       "A France 24 beszámolója szerint a tüntetők tüzeket is gyújtottak, Netanjahu pedig azzal vádolta utódját, hogy arab pártokkal együttműködve a terrorizmus pártolóival dolgozik együtt."
+      ]
+     },
+     {
+      "outlet": "haaretz",
+      "author": "Yair Foldes",
+      "title": "First indictment filed against pro-Netanyahu protester for allegedly breaking police officer's rib",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/first-indictment-filed-against-anti-govt-protester-for-assaulting-policeman/000001a2-b67a-def3-a5e7-feffbac00000",
+      "sentences": [
+       "A Haaretz cikke arról ír, hogy vádat emeltek egy tüntető ellen, aki a gyanú szerint egy rendőr bordáját törte el egy korábbi útlezárás során."
+      ]
+     },
+     {
+      "outlet": "ft",
+      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+      "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+      "sentences": [
+       "A Financial Times megjegyzi, hogy a tüntetésekkel egy időben egy légicsapásban megöltek egy Hezbollah-parancsnokot Beirut közelében."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
+      "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+      "sentences": [
+       "A The Hindu arról is ír, hogy a zavargásokban egy rendőrló is megsérült, valamint felgyújtottak egy rendőrségi járművet is."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 14,
+     "dropped": 2,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T20:59:27.073Z",
+    "basedOn": 13
+   }
+  },
+  {
+   "id": "s-16b75969aa",
+   "group": "world",
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "latest": "2026-12-27T23:30:10.000Z",
+   "firstSeen": "2026-12-27T16:34:19.163Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:14:23.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+     "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+     "published": "2026-12-27T07:03:22.000Z"
+    },
+    {
+     "outlet": "guardian",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+     "published": "2026-12-27T07:15:17.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Hasina faces arrest threat from Bangladeshi government",
+     "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+     "published": "2026-12-27T15:59:07.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+     "published": "2026-12-27T23:30:10.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Letartóztatással fenyegetik a hazatérni készülő Sheikh Hasinát Bangladesben",
+    "lede": "Bangladesi tisztviselők bejelentették, hogy azonnal letartóztatják az országból korábban elmenekült Sheikh Hasina volt miniszterelnököt, ha visszatér az országba.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "miniszterelnök",
+      "surface": "miniszterelnök",
+      "explanation": "A kormány vezetője egy parlamentáris rendszerben, aki irányítja az ország végrehajtó hatalmát.",
+      "inContext": "Sheikh Hasina Banglades volt miniszterelnökeként tért volna vissza az országba.",
+      "example": "A miniszterelnök bemutatja az új gazdasági terveket a parlamentnek."
+     },
+     {
+      "term": "főügyész",
+      "surface": "főügyész",
+      "explanation": "Az állami vádhatóság vezetője, aki felügyeli a bűnüldözést és a büntetőeljárások lefolytatását.",
+      "inContext": "A bangladesi főügyész figyelmeztetett a volt miniszterelnök azonnali letartóztatására.",
+      "example": "A főügyész vádat emelt a gazdasági bűncselekményekkel gyanúsított személyek ellen."
+     }
+    ],
+    "background": [
+     {
+      "text": "Banglades független ország Dél-Ázsiában, amely többnyire Indiával határos, és a Föld egyik legsűrűbben lakott területe.",
+      "kind": "wikipedia",
+      "title": "Banglades",
+      "url": "https://hu.wikipedia.org/wiki/Banglades"
+     }
+    ],
+    "body": [
+     "Sheikh Hasina a tervek szerint hétfőn próbál meg belépni Bangladesbe az indiai határ közelében található Benapole átkelőnél. A volt kormányfő pártja, az Awami League aktivistái barikádokat emeltek, míg a hatóságok megerősítették a biztonsági intézkedéseket a határ menti településen. Az országban az utóbbi időszakban zavargások törtek ki, amelyek nyomán összecsapások kezdődtek.",
+     "A volt miniszterelnök korábban Indiába menekült egy tömeges felkelést követően. Hasinát korábban távollétében halálbüntetésre ítélték emberiesség elleni bűncselekmények miatt. A főügyész vasárnap megerősítette a letartóztatásról szóló figyelmeztetést a tervezett hazatérés előtt."
+    ],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC tudósítása szerint a határ menti városban folyamatosan növekszik a nyugtalanság a bejelentett visszatérés előtt."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+      "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+      "sentences": [
+       "A The Hindu beszámolója alapján az összecsapások legalább nyolc kerületre terjedtek át, és megzavarják a közlekedést a főváros és a déli térségek között a Padma hídon keresztül."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Hasina faces arrest threat from Bangladeshi government",
+      "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+      "sentences": [
+       "A France 24 kiemeli, hogy a politikus elutasítja a tüntetők elleni véres fellépés miatt emelt vádakat, miközben pártja arra buzdítja a támogatóit, hogy gyűljenek össze a határátkelőnél."
+      ]
+     },
+     {
+      "outlet": "aljazeera",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "sentences": [
+       "Az Al Jazeera jelentése szerint a halálos áldozatokat is követelő zavargásokban egy rendőr életét vesztette, egy másik pedig megsérült."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 13,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-28T00:57:04.479Z",
+    "basedOn": 5
+   }
+  },
+  {
    "id": "s-6c73bd8ab2",
    "group": "world",
    "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-   "latest": "2026-12-27T20:13:52.000Z",
+   "latest": "2026-12-27T22:38:57.000Z",
    "firstSeen": "2026-12-26T07:11:53.724Z",
    "category": "Világ",
    "reports": [
@@ -2551,29 +3172,10 @@
      "author": "Rebecca Schneid"
     },
     {
-     "outlet": "france24",
-     "title": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-     "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-     "published": "2026-12-26T22:57:41.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "US warship spotted off Cuba coast sparks military strike fears",
-     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
-     "published": "2026-12-26T23:31:05.000Z",
-     "author": "Leila Miller"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Tracking the US warship spotted off Cuba",
-     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-     "published": "2026-12-27T14:02:39.000Z"
-    },
-    {
      "outlet": "ft",
      "title": "US builds up military presence near Cuba as speculation of strike mounts",
      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-     "published": "2026-12-27T20:13:52.000Z"
+     "published": "2026-12-27T22:38:57.000Z"
     }
    ],
    "ai": {
@@ -2668,417 +3270,148 @@
    }
   },
   {
-   "id": "s-92b5b4bbc9",
+   "id": "s-c45ba2ee51",
    "group": "world",
-   "title": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
-   "latest": "2026-12-27T20:57:47.000Z",
+   "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+   "latest": "2026-12-27T21:22:06.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+     "published": "2026-12-26T02:33:22.000Z"
+    },
+    {
+     "outlet": "washpost",
+     "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+     "published": "2026-12-26T09:02:06.000Z",
+     "author": "Mohamad El Chamaa"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08.000Z"
+    },
+    {
+     "outlet": "kyivindependent",
+     "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+     "published": "2026-12-27T21:22:06.000Z",
+     "author": "Abbey Fenbert"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Újabb orosz támadások érték Kijevet a karácsonyi tűzszünet lejárta után",
+    "lede": "Oroszország rakéta- és dróntámadásokat indított Kijev ellen, miután véget ért a negyvennyolc órás karácsonyi tűzszünet.",
+    "framing": "same",
+    "why": "A tűzszünet lejárta nyomán ismét kiújultak a harcok, ami áldozatokat követel és rombolja az infrastruktúrát.",
+    "terms": [
+     {
+      "term": "tűzszünet",
+      "surface": "tűzszünet",
+      "explanation": "A hadviselő felek által kötött ideiglenes megállapodás a harcok felfüggesztéséről.",
+      "inContext": "A karácsonyi időszakra szóló, negyvennyolc órás tűzszünet lejártával Oroszország újabb támadásokat indított.",
+      "example": "A felek huszonnégy órás tűzszünetet hirdettek a humanitárius segélyek szállítása érdekében."
+     }
+    ],
+    "body": [
+     "A megállapodást az Egyesült Államok közvetítette a felek között. A fegyvernyugvás december huszonötödikén, helyi idő szerint este tizenegy óra egy perckor járt le.",
+     "A lejárta utáni órákban orosz rakéták és drónok csapódtak be az ukrán fővárosban. A támadások következtében legkevesebb egy ember életét vesztette, és többen megsérültek. A hatóságok adatai szerint a sebesültek száma tizenhárom körül alakult. A csapások érintették az energiaellátási infrastruktúrát is."
+    ],
+    "views": [
+     {
+      "outlet": "abcnews",
+      "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+      "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+      "sentences": [
+       "Az ABC News szerint moszkvai és kijevi tisztségviselők kölcsönösen egymást vádolták a tűzszünet megsértésével."
+      ]
+     },
+     {
+      "outlet": "bloomberg",
+      "author": "Olesia Safronova",
+      "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+      "sentences": [
+       "A Bloomberg úgy tudja, hogy a fegyvernyugvást Donald Trump amerikai elnök közvetítette, és a támadások tíz ukrán régiót értek el Szergij Koretszkij miniszterelnök tájékoztatása alapján."
+      ]
+     },
+     {
+      "outlet": "france24",
+      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+      "sentences": [
+       "A France 24 arról is beszámolt, hogy a fővárosban robbanások hallatszottak, és Vitalij Klicsko polgármester óvóhelyre buzdította a lakosokat."
+      ]
+     },
+     {
+      "outlet": "washpost",
+      "author": "Anastacia Galouchka",
+      "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+      "sentences": [
+       "A The Washington Post jelentése szerint a tűzszünet lejárta óta az ország egész területén legalább négyen meghaltak és huszonöten megsebesültek."
+      ]
+     },
+     {
+      "outlet": "scmp",
+      "title": "Poland says Russian drone crashed on its territory",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "sentences": [
+       "A South China Morning Post arról is ír, hogy szombaton egy orosz drón zuhant le Lengyelország területén, miután korábban már más európai országok légterét is sértések érték."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 14,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T09:23:39.849Z",
+    "basedOn": 14
+   }
+  },
+  {
+   "id": "s-87110f772f",
+   "group": "world",
+   "title": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+   "latest": "2026-12-27T21:11:34.000Z",
    "firstSeen": "2026-12-27T20:58:22.104Z",
    "category": "Világ",
    "reports": [
     {
      "outlet": "kyivindependent",
-     "title": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
-     "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
-     "published": "2026-12-27T16:23:40.000Z",
+     "title": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
+     "published": "2026-12-27T12:52:49.000Z",
      "author": "Polina Moroziuk"
     },
     {
-     "outlet": "france24",
-     "title": "Inside the student movement reshaping Serbia",
-     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-     "published": "2026-12-27T19:06:15.000Z"
-    },
-    {
-     "outlet": "dw",
-     "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
-     "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-     "published": "2026-12-27T20:31:00.000Z"
-    },
-    {
      "outlet": "scmp",
-     "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
-     "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
-     "published": "2026-12-27T20:36:36.000Z"
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+     "published": "2026-12-27T16:50:39.000Z"
     },
-    {
-     "outlet": "bbc",
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T20:57:47.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Szerbiában elnökválasztást tartottak a diákmozgalom győzelme után",
-    "lede": "Szerbiában december 27-én elnökválasztást tartottak, miután a diákok által indított mozgalom korábban győzelmet aratott a parlamenti választásokon.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "elnökválasztás",
-      "surface": "elnökválasztást",
-      "explanation": "Olyan választási eljárás, amely során az államfőt megválasztják a polgárok vagy a parlament.",
-      "inContext": "Szerbiában köztársaságielnök-választást tartottak december végén.",
-      "example": "Az Egyesült Államokban négyévente tartanak elnökválasztást."
-     }
-    ],
-    "background": [
-     {
-      "text": "Radomir Saičić szerb vegyész, egyetemi tanár és politikus.",
-      "kind": "wikipedia",
-      "title": "Radomir Saičić",
-      "url": "https://hu.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
-     },
-     {
-      "text": "A Belgrádi Egyetem Vegyészeti Karának professzora, valamint a Szerb Tudományos és Művészeti Akadémia rendes tagja.",
-      "kind": "wikipedia",
-      "title": "Radomir Saičić",
-      "url": "https://hu.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
-     }
-    ],
-    "body": [
-     "A vasárnapi elnökválasztáson a diákmozgalom jelöltjeként Radomir Saičić indult. A diákmozgalom képviselői bejelentették a jelölt győzelmét."
-    ],
-    "views": [
-     {
-      "outlet": "kyivindependent",
-      "author": "Polina Moroziuk",
-      "title": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
-      "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
-      "sentences": [
-       "A Kyiv Independent cikke szerint a szavazás véget vetett a korábbi politikai dominanciának."
-      ]
-     },
-     {
-      "outlet": "dw",
-      "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
-      "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-      "sentences": [
-       "A DW beszámolója arról ír, hogy a választáson három jelölt indult, és a vegyészprofesszor volt a favorit."
-      ]
-     },
-     {
-      "outlet": "scmp",
-      "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
-      "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
-      "sentences": [
-       "A South China Morning Post jelentése alapján a diákok 86,6 százalékos eredménnyel számolnak, hivatalos eredmények azonban még nincsenek."
-      ]
-     },
-     {
-      "outlet": "bbc",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC a CRTA közvélemény-kutató előzetes adataira hivatkozva 83,7 százalékos eredményt említ."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T20:59:36.089Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-d524e02dbd",
-   "group": "world",
-   "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
-   "latest": "2026-12-27T20:30:00.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "Világ",
-   "reports": [
     {
      "outlet": "hindu",
-     "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
-     "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-     "published": "2026-12-27T03:18:28.000Z"
-    },
-    {
-     "outlet": "independent",
-     "title": "‘There will be no surrender’: Cuban president hits back at threat of US ‘aggression’",
-     "url": "https://www.independent.co.uk/news/world/americas/cuban-military-trump-cuba-diesel-ship-seized-b3108765.html",
-     "published": "2026-12-27T12:36:05.000Z",
-     "author": "Manuel Rueda"
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+     "published": "2026-12-27T17:51:39.000Z"
     },
     {
      "outlet": "france24",
-     "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-     "published": "2026-12-27T13:15:52.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
-     "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
-     "published": "2026-12-27T15:10:04.000Z"
-    },
-    {
-     "outlet": "washpost",
-     "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
-     "url": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
-     "published": "2026-12-27T20:30:00.000Z",
-     "author": "Violet Jira"
+     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "published": "2026-12-27T21:11:34.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "A kubai elnök nem hódol be az amerikai fenyegetéseknek",
-    "lede": "Miguel Díaz-Canel kubai elnök kijelentette, hogy országa nem fog meghajolni az Amerikai Egyesült Államok agressziója előtt.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "Katonai beavatkozás",
-      "surface": "katonai beavatkozás",
-      "explanation": "Egy állam fegyveres erőszak alkalmazása egy másik ország szuverenitásának vagy belügyeinek befolyásolására.",
-      "inContext": "Az amerikai erők esetleges kubai fellépése miatt aggódnak a megfigyelők.",
-      "example": "Amikor egy külső ország hadserege belép egy másik állam területére a konfliktus lezárása érdekében."
-     }
-    ],
-    "body": [
-     "A kubai vezető reagált a Washingtonból érkező fokozódó nyomásra és a lehetséges katonai beavatkozásról szóló hírekre. A karib-tengeri térségben zajló amerikai katonai és tengeri gyakorlatok miatt feszültségek alakultak ki a felek között."
-    ],
-    "views": [
-     {
-      "outlet": "hindu",
-      "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
-      "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-      "sentences": [
-       "A lap jelentése szerint az amerikai elnök úgy nyilatkozott, hogy senki sem tudja, vajon egy esetleges katonai akció megváltoztatná-e a szigetország vezetését, amelyet az amerikai kormányzat egy csaknem egy éve tartó nyomásgyakorlási kampánnyal próbál elérni."
-      ]
-     },
-     {
-      "outlet": "france24",
-      "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-      "sentences": [
-       "A France 24 beszámolója szerint az elnök a Granma nevű állami lapnak nyilatkozva arról beszélt, hogy Havanna teljesen tisztában van az előtte álló kihívásokkal, emellett egy amerikai hadihajót is észleltek Kuba közelében."
-      ]
-     },
-     {
-      "outlet": "euronewsen",
-      "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
-      "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
-      "sentences": [
-       "Az Euronews arról is ír, hogy huszonkét tartályrepülőgép érkezett Floridába, valamint amerikai manőverek is hozzájárulnak a két ország közötti viszony romlásához."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T16:35:51.831Z",
-    "basedOn": 4
-   }
-  },
-  {
-   "id": "s-151b67d0e9",
-   "group": "world",
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "latest": "2026-12-27T19:52:14.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T17:10:46.000Z"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
-     "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
-     "published": "2026-12-27T17:42:39.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
-     "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
-     "published": "2026-12-27T19:06:06.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-     "published": "2026-12-27T19:20:39.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-     "published": "2026-12-27T19:52:14.000Z",
-     "author": "Edward Helmore"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Közvetítést ajánlott fel a Karib-tengeri országok közössége az USA és Kuba vitájában",
-    "lede": "Vasárnap a Karib-tengeri országok kereskedelmi tömbje felajánlotta, hogy közvetít az Amerikai Egyesült Államok és Kuba között.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "kereskedelmi tömb",
-      "surface": "kereskedelmi tömb",
-      "explanation": "Országok csoportja, amelyek azért szövetkeznek, hogy könnyebben kereskedjenek egymással és összehangolják gazdasági politikájukat.",
-      "inContext": "A Caricom egy olyan kereskedelmi tömb, amely felajánlotta, hogy közvetít a felek között.",
-      "example": "Például az Európai Unió is egy gazdasági és kereskedelmi integráció."
-     }
-    ],
-    "background": [
-     {
-      "text": "Az Amerikai Egyesült Államok független szövetségi köztársaság, amely ötven tagállamból áll.",
-      "kind": "wikipedia",
-      "title": "Amerikai Egyesült Államok",
-      "url": "https://hu.wikipedia.org/wiki/Amerikai_Egyes%C3%BClt_%C3%81llamok"
-     }
-    ],
-    "body": [
-     "A felek közötti viszony megromlott az amerikai kormányzat nyomásgyakorlása miatt. A kialakult helyzetben katonai beavatkozás lehetősége is felmerült.",
-     "A Caricom nevű szervezet nyilatkozatban szorgalmazta a diplomáciai folyamatok megindítását."
-    ],
-    "views": [
-     {
-      "outlet": "bbc",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-       "A BBC gazdasági szankciókról és az elnök katonai fenyegetéseiről számol be."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
-      "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
-      "sentences": [
-       "A blokk vezetői arra kérték a külső erőket, hogy tartózkodjanak a térség destabilizálásától."
-      ]
-     },
-     {
-      "outlet": "guardian",
-      "author": "Edward Helmore",
-      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "sentences": [
-       "A cikk megemlíti az 1959 óta hatalmon lévő kormányzatot és a katonai erő alkalmazásával kapcsolatos spekulációkat."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T20:59:48.756Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-44b3f0c3b4",
-   "group": "world",
-   "title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
-   "latest": "2026-12-27T20:35:09.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bloomberg",
-     "title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
-     "published": "2026-12-27T17:11:06.000Z",
-     "author": "Sam Kim"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-     "published": "2026-12-27T18:49:04.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Trump seeks to ban remittances from U.S. to Somalia",
-     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-     "published": "2026-12-27T19:09:32.000Z"
-    },
-    {
-     "outlet": "axios",
-     "title": "Trump wants to stop Americans from sending money to Somalia",
-     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
-     "published": "2026-12-27T20:35:09.000Z",
-     "author": "Andrew Pantazi"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Trump rendelettel tiltaná meg a pénzküldést Szomáliába",
-    "lede": "Donald Trump amerikai elnök vasárnap bejelentette, hogy elnöki rendelettel tiltaná meg a pénzátutalásokat az Egyesült Államokból Szomáliába.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "elnöki rendelet",
-      "surface": "elnöki rendelettel",
-      "explanation": "Az Amerikai Egyesült Államok elnöke által kiadott, törvény erejű jogi dokumentum, amellyel a végrehajtó hatalmat irányítja.",
-      "inContext": "Trump elnöki rendelettel tervezi letiltani a pénzátutalásokat az Egyesült Államokból Szomáliába.",
-      "example": "A kormányfő rendelettel írhat elő rendkívüli intézkedéseket."
-     },
-     {
-      "term": "remittance",
-      "surface": "pénzátutalásokat",
-      "explanation": "Olyan pénzösszeg, amelyet a külföldön dolgozó munkavállalók küldenek haza a származási országukban élőknek.",
-      "inContext": "Az Egyesült Államokból Szomáliába irányuló pénzküldések betiltását tervezik.",
-      "example": "A külföldről hazautalt fizetésből tartják el a családot."
-     }
-    ],
-    "body": [
-     "Az intézkedés célja az állítása szerint az Egyesült Államokból kitranszportált segélypénzek megállítása. A bejelentés egy közösségi oldalon közzétett bejegyzésben történt."
-    ],
-    "views": [
-     {
-      "outlet": "scmp",
-      "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-      "sentences": [
-       "A cikk szerint az elnök úgy fogalmazott, hogy a szomáliai csalók milliárdokat loptak el jóléti alapokból, és ez a pénz bűnözőkhöz valamint terroristákhoz jut el."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "Trump seeks to ban remittances from U.S. to Somalia",
-      "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-      "sentences": [
-       "Az írás megjegyzi, hogy az elnök a második fehér házi ciklusa alatt többször is bírálta a szomáliai menekülteket."
-      ]
-     },
-     {
-      "outlet": "axios",
-      "author": "Andrew Pantazi",
-      "title": "Trump wants to stop Americans from sending money to Somalia",
-      "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
-      "sentences": [
-       "A portál elemzése szerint a korlátozás megakadályozhatja, hogy az amerikaiak támogassák a tengerentúli rokonaikat, és elmélyítheti a humanitárius válságot."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T20:59:57.905Z",
-    "basedOn": 4
-   }
+   ]
   },
   {
    "id": "s-3a466dc0dc",
@@ -3274,159 +3607,92 @@
    }
   },
   {
-   "id": "s-b6c9b76cc2",
+   "id": "s-8e9ded5098",
    "group": "world",
-   "title": "2 women killed in Saudi capital by debris from intercepted missile",
-   "latest": "2026-12-27T16:00:00.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
+   "title": "Latest news bulletin | December 26th, 2026 – Morning",
+   "latest": "2026-12-27T23:49:10.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "hindu",
-     "title": "2 women killed in Saudi capital by debris from intercepted missile",
-     "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
-     "published": "2026-12-26T16:26:51.000Z"
+     "outlet": "euronewsen",
+     "title": "Latest news bulletin | December 26th, 2026 – Morning",
+     "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
+     "published": "2026-12-26T06:00:32.000Z"
     },
     {
-     "outlet": "nyt",
-     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-     "published": "2026-12-26T20:45:10.000Z",
-     "author": "Abdi Latif Dahir"
+     "outlet": "cbs",
+     "title": "12/26: CBS Saturday Morning",
+     "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+     "published": "2026-12-26T14:00:00.000Z"
     },
     {
-     "outlet": "bbc",
-     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T12:01:12.000Z"
-    },
-    {
-     "outlet": "thehill",
-     "title": "China can now attack the US from space",
-     "url": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
-     "published": "2026-12-27T16:00:00.000Z",
-     "author": "Gordon Chang"
+     "outlet": "haaretz",
+     "title": "Daily Cartoon, December 28, 2026",
+     "url": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-28/ty-article-opinion/daily-cartoon-december-28-2026/000001a2-b9e6-dcd0-adbf-bdf77d780000",
+     "published": "2026-12-27T23:49:10.000Z",
+     "author": "Amos Biderman"
     }
    ]
   },
   {
-   "id": "s-2d1078a639",
+   "id": "s-ea4e195b67",
    "group": "world",
-   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "latest": "2026-12-26T15:19:58.000Z",
-   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+   "latest": "2026-12-27T23:02:59.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "guardian",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "published": "2026-12-26T07:15:27.000Z"
+     "outlet": "france24",
+     "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+     "published": "2026-12-27T20:41:01.000Z"
     },
     {
-     "outlet": "cbs",
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
-     "published": "2026-12-26T10:49:00.000Z"
+     "outlet": "aljazeera",
+     "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+     "published": "2026-12-27T20:50:19.000Z"
     },
     {
      "outlet": "hindu",
-     "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-     "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-     "published": "2026-12-26T11:02:34.000Z"
-    },
-    {
-     "outlet": "npr",
-     "title": "Boko Haram attack kills dozens of Chadian soldiers",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "published": "2026-12-26T11:32:03.000Z",
-     "author": "The Associated Press"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-     "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
-     "published": "2026-12-26T12:22:02.000Z"
-    },
-    {
-     "outlet": "euronewsen",
-     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "published": "2026-12-26T13:09:31.000Z"
-    },
-    {
-     "outlet": "bbc",
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T15:19:58.000Z"
+     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+     "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
+     "published": "2026-12-27T23:02:59.000Z"
     }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Több mint ötven katonát öltek meg a Boko Haram harcosai Csádban",
-    "lede": "A Boko Haram támadása ötvenhat csádi katona halálát okozta a Csád-tó térségében.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "Boko Haram",
-      "surface": "Boko Haram",
-      "explanation": "Egy észak-nigériai alapítású iszlamista fegyveres szervezet, amely terrorcselekményekről ismert.",
-      "inContext": "A csoport katonai járőrökre támadt Csádban."
-     }
-    ],
-    "background": [
-     {
-      "text": "A Boko Haram egy iszlamista szektás mozgalom, amelyet Mohammed Yusuf alapított Nigéria északkeleti részében 2002-ben.",
-      "kind": "wikipedia",
-      "title": "Boko Haram",
-      "url": "https://hu.wikipedia.org/wiki/Boko_Haram"
-     },
-     {
-      "text": "A szervezet 2009-től kezdve hajt végre merényleteket és erőszakos cselekményeket.",
-      "kind": "wikipedia",
-      "title": "Boko Haram",
-      "url": "https://hu.wikipedia.org/wiki/Boko_Haram"
-     }
-    ],
-    "body": [
-     "A fegyveres csoport egy katonai járőrt rohamozott meg a Csád-tó térségében. Az összecsapásban száznegyvenöt katona megsérült. A csádi hadsereg közlése szerint a harcokban több mint kétszáz fegyveres is meghalt."
-    ],
-    "views": [
-     {
-      "outlet": "france24",
-      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-      "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-      "sentences": [
-       "A France 24 beszámolója szerint a hadsereg szóvivője, General Chanane Issakha Acheikh közölte a veszteségeket."
-      ]
-     },
-     {
-      "outlet": "hindu",
-      "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-      "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-      "sentences": [
-       "A The Hindu cikke megjegyzi, hogy ez volt az egyik leghalálosabb támadás a közép-afrikai ország hadserege ellen."
-      ]
-     },
-     {
-      "outlet": "euronewsen",
-      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "sentences": [
-       "Az Euronews úgy tudja, hogy az elhunyt milicisták között négy magas rangú tiszt is volt."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 9,
-     "dropped": 0,
-     "verified": true
+   ]
+  },
+  {
+   "id": "s-4a766d44e9",
+   "group": "world",
+   "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+   "latest": "2026-12-27T21:30:08.000Z",
+   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "independent",
+     "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/air-force-iran-china-study-munitions-b3108876.html",
+     "published": "2026-12-27T18:19:33.000Z",
+     "author": "Rachel Dobkin"
     },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:02.564Z",
-    "basedOn": 8
-   }
+    {
+     "outlet": "thehill",
+     "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+     "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+     "published": "2026-12-27T20:04:57.000Z",
+     "author": "Tara Suter"
+    },
+    {
+     "outlet": "scmp",
+     "title": "Iran war exposes the fragility of America’s encirclement of China",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3379001/iran-war-exposes-fragility-americas-encirclement-china",
+     "published": "2026-12-27T21:30:08.000Z",
+     "author": "Alex Lo"
+    }
+   ]
   },
   {
    "id": "s-abb6898e44",
@@ -3457,24 +3723,171 @@
    ]
   },
   {
+   "id": "s-cc276c3a55",
+   "group": "world",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "latest": "2026-12-27T20:35:02.000Z",
+   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T20:45:16.000Z"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "A third stampede in Nigeria in 2 days kills 12 people",
+     "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
+     "published": "2026-12-27T18:09:21.000Z"
+    },
+    {
+     "outlet": "abcau",
+     "title": "Concert stampede kills 21 people in Cameroon",
+     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+     "published": "2026-12-27T20:35:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b06f04f569",
+   "group": "world",
+   "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+   "latest": "2026-12-27T19:38:17.000Z",
+   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "euronewsen",
+     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "published": "2026-12-26T11:16:16.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+     "url": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
+     "published": "2026-12-27T19:22:47.000Z"
+    },
+    {
+     "outlet": "abcnews",
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+     "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
+     "published": "2026-12-27T19:38:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-151b67d0e9",
+   "group": "world",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "latest": "2026-12-27T19:20:39.000Z",
+   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "bbc",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T17:10:46.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+     "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+     "published": "2026-12-27T19:06:06.000Z"
+    },
+    {
+     "outlet": "aljazeera",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "published": "2026-12-27T19:20:39.000Z"
+    }
+   ],
+   "ai": {
+    "v": 5,
+    "category": "Világ",
+    "headline": "Közvetítést ajánlott fel a Karib-tengeri országok közössége az USA és Kuba vitájában",
+    "lede": "Vasárnap a Karib-tengeri országok kereskedelmi tömbje felajánlotta, hogy közvetít az Amerikai Egyesült Államok és Kuba között.",
+    "framing": "same",
+    "terms": [
+     {
+      "term": "kereskedelmi tömb",
+      "surface": "kereskedelmi tömb",
+      "explanation": "Országok csoportja, amelyek azért szövetkeznek, hogy könnyebben kereskedjenek egymással és összehangolják gazdasági politikájukat.",
+      "inContext": "A Caricom egy olyan kereskedelmi tömb, amely felajánlotta, hogy közvetít a felek között.",
+      "example": "Például az Európai Unió is egy gazdasági és kereskedelmi integráció."
+     }
+    ],
+    "background": [
+     {
+      "text": "Az Amerikai Egyesült Államok független szövetségi köztársaság, amely ötven tagállamból áll.",
+      "kind": "wikipedia",
+      "title": "Amerikai Egyesült Államok",
+      "url": "https://hu.wikipedia.org/wiki/Amerikai_Egyes%C3%BClt_%C3%81llamok"
+     }
+    ],
+    "body": [
+     "A felek közötti viszony megromlott az amerikai kormányzat nyomásgyakorlása miatt. A kialakult helyzetben katonai beavatkozás lehetősége is felmerült.",
+     "A Caricom nevű szervezet nyilatkozatban szorgalmazta a diplomáciai folyamatok megindítását."
+    ],
+    "views": [
+     {
+      "outlet": "bbc",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+       "A BBC gazdasági szankciókról és az elnök katonai fenyegetéseiről számol be."
+      ]
+     },
+     {
+      "outlet": "hindu",
+      "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+      "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+      "sentences": [
+       "A blokk vezetői arra kérték a külső erőket, hogy tartózkodjanak a térség destabilizálásától."
+      ]
+     },
+     {
+      "outlet": "guardian",
+      "author": "Edward Helmore",
+      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "sentences": [
+       "A cikk megemlíti az 1959 óta hatalmon lévő kormányzatot és a katonai erő alkalmazásával kapcsolatos spekulációkat."
+      ]
+     }
+    ],
+    "check": {
+     "sentences": 9,
+     "dropped": 1,
+     "verified": true
+    },
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-27T20:59:48.756Z",
+    "basedOn": 5
+   }
+  },
+  {
    "id": "s-9e9ed10ada",
    "group": "world",
-   "title": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
+   "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
    "latest": "2026-12-27T18:26:19.000Z",
    "firstSeen": "2026-12-27T20:58:22.104Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "france24",
-     "title": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
-     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-     "published": "2026-12-27T06:03:18.000Z"
-    },
-    {
      "outlet": "lemonde",
      "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html",
      "published": "2026-12-27T09:42:14.000Z"
+    },
+    {
+     "outlet": "france24",
+     "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
+     "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
+     "published": "2026-12-27T10:57:39.000Z"
     },
     {
      "outlet": "scmp",
@@ -3485,62 +3898,24 @@
    ]
   },
   {
-   "id": "s-91a303bf2f",
+   "id": "s-d264decef5",
    "group": "world",
-   "title": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
-   "latest": "2026-12-27T18:07:13.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
+   "title": "In Serbia, Radomir Saicic has been elected president, according to preliminary results",
+   "latest": "2026-12-28T00:37:14.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "kyivindependent",
-     "title": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
-     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-     "published": "2026-12-27T00:47:08.000Z",
-     "author": "Dmytro Basmat"
+     "outlet": "lemonde",
+     "title": "In Serbia, Radomir Saicic has been elected president, according to preliminary results",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/radomir-saicic-from-chemistry-professor-to-serbia-s-president_6814282_4.html",
+     "published": "2026-12-27T21:34:44.000Z"
     },
     {
-     "outlet": "independent",
-     "title": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
-     "published": "2026-12-27T13:52:29.000Z",
-     "author": "Namita Singh, Alex Croft"
-    },
-    {
-     "outlet": "nyt",
-     "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-     "published": "2026-12-27T18:07:13.000Z",
-     "author": "Kim Barker"
-    }
-   ]
-  },
-  {
-   "id": "s-87110f772f",
-   "group": "world",
-   "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-   "latest": "2026-12-27T17:51:39.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "thehill",
-     "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-     "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-     "published": "2026-12-27T13:13:49.000Z",
-     "author": "Tara Suter"
-    },
-    {
-     "outlet": "scmp",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-     "published": "2026-12-27T16:50:39.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-     "published": "2026-12-27T17:51:39.000Z"
+     "outlet": "aljazeera",
+     "title": "Serbia’s Saicic set to win presidential vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "published": "2026-12-28T00:37:14.000Z"
     }
    ]
   },
@@ -3646,107 +4021,190 @@
    }
   },
   {
-   "id": "s-db3dde1ede",
+   "id": "s-a0e6ff4f8f",
    "group": "world",
-   "title": "Poland says Russian drone crashed on its territory",
-   "latest": "2026-12-27T15:38:25.000Z",
-   "firstSeen": "2026-12-26T07:11:53.724Z",
+   "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh",
+   "latest": "2026-12-27T23:43:00.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "scmp",
-     "title": "Poland says Russian drone crashed on its territory",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
-     "published": "2026-12-26T22:15:27.000Z"
+     "outlet": "hindu",
+     "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+     "published": "2026-12-27T02:22:06.000Z"
     },
     {
-     "outlet": "independent",
-     "title": "Poland says another Russian drone breached airspace as NATO watches borders",
-     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html",
-     "published": "2026-12-27T08:31:02.000Z",
-     "author": "Alan Charlish"
+     "outlet": "france24",
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+     "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+     "published": "2026-12-27T23:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9dbf3fa7f6",
+   "group": "world",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "latest": "2026-12-27T15:37:27.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "npr",
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "published": "2026-12-27T04:25:20.000Z",
+     "author": "The Associated Press"
+    },
+    {
+     "outlet": "lemonde",
+     "title": "Israeli riots against Eisenkot's government lead to 100 arrests",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/hundred-arrested-in-israeli-anti-government-riots-against-eisenkot-s-government_6814084_4.html",
+     "published": "2026-12-27T13:29:07.000Z"
+    },
+    {
+     "outlet": "ft",
+     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+     "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+     "published": "2026-12-27T15:37:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2d1078a639",
+   "group": "world",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "latest": "2026-12-26T15:19:58.000Z",
+   "firstSeen": "2026-12-26T14:25:27.147Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "published": "2026-12-26T07:15:27.000Z"
+    },
+    {
+     "outlet": "cbs",
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+     "published": "2026-12-26T10:49:00.000Z"
+    },
+    {
+     "outlet": "hindu",
+     "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+     "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+     "published": "2026-12-26T11:02:34.000Z"
     },
     {
      "outlet": "abcnews",
-     "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-     "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
-     "published": "2026-12-27T15:38:25.000Z"
+     "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+     "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+     "published": "2026-12-26T12:22:02.000Z"
+    },
+    {
+     "outlet": "euronewsen",
+     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "published": "2026-12-26T13:09:31.000Z"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T15:19:58.000Z"
     }
    ],
    "ai": {
     "v": 5,
     "category": "Világ",
-    "headline": "Orosz rakétatámadások Kijev ellen a tűzszünet lejárta után",
-    "lede": "Orosz rakéták csapódtak be Kijevbe és más ukrajnai régiókba a negyvennyolc órás karácsonyi tűzszünet lejárta után.",
+    "headline": "Több mint ötven katonát öltek meg a Boko Haram harcosai Csádban",
+    "lede": "A Boko Haram támadása ötvenhat csádi katona halálát okozta a Csád-tó térségében.",
     "framing": "same",
-    "why": "A lakosok közül többen megsérültek, míg mások víz- és áramszolgáltatás nélkül maradtak a Kijevet és több ukrajnai régiót érő csapások miatt.",
     "terms": [
      {
-      "term": "tűzszünet",
-      "surface": "tűzszünet",
-      "explanation": "A hadviselő felek által kötött ideiglenes megállapodás a harcok szüneteltetéséről.",
-      "inContext": "A felek által betartott, negyvennyolc órás karácsonyi tűzszünet lejárta után újraindultak a fegyveres támadások.",
-      "example": "A felek háromnapos tűzszünetet hirdettek a karácsonyi ünnepekre."
+      "term": "Boko Haram",
+      "surface": "Boko Haram",
+      "explanation": "Egy észak-nigériai alapítású iszlamista fegyveres szervezet, amely terrorcselekményekről ismert.",
+      "inContext": "A csoport katonai járőrökre támadt Csádban."
+     }
+    ],
+    "background": [
+     {
+      "text": "A Boko Haram egy iszlamista szektás mozgalom, amelyet Mohammed Yusuf alapított Nigéria északkeleti részében 2002-ben.",
+      "kind": "wikipedia",
+      "title": "Boko Haram",
+      "url": "https://hu.wikipedia.org/wiki/Boko_Haram"
+     },
+     {
+      "text": "A szervezet 2009-től kezdve hajt végre merényleteket és erőszakos cselekményeket.",
+      "kind": "wikipedia",
+      "title": "Boko Haram",
+      "url": "https://hu.wikipedia.org/wiki/Boko_Haram"
      }
     ],
     "body": [
-     "A kétnapos karácsonyi tűzszünet lejárta után Oroszország felújította az ukrajnai városok elleni támadásokat. A harcok újraindulása után Kijevben egy ember meghalt, tizenhárman pedig megsérültek a becsapódások következtében. A támadások mintegy egy órával a tűzszünet lejárta után kezdődtek meg a fővárosban. A hatóságok jelentése szerint Ukrajna tíz régiója került támadás alá a légicsapások során."
+     "A fegyveres csoport egy katonai járőrt rohamozott meg a Csád-tó térségében. Az összecsapásban száznegyvenöt katona megsérült. A csádi hadsereg közlése szerint a harcokban több mint kétszáz fegyveres is meghalt."
     ],
     "views": [
      {
-      "outlet": "kyivindependent",
-      "author": "Dmytro Basmat",
-      "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-      "sentences": [
-       "A Kyiv Independent úgy tudja, hogy a támadások az energiaellátási infrastruktúrát vették célba."
-      ]
-     },
-     {
-      "outlet": "bloomberg",
-      "author": "Olesia Safronova",
-      "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-      "sentences": [
-       "A Bloomberg Szerhij Koreckij miniszter tájékoztatására hivatkozva ír arról, hogy a fegyvernyugvást Donald Trump közvetítette."
-      ]
-     },
-     {
-      "outlet": "npr",
-      "author": "The Associated Press",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "sentences": [
-       "Az NPR jelentése szerint a rakéták miatt a város nagy része vízellátás nélkül maradt."
-      ]
-     },
-     {
       "outlet": "france24",
-      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+      "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
       "sentences": [
-       "A France 24 arról is beszámol, hogy Vitalij Klicsko kijevi polgármester arra kérte a lakosokat, hogy keressenek menedéket."
+       "A France 24 beszámolója szerint a hadsereg szóvivője, General Chanane Issakha Acheikh közölte a veszteségeket."
       ]
      },
      {
-      "outlet": "washpost",
-      "author": "Anastacia Galouchka",
-      "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-      "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+      "outlet": "hindu",
+      "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+      "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
       "sentences": [
-       "A Washington Post helyi hatóságokra hivatkozva azt közli, hogy az ország egész területén legkevesebb négy ember vesztette életét és huszonöten sérültek meg."
+       "A The Hindu cikke megjegyzi, hogy ez volt az egyik leghalálosabb támadás a közép-afrikai ország hadserege ellen."
+      ]
+     },
+     {
+      "outlet": "euronewsen",
+      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "sentences": [
+       "Az Euronews úgy tudja, hogy az elhunyt milicisták között négy magas rangú tiszt is volt."
       ]
      }
     ],
     "check": {
-     "sentences": 11,
+     "sentences": 9,
      "dropped": 0,
      "verified": true
     },
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-26T19:05:48.009Z",
-    "basedOn": 13
+    "generatedAt": "2026-12-26T19:05:02.564Z",
+    "basedOn": 8
    }
+  },
+  {
+   "id": "s-b1ad0dcdb6",
+   "group": "world",
+   "title": "US family killed in crash while driving wrongfully accused son home from jail",
+   "latest": "2026-12-27T23:14:36.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "guardian",
+     "title": "US family killed in crash while driving wrongfully accused son home from jail",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+     "published": "2026-12-27T22:50:23.000Z",
+     "author": "Edward Helmore"
+    },
+    {
+     "outlet": "scmp",
+     "title": "US family killed in crash driving son home from jail after rape charges dropped",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+     "published": "2026-12-27T23:14:36.000Z"
+    }
+   ]
   },
   {
    "id": "s-d2c8aac56c",
@@ -3777,32 +4235,10 @@
    ]
   },
   {
-   "id": "s-19d46ec234",
-   "group": "world",
-   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-   "latest": "2026-12-27T20:35:02.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "aljazeera",
-     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-     "published": "2026-12-27T14:50:32.000Z"
-    },
-    {
-     "outlet": "abcau",
-     "title": "Concert stampede kills 21 people in Cameroon",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-     "published": "2026-12-27T20:35:02.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-571e9f2619",
    "group": "world",
    "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-   "latest": "2026-12-27T20:26:54.000Z",
+   "latest": "2026-12-27T21:52:33.000Z",
    "firstSeen": "2026-12-27T20:58:22.104Z",
    "category": "Világ",
    "reports": [
@@ -3817,32 +4253,61 @@
      "outlet": "axios",
      "title": "Exclusive: Trump warns chip bill could lead to World War III",
      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-     "published": "2026-12-27T20:26:54.000Z",
+     "published": "2026-12-27T21:52:33.000Z",
      "author": "Alex Isenstadt"
     }
    ]
   },
   {
-   "id": "s-4a766d44e9",
+   "id": "s-29485d22d1",
    "group": "world",
-   "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-   "latest": "2026-12-27T20:04:57.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
+   "title": "Russia returns jailed beach soccer player to Brazil in exchange for Russian agent",
+   "latest": "2026-12-27T20:38:23.000Z",
+   "firstSeen": "2026-12-28T00:55:57.371Z",
    "category": "Világ",
    "reports": [
     {
-     "outlet": "independent",
-     "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/air-force-iran-china-study-munitions-b3108876.html",
-     "published": "2026-12-27T18:19:33.000Z",
-     "author": "Rachel Dobkin"
+     "outlet": "washpost",
+     "title": "Russia returns jailed beach soccer player to Brazil in exchange for Russian agent",
+     "url": "https://www.washingtonpost.com/world/2026/12/27/russia-returns-beach-soccer-player-leticia-villar-pais-brazil-spy-sergey-cherkasov/",
+     "published": "2026-12-27T17:49:55.000Z",
+     "author": "Marina Dias"
     },
     {
-     "outlet": "thehill",
-     "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-     "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-     "published": "2026-12-27T20:04:57.000Z",
-     "author": "Tara Suter"
+     "outlet": "bloomberg",
+     "title": "Brazil Extradites Alleged Russian Spy as Soccer Star Returns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/brazil-extradites-alleged-russian-spy-as-soccer-star-returns",
+     "published": "2026-12-27T20:38:23.000Z",
+     "author": "Augusta Saraiva, Fernando Travaglini"
+    }
+   ]
+  },
+  {
+   "id": "s-b6c9b76cc2",
+   "group": "world",
+   "title": "2 women killed in Saudi capital by debris from intercepted missile",
+   "latest": "2026-12-27T12:01:12.000Z",
+   "firstSeen": "2026-12-27T16:34:19.163Z",
+   "category": "Világ",
+   "reports": [
+    {
+     "outlet": "hindu",
+     "title": "2 women killed in Saudi capital by debris from intercepted missile",
+     "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
+     "published": "2026-12-26T16:26:51.000Z"
+    },
+    {
+     "outlet": "nyt",
+     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "published": "2026-12-26T20:45:10.000Z",
+     "author": "Abdi Latif Dahir"
+    },
+    {
+     "outlet": "bbc",
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T12:01:12.000Z"
     }
    ]
   },
@@ -3866,28 +4331,6 @@
      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
      "published": "2026-12-27T19:34:21.000Z",
      "author": "Matthew Mpoke Bigg"
-    }
-   ]
-  },
-  {
-   "id": "s-b06f04f569",
-   "group": "world",
-   "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-   "latest": "2026-12-27T19:18:34.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-     "published": "2026-12-26T11:16:16.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-     "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
-     "published": "2026-12-27T19:18:34.000Z"
     }
    ]
   },
@@ -4033,300 +4476,17 @@
      "author": "Kyodo"
     }
    ]
-  },
-  {
-   "id": "s-45791cedb8",
-   "group": "world",
-   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "latest": "2026-12-27T18:32:35.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "nbc",
-     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-     "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-     "published": "2026-12-27T10:23:45.000Z",
-     "author": "Freddie Clayton"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "US lawmakers warn against launching Cuba military action",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
-     "published": "2026-12-27T18:32:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cc276c3a55",
-   "group": "world",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "latest": "2026-12-27T18:09:21.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "bbc",
-     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T20:45:16.000Z"
-    },
-    {
-     "outlet": "abcnews",
-     "title": "A third stampede in Nigeria in 2 days kills 12 people",
-     "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
-     "published": "2026-12-27T18:09:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-61d57c62df",
-   "group": "world",
-   "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-   "latest": "2026-12-27T18:01:45.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-     "published": "2026-12-27T17:22:03.000Z"
-    },
-    {
-     "outlet": "aljazeera",
-     "title": "Ebola cases soar to 14,000 in DR Congo",
-     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-     "published": "2026-12-27T18:01:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-003735a07e",
-   "group": "world",
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "latest": "2026-12-27T07:54:49.000Z",
-   "firstSeen": "2026-12-27T09:21:53.491Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "npr",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-     "published": "2026-12-27T07:31:29.000Z",
-     "author": "The Associated Press"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
-     "published": "2026-12-27T07:44:54.000Z"
-    },
-    {
-     "outlet": "france24",
-     "title": "Serbia votes for new president in wake of deadly arms factory blast",
-     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-     "published": "2026-12-27T07:54:49.000Z"
-    }
-   ],
-   "ai": {
-    "v": 5,
-    "category": "Világ",
-    "headline": "Elnökválasztást tartanak Szerbiában egy gyárrobbanás után",
-    "lede": "Elnökválasztást tartanak Szerbiában, miközben a szavazást egy halálos fegyvergyári robbanás előzi meg.",
-    "framing": "same",
-    "terms": [
-     {
-      "term": "parlamenti választás",
-      "surface": "parlamenti választásokon",
-      "explanation": "Olyan politikai esemény, amelyen a polgárok megválasztják a törvényhozás tagjait.",
-      "inContext": "Az októberi parlamenti választásokon a diákok győzelmet arattak.",
-      "example": "Amikor az ország polgárai szavazással kiválasztják a parlamenti képviselőket."
-     }
-    ],
-    "background": [
-     {
-      "text": "Radomir Saičić szerb vegyész, egyetemi tanár és politikus, a Belgrádi Egyetem professzora és a Szerb Tudományos és Művészeti Akadémia tagja.",
-      "kind": "wikipedia",
-      "title": "Radomir Saičić",
-      "url": "https://hu.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
-     },
-     {
-      "text": "Az Európai Unió huszonhét európai ország gazdasági és politikai egyesülése.",
-      "kind": "wikipedia",
-      "title": "Európai Unió",
-      "url": "https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Uni%C3%B3"
-     }
-    ],
-    "body": [
-     "A választás esélyese az Egyetemista Lista jelöltje."
-    ],
-    "views": [
-     {
-      "outlet": "france24",
-      "title": "Serbia to hold presidential election",
-      "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-      "sentences": [
-       "Több mint hatmillió szerbiai szavazó járul az urnákhoz.",
-       "A France 24 beszámolója szerint a kampányt beárnyékolta egy fegyvergyárban történt halálos robbanás, amely legalább húsz ember életét követelte néhány héttel ezelőtt. A lap hozzáteszi, hogy a diákok jelöltje az Európai Unióhoz való közeledéssel kampányol, miután októberben győzelmet arattak a parlamenti választásokon."
-      ]
-     }
-    ],
-    "check": {
-     "sentences": 7,
-     "dropped": 1,
-     "verified": true
-    },
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-27T09:22:29.381Z",
-    "basedOn": 5
-   }
-  },
-  {
-   "id": "s-f9af31333e",
-   "group": "world",
-   "title": "In Guinea, Bembeya Jazz National's legend is passing down to the next generation",
-   "latest": "2026-12-27T15:30:00.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "africanews",
-     "title": "In Guinea, Bembeya Jazz National's legend is passing down to the next generation",
-     "url": "http://www.africanews.com/2026/12/26/in-guinea-bembeya-jazz-nationals-legend-is-passing-down-to-the-next-generation/",
-     "published": "2026-12-26T16:13:45.000Z",
-     "author": "Rédaction Africanews"
-    },
-    {
-     "outlet": "cbs",
-     "title": "12/27: Face The Nation",
-     "url": "https://www.cbsnews.com/video/122726-face-the-nation/",
-     "published": "2026-12-27T15:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7616976eb8",
-   "group": "world",
-   "title": "12/27: Sunday Morning",
-   "latest": "2026-12-27T15:28:41.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "cbs",
-     "title": "12/27: Sunday Morning",
-     "url": "https://www.cbsnews.com/video/122726-sunday-morning/",
-     "published": "2026-12-27T14:00:00.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-     "published": "2026-12-27T15:28:41.000Z",
-     "author": "Priya Bharadia"
-    }
-   ]
-  },
-  {
-   "id": "s-16b75969aa",
-   "group": "world",
-   "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-   "latest": "2026-12-27T07:15:17.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-     "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
-     "published": "2026-12-27T06:49:40.000Z"
-    },
-    {
-     "outlet": "hindu",
-     "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
-     "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
-     "published": "2026-12-27T07:03:22.000Z"
-    },
-    {
-     "outlet": "guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-     "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-     "published": "2026-12-27T07:15:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-af37b98c6a",
-   "group": "world",
-   "title": "France designates de Gaulle home a historic monument",
-   "latest": "2026-12-27T14:43:13.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "france24",
-     "title": "France designates de Gaulle home a historic monument",
-     "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-     "published": "2026-12-27T14:21:48.000Z"
-    },
-    {
-     "outlet": "lemonde",
-     "title": "France designates General de Gaulle's home a historic monument",
-     "url": "https://www.lemonde.fr/en/france/article/2026/12/27/france-designates-general-de-gaulle-s-home-a-historic-monument_6814150_7.html",
-     "published": "2026-12-27T14:43:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8a3b78110e",
-   "group": "world",
-   "title": "Latest news bulletin | December 26th, 2026 – Evening",
-   "latest": "2026-12-27T14:24:43.000Z",
-   "firstSeen": "2026-12-27T16:34:19.163Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "euronewsen",
-     "title": "Latest news bulletin | December 26th, 2026 – Evening",
-     "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
-     "published": "2026-12-26T17:00:26.000Z"
-    },
-    {
-     "outlet": "cbs",
-     "title": "Top news headlines of 2026 month-by-month",
-     "url": "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month/",
-     "published": "2026-12-27T14:24:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bc6c040f89",
-   "group": "world",
-   "title": "The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’",
-   "latest": "2026-12-27T20:54:31.000Z",
-   "firstSeen": "2026-12-27T20:58:22.104Z",
-   "category": "Világ",
-   "reports": [
-    {
-     "outlet": "independent",
-     "title": "The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’",
-     "url": "https://www.independent.co.uk/news/world/africa/refugees-africa-aid-uk-trump-us-b3048124.html",
-     "published": "2026-12-27T20:54:31.000Z",
-     "author": "Sam Kiley"
-    }
-   ]
   }
  ],
  "daily": {
   "v": 1,
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T20:58:22.104Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:55:57.371Z",
   "model": "gemini-3.5-flash-lite",
   "minutes": 3,
   "items": [
    {
-    "text": "Radomir Saicic győzött a szerbiai elnökválasztáson. A részvételi arány alacsony volt.",
+    "text": "Radomir Saicic nyerhette a szerbiai elnökválasztást. A részvételi arány alacsony volt.",
     "storyId": "s-3e46a8682d",
     "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/szerb-valasztas-elnok-szavazas-urna-alacsony-reszvetel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
    },
@@ -4336,38 +4496,43 @@
     "url": "https://444.hu/2026/12/27/hadhazy-akos-na-ugye?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
    },
    {
-    "text": "Benjamin Netanjahu tüntetéseket hívott össze Izraelben, ahol összecsapások alakultak ki. Harmincegy rendőr megsérült, és körülbelül száz embert tartóztattak le.",
-    "storyId": "s-8c19df96d1",
-    "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/"
-   },
-   {
-    "text": "Izraeli légicsapás ölt meg egy magas rangú Hezbollah-parancsnokot Libanonban. Izrael újabb támadásokat indított a Bekaa-völgyben.",
+    "text": "Izraeli légicsapás ölt meg egy magas rangú Hezbollah-parancsnokot Libanonban. A támadás Bejrút déli részén érte el Bilal Abu Issát, akinek halálát a Hezbollah is megerősítette.",
     "storyId": "s-8a69b314ba",
     "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/"
    },
    {
-    "text": "Oroszország rakéta- és dróntámadásokat indított Kijev ellen a karácsonyi tűzszünet lejárta után. A támadásokban egy ember meghalt, tizenhárman megsérültek.",
-    "storyId": "s-c45ba2ee51",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce"
+    "text": "Izraeli légcsapás ölte meg a Hezbollah katonai vezetőjét, Bilal Abu Issát szombaton Libanonban. A támadást követően az izraeli erők újabb légicsapásokat hajtottak végre a Bekaa-völgyben.",
+    "storyId": "s-ab77309c84",
+    "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000"
    },
    {
-    "text": "Huszonegy ember vesztette életét egy tolongásban egy stadion bejáratánál Kamerunban. A tragédia Yaoundéban történt egy koncert előtt, és harmincegy ember megsérült.",
+    "text": "Legkevesebb huszonegy ember vesztette életét egy stadion bejáratánál kialakult tömegtolongásban Kamerunban, egy koncert előtt. A tragédia a fővárosban, Yaoundéban történt szombat este, harmincegy ember megsérült.",
     "storyId": "s-63b46aa478",
-    "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+    "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+   },
+   {
+    "text": "Alacsony részvéttel zajlott le az elnökválasztás Szerbiában.",
+    "storyId": "s-fe4637ebed",
+    "url": "https://magyarhirlap.hu/kronika/20261227-alacsony-a-reszvetel-a-szerbiai-elnokvalasztason"
+   },
+   {
+    "text": "Izraelben tüntetők csaptak össze a rendőrséggel Tel-Avivban. Az összecsapásokban harmincegy rendőr sérült meg, a hatóságok mintegy száz embert vettek őrizetbe.",
+    "storyId": "s-8c19df96d1",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/"
    }
   ],
   "basedOn": [
    "s-3e46a8682d",
-   "s-fe4637ebed",
    "s-70ecb53e4d",
-   "s-8c19df96d1",
    "s-8a69b314ba",
    "s-ab77309c84",
-   "s-c45ba2ee51",
-   "s-63b46aa478"
+   "s-63b46aa478",
+   "s-fe4637ebed",
+   "s-8c19df96d1",
+   "s-003735a07e"
   ],
   "check": {
-   "items": 6,
+   "items": 7,
    "dropped": 0,
    "verified": true
   }
