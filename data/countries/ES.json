@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "ES",
- "generatedAt": "2026-12-27T16:36:59.214Z",
- "translatedAt": "2026-12-27T16:36:59.214Z",
+ "generatedAt": "2026-12-28T18:57:00.018Z",
+ "translatedAt": "2026-12-28T18:57:00.018Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -83,6 +83,69 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-53cd2822a4",
+   "titleHu": "Semmissé nyilvánította a bíróság egy katalán önkormányzat egyezményeit",
+   "summaryHu": "A Katalóniai Felsőbíróság érvénytelenítette Sant Pol de Mar önkormányzatának együttműködési megállapodásait.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T18:28:30.000Z",
+   "reports": [
+    {
+     "outlet": "es-abc",
+     "title": "La Justicia anula, por primera vez, los acuerdos de un ayuntamiento catalán con el Consell de la República de Puigdemont",
+     "url": "https://www.abc.es/espana/cataluna/justicia-anula-primera-vez-acuerdos-ayuntamiento-catalan-20261228090408-nt.html",
+     "published": "2026-12-28T18:28:30.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7f3bc8f1db",
+   "titleHu": "Donald Trump bejelentette, hogy az Egyesült Államok támadást hajtott végre Kuba ellen",
+   "summaryHu": "Az Egyesült Államok elnöke precíziós támadást indított Kuba ellen a katonai programok felszámolására.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-28T17:31:36.000Z",
+   "reports": [
+    {
+     "outlet": "es-infolibre",
+     "title": "Trump anuncia que Estados Unidos ha lanzado un \"ataque de precisión\" contra Cuba",
+     "url": "https://www.infolibre.es/internacional/trump-anuncia-estados-unidos-lanzado-ataque-precision-cuba_1_2243539.html",
+     "published": "2026-12-28T08:02:00.000Z"
+    },
+    {
+     "outlet": "es-elindependiente",
+     "title": "Trump defiende que Cuba planteaba una \"amenaza directa y mortal\" para EEUU y que \"todas las opciones\" están sobre la mesa",
+     "url": "https://www.elindependiente.com/internacional/2026/12/28/trump-defiende-que-cuba-planteaba-una-amenaza-directa-y-mortal-para-eeuu-y-que-todas-las-opciones-estan-sobre-la-mesa/",
+     "published": "2026-12-28T15:36:02.000Z"
+    },
+    {
+     "outlet": "es-theobjective",
+     "title": "Trump ataca Cuba",
+     "url": "https://theobjective.com/internacional/2026-12-28/trump-ataca-cuba/",
+     "published": "2026-12-28T17:31:36.000Z"
+    },
+    {
+     "outlet": "es-europapress",
+     "title": "Expectación y preocupación entre los cubanos residentes en España por el ataque de EEUU: \"El pueblo no aguanta más\"",
+     "url": "https://www.europapress.es/nacional/noticia-expectacion-preocupacion-cubanos-residentes-espana-ataque-eeuu-pueblo-no-aguanta-mas-20261228150655.html",
+     "published": "2026-12-28T14:06:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d9c433369d",
+   "titleHu": "Helybenhagyta a Nemzeti Audiencia Zarrías ügyének vizsgálatát",
+   "summaryHu": "A bíróság elutasította a kifogásokat a Leire Díeznek teljesített kifizetések ügyében.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T16:36:47.000Z",
+   "reports": [
+    {
+     "outlet": "es-libertaddigital",
+     "title": "La Audiencia Nacional falla contra Zarrías: Pedraz podrá investigar sus pagos a Leire Díez",
+     "url": "https://www.libertaddigital.com/espana/2026-12-28/la-audiencia-nacional-falla-contra-zarrias-pedraz-podra-investigar-sus-pagos-a-leire-diez-7510501/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+     "published": "2026-12-28T16:36:47.000Z"
+    }
+   ]
+  },
   {
    "id": "s-85b5f36f24",
    "titleHu": "Közös szenátusi frakciót alakított az ERC, az EH Bildu és a BNG",
@@ -364,96 +427,6 @@
      "title": "El Supremo establece que los aires acondicionados deben instalarse con permiso de la comunidad de vecinos",
      "url": "https://www.eldiario.es/politica/supremo-establece-aires-acondicionados-deben-instalarse-permiso-comunidad-vecinos_1_13750822.html",
      "published": "2026-12-25T20:55:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a8e620505b",
-   "titleHu": "Archiválták a Juan Carlos Barrabés elleni eljárást",
-   "summaryHu": "A bíróság megszüntette a Juan Carlos Barrabés vállalkozó elleni büntetőeljárást a közbeszerzési szerződések ügyében.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-25T17:32:38.000Z",
-   "reports": [
-    {
-     "outlet": "es-lavanguardia",
-     "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-     "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
-     "published": "2026-12-25T16:26:25.000Z"
-    },
-    {
-     "outlet": "es-eldiario",
-     "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-     "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
-     "published": "2026-12-25T17:32:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ade6b04780",
-   "titleHu": "Antonio Sanz kizárta, hogy miniszter legyen a jövőbeli kormányban",
-   "summaryHu": "Az Andalúz Junta elnökhelyettese kijelentette, hogy ez nincs benne a tervekben.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-25T14:38:07.000Z",
-   "reports": [
-    {
-     "outlet": "es-theobjective",
-     "title": "Sanz se descarta como ministro en el futuro Gobierno de Feijóo: «No está en los planes»",
-     "url": "https://theobjective.com/espana/politica/2026-12-25/sanz-descarta-ministro-gobierno-feijoo/",
-     "published": "2026-12-25T14:38:07.000Z"
-    },
-    {
-     "outlet": "es-abc",
-     "title": "Antonio Sanz se descarta como ministro del Gobierno de Feijóo: «No está en los planes»",
-     "url": "https://www.abc.es/espana/andalucia/antonio-sanz-descarta-ministro-gobierno-feijoo-planes-20261225151207-nts.html",
-     "published": "2026-12-25T14:12:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b2dab43273",
-   "titleHu": "Lezárta a Juan Carlos Barrabés elleni eljárást a bíróság",
-   "summaryHu": "A Begoña Gómez ügyében eljáró bíró megszüntette a büntetőeljárást az üzletember ellen.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-25T14:17:25.000Z",
-   "reports": [
-    {
-     "outlet": "es-theobjective",
-     "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
-     "published": "2026-12-25T14:17:25.000Z"
-    },
-    {
-     "outlet": "es-20minutos",
-     "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés dentro del caso de Begoña Gómez",
-     "url": "https://www.20minutos.es/nacional/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_7077735_0.html",
-     "published": "2026-12-25T13:41:08.000Z"
-    },
-    {
-     "outlet": "es-elpais",
-     "title": "El juez que sustituye a Peinado archiva la causa a Barrabés tras más de dos años imputado",
-     "url": "https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html",
-     "published": "2026-12-25T04:30:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1ad1dc362a",
-   "titleHu": "Ciberbiztonsági incidencia érte az Ikéát egy külső beszállító hibája miatt",
-   "summaryHu": "A kibertámadás során a vásárlók személyes adatai, nevei és megrendelési adatai kerültek veszélybe.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T12:57:58.000Z",
-   "reports": [
-    {
-     "outlet": "es-elespanol",
-     "title": "Ikea sufre un ciberataque que expone los datos personales de miles de compradores",
-     "url": "https://www.elespanol.com/invertia/empresas/distribucion/20261225/ikea-sufre-ciberataque-expone-datos-personales-miles-compradores/1003744507446_0.html",
-     "published": "2026-12-25T12:57:58.000Z"
-    },
-    {
-     "outlet": "es-elindependiente",
-     "title": "Ikea, víctima de un ciberataque: \"Desconfía de los mensajes inesperados sobre pedidos, reembolsos, garantías o entregas\"",
-     "url": "https://www.elindependiente.com/economia/2026/12/25/ikea-victima-de-un-ciberataque-desconfia-de-los-mensajes-inesperados-sobre-pedidos-reembolsos-garantias-o-entregas/",
-     "published": "2026-12-25T09:55:35.000Z"
     }
    ]
   }
