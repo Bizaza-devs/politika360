@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LU",
- "generatedAt": "2026-12-29T02:21:51.166Z",
- "translatedAt": "2026-12-29T02:21:51.166Z",
+ "generatedAt": "2026-12-29T23:28:47.172Z",
+ "translatedAt": "2026-12-29T23:28:47.172Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -63,6 +63,105 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-20084edb40",
+   "titleHu": "Elítélték Weiswampach volt polgármesterét és alpolgármestereit",
+   "summaryHu": "A fellebbviteli bíróság egyenként 2000 eurós pénzbírságra ítélte a volt tisztségviselőket egy 2017-es adóügy miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T20:58:02.234Z",
+   "reports": [
+    {
+     "outlet": "lu-lessentiel2",
+     "title": "Luxemburg: Ex-Bürgermeister und Schöffen von Weiswampach verurteilt",
+     "url": "https://www.lessentiel.lu/de/story/luxemburg-ex-buergermeister-und-schoeffen-von-weiswampach-verurteilt-103693917",
+     "published": "2026-12-29T20:58:02.234Z"
+    },
+    {
+     "outlet": "lu-virgule",
+     "title": "Permis de construire à Weiswampach: l’ancien bourgmestre et deux échevins finalement condamnés",
+     "url": "https://www.virgule.lu/luxembourg/permis-de-construire-a-weiswampach-lancien-bourgmestre-et-deux-echevins-finalement-condamnes/166842787.html",
+     "published": "2026-12-29T18:19:00.000Z"
+    },
+    {
+     "outlet": "lu-lessentiel",
+     "title": "Au Luxembourg: Les anciens bourgmestre et échevins de Weiswampach condamnés",
+     "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-les-anciens-bourgmestre-et-echevins-de-weiswampach-condamnes-103693909",
+     "published": "2026-12-29T20:45:44.114Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2b1cede81b",
+   "titleHu": "Csődbe ment a Tsume Art luxemburgi figuragyártó cég",
+   "summaryHu": "A sandweileri székhelyű, mangafiguráiról ismert vállalkozás csődeljárás alá került, ami bizonytalanságot szült az előrendelők körében.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-29T17:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "lu-luxtimes",
+     "title": "Luxembourg manga figurine maker Tsume Art goes bust",
+     "url": "https://www.luxtimes.lu/businessandfinance/luxembourg-manga-figurine-maker-tsume-art-goes-bust/166853876.html",
+     "published": "2026-12-29T14:51:27.000Z"
+    },
+    {
+     "outlet": "lu-wort",
+     "title": "Luxemburger Unternehmen hinterlässt Millionenschulden statt Sammlerglück",
+     "url": "https://www.wort.lu/panorama/luxemburger-unternehmen-hinterlaesst-millionenschulden-statt-sammlerglueck/166838907.html",
+     "published": "2026-12-29T17:00:00.000Z"
+    },
+    {
+     "outlet": "lu-virgule",
+     "title": "Tsume Art, société luxembourgeoise de figurines manga haut de gamme, a fait faillite",
+     "url": "https://www.virgule.lu/luxembourg/tsume-art-societe-luxembourgeoise-de-figurines-manga-haut-de-gamme-a-fait-faillite/166836690.html",
+     "published": "2026-12-29T12:24:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f5aa834996",
+   "titleHu": "A kormány is támogatja a második száraz januári kampányt",
+   "summaryHu": "A Horesca támogatásával a kampány arra ösztönzi az embereket, hogy változtassanak az ivási szokásaikon.",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T11:17:01.000Z",
+   "reports": [
+    {
+     "outlet": "lu-luxtimes",
+     "title": "Government backs second Dry January, with support of hospitality sector",
+     "url": "https://www.luxtimes.lu/luxembourg/government-backs-second-dry-january-with-support-of-hospitality-sector/166839134.html",
+     "published": "2026-12-29T11:17:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ae049d93de",
+   "titleHu": "Állami látogatást tesz Indiai Köztársaságban a luxemburgi hercegi pár",
+   "summaryHu": "Vilmos örökös nagyherceg és Stefánia örökös nagyhercegné Újdelhibe és Mumbaiba utazik januárban.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-29T10:17:36.000Z",
+   "reports": [
+    {
+     "outlet": "lu-luxtimes",
+     "title": "Luxembourg court confirms state visit to India in January",
+     "url": "https://www.luxtimes.lu/luxembourg/luxembourg-court-confirms-state-visit-to-india-in-january/166835415.html",
+     "published": "2026-12-29T10:17:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-aa19819376",
+   "titleHu": "Új pénzmosás elleni hatóság alapjait rakták le Luxemburgban",
+   "summaryHu": "Két törvényjavaslat teremt alapot az ALBA elnevezésű új szervezet számára, amely a tervek szerint 2027 nyarán kezdi meg a működését.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-29T04:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "lu-reporterlu",
+     "title": "L’ALBA, autorité aux moyens encore flous",
+     "url": "https://www.reporter.lu/luxembourg-lutte-anti-blanchiment-lalba-autorite-aux-moyens-encore-flous/",
+     "published": "2026-12-29T04:01:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-94da84d260",
    "titleHu": "Csődbe ment a Tsume Art",
@@ -162,85 +261,6 @@
      "title": "War in Middle East pushed up prices in Luxembourg",
      "url": "https://www.luxtimes.lu/luxembourg/war-in-middle-east-pushed-up-prices-in-luxembourg/165702869.html",
      "published": "2026-12-27T05:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e4b581faeb",
-   "titleHu": "Feszültek maradnak Luxemburg kapcsolatai a Száhel-övezet államaival",
-   "summaryHu": "Xavier Bettel lezártnak tekinti a kapcsolatokat Nigerrel, Burkina Fasóval és Malival. Szenegállal szintén mély ellentétek állnak fenn.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-26T16:31:49.258Z",
-   "reports": [
-    {
-     "outlet": "lu-lessentiel2",
-     "title": "Diplomatie: Luxemburgs Beziehung zu den Sahelstaaten bleiben angespannt",
-     "url": "https://www.lessentiel.lu/de/story/diplomatie-luxemburgs-beziehung-zu-den-sahelstaaten-bleiben-angespannt-103691979",
-     "published": "2026-12-26T16:31:49.258Z"
-    },
-    {
-     "outlet": "lu-lessentiel",
-     "title": "Diplomatie: En Afrique, des relations dégradées avec le Luxembourg",
-     "url": "https://www.lessentiel.lu/fr/story/diplomatie-en-afrique-des-relations-degradees-avec-le-luxembourg-103690312",
-     "published": "2026-12-26T15:35:12.306Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c53bf473a1",
-   "titleHu": "Négy szociális juttatást von össze a kormány",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T14:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "lu-luxtimes",
-     "title": "Luxembourg merges four social benefits into one payment",
-     "url": "https://www.luxtimes.lu/luxembourg/luxembourg-merges-four-social-benefits-into-one-payment/166609517.html",
-     "published": "2026-12-26T14:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-36ecce5e29",
-   "titleHu": "Céget vásárolt Belgiumban a luxemburgi Jost csoport",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T13:40:00.000Z",
-   "reports": [
-    {
-     "outlet": "lu-virgule",
-     "title": "La société luxembourgeoise Jost acquiert le groupe belge Frisaye",
-     "url": "https://www.virgule.lu/luxembourg/la-societe-luxembourgeoise-jost-acquiert-le-groupe-belge-frisaye/166702989.html",
-     "published": "2026-12-26T13:40:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4e5f4188a6",
-   "titleHu": "Luxemburgi zászló alatt hajózó luxusjachtok",
-   "summaryHu": "Huszonhét luxusjacht visel luxemburgi zászlót a tengerpart hiánya ellenére. A gazdasági miniszter nem közölt adatokat ezen hajók üvegházhatású gázok kibocsátásáról.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T12:04:00.000Z",
-   "reports": [
-    {
-     "outlet": "lu-virgule",
-     "title": "27 yachts de luxe battent pavillon luxembourgeois",
-     "url": "https://www.virgule.lu/luxembourg/27-yachts-de-luxe-battent-pavillon-luxembourgeois/166667261.html",
-     "published": "2026-12-26T12:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8ae421b4d1",
-   "titleHu": "Nemzetközi vizsgálatok célkeresztjében a luxemburgi pénzügyi központ",
-   "summaryHu": "A Gazprombank, Fridman, a Deutsche Bank és Izrael kötvényei miatt nemzetközi figyelem irányult a szabályozóra és a kormányra 2026-ban.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T09:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "lu-luxtimes",
-     "title": "Sanctions, secrecy and scrutiny: the year Luxembourg’s financial centre faced hard questions",
-     "url": "https://www.luxtimes.lu/businessandfinance/sanctions-secrecy-and-scrutinty-luxembourg-financial-centre/166701472.html",
-     "published": "2026-12-26T09:00:00.000Z"
     }
    ]
   }
