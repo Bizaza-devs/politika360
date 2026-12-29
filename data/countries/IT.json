@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IT",
- "generatedAt": "2026-12-27T21:00:48.604Z",
- "translatedAt": "2026-12-27T21:00:48.604Z",
+ "generatedAt": "2026-12-29T02:21:51.166Z",
+ "translatedAt": "2026-12-29T02:21:51.166Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -89,29 +89,101 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-a50d1d7626",
-   "titleHu": "Változás érkezik a távol lévő választók szavazásában",
-   "summaryHu": "A többség egyhetes időszakot hoz létre a választások előtt a listákról való törlésre és a polgármester-választáson való részvételre.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T20:21:21.000Z",
+   "id": "s-3cd455d3a4",
+   "titleHu": "A kormány bizalmat szavazott a költségvetésről a Szenátusban",
+   "summaryHu": "A kabinet bizalmi indítványt nyújtott be a büdzvéről a felsőházban. Kedden érkezhet meg a végleges jóváhagyás.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-29T00:20:00.000Z",
    "reports": [
     {
-     "outlet": "it-repubblica",
-     "title": "Per i fuorisede niente election day per votare i sindaci: cambia la norma",
-     "url": "https://www.repubblica.it/politica/2026/12/27/news/fuorisede_election_day_politiche_voto_sindaci-425829215/?rss",
-     "published": "2026-12-27T20:21:21.000Z"
+     "outlet": "it-adnkronos",
+     "title": "Manovra, governo pone la fiducia al Senato: oggi voto finale",
+     "url": "https://www.adnkronos.com/politica/manovra-fiducia-senato-oggi-voto-finale_26yDGZ4ba66SEo3uk2FbSG",
+     "published": "2026-12-28T23:05:01.000Z"
     },
     {
      "outlet": "it-ansa",
-     "title": "Election day off limits per i fuorisede, correzione in arrivo",
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
-     "published": "2026-12-27T19:36:00.000Z"
+     "title": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+     "published": "2026-12-28T20:51:47.000Z"
     },
+    {
+     "outlet": "it-rainews",
+     "title": "La manovra al rush finale, tutti i contenuti",
+     "url": "https://www.rainews.it/video/2026/12/legge-bilancio-manovra-rush-finale-tutti-i-contenuti-cappuccio-52a955ab-e4e1-4c2d-aaea-447dac8018a2.html",
+     "published": "2026-12-29T00:20:00.000Z"
+    },
+    {
+     "outlet": "it-agi",
+     "title": "La manovra approda in Senato per l'ok definitivo. Domani la fiducia",
+     "url": "https://www.agi.it/politica/news/2026-12-28/legge-bilancio-fiducia-marted--40678225/",
+     "published": "2026-12-28T07:45:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b295bd7acd",
+   "titleHu": "Kompromisszum született az ukrajnai fegyverszállítási dekrétumról a kormányban",
+   "summaryHu": "Matteo Salvini ellenkezése ellenére a dekrétum az eddigivel megegyező formában került a minisztertanács elé.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-29T00:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "it-repubblica",
+     "title": "Dl Kiev, il no di Salvini alle armi inserito solo nella nota stampa",
+     "url": "https://www.repubblica.it/politica/2026/12/29/news/dl_kiev_armi_ucraina_salvini_nota_stampa-425831759/?rss",
+     "published": "2026-12-29T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ab5dd0b08d",
+   "titleHu": "Jogtalan volt a közös számláról való pénzkivétel egy bíró döntése szerint",
+   "summaryHu": "Egy anyának kétszázezer eurót kell visszafizetnie a fiának. A bíróság rögzítette, hogy az eltérő aláírási jog nem jelenti a teljes egyenleg tulajdonjogát.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T22:48:25.000Z",
+   "reports": [
+    {
+     "outlet": "it-open",
+     "title": "Preleva dal conto corrente cointestato, per il giudice non è legittimo: perché la madre dovrà restituire 200mila euro al figlio",
+     "url": "https://www.open.online/2026/12/28/conto-cointestato-madre-condannata-restituire-200mila-euro-figlio/",
+     "published": "2026-12-28T22:48:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-903aada471",
+   "titleHu": "Leveleményezett az L'Espresso igazgatója",
+   "summaryHu": "Emilio Carelli május végi kinevezése óta vezette a lapot.",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T20:58:51.000Z",
+   "reports": [
+    {
+     "outlet": "it-open",
+     "title": "Emilio Carelli si è dimesso da direttore de L’Espresso",
+     "url": "https://www.open.online/2026/12/28/emilio-carelli-lascia-direzione-espresso/",
+     "published": "2026-12-28T20:58:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9d49f811ee",
+   "titleHu": "Változást terveznek a más városban élők választójogában",
+   "summaryHu": "A költségvetéshez kapcsolódóan az Olasz Testvérek napirendi pontja egy új határidő bevezetését szorgalmazza a speciális listákról való visszalépésre.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T06:38:28.000Z",
+   "reports": [
     {
      "outlet": "it-sole24ore",
      "title": "Election day off-limits per i fuorisede, correzione in arrivo",
      "url": "https://www.ilsole24ore.com/art/election-day-off-limits-i-fuorisede-correzione-arrivo-AJtVLNyC",
      "published": "2026-12-27T19:08:26.000Z"
+    },
+    {
+     "outlet": "it-linkiesta",
+     "title": "I fuorisede rischiano di votare per il Parlamento ma non per le amministrative",
+     "url": "https://www.linkiesta.it/2026/12/voto-fuorisede-iscrizione-revoca/",
+     "published": "2026-12-28T06:38:28.000Z"
     }
    ]
   },
@@ -303,48 +375,6 @@
      "title": "Raccoglie un petardo da terra, poi l'esplosione: ragazzino di 13 anni perde una mano",
      "url": "https://www.today.it/citta/raccoglie-petardo-esplode-perde-mano-13-anni-tufino.html",
      "published": "2026-12-26T13:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-19ec38fc3b",
-   "titleHu": "Adatszivárgást észlelt a Nexi fizetési rendszer",
-   "summaryHu": "December tízedikén illetéktelen hozzáférést mértek a rendszerekhez, amely mintegy negyvenkétezer tranzakciót érintett.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T18:26:27.000Z",
-   "reports": [
-    {
-     "outlet": "it-domani",
-     "title": "Nexi: «Rilevato accesso non autorizzato ai nostri sistemi»",
-     "url": "https://www.editorialedomani.it/fatti/nexi-rilevato-accesso-non-autorizzato-ai-nostri-sistemi-wfaezkwu",
-     "published": "2026-12-25T17:55:47.000Z"
-    },
-    {
-     "outlet": "it-open",
-     "title": "Attacco hacker a Nexi, rubati dati delle carte e codici di sicurezza: coinvolte 42mila transazioni. Cosa è successo",
-     "url": "https://www.open.online/2026/12/25/attacco-hacker-nexi-rubati-dati-cosa-succede/",
-     "published": "2026-12-25T18:26:27.000Z"
-    },
-    {
-     "outlet": "it-secolo",
-     "title": "Allarme Nexi, attacco hacker ai sistemi: rubati dati delle carte e codici CVV. Cosa rischiano i clienti",
-     "url": "https://www.secoloditalia.it/2026/12/nexi-attacco-hacker-dati-carte-rubati-cosa-rischiano-clienti/",
-     "published": "2026-12-25T16:01:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-02f01f3cbd",
-   "titleHu": "Megegyezett a kormány az ukrajnai támogatásokról",
-   "summaryHu": "A keddiminisztertanácson benyújtandó ukrajnai segélycsomagról szóló egyezség feltétele, hogy a törvényhozás végéig nem küldenek katonai felszerelést.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-25T10:20:20.000Z",
-   "reports": [
-    {
-     "outlet": "it-corriere",
-     "title": "Il decreto sì, le armi no. L’intesa sugli aiuti all'Ucraina che il consiglio dei ministri ​varerà martedì",
-     "url": "https://roma.corriere.it/notizie/politica/26_dicembre_25/il-decreto-si-le-armi-no-l-intesa-sugli-aiuti-all-ucraina-che-il-consiglio-dei-ministri-varera-martedi-cdbe60ad-99cf-48d3-94ab-26b8e5501xlk.shtml",
-     "published": "2026-12-25T10:20:20.000Z"
     }
    ]
   }

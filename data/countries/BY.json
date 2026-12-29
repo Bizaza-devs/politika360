@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BY",
- "generatedAt": "2026-12-27T21:00:48.604Z",
- "translatedAt": "2026-12-27T21:00:48.604Z",
+ "generatedAt": "2026-12-29T02:21:51.166Z",
+ "translatedAt": "2026-12-29T02:21:51.166Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -28,6 +28,87 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-0386e6b75b",
+   "titleHu": "A fehérorosz védelmi minisztérium kész felújítani a katonai ellenőrzéseket a Nyugattal",
+   "summaryHu": "Fehéroroszország kész újraindítani az EBESZ Bécsi dokumentuma keretében a katonai információk cseréjét és a kölcsönös ellenőrzéseket.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-28T19:56:45.000Z",
+   "reports": [
+    {
+     "outlet": "by-reformnews",
+     "title": "Минобороны Беларуси заявило о готовности возобновить военные инспекции с Западом",
+     "url": "https://reform.news/minoborony-belarusi-zajavilo-o-gotovnosti-vozobnovit-voennye-inspekcii-s-zapadom/",
+     "published": "2026-12-28T19:56:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3135938160",
+   "titleHu": "Legkevesebb 185 embert érintett az EGU-ügyben indított eljárás",
+   "summaryHu": "A Viasz jogvédő központ jelentése szerint legalább 122 embert kihallgattak, és 78 címen tartottak házkutatást.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T19:30:12.000Z",
+   "reports": [
+    {
+     "outlet": "by-reformnews",
+     "title": "Не менее 185 человек подверглись преследованию по «делу ЕГУ» — правозащитники",
+     "url": "https://reform.news/ne-menee-185-chelovek-podverglis-presledovaniju-po-delu-egu-pravozashhitniki/",
+     "published": "2026-12-28T19:30:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5f4f3b7c42",
+   "titleHu": "A belügyminisztérium cáfolta egy letartóztatott tizenhét éves fiú bántalmazását",
+   "summaryHu": "A tárca közlése szerint alaptalanok azok az állítások, amelyek szerint az epilepsziás fiatallal szemben erőszakot alkalmaztak a rendőrök.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-28T18:48:40.000Z",
+   "reports": [
+    {
+     "outlet": "by-reformnews",
+     "title": "МВД прокомментировало задержание 17-летнего парня в Глубоком",
+     "url": "https://reform.news/obratnaya-storona-rezonansnoj-istorii/",
+     "published": "2026-12-28T18:48:40.000Z"
+    },
+    {
+     "outlet": "by-belta",
+     "title": "В МВД опровергли информацию о жестоком обращении милиции с 17-летним жителем Глубокого",
+     "url": "https://belta.by/incident/view/v-mvd-oprovergli-informatsiju-o-zhestokom-obraschenii-militsii-s-17-letnim-zhitelem-glubokogo-817587-2026/",
+     "published": "2026-12-28T18:33:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fff20cd8eb",
+   "titleHu": "Negyvenkilenc új rezidenst regisztráltak a Magas Technológiák Parkjában",
+   "summaryHu": "Az új tagok csatlakozása megerősíti a park pozícióját a mesterséges intelligencia, a medicina és a pénzügyi technológiák területén.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-28T16:23:54.000Z",
+   "reports": [
+    {
+     "outlet": "by-belta",
+     "title": "В Парке высоких технологий зарегистрировано 49 новых резидентов",
+     "url": "https://belta.by/economics/view/v-parke-vysokih-tehnologij-zaregistrirovano-49-novyh-rezidentov-817572-2026/",
+     "published": "2026-12-28T16:23:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a33b3eb27a",
+   "titleHu": "Új kormányrendelet a közigazgatási hatékonyságról",
+   "summaryHu": "A dokumentum normáinak végrehajtása javítja az állami szervek információs együttműködését.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T16:16:16.000Z",
+   "reports": [
+    {
+     "outlet": "by-belta",
+     "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
+     "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
+     "published": "2026-12-28T16:16:16.000Z"
+    }
+   ]
+  },
   {
    "id": "s-50d12eaabf",
    "titleHu": "Új katonai intézet jön létre Fehéroroszországban",
@@ -196,57 +277,6 @@
      "title": "В грузовике из Польши нашли незадекларированные пароочистители и комплектующие на 1,2 млн рублей",
      "url": "https://reform.news/v-gruzovike-iz-polshi-nashli-nezadeklarirovannye-paroochistiteli-i-komplektujushhie-na-1-2-mln-rublej/",
      "published": "2026-12-26T11:49:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8345bf0412",
-   "titleHu": "Házi őrizetbe került az A-100 cégcsoport alapítójának lánya",
-   "summaryHu": "Anna Czentert házi őrizetben tartják, míg a cégvezetés többi tagja előzetes letartóztatásban marad.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-25T14:47:55.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "«Наша Ніва»: Анна Центер под домашним арестом, топ-менеджеры А-100 остаются в СИЗО",
-     "url": "https://reform.news/nasha-niva-anna-center-pod-domashnim-arestom-top-menedzhery-a-100-ostajutsja-v-sizo/",
-     "published": "2026-12-25T14:47:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-84355a60d9",
-   "titleHu": "Fenyőfaexport-kvótát kapott Belarusz az Eurázsiai Gazdasági Bizottságtól",
-   "summaryHu": "Az ország 2027 végéig 30 ezer tonna közönséges fenyőt exportálhat az Eurázsiai Gazdasági Unió vámterületén kívülre.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T09:52:52.000Z",
-   "reports": [
-    {
-     "outlet": "by-belta",
-     "title": "Беларуси предоставлена квота на вывоз некоторых видов лесоматериалов за пределы таможенной территории ЕАЭС",
-     "url": "https://belta.by/economics/view/belarusi-predostavlena-kvota-na-vyvoz-nekotoryh-vidov-lesomaterialov-za-predely-tamozhennoj-territorii-817266-2026/",
-     "published": "2026-12-25T09:17:58.000Z"
-    },
-    {
-     "outlet": "by-reformnews",
-     "title": "ЕЭК предоставила Беларуси квоты на экспорт лесоматериалов",
-     "url": "https://reform.news/ejek-predostavila-belarusi-kvoty-na-jeksport-lesomaterialov/",
-     "published": "2026-12-25T09:52:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8ec3f8b3d3",
-   "titleHu": "Elárverésen értékesítették Viktor Babarika házát",
-   "summaryHu": "A volt elnökjelölt lógai járásbeli ingatlanát 704,6 ezer rubelért adták el egy elektronikus árverésen.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-25T09:38:15.000Z",
-   "reports": [
-    {
-     "outlet": "by-reformnews",
-     "title": "Дом у Вячи, принадлежащий Виктору Бабарико, продали на аукционе",
-     "url": "https://reform.news/dom-u-vjachi-prinadlezhashhij-viktoru-babariko-prodali-na-aukcione/",
-     "published": "2026-12-25T09:38:15.000Z"
     }
    ]
   }

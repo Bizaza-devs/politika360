@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "EE",
- "generatedAt": "2026-12-27T21:00:48.604Z",
- "translatedAt": "2026-12-27T21:00:48.604Z",
+ "generatedAt": "2026-12-29T02:21:51.166Z",
+ "translatedAt": "2026-12-29T02:21:51.166Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -93,6 +93,99 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-cff6a0ed21",
+   "titleHu": "Elhunyt Olari Taal volt vállalkozó és miniszter",
+   "summaryHu": "December 28-án, 73 éves korában elhunyt Olari Taal vállalkozó és egykori miniszter.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T21:44:21.000Z",
+   "reports": [
+    {
+     "outlet": "ee-aripaev",
+     "title": "Suri Olari Taal",
+     "url": "https://www.aripaev.ee/uudised/2026/12/28/suri-olari-taal",
+     "published": "2026-12-28T21:44:21.000Z"
+    },
+    {
+     "outlet": "ee-postimees2",
+     "title": "Умер предприниматель и политик Олари Тааль",
+     "url": "https://rus.postimees.ee/8608735/umer-predprinimatel-i-politik-olari-taal",
+     "published": "2026-12-28T20:14:36.000Z"
+    },
+    {
+     "outlet": "ee-err",
+     "title": "Suri ettevõtja ja poliitik Olari Taal",
+     "url": "https://www.err.ee/1610235223/suri-ettevotja-ja-poliitik-olari-taal",
+     "published": "2026-12-28T19:41:00.000Z"
+    },
+    {
+     "outlet": "ee-ohtuleht",
+     "title": "Suri ettevõtja ja poliitik Olari Taal",
+     "url": "https://www.ohtuleht.ee/1174705/suri-ettevotja-ja-poliitik-olari-taal",
+     "published": "2026-12-28T19:53:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5ea7071285",
+   "titleHu": "Új környezetvédelmi követelményeket vezetnek be az olajpala égetésére",
+   "summaryHu": "Erkki Keldo klímaminiszter új környezetvédelmi követelményeket hagyott jóvá az olajpala és az olajpala-olaj gyártása során keletkező gázok égetésére.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-28T19:10:50.000Z",
+   "reports": [
+    {
+     "outlet": "ee-postimees2",
+     "title": "К переработке сланца вводится ряд новых требований",
+     "url": "https://rus.postimees.ee/8608718/k-pererabotke-slanca-vvoditsya-ryad-novyh-trebovaniy",
+     "published": "2026-12-28T19:10:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-316b82c1b9",
+   "titleHu": "Leváltották az Észt Nemzeti Operaház vezérigazgatóját",
+   "summaryHu": "Az Észt Nemzeti Operaház tanácsa hétfőn felmentette tisztségéből Ott Maaten vezérigazgatót.",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T17:52:32.000Z",
+   "reports": [
+    {
+     "outlet": "ee-postimees2",
+     "title": "Совет Национальной оперы «Эстония» отправил в отставку генерального директора",
+     "url": "https://rus.postimees.ee/8608695/sovet-nacionalnoy-opery-estoniya-otpravil-v-otstavku-generalnogo-direktora",
+     "published": "2026-12-28T17:52:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0158292e6b",
+   "titleHu": "Négy álláshelyet szüntet meg az Elvai önkormányzat",
+   "summaryHu": "Elva községben uoss évtől újabb átszervezések várhatók, és négy álláshelyet szüntetnek meg.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T14:14:35.000Z",
+   "reports": [
+    {
+     "outlet": "ee-tartupostimees",
+     "title": "Elva vallavalitsuses jätkuvad muutused: kaob neli ametikohta, kuid lahkujaid võib tulla veelgi",
+     "url": "https://tartu.postimees.ee/8608486/elva-vallavalitsuses-jatkuvad-muutused-kaob-neli-ametikohta-kuid-lahkujaid-voib-tulla-veelgi",
+     "published": "2026-12-28T14:14:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fb21345fc2",
+   "titleHu": "Orosz lakosok temetési igazolásairól egyeztetett Pärnu",
+   "summaryHu": "Pärnu város önkormányzata novemberben a biztonsági rendőrséghez fordult, hogy tisztázza, okoznak-e biztonsági kockázatot az Oroszországban élők számára kiállított temetési igazolások.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-28T12:43:00.000Z",
+   "reports": [
+    {
+     "outlet": "ee-parnupostimees",
+     "title": "Pärnu küsis kapolt nõu Venemaa elanike matmistõendite asjus",
+     "url": "https://parnu.postimees.ee/8608405/parnu-kusis-kapolt-nou-venemaa-elanike-matmistoendite-asjus",
+     "published": "2026-12-28T12:43:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-609f33ef0e",
    "titleHu": "Bővítené pszichiátriai férőhelyeit a tartui klinika",
@@ -192,90 +285,6 @@
      "title": "Minister soovib tegevust lõpetavale Põlva ravimitehasele leida uue omaniku",
      "url": "https://www.aripaev.ee/uudised/2026/12/26/minister-soovib-tegevust-lopetavale-polva-ravimitehasele-leida-uue-omaniku",
      "published": "2026-12-26T11:14:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ae7581908e",
-   "titleHu": "Vitát váltott ki az európai pártok pénzének felhasználása az észt képviselőknél",
-   "summaryHu": "A pártfinanszírozási felügyelet aggódik a pártok törvényének módosításai miatt, amelyek engedik az európai szintű pártok pénzeinek használatát.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-25T17:17:36.000Z",
-   "reports": [
-    {
-     "outlet": "ee-postimeesnews",
-     "title": "MEPs test the limits of prohibited donations. Riho Terras lashed out: «Damn it, don't you get it?»",
-     "url": "https://news.postimees.ee/8607429/meps-test-the-limits-of-prohibited-donations-riho-terras-lashed-out-damn-it-don-t-you-get-it",
-     "published": "2026-12-25T17:17:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c154107904",
-   "titleHu": "A Töötukassa vezetője csatlakozott az Isamaa párthoz",
-   "summaryHu": "Gert Tiivas, a Töötukassa vezetője tagja lett az Isamaa pártnak, miután két hete bejelentette indulását a párt színeiben a riigikogu-választáson.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-25T14:52:00.000Z",
-   "reports": [
-    {
-     "outlet": "ee-err",
-     "title": "Töötukassa juht Tiivas liitus Isamaaga",
-     "url": "https://www.err.ee/1610233699/tootukassa-juht-tiivas-liitus-isamaaga",
-     "published": "2026-12-25T14:52:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ef630f5eb9",
-   "titleHu": "Az uniós átlagot meghaladó összeget költöttek élelmiszerre az észtek",
-   "summaryHu": "Az európai uniós lakosok 2025-ben havonta átlagosan 238 eurót költöttek élelmiszerre és alkoholmentes italokra, míg az észt mutató 248 euró volt.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T14:29:23.000Z",
-   "reports": [
-    {
-     "outlet": "ee-postimees",
-     "title": "GRAAFIK ⟩ Eurooplased kulutavad toidule keskmiselt 238 eurot kuus. Kui suur on eestlaste toidukulu?",
-     "url": "https://www.postimees.ee/majandus/8607309/graafik-eurooplased-kulutavad-toidule-keskmiselt-238-eurot-kuus-kui-suur-on-eestlaste-toidukulu",
-     "published": "2026-12-25T13:43:45.000Z"
-    },
-    {
-     "outlet": "ee-postimees2",
-     "title": "Европейцы тратят на еду в среднем 238 евро в месяц: как обстоят дела в Эстонии?",
-     "url": "https://rus.postimees.ee/8607371/evropeycy-tratyat-na-edu-v-srednem-238-evro-v-mesyac-kak-obstoyat-dela-v-estonii",
-     "published": "2026-12-25T14:29:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c5bb7141d2",
-   "titleHu": "Finn vezetők: Orosz rakéta csapódott be Pyhäjärvinél",
-   "summaryHu": "A finn állami vezetők rendkívüli sajtótájékoztatón közölték, hogy a szerdán lelőtt objektum nagy valószínűséggel egy orosz rakéta volt. Finnországnak nincs katonai fenyegetése.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-25T13:58:59.000Z",
-   "reports": [
-    {
-     "outlet": "ee-aripaev",
-     "title": "Soome president: Pyhäjärvil alla tulistatud objekt oli Vene rakett. Soomele ei ole sõjalist ohtu",
-     "url": "https://www.aripaev.ee/uudised/2026/12/25/soome-president-pyhajarvil-alla-tulistatud-objekt-oli-vene-rakett-soomele-ei-ole-sojalist-ohtu",
-     "published": "2026-12-25T13:58:59.000Z"
-    },
-    {
-     "outlet": "ee-ohtuleht",
-     "title": "SOOMES ALLATULISTATUD RAKETT | Kalev Stoicescu: kui NATO jääb käsi laiutama, on väga-väga halvasti",
-     "url": "https://www.ohtuleht.ee/1174558/soomes-allatulistatud-rakett-kalev-stoicescu-kui-nato-jaab-kasi-laiutama-on-vaga-vaga-halvasti",
-     "published": "2026-12-25T13:15:45.000Z"
-    },
-    {
-     "outlet": "ee-postimees2",
-     "title": "Финляндия получила от России первые ответы о ракете, нарушившей воздушное пространство",
-     "url": "https://rus.postimees.ee/8607366/finlyandiya-poluchila-ot-rossii-pervye-otvety-o-rakete-narushivshey-vozdushnoe-prostranstvo",
-     "published": "2026-12-25T13:52:09.000Z"
-    },
-    {
-     "outlet": "ee-err",
-     "title": "Põhja- ja Baltimaad: julgeolekuriskide suurenemise eest vastutab Venemaa",
-     "url": "https://www.err.ee/1610233675/pohja-ja-baltimaad-julgeolekuriskide-suurenemise-eest-vastutab-venemaa",
-     "published": "2026-12-25T12:26:00.000Z"
     }
    ]
   }
