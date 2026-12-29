@@ -22,7 +22,8 @@ test.describe("globe", () => {
     await page.route("**/globe/**", (r) => r.abort());
     await page.goto("./terkep/");
     await expect(page.locator("[data-globe]")).toHaveAttribute("data-globe", "off");
-    await expect(page.locator("[data-conflict]")).toHaveCount(21);
+    await expect(page.locator("[data-conflict]")).toHaveCount(22);
+    await expect(page.locator('[data-conflict="kuba"]')).toContainText("Hogyan jutottunk ide?"); // the featured one is open
     await page.locator('[data-conflict="szudan"] summary').click();
     await expect(page.locator('[data-conflict="szudan"]')).toContainText("RSF");
   });
