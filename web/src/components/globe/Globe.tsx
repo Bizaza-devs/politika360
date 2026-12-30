@@ -13,6 +13,12 @@ export type Source = { publisher: string; url: string };
 export type Conflict = {
   id: string; name: string; lat: number; lng: number; countries: string[]; level: "major" | "minor"; since: string;
   deaths: Record<string, string>; status: string[]; sides?: { name: string; support?: string }[]; sources: Source[];
+  /** Shown first on the page, opened. */
+  featured?: boolean;
+  /** Date of the last check of this entry, as shown (the page formats it). */
+  updatedAt?: string;
+  /** The longer story. `src` points into `sources`, counted from 1. */
+  summary?: string; timeline?: { date: string; text: string; src: number[] }[]; views?: { who: string; text: string; src: number[] }[]; open?: string[];
 };
 export type Alliance = { id: string; name: string; members: string[]; partial?: string[]; note: string; sources: Source[] };
 type Selection = { kind: "conflict"; id: string } | { kind: "country"; code: string } | null;
@@ -23,17 +29,83 @@ const PICKED = "#ffffff";
 const chip = "shrink-0 rounded-full border px-3.5 py-2 font-head text-[14px] font-bold";
 const site = new Set(REGION_COUNTRIES.map((c) => c.code));
 
-export function SourceLinks({ sources }: { sources: Source[] }) {
+export function SourceLinks({ sources, numbered }: { sources: Source[]; numbered?: boolean }) {
   return (
     <ul className="mt-3 space-y-1 font-head text-[13px]">
-      {sources.map((s) => (
+      {sources.map((s, i) => (
         <li key={s.url}>
+          {numbered && <span className="mr-1 tabular-nums opacity-70">{i + 1}.</span>}
           <a href={s.url} target="_blank" rel="noopener" className="underline underline-offset-2">
             {s.publisher} <ArrowUpRight className="inline h-3 w-3" aria-hidden />
           </a>
         </li>
       ))}
     </ul>
+  );
+}
+
+/** The numbers after a statement: each opens the source it rests on. */
+function Refs({ src, sources }: { src: number[]; sources: Source[] }) {
+  return (
+    <span className="ml-1 whitespace-nowrap font-head text-[12px]">
+      {src.map((n) => (
+        <a key={n} href={sources[n - 1].url} target="_blank" rel="noopener" aria-label={`Forrás: ${sources[n - 1].publisher}`} className="mr-1 underline underline-offset-2 opacity-80">
+          [{n}]
+        </a>
+      ))}
+    </span>
+  );
+}
+
+const subhead = "mt-6 border-t border-current/20 pt-4 font-head text-[16px] font-extrabold";
+
+/** Background, timeline, positions and open questions of a conflict, when the entry has them. */
+function ConflictStory({ c }: { c: Conflict }) {
+  return (
+    <>
+      {c.summary && (
+        <>
+          <h3 className={subhead}>Miről szól?</h3>
+          <p className="mt-2 font-text text-[17px] leading-[1.45]">{c.summary}</p>
+        </>
+      )}
+      {c.timeline && (
+        <>
+          <h3 className={subhead}>Hogyan jutottunk ide?</h3>
+          <ol className="mt-3 space-y-3 border-l-2 border-current/25 pl-4">
+            {c.timeline.map((t) => (
+              <li key={t.date + t.text}>
+                <span className="block font-head text-[13px] font-bold">{t.date}</span>
+                <span className="font-text text-[16px] leading-[1.45]">{t.text}</span>
+                <Refs src={t.src} sources={c.sources} />
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+      {c.views && (
+        <>
+          <h3 className={subhead}>Ki mit mond?</h3>
+          <ul className="mt-3 space-y-3">
+            {c.views.map((v) => (
+              <li key={v.who}>
+                <span className="block font-head text-[14px] font-bold">{v.who}</span>
+                <span className="font-text text-[16px] leading-[1.45]">{v.text}</span>
+                <Refs src={v.src} sources={c.sources} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {c.open && (
+        <>
+          <h3 className={subhead}>Amit még nem tudni</h3>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5 font-text text-[16px] leading-[1.45]">
+            {c.open.map((o) => <li key={o}>{o}</li>)}
+          </ul>
+        </>
+      )}
+    </>
   );
 }
 
@@ -63,7 +135,10 @@ export function ConflictBody({ c }: { c: Conflict }) {
           ))}
         </ul>
       )}
-      <SourceLinks sources={c.sources} />
+      <ConflictStory c={c} />
+      {c.timeline && <h3 className={subhead}>Források</h3>}
+      <SourceLinks sources={c.sources} numbered={!!c.timeline} />
+      {c.updatedAt && <p className="mt-3 font-head text-[13px] opacity-70">Ellenőrizve: {c.updatedAt}</p>}
     </>
   );
 }

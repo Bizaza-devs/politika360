@@ -1,7 +1,288 @@
 {
  "verifiedAt": "2026-12-24",
- "criterion": "Azok a fegyveres konfliktusok szerepelnek, amelyekben 2025-ben vagy 2026-ban legalább 1000 ember halt meg harcokban a Wikipédia összesítése szerint. Nagy háború: legalább 10 000 halott valamelyik évben, a rokon konfliktusokkal együtt, a lista besorolása szerint.",
+ "criterion": "Azok a fegyveres konfliktusok szerepelnek, amelyekben 2025-ben vagy 2026-ban legalább 1000 ember halt meg harcokban a Wikipédia összesítése szerint. Nagy háború: legalább 10 000 halott valamelyik évben, a rokon konfliktusokkal együtt, a lista besorolása szerint. Kuba kivétel: ott az áldozatok száma ennél jóval kisebb, de a december 28-i amerikai csapás miatt most fontos érteni, mi történik.",
  "conflicts": [
+  {
+   "id": "kuba",
+   "name": "Kuba és az Egyesült Államok",
+   "lat": 23.13,
+   "lng": -82.36,
+   "countries": [
+    "CU",
+    "US"
+   ],
+   "level": "minor",
+   "featured": true,
+   "updatedAt": "2026-12-30",
+   "since": "2026. december 28. (az olajblokád 2026 eleje óta tart)",
+   "deaths": {
+    "2026": "a csapásban egy sérült, halottról nincs hír"
+   },
+   "status": [
+    "Az Egyesült Államok december 28-án hajnalban légicsapást mért Havannára: egy katonai létesítményt és egy haditengerészeti hajógyárat talált el. Washington szerint támadó drónokat semmisített meg, Kuba tagadja, hogy ilyen fegyverei lennének.",
+    "Kuba még aznap megszakította a diplomáciai kapcsolatot az Egyesült Államokkal, és teljes harckészültséget rendelt el. Donald Trump azt mondta, az Egyesült Államok „még nem végzett”, de tárgyalni is kész.",
+    "Az ENSZ Biztonsági Tanácsa december 29-én rendkívüli ülést tartott, és döntés nélkül zárta le. A tagok többsége bírálta a csapást."
+   ],
+   "sides": [
+    {
+     "name": "Egyesült Államok"
+    },
+    {
+     "name": "Kuba",
+     "support": "Kína és Oroszország elítélte a támadást, és a Biztonsági Tanács ülését kérte. Fegyverrel egyik sem vesz részt a konfliktusban."
+    }
+   ],
+   "summary": "Kuba 145 kilométerre fekszik Floridától, az 1959-es forradalom után kommunista állam lett. Az Egyesült Államok 1962 óta kereskedelmi zárlat alatt tartja. 2026 januárjában, a venezuelai amerikai művelet után Kuba elvesztette a legfontosabb olajszállítóját, majd az Egyesült Államok több más tankhajót is feltartóztatott. Az országban többször összeomlott az áramhálózat. Közben tárgyalások is folytak, ősztől pedig egyre többet lehetett hallani katonai akcióról.",
+   "timeline": [
+    {
+     "date": "1959–1962",
+     "text": "Fidel Castro forradalma után megromlik a viszony. 1961-ben kudarcba fullad az Egyesült Államok által támogatott disznó-öbölbeli partraszállás, 1962-ben életbe lép a kereskedelmi zárlat.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2026. január 3.",
+     "text": "Az Egyesült Államok katonai művelettel eltávolítja a hatalomból Nicolás Maduro venezuelai elnököt. Leáll a Kubába tartó venezuelai olaj.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2026. január 29.",
+     "text": "Donald Trump elnöki rendeletben szükséghelyzetet hirdet Kuba miatt, és vámot helyez kilátásba azoknak az országoknak, amelyek olajat adnak neki.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "date": "2026. február",
+     "text": "Az Egyesült Államok elkezdi feltartóztatni a Kubába tartó tankhajókat.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2026. február 25.",
+     "text": "Tűzharc a kubai határőrség és egy amerikai bejegyzésű motorcsónak utasai között, négy ember meghal. Kuba szerint fegyveresek ültek benne, az Egyesült Államok tagadja, hogy köze lett volna hozzá.",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "date": "2026. március",
+     "text": "Miguel Díaz-Canel kubai elnök megerősíti, hogy tárgyalnak Washingtonnal. Március 16-án az egész országban összeomlik az áramhálózat. A nagy áramszünetek augusztusban és szeptemberben megismétlődnek.",
+     "src": [
+      3,
+      5
+     ]
+    },
+    {
+     "date": "2026. május",
+     "text": "Az Axios amerikai hírszerzési értesülésekre hivatkozva azt írja, hogy Kuba több mint 300 drónt szerzett Oroszországtól és Irántól. Havanna ezt koholmánynak nevezi.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "date": "2026. június",
+     "text": "Az ENSZ emberi jogi hivatala szerint a gyógyszerellátás a szokásos szint 30 százaléka körül van.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2026. október 28.",
+     "text": "Az ENSZ Közgyűlése 130 igen, 17 nem és 25 tartózkodás mellett a zárlat megszüntetését kéri.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "date": "2026. december 11.",
+     "text": "Sajtóhírek szerint Washington arra szorítja a kubai vezetőket, hogy menjenek törökországi száműzetésbe.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2026. december 26.",
+     "text": "Republikánus és demokrata törvényhozók is figyelmeztetnek: a Kongresszus jóváhagyása nélkül ne legyen katonai akció. Egy amerikai hadihajó Kuba közelében hajózik.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "date": "2026. december 28.",
+     "text": "Hajnalban amerikai F–35-ös gépek csapást mérnek Havannára. A tűz korlátozott, eloltják. Kuba egy sérültről számol be, az amerikai erőknek nincs veszteségük. Kuba megszakítja a diplomáciai kapcsolatot, és határidőt ad az amerikai diplomaták távozására.",
+     "src": [
+      7,
+      8
+     ]
+    },
+    {
+     "date": "2026. december 29.",
+     "text": "Díaz-Canel a havannai amerikai nagykövetség előtti gyűlésen azt mondja, nem adják meg magukat. A Biztonsági Tanács rendkívüli ülése döntés nélkül ér véget.",
+     "src": [
+      9,
+      12,
+      13
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "Egyesült Államok (kormány)",
+     "text": "Kuba fejlett drónokat és rakétákat halmozott fel, ezek közvetlen fenyegetést jelentettek. A csapás elérte a célját, és az amerikai ENSZ-nagykövet szerint senki nem sérült meg. Megtorlás esetén jóval nagyobb erővel válaszolnának.",
+     "src": [
+      7,
+      8,
+      14
+     ]
+    },
+    {
+     "who": "Kuba (kormány)",
+     "text": "A támadás indokolatlan és jogellenes, az indoklás hamis. Kubának nincsenek az Egyesült Államok ellen szánt támadó fegyverei, az önvédelem jogáról viszont nem mond le.",
+     "src": [
+      1,
+      7
+     ]
+    },
+    {
+     "who": "Amerikai Kongresszus",
+     "text": "A republikánus házelnök szerint a törvényhozást értesítették. A demokraták szerint nem kérdezték meg őket, és háborús felhatalmazásról szóló határozatot készítenek elő. Néhány republikánus is bírálta a csapást.",
+     "src": [
+      7,
+      8
+     ]
+    },
+    {
+     "who": "Kína és Oroszország",
+     "text": "Szerintük a csapás súlyosan sérti a nemzetközi jogot és Kuba szuverenitását. Azt kérik, hogy az Egyesült Államok hagyja abba a katonai és gazdasági nyomást.",
+     "src": [
+      1,
+      10
+     ]
+    },
+    {
+     "who": "ENSZ-főtitkár",
+     "text": "António Guterres a nemzetközi jog megsértésének tartja a támadást, és minden felet arra kér, hogy tartózkodjon további katonai lépésektől.",
+     "src": [
+      1,
+      7
+     ]
+    },
+    {
+     "who": "Európai Unió",
+     "text": "26 tagállam közös nyilatkozata önmérsékletet, a nemzetközi jog betartását és a kubai politikai foglyok szabadon engedését kéri. Szlovákia nem írta alá, mert a szöveg nem nevezi meg az Egyesült Államokat jogsértőként.",
+     "src": [
+      15
+     ]
+    },
+    {
+     "who": "Európai országok",
+     "text": "A francia elnök a nemzetközi jog megsértésének nevezte a csapást, Spanyolország elítélte, a brit külügyminiszter nem támogatja. A német CDU/CSU külpolitikai szóvivője szerint komolyan kell venni az amerikai aggodalmakat.",
+     "src": [
+      1,
+      9,
+      10
+     ]
+    },
+    {
+     "who": "Magyarország",
+     "text": "A kormány támogatta az uniós nyilatkozatot. A Külügyminisztérium 15 magyarról tud Kubában, a nagykövetség felvette velük a kapcsolatot. Azt kéri, hogy további tájékoztatásig senki ne utazzon oda.",
+     "src": [
+      11,
+      16,
+      17
+     ]
+    }
+   ],
+   "open": [
+    "Volt-e közvetlen veszély? Az amerikai kormány képeket mutatott be, de több megkérdezett szakértő szerint ezek nem bizonyítanak közvetlen fenyegetést.",
+    "Lesz-e újabb csapás? Trump azt mondta, hogy akár „végig is mehetnek”, az amerikai ENSZ-nagykövet szerint is lehetséges.",
+    "Tárgyalnak-e egymással? Trump szerint Marco Rubio külügyminiszter beszélt a kubai vezetőkkel, Havanna ezt tagadja.",
+    "Mit lép az amerikai Kongresszus? Felhatalmazás nélkül a törvény 60 napra korlátozza a katonai műveletet.",
+    "Mit ért el a csapás? Trump szerint minden fegyvert eltaláltak, de ő is elismerte, hogy ez nem teljesen biztos."
+   ],
+   "sources": [
+    {
+     "publisher": "Security Council Report, 2026. december 28.",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+    },
+    {
+     "publisher": "Wikipédia: disznó-öbölbeli invázió",
+     "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+    },
+    {
+     "publisher": "Wikipédia: a 2026-os kubai válság",
+     "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+    },
+    {
+     "publisher": "Wikipédia: a februári csónakincidens",
+     "url": "https://en.wikipedia.org/wiki/2026_Cuban_boat_incident"
+    },
+    {
+     "publisher": "Wikipédia: kubai áramszünetek",
+     "url": "https://en.wikipedia.org/wiki/2024%E2%80%932026_Cuba_blackouts"
+    },
+    {
+     "publisher": "NBC News, 2026. december 26.",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "publisher": "PBS NewsHour, 2026. december 28.",
+     "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+    },
+    {
+     "publisher": "CBS News, 2026. december 28.",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+     "publisher": "AFP a News.az oldalán, 2026. december 29.",
+     "url": "https://news.az/news/cuba-latest-havana-vows-no-concessions-as-un-security-council-to-convene-over-us-strikes"
+    },
+    {
+     "publisher": "10perc.hu, 2026. december 28.",
+     "url": "https://10perc.hu/hir/kulfold/2026/12/28/kina-oroszorszag-es-brazilia-is-elitelte-a-kuba-elleni-amerikai-tamadast"
+    },
+    {
+     "publisher": "Telex, 2026. december 28.",
+     "url": "https://telex.hu/belfold/2026/12/28/kulugyminiszterium-reakcio-egyesult-allamok-tamadas-kuba"
+    },
+    {
+     "publisher": "NPR, 2026. december 29.",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    },
+    {
+     "publisher": "PBS NewsHour, 2026. december 29.",
+     "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+    },
+    {
+     "publisher": "The Pioneer, 2026. december 29.",
+     "url": "https://dailypioneer.com/world/us-cuba-live-trump-says-cuba-is-ready-to-talk-after-us-strike-on-havana"
+    },
+    {
+     "publisher": "444, 2026. december 29.",
+     "url": "https://444.hu/2026/12/29/szlovakia-egyedulikent-nem-irta-ala-a-kuba-elleni-tamadast-biralo-unios-nyilatkozatot"
+    },
+    {
+     "publisher": "Telex, 2026. december 29.",
+     "url": "https://telex.hu/belfold/2026/12/29/a-kulugyminiszterium-15-magyarrol-tud-kubaban-a-nagykovetseg-felvette-veluk-a-kapcsolatot"
+    },
+    {
+     "publisher": "Magyar Hírlap, 2026. december 29.",
+     "url": "https://magyarhirlap.hu/europai-unio/20261229-magyarorszag-is-tamogatta-az-unios-kubai-nyilatkozatot"
+    }
+   ]
+  },
   {
    "id": "ukrajna",
    "name": "Orosz–ukrán háború",
