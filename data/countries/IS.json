@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IS",
- "generatedAt": "2026-12-29T10:00:36.918Z",
- "translatedAt": "2026-12-29T10:00:36.918Z",
+ "generatedAt": "2026-12-30T11:48:36.212Z",
+ "translatedAt": "2026-12-30T11:48:36.212Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -49,9 +49,70 @@
  "failed": [
   "is-dv",
   "is-icelandreview",
+  "is-reykjavikgrapevine",
   "is-icelandreviewnews"
  ],
  "stories": [
+  {
+   "id": "s-4f3df4245e",
+   "titleHu": "Nyugdíjpénztárak növelték részesedésüket a Kék Lagúnában",
+   "summaryHu": "Öt nyugdíjpénztár vásárolt további részesedést a Kék Lagúnában a tőzsdei bevezetés óta.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T11:10:58.000Z",
+   "reports": [
+    {
+     "outlet": "is-visir",
+     "title": "Fimm líf­eyris­sjóðir keypt í Bláa lóninu fyrir um milljarð eftir út­boðið",
+     "url": "https://www.visir.is/g/20262983874d/fimm-lifeyrissjodir-keypt-i-blaa-loninu-fyrir-um-milljard-eftir-utbodid",
+     "published": "2026-12-30T11:10:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8a5f4bf144",
+   "titleHu": "Új hatósági intézmény alakul Izlandon",
+   "summaryHu": "Matvælastofnun, Fiskistofa og Verðlagsstofa szűnnek meg, amikor a Stofnun atvinnuveganna nevű új intézmény átveszi a feladataikat január 1-jén.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T10:20:24.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Stofnun atvinnuveganna leysir þrjár stofnanir af hólmi",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-30-stofnun-atvinnuveganna-leysir-thrjar-stofnanir-af-holmi-497273/",
+     "published": "2026-12-30T10:20:24.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a5de73a074",
+   "titleHu": "Az izlandi bankok jövedelmezőségéről jelentés készült",
+   "summaryHu": "Az Európai Bankhatóság új jelentése szerint az izlandi bankok tőke- és likviditási helyzete erős az európai összehasonlításban.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T08:21:45.000Z",
+   "reports": [
+    {
+     "outlet": "is-visir",
+     "title": "Háir vextir skekkja myndina af arð­semi ís­lensku bankanna",
+     "url": "https://www.visir.is/g/20262983667d/hair-vextir-skekkja-myndina-af-ardsemi-islensku-bankanna",
+     "published": "2026-12-30T08:21:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-399097cc51",
+   "titleHu": "Béketárgyalások az operaénekesek ügyében",
+   "summaryHu": "Az újonnan alapított nemzeti opera operaénekeseinek bérvitája az állami békéltetőhöz került. A vita elsősorban a szabadúszó énekesek díjazását érinti.",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T14:23:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-heimildin",
+     "title": "Óperusöngvarar leita til ríkissáttasemjara",
+     "url": "https://heimildin.is/p8x3v/operusongvarar-leita-til-rikissattasemjara/?utm_medium=rss",
+     "published": "2026-12-29T14:23:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-a11ead7bcb",
    "titleHu": "Új alapítvány finanszírozza a gyermekek és fiatalok temetését Izlandon",
@@ -268,78 +329,6 @@
      "title": "Orkukapphlaupið á Bakka stendur sem hæst",
      "url": "https://www.ruv.is/frettir/innlent/2026-12-27-orkukapphlaupid-a-bakka-stendur-sem-haest-496810/",
      "published": "2026-12-27T18:25:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f7c880b3b0",
-   "titleHu": "Száz embert őrizetbe vettek a kormányellenes tüntetéseken Izraelben",
-   "summaryHu": "Az izraeli rendőrség közlése szerint száz embert tartóztattak le a Tel-Avivban kivirkadt zavargásokban, amelyek során harmincegy rendőr is megsérült.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T10:48:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-heimildin",
-     "title": "100 handteknir eftir mótmæli gegn ríkisstjórninni í Ísrael",
-     "url": "https://heimildin.is/fkvg9/100-handteknir-eftir-motmaeli-gegn-rikisstjorninni-i-israel/?utm_medium=rss",
-     "published": "2026-12-27T10:48:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9e23bc556e",
-   "titleHu": "Megeltek a lökösök a fővárosi rendőrségen",
-   "summaryHu": "Megteltek a rendőrségi fogdák a fővárosban az éjszakai műszak után. A rendőrség 92 esetet rögzített este öttől hajnali ötig.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-27T09:16:49.000Z",
-   "reports": [
-    {
-     "outlet": "is-dv",
-     "title": "Allar fangageymslur fullar eftir næturvaktina - Innbrotsþjófar reyndu að komast undan á hlaupum",
-     "url": "https://www.dv.is/frettir/2026/12/27/allar-fangageymslur-fullar-eftir-naeturvaktina-innbrotsthjofar-reyndu-ad-komast-undan-a-hlaupum",
-     "published": "2026-12-27T09:16:49.000Z"
-    },
-    {
-     "outlet": "is-visir",
-     "title": "Höfðu ekki erindi sem erfiði",
-     "url": "https://www.visir.is/g/20262982566d/hofdu-ekki-erindi-sem-erfidi",
-     "published": "2026-12-27T07:44:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b29b79f745",
-   "titleHu": "Hamis riasztás miatt vonult ki a fővárosi tűzoltóság",
-   "summaryHu": "A főváros mind a négy tűzoltóállomásáról riasztottak egységeket a Bústaðarvegur útjára lakástűz miatt. Tűz nem volt a helyszínen, a bejelentés hamisnak bizonyult.",
-   "topic": "Társadalom",
-   "latest": "2026-12-27T08:11:43.000Z",
-   "reports": [
-    {
-     "outlet": "is-visir",
-     "title": "„Graf­alvarlegt“ símaat til rann­sóknar",
-     "url": "https://www.visir.is/g/20262982568d/-grafalvarlegt-simaat-til-rannsoknar",
-     "published": "2026-12-27T08:11:43.000Z"
-    },
-    {
-     "outlet": "is-ruv",
-     "title": "Útkall á fjórar slökkvistöðvar í hæsta forgangi vegna símaats",
-     "url": "https://www.ruv.is/frettir/innlent/2026-12-26-utkall-a-fjorar-slokkvistodvar-i-haesta-forgangi-vegna-simaats-496975/",
-     "published": "2026-12-26T20:12:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9166acf027",
-   "titleHu": "Ipari területre törtek be Hafnarfjörður területén",
-   "summaryHu": "A rendőrök megérkezésekor futással próbáltak menekülni a betörők Hafnarfjörðurben. A hatóságok elfogták és fogdába zárták őket.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-27T07:15:57.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Brotist inn á iðnaðarsvæði í Hafnarfirði",
-     "url": "https://www.ruv.is/frettir/innlent/2026-12-27-brotist-inn-a-idnadarsvaedi-i-hafnarfirdi-496985/",
-     "published": "2026-12-27T07:15:57.000Z"
     }
    ]
   }

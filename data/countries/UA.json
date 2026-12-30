@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "UA",
- "generatedAt": "2026-12-29T10:00:36.918Z",
- "translatedAt": "2026-12-29T10:00:36.918Z",
+ "generatedAt": "2026-12-30T11:48:36.212Z",
+ "translatedAt": "2026-12-30T11:48:36.212Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -108,10 +108,129 @@
  ],
  "failed": [
   "ua-europaipravda",
-  "ua-karpatinfo",
-  "ua-karpataljama"
+  "ua-karpatinfo"
  ],
  "stories": [
+  {
+   "id": "s-375092eb16",
+   "titleHu": "Vádalkut hagyott jóvá a bíróság az Izmaili kikötő ügyében",
+   "summaryHu": "A Legfelsőbb Korrupcióellenes Bíróság jóváhagyta a vádalkukat, amelyeket a Specializált Korrupcióellenes Ügyészség ügyésze kötött az Izmaili tengeri kereskedelmi kikötő több mint harminc millió hrivnyás elsajonításának ügyében megvádolt három személlyel.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-30T11:47:42.000Z",
+   "reports": [
+    {
+     "outlet": "ua-interfaxukraine",
+     "title": "ВАКС затвердив угоди з трьома обвинуваченими у справі заволодіння понад 30 млн грн Ізмаїльського порту – САП",
+     "url": "https://interfax.com.ua/news/general/1259841.html",
+     "published": "2026-12-30T11:47:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4163a9bacb",
+   "titleHu": "Csökkentették az atomerőművek termelését az orosz támadások miatt",
+   "summaryHu": "Az ukrán atomerőművek kénytelenek voltak csökkenteni a villamosenergia-termelést az elektromos távvezetékek és alállomások orosz támadások miatti rongálódása következtében.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T11:42:18.000Z",
+   "reports": [
+    {
+     "outlet": "ua-interfaxukraine",
+     "title": "Зеленський – Макрону: через удари по лініях передачі довелося знизити, зокрема, генерацію АЕС",
+     "url": "https://interfax.com.ua/news/general/1259835.html",
+     "published": "2026-12-30T11:42:18.000Z"
+    },
+    {
+     "outlet": "ua-rbkukrajina",
+     "title": "Атаки РФ призвели до руйнування ліній передачі електрики і підстанцій, - Зеленський",
+     "url": "https://www.rbc.ua/rus/news/ataki-rf-prizveli-ruynuvannya-liniy-peredachi-1798630422.html",
+     "published": "2026-12-30T11:34:00.000Z"
+    },
+    {
+     "outlet": "ua-nv",
+     "title": "Через російську атаку українські АЕС знизили потужність генерації — Міненерго",
+     "url": "https://nv.ua/ukr/ukraine/events/aes-ukrajini-znizili-potuzhnist-masovani-udari-rf-po-energetici-ta-vimknennya-svitla-50672020.html",
+     "published": "2026-12-30T11:34:00.000Z"
+    },
+    {
+     "outlet": "ua-radioszvoboda",
+     "title": "Міненерго України: АЕС знизили потужність на тлі атаки РФ",
+     "url": "https://www.radiosvoboda.org/a/news-minenerho-ataka-rf-aes-ukrainy/33930659.html",
+     "published": "2026-12-30T10:14:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-bb850b7cbc",
+   "titleHu": "Meghosszabbították a katonai felszerelések behozatalának egyszerűsített rendjét",
+   "summaryHu": "A miniszteri kabinet 2027-ig meghosszabbította a drónok, irányzékok és egyéb katonai felszerelések behozatalának egyszerűsített eljárását.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T11:42:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-ukrinform",
+     "title": "Уряд продовжив на 2027 рік спрощений порядок ввезення військового обладнання",
+     "url": "https://www.ukrinform.ua/rubric-economy/4200301-urad-prodovziv-na-2027-rik-sprosenij-poradok-vvezenna-vijskovogo-obladnanna.html",
+     "published": "2026-12-30T11:42:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-85f70da528",
+   "titleHu": "Drón sértette meg Moldovák légterét",
+   "summaryHu": "Egy sugárhajtású pilóta nélküli repülőgép sértette meg Moldova légterét Ukrajna elleni orosz támadás közben, majd egy perc múlva elhagyta a területet.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-30T11:38:45.000Z",
+   "reports": [
+    {
+     "outlet": "ua-interfaxukraine",
+     "title": "Реактивний дрон порушив повітряний простір Молдови під час масованої атаки РФ на Україну",
+     "url": "https://interfax.com.ua/news/general/1259834.html",
+     "published": "2026-12-30T11:38:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0fbcb88911",
+   "titleHu": "Rakétákat és drónokat indított Oroszország Ukrajna ellen",
+   "summaryHu": "Az ukrán légvédelem harmincnyolc krizáló rakétát és két ballisztikus rakétát lőtt le az éjszaka folyamán, miközben Oroszország ötvenöt rakétát és háromszázötven drónt vetett be.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-30T11:38:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-nv",
+     "title": "Масований удар РФ. ППО збила майже всі крилаті ракети і дві із 15 балістичних — Повітряні сили",
+     "url": "https://nv.ua/ukr/ukraine/events/balistika-ataka-rf-na-ukrajinu-masovaniy-obstril-raketami-ta-dronami-znestrumleni-mista-50671983.html",
+     "published": "2026-12-30T11:38:00.000Z"
+    },
+    {
+     "outlet": "ua-ukrinformen",
+     "title": "Air defenses intercept 38 cruise missiles, two ballistic missiles, and 310 drones overnight",
+     "url": "https://www.ukrinform.net/rubric-ato/4200275-air-defenses-intercept-38-cruise-missiles-two-ballistic-missiles-and-310-drones-overnight.html",
+     "published": "2026-12-30T10:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-df4c255cbe",
+   "titleHu": "Lengyelországból érkező léggömböket észleltek Ukrajna felett",
+   "summaryHu": "Két léggömböt rögzítettek az ukrán légtérben, amelyek Lengyelország területéről repültek át.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-30T11:38:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-ukrainszkapravda",
+     "title": "ПС повідомили про дві повітряні кулі з території Польщі",
+     "url": "https://www.pravda.com.ua/news/2026/12/30/8070079/",
+     "published": "2026-12-30T11:36:00.000Z"
+    },
+    {
+     "outlet": "ua-lbua",
+     "title": "Повітряні сили: На заході України зафіксували ймовірно дві повітряні кулі з боку Польщі",
+     "url": "https://lb.ua/society/2026/12/30/792052_povitryani_sili_zahodi_ukrayini.html",
+     "published": "2026-12-30T11:38:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-be2340ab9c",
    "titleHu": "Andrij Szibiha válaszolt Oroszország követeléseire",
@@ -454,135 +573,6 @@
      "title": "Belgium Cites Engine Shortage in Ukraine F-16 Delays",
      "url": "https://www.kyivpost.com/post/94069",
      "published": "2026-12-27T15:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2775f01c3d",
-   "titleHu": "A G7 nagykövetei a ügyészségi reformokról egyeztettek",
-   "summaryHu": "A felek a függetlenség és a feddhetetlenség erősítéséről tárgyaltak a főügyészséggel.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-26T19:04:55.000Z",
-   "reports": [
-    {
-     "outlet": "ua-interfaxukraine",
-     "title": "Посли G7 обговорили з Офісом генпрокурора реформи прокуратури – заява",
-     "url": "https://interfax.com.ua/news/general/1258274.html",
-     "published": "2026-12-26T19:04:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a81fe78d72",
-   "titleHu": "Automatikusan módosul a katonai nyilvántartás a 25. életévüket betöltő férfiaknál 2027-ben",
-   "summaryHu": "Az érintettek automatikusan átkerülnek a katonai szolgálatra kötelezettek nyilvántartásába.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-26T19:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-karpataljama",
-     "title": "2027-ben is automatikusan módosul a katonai nyilvántartás a 25. életévüket betöltő férfiaknál",
-     "url": "https://karpatalja.ma/haboru/2027-ben-is-automatikusan-modosul-a-katonai-nyilvantartas-a-25-eletevuket-betolto-ferfiaknal/",
-     "published": "2026-12-26T19:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a1353768b0",
-   "titleHu": "Orosz katonák ezreinek segített elmenekülni egy orosz ellenzéki szervezet",
-   "summaryHu": "A Grigorij Szverdlin által alapított csoport csaknem négy ezer sorkatonának segített dezertálni.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-26T18:51:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-rbkukrajina",
-     "title": "Затятий ворог Путіна допомагає тисячам російських військових тікати з фронту",
-     "url": "https://www.rbc.ua/rus/news/zatyatiy-vorog-putina-dopomagae-tisyacham-1798302831.html",
-     "published": "2026-12-26T18:51:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-345cc1e2bc",
-   "titleHu": "Vasúti alállomásokat és hidakat ért találat a tűzszünet lejárta után",
-   "summaryHu": "Az Ukrzaliznicia vezetője szerint az orosz erők éjfél után csaptak le a vasúti infrastruktúrára.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T18:38:44.000Z",
-   "reports": [
-    {
-     "outlet": "ua-interfaxukraine",
-     "title": "Росіяни вдарили по трьох підстанціях і мостах залізниці після завершення перемир'я",
-     "url": "https://interfax.com.ua/news/general/1258268.html",
-     "published": "2026-12-26T18:38:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5f8861823e",
-   "titleHu": "Légitámadás ért egy lakóházat és egy üzletet a Rivnei régióban",
-   "summaryHu": "A december 26-i támadásban egy ember megsérült, és vezetékek is károsodtak.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-26T18:21:04.000Z",
-   "reports": [
-    {
-     "outlet": "ua-ukrinformen",
-     "title": "Russian air attack damages store and power lines, injures one in Rivne region",
-     "url": "https://www.ukrinform.net/rubric-ato/4199188-russian-air-attack-damages-store-and-power-lines-injures-one-in-rivne-region.html",
-     "published": "2026-12-26T18:09:00.000Z"
-    },
-    {
-     "outlet": "ua-zaxid",
-     "title": "Унаслідок ворожої атаки по Рівненщині пошкоджено магазин і будинок, є постраждала",
-     "url": "https://zaxid.net/zhitloviy_budinok_magazin_liniyi_elektroperedach_poshkodili_rosiyani_na_rivnenshhini_n1653046",
-     "published": "2026-12-26T18:21:04.000Z"
-    },
-    {
-     "outlet": "ua-ukrinform",
-     "title": "На Рівненщині через ворожу атаку постраждала людина, пошкоджений магазин та лінії електропередачі",
-     "url": "https://www.ukrinform.ua/rubric-regions/4199186-na-rivnensini-cerez-vorozu-ataku-postrazdala-ludina-poskodzenij-magazin-ta-linii-elektroperedaci.html",
-     "published": "2026-12-26T17:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a1d47d288c",
-   "titleHu": "Orosz dróntámadás ért egy raktárat Cserkaszkban",
-   "summaryHu": "A csapás következtében két férfi megsérült, tüzek keletkeztek, valamint megrongálódott az elektromos hálózat.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-26T18:16:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-ukrainskapravdaen",
-     "title": "Russians attack Cherkasy: two injured, fire breaks out – photos",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069550/",
-     "published": "2026-12-26T18:16:00.000Z"
-    },
-    {
-     "outlet": "ua-ukrainszkapravda",
-     "title": "Росіяни атакували Черкаси: двоє постраждалих, сталася пожежа",
-     "url": "https://www.pravda.com.ua/news/2026/12/26/8069550/",
-     "published": "2026-12-26T18:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f1af2ad1c5",
-   "titleHu": "Lezuhant drón darabjai okoztak tüzet Kijevben",
-   "summaryHu": "A törmelékek egy nem lakó jellegű épületre estek a Szolomjanszkij kerületben.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-26T17:58:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-ukrinformen",
-     "title": "Falling debris sparks fire at non-residential building in Kyiv’s Solomianskyi district",
-     "url": "https://www.ukrinform.net/rubric-ato/4199187-falling-debris-sparks-fire-at-nonresidential-building-in-kyivs-solomianskyi-district.html",
-     "published": "2026-12-26T17:58:00.000Z"
-    },
-    {
-     "outlet": "ua-ukrainskapravdaen",
-     "title": "Russian drone debris falls on building in Kyiv, causing fire",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069547/",
-     "published": "2026-12-26T17:44:00.000Z"
     }
    ]
   }
