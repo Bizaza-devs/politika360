@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LV",
- "generatedAt": "2026-12-29T02:21:51.166Z",
- "translatedAt": "2026-12-29T02:21:51.166Z",
+ "generatedAt": "2026-12-30T03:43:48.638Z",
+ "translatedAt": "2026-12-30T03:43:48.638Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,193 @@
    "url": "https://www.zz.lv"
   }
  ],
- "failed": [],
+ "failed": [
+  "lv-santa"
+ ],
  "stories": [
+  {
+   "id": "s-e482458f0a",
+   "titleHu": "Eljárást határoztak meg a jelgavais novadi iskolák számára légiveszély esetére",
+   "summaryHu": "A Jelgavai járási tanács jóváhagyta azt a rendet, amely meghatározza az intézményvezetők, a dolgozók és a tanulók feladatait a cellás sugárzású légiveszély-figyelmeztetés érkezésekor.",
+   "topic": "Társadalom",
+   "latest": "2026-12-30T03:08:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-zemgaleszinas",
+     "title": "Jelgavas novadā noteikta skolu rīcība gaisa apdraudējuma gadījumā",
+     "url": "https://zz.lv/vietejas-zinas/jelgavas-novada-noteikta-skolu-riciba-gaisa-apdraudejuma-gadijuma/",
+     "published": "2026-12-30T03:08:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-bdc44ebf61",
+   "titleHu": "A bíróság vizsgálja a Rigában tartott palesztinbarát tüntetés jelmondatait",
+   "summaryHu": "Egy német állampolgár arab nyelvű felirattal ellátott kendőt viselt az Esplanāde parkban rendezett megemlékezésen, amelyet a rendőrség úgy értelmezett, hogy \"Egész Jeruzsálem a miénk lesz\".",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T22:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-tvnet",
+     "title": "\"Visa Jeruzaleme būs mūsu.\" Tiesa vērtē Palestīnas atbalsta protestā Rīgā demonstrētos saukļus",
+     "url": "https://www.apollo.lv/8609285/visa-jeruzaleme-bus-musu-tiesa-verte-palestinas-atbalsta-protesta-riga-demonstretos-sauklus",
+     "published": "2026-12-29T22:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6158467741",
+   "titleHu": "Normunds Staņēvičs egészségügyi miniszter visszafizette a Harvardon folytatott tanulmányai költségeit",
+   "summaryHu": "A miniszter több mint 11 ezer eurót fizetett vissza a Rigai Keleti Klinikai Egyetemi Kórháznak az amerikai Harvard Business Schoolban elvégzett képzéséért.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-29T18:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-lsm",
+     "title": "Veselības ministrs Staņēvičs atmaksājis RAKUS mācību izdevumus Hārvārdā",
+     "url": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-veselibas-ministrs-stanevics-atmaksajis-rakus-macibu-izdevumus-harvarda.a678000/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2026-12-29T18:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-30e5691d65",
+   "titleHu": "Az egészségügyi miniszter éjjel-nappali gyógyszertárak biztosítását szorgalmazza a régiókban",
+   "summaryHu": "Normunds Staņēvičs egészségügyi miniszter szerint szükség van a huszonnégy órás gyógyszertári elérhetőségre a régiókban, és megállapodás hiányában törvénymódosítást kezdeményeznek.",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T18:19:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-lsm",
+     "title": "Veselības ministrs aicina nodrošināt diennakts aptieku pieejamību reģionos",
+     "url": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-veselibas-ministrs-aicina-nodrosinat-diennakts-aptieku-pieejamibu-regionos.a678006/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2026-12-29T18:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7e6fbeb32d",
+   "titleHu": "Az elektromos autók ingyenes parkolásának eltörlése csökkentheti a keresletet",
+   "summaryHu": "A Rigai önkormányzat tervezett módosításai megszüntetnék az elektromos autók ingyenes parkolását Órigában, és jelentősen korlátoznák a város többi részén is.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-29T15:58:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-diena",
+     "title": "Biedrība: Stāvvietu atvieglojumu atcelšana elektroauto Rīgā var mazināt pieprasījumu",
+     "url": "https://diena.lv/raksts/latvija/riga/biedriba-stavvietu-atvieglojumu-atcelsana-elektroauto-riga-var-mazinat-pieprasijumu?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2026-12-29T15:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1522d3906f",
+   "titleHu": "Gripajárvány kezdődött Lettországban",
+   "summaryHu": "A Betegségmegelőzési és Járványvédelmi Központ bejelentése szerint a múlt heti adatok a grippa aktivitásának hirtes emelkedését mutatják.",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T15:55:46.000Z",
+   "reports": [
+    {
+     "outlet": "lv-zemgaleszinas",
+     "title": "Latvijā sākusies gripas epidēmija",
+     "url": "https://zz.lv/vietejas-zinas/latvija-sakusies-gripas-epidemija-6/",
+     "published": "2026-12-29T15:55:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fe9bf00675",
+   "titleHu": "Megkezdődött a Norse Atlantic Airways Latvia likvidációja",
+   "summaryHu": "Elindult a norvég diszkont légitársaság lettországi leányvállalatának a felszámolási eljárása a Firmas.lv adatai szerint.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-29T14:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-dienasbizness",
+     "title": "Sākts aviokompānijas Norse Atlantic Airways Latvia likvidācijas process",
+     "url": "https://db.lv/zinas/sakts-aviokompanijas-inorse-atlantic-airways-latviai-likvidacijas-process",
+     "published": "2026-12-29T14:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-56318a7608",
+   "titleHu": "Német állampolgárt büntettek meg határőr megvesztegetési kísérletéért",
+   "summaryHu": "A terehovai határátkelőn a lett határőrök őrizetbe vettek egy német állampolgárt, aki 50 eurót ajánlott fel a sorban állás elkerüléséért.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T13:41:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-lsmen",
+     "title": "German citizen fined for attempted bribing of Latvian border guard",
+     "url": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2026-12-29T13:41:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e81c76d8e6",
+   "titleHu": "A Valsts robežsardze 40,4 millió eurót kap dronok beszerzésére",
+   "summaryHu": "Az Európai Bizottság jóváhagyta a Belügyminisztérium SkyShield elnevezésű projektjét. A pénzből drónokat és pretdrón rendszereket vásárolnak a határok védelmére.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-29T12:42:05.000Z",
+   "reports": [
+    {
+     "outlet": "lv-zemgaleszinas",
+     "title": "Robežsardzei piešķir 40,4 miljonus eiro dronu un pretdronu sistēmu iegādei",
+     "url": "https://zz.lv/vietejas-zinas/robezsardzei-pieskir-404-miljonus-eiro-dronu-un-pretdronu-sistemu-iegadei/",
+     "published": "2026-12-29T12:42:05.000Z"
+    },
+    {
+     "outlet": "lv-bnn",
+     "title": "Major investment in Latvia’s border security – State Border Guard allocated 40.4 million euros",
+     "url": "https://bnn-news.com/latvia/major-investment-in-latvia-s-border-security-state-border-guard-allocated-40-4-million-euros-uya5yg9",
+     "published": "2026-12-29T11:40:25.000Z"
+    },
+    {
+     "outlet": "lv-lsmen",
+     "title": "Drones and anti-drone systems to be bought for Latvia’s borders",
+     "url": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2026-12-29T11:53:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c97bb4041c",
+   "titleHu": "7,2 százalékkal nőttek a háztartások rendelkezésre álló jövedelmei tavaly",
+   "summaryHu": "A Központi Statisztikai Hivatal adatai szerint 2025-ben a háztartások rendelkezésre álló jövedelme 1018 eurót tett ki egy háztartás tagjára vetítve havonta, ami 68 eurós növekedést jelent.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-29T11:29:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-dienasbizness",
+     "title": "Latvijā mājsaimniecību rīcībā esošie ienākumi pērn pieauga par 7,2%",
+     "url": "https://db.lv/zinas/latvija-majsaimniecibu-riciba-esosie-ienakumi-pern-pieauga-par-72",
+     "published": "2026-12-29T11:01:00.000Z"
+    },
+    {
+     "outlet": "lv-lsmen",
+     "title": "Income gap narrows but at-risk-of-poverty rate rises in Latvia",
+     "url": "https://eng.lsm.lv/article/economy/economy/29.12.2026-income-gap-narrows-but-at-risk-of-poverty-rate-rises-in-latvia.a677942/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2026-12-29T11:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e1ec573985",
+   "titleHu": "Adatvédelmi incidens miatt vizsgálja az Impro ceļojumi ügynökséget az Adatvédelmi Állami Felügyelőség",
+   "summaryHu": "Az Adatvédelmi Állami Felügyelőség értékelni fogja az utazási iroda bejelentését a lehetséges személyes adatvédelmi jogsértésről.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T10:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-dienasbizness",
+     "title": "Papildināta -Datu valsts inspekcija vērtēs Impro ceļojumi datu incidentu",
+     "url": "https://db.lv/zinas/papildinata-datu-valsts-inspekcija-vertes-impro-celojumi-datu-incidentu",
+     "published": "2026-12-29T10:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-650760485c",
    "titleHu": "Tovább támogatják az ukrán menekülteket",
@@ -256,132 +441,6 @@
      "title": "15. Saeima sēdēs līdz šim pavadījusi vairāk nekā 44 stundas",
      "url": "https://www.tvnet.lv/8607970/15-saeima-sedes-lidz-sim-pavadijusi-vairak-neka-44-stundas",
      "published": "2026-12-27T15:53:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f16f727fb9",
-   "titleHu": "A Főügyészség vizsgálatot indított a Rail Baltica ügyében",
-   "summaryHu": "A Főügyészség vizsgálatot kezdett az állam nevében felvett lehetséges jogellenes pénzügyi kötelezettségek miatt a Rail Baltica projekttel kapcsolatban.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-26T19:06:11.000Z",
-   "reports": [
-    {
-     "outlet": "lv-pietiek",
-     "title": "„Rail Baltica”. Vai „Progresīvajiem” beidzot pienācis ilgi gaidītais brīdis?",
-     "url": "https://pietiek.com/raksti/",
-     "published": "2026-12-26T19:06:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d71e9f4201",
-   "titleHu": "Az önkormányzati finanszírozási modell módosítását javasolja a Pénzügyminisztérium",
-   "summaryHu": "A Pénzügyminisztérium javaslatot tesz az önkormányzatok pénzügyi kiegyenlítési modelljének megváltoztatására.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T18:11:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-lsm",
-     "title": "Piedāvā mainīt pašvaldību finanšu izlīdzināšanas modeli",
-     "url": "https://www.lsm.lv/raksts/zinas/ekonomika/26.12.2026-piedava-mainit-pasvaldibu-finansu-izlidzinasanas-modeli.a677639/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-26T18:11:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-eb510bd3eb",
-   "titleHu": "Még nem ismert az LMT és a Tet ügyében felértékelő tanácsadó ára",
-   "summaryHu": "Andris Kulbergs miniszterelnök nyilatkozata szerint még nem tudni, mennyibe kerül majd az a tanácsadó, akit a Lattelecom és a LMT egyesülési kérdéseivel foglalkozó munkacsoport mellé vonnak be.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T16:49:40.000Z",
-   "reports": [
-    {
-     "outlet": "lv-apollo",
-     "title": "Premjers nezina, cik izmaksās piesaistītais konsultants LMT un \"Tet\" jautājumā",
-     "url": "https://www.apollo.lv/8607689/premjers-nezina-cik-izmaksas-piesaistitais-konsultants-lmt-un-tet-jautajuma",
-     "published": "2026-12-26T15:52:22.000Z"
-    },
-    {
-     "outlet": "lv-delfi",
-     "title": "Kulbergs nezina, cik izmaksās piesaistītais konsultants LMT un \"Tet\" jautājumā",
-     "url": "https://www.delfi.lv/193/politics/120147836/kulbergs-nezina-cik-izmaksas-piesaistitais-konsultants-lmt-un-tet-jautajuma",
-     "published": "2026-12-26T15:28:39.000Z"
-    },
-    {
-     "outlet": "lv-la",
-     "title": "Kulbergs nezina, cik izmaksās konsultants LMT un “Tet” darījumam, bet sola – tas būs katra eiro vērts",
-     "url": "https://www.la.lv/kulbergs-nezina-cik-izmaksas-konsultants-lmt-un-tet-darijumam-bet-sola-tas-bus-katra-eiro-verts",
-     "published": "2026-12-26T16:49:40.000Z"
-    },
-    {
-     "outlet": "lv-tvnet",
-     "title": "Kulbergs nezina, cik izmaksās piesaistītais konsultants LMT un \"Tet\" jautājumā",
-     "url": "https://www.tvnet.lv/8607681/kulbergs-nezina-cik-izmaksas-piesaistitais-konsultants-lmt-un-tet-jautajuma",
-     "published": "2026-12-26T15:40:00.000Z"
-    },
-    {
-     "outlet": "lv-lsm",
-     "title": "Kulbergs nezina, cik izmaksās piesaistītais konsultants LMT un «Tet» jautājumā",
-     "url": "https://www.lsm.lv/raksts/zinas/ekonomika/26.12.2026-kulbergs-nezina-cik-izmaksas-piesaistitais-konsultants-lmt-un-tet-jautajuma.a677643/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-26T15:27:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7864648ac8",
-   "titleHu": "A pénzügyi stabilitás és a globális biztonság aggasztja a lettországi fiatalokat",
-   "summaryHu": "A jövővel kapcsolatos legnagyobb aggodalmak a lettországi fiatalok körében a pénzügyi stabilitáshoz, a foglalkoztatáshoz és a globális biztonsági helyzethez kötődnek az Oktatási és Tudományos Minisztérium által megrendelt felmérés szerint.",
-   "topic": "Társadalom",
-   "latest": "2026-12-26T16:47:26.000Z",
-   "reports": [
-    {
-     "outlet": "lv-delfi",
-     "title": "Jauniešus Latvijā visvairāk uztrauc finansiālā stabilitāte un drošība pasaulē, vēsta aptauja",
-     "url": "https://www.delfi.lv/193/politics/120147841/jauniesus-latvija-visvairak-uztrauc-finansiala-stabilitate-un-drosiba-pasaule-vesta-aptauja",
-     "published": "2026-12-26T16:47:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-eed40bbbfd",
-   "titleHu": "Hét ingatlant vallott be a saeimai képviselő",
-   "summaryHu": "Lauris Gruntmanis, a Saeima képviselője hét saját vagy közös tulajdonú ingatlant tüntetett fel hivatalbannépbe lépésekor benyújtott vagyonnyilatkozatában.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-26T16:47:21.000Z",
-   "reports": [
-    {
-     "outlet": "lv-apollo",
-     "title": "Deputāts Gruntmanis deklarējis septiņus nekustamos īpašumus",
-     "url": "https://www.apollo.lv/8607699/deputats-gruntmanis-deklarejis-septinus-nekustamos-ipasumus",
-     "published": "2026-12-26T16:36:04.000Z"
-    },
-    {
-     "outlet": "lv-jauns",
-     "title": "Saeimas deputāts Lauris Gruntmanis deklarējis septiņus nekustamos īpašumus",
-     "url": "https://jauns.lv/raksts/zinas/744150-saeimas-deputats-lauris-gruntmanis-deklarejis-septinus-nekustamos-ipasumus",
-     "published": "2026-12-26T16:47:21.000Z"
-    },
-    {
-     "outlet": "lv-tvnet",
-     "title": "AMATPERSONU DEKLARĀCIJAS ⟩ Deputāts Gruntmanis deklarējis septiņus nekustamos īpašumus",
-     "url": "https://www.tvnet.lv/8607697/amatpersonu-deklaracijas-deputats-gruntmanis-deklarejis-septinus-nekustamos-ipasumus",
-     "published": "2026-12-26T16:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-724cd65d0c",
-   "titleHu": "Új stratégiai kommunikációs vezetőt választottak az Állami Kancellárián",
-   "summaryHu": "Megválasztották az Állami Kancellária Stratégiai Kommunikációs és Koordinációs Departamentumának új vezetőjét.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-26T14:37:05.000Z",
-   "reports": [
-    {
-     "outlet": "lv-delfi",
-     "title": "Valsts kanceleja izraudzījusies jauno stratēģiskās komunikācijas vadītāju",
-     "url": "https://www.delfi.lv/193/politics/120147831/valsts-kanceleja-izraudzijusies-jauno-strategiskas-komunikacijas-vaditaju",
-     "published": "2026-12-26T14:37:05.000Z"
     }
    ]
   }
