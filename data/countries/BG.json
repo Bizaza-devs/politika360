@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-29T23:28:47.172Z",
- "translatedAt": "2026-12-29T23:28:47.172Z",
+ "generatedAt": "2026-12-30T19:29:26.443Z",
+ "translatedAt": "2026-12-30T19:29:26.443Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,9 +62,66 @@
   }
  ],
  "failed": [
+  "bg-dnes",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-ce38603fc7",
+   "titleHu": "Növekednek a pedagógusbérek",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T19:04:22.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Новите минимални заплати в образованието: 1230 евро за учител, 1498 - за директор",
+     "url": "https://www.dnevnik.bg/obrazovanie/2026/12/30/4996800_novite_minimalni_zaplati_v_obrazovanieto_1230_evro_za/?ref=rss",
+     "published": "2026-12-30T17:51:00.000Z"
+    },
+    {
+     "outlet": "bg-fakti",
+     "title": "Учителските заплати се увеличават със 7,5% от 1 януари",
+     "url": "https://fakti.bg/bulgaria/1116134-uchitelskite-zaplati-se-uvelichavat-sas-75-ot-1-anuari",
+     "published": "2026-12-30T19:04:22.000Z"
+    },
+    {
+     "outlet": "bg-vestibg",
+     "title": "Повишават със 7,5 процента учителските заплати от 1 януари",
+     "url": "https://www.vesti.bg/bulgaria/povishavat-sys-75-procenta-uchitelskite-zaplati-ot-1-ianuari-6280304",
+     "published": "2026-12-30T16:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fab58c080e",
+   "titleHu": "Nem szólalt fel a parlamentben Bojko Boriszov és Deljan Peevski",
+   "summaryHu": "Bojko Boriszov és Deljan Peevski egyetlen alkalommal sem szólalt fel a parlamenti tribünről az elmúlt hét hónapban.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T13:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Едно наум: Борисов и Пеевски не са казали и дума от трибуната на парламента за седем месеца",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/30/4996710_borisov_i_peevski_ne_sa_kazali_i_duma_ot_tribunata_na/?ref=rss",
+     "published": "2026-12-30T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dcedf5f817",
+   "titleHu": "Tűzoltórepülőket és drónokat vásárol a kormány",
+   "summaryHu": "A kabinet jóváhagyott 88 millió eurót hat új kétéltű tűzoltórepülőgép és felderítő-csapásmérő drón beszerzésére.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T12:19:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Кабинетът одобри 88 млн. евро за противопожарни самолети и разузнавателни дронове",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/30/4996700_kabinetut_odobri_88_mln_evro_za_protivopojarni/?ref=rss",
+     "published": "2026-12-30T12:19:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-58f9777860",
    "titleHu": "Bojko Boriszov jobb adóbehajtást kér a kormánytól",
@@ -157,8 +214,8 @@
   },
   {
    "id": "s-ac39a91ae0",
-   "titleHu": "Nőtt a halálos áldozatok száma a közlekedési balesetekben",
-   "summaryHu": "Az év elejétől december 28-ig 490 ember halt meg az utakon a belügyminisztérium előzetes adatai szerint.",
+   "titleHu": "Nőtt a halálos áldozatok száma az utakon",
+   "summaryHu": "December 28-ig 490 ember halt meg közúti balesetekben az év eleje óta. Ez 41-gyel több, mint a 2025-ös azonos időszakban.",
    "topic": "Társadalom",
    "latest": "2026-12-29T11:01:00.000Z",
    "reports": [
@@ -200,36 +257,6 @@
      "title": "Три тела в къща в Бургас: Разследващите работят по всички версии, няма задържани",
      "url": "https://www.dnes.bg/a/1-bulgaria/747343-tri-tela-v-kashta-v-burgas-razsledvashtite-rabotyat-po-vsichki-versii-nyama-zadarzhani",
      "published": "2026-12-28T19:39:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-92248f17a3",
-   "titleHu": "Mitrofanova: A magyar-orosz kapcsolatok történelmi mélyponton vannak",
-   "summaryHu": "A két ország kapcsolatai az egyik legnehezebb időszakukat élik.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T14:42:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnevnik",
-     "title": "Митрофанова: отношенията ни са на историческо дъно",
-     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/27/4996179_mitrofanova_otnosheniiata_ni_sa_na_istorichesko_duno/?ref=rss",
-     "published": "2026-12-27T14:42:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2d778f028b",
-   "titleHu": "A védelmi miniszter legalább ezer új katonát akar a hadseregbe",
-   "summaryHu": "Dimitar Stojanov Karlovóban jelentette be a tervezett létszámbővítést.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T11:39:27.000Z",
-   "reports": [
-    {
-     "outlet": "bg-offnews",
-     "title": "Министърът на отбраната иска да вкара поне още 1000 солдати в българската армия",
-     "url": "https://offnews.bg/obshtestvo/ministarat-na-otbranata-iska-da-vkara-pone-oshte-1000-soldati-v-balgar-881196.html",
-     "published": "2026-12-27T11:39:27.000Z"
     }
    ]
   }

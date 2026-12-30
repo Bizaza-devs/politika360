@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DK",
- "generatedAt": "2026-12-29T23:28:47.172Z",
- "translatedAt": "2026-12-29T23:28:47.172Z",
+ "generatedAt": "2026-12-30T19:29:26.443Z",
+ "translatedAt": "2026-12-30T19:29:26.443Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -73,6 +73,51 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-6a3dc6ebd2",
+   "titleHu": "Három afrikai ország tartozása miatt fizet Lars Løkke Rasmussen",
+   "summaryHu": "Három afrikai ország nem fizette vissza a tartozását, ezért Lars Løkke Rasmussennek csaknem 178 millió koronát kell kifizetnie. A Liberális Szövetség az egyetlen párt, amely a támogatás ellen szavazott, és leállítaná a kifizetéseket.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T18:52:36.000Z",
+   "reports": [
+    {
+     "outlet": "dk-ekstrabladet",
+     "title": "Vil lukke for Løkkes pengekasse",
+     "url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/383-millioner-paa-to-aar-la-vil-lukke-for-loekkes-pengekasse/11397880",
+     "published": "2026-12-30T18:52:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9baf011bc3",
+   "titleHu": "A kormány kitart a menedékkérőkkel kapcsolatos politika mellett",
+   "summaryHu": "A Moderaterne és a Radikale korábban kritizálta, hogy évi ötszáz alatt van a kvótamenekültek száma. Egy kormánypárti képviselő most kétszázat rendben lévőnek nevezett, a Radikale pedig törölte az álláspontját a honlapjáról.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T17:00:48.000Z",
+   "reports": [
+    {
+     "outlet": "dk-politiken",
+     "title": "Regeringen fastholder omstridt flygtningepolitik – parti har i al stilhed slettet deres politik fra hjemmesiden",
+     "url": "https://politiken.dk/danmark/politik/art11114876/Regeringen-fastholder-omstridt-flygtningepolitik-%E2%80%93-parti-har-i-al-stilhed-slettet-deres-politik-fra-hjemmesiden1",
+     "published": "2026-12-30T17:00:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7f160c11df",
+   "titleHu": "Öt könyvtárat zárnak be Bornholmon költségvetési hiány miatt",
+   "summaryHu": "Január elsejétől bezárják a könyvtárakat Gudhjemben, Svanekében, Aakirkebyben, Allingében és Hasléban, mivel a település ötvenmillió koronát spórol a kétezer-huszonhétes költségvetésen.",
+   "topic": "Társadalom",
+   "latest": "2026-12-30T15:04:08.000Z",
+   "reports": [
+    {
+     "outlet": "dk-cphpost",
+     "title": "Budget cuts force closure of five of Bornholm’s seven libraries",
+     "url": "https://cphpost.dk/2026-12-30/news/round-up/budget-cuts-force-closure-of-five-of-bornholms-seven-libraries/",
+     "published": "2026-12-30T15:04:08.000Z"
+    }
+   ]
+  },
   {
    "id": "s-695dcddad2",
    "titleHu": "Meghalt egy negyvenes éveiben járó férfi egy nyugat-sjællandi balesetben",
@@ -235,78 +280,6 @@
      "title": "Hver ulv kan ende med at koste skatteyderne en million kroner i hegn",
      "url": "https://www.dr.dk/nyheder/politik/hver-ulv-kan-ende-med-koste-skatteyderne-en-million-kroner-i-hegn",
      "published": "2026-12-28T08:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6e18c553bc",
-   "titleHu": "Kritika érte Zenia Stampe kulturminisztert a közösségi oldali bejegyzései miatt",
-   "summaryHu": "Professzori értékelés szerint a kulturminiszter saját Facebook-bejegyzéseire is vonatkozhatnak azok a szabályok, amelyeket maga akar bevezetni. Egy parlamenti képviselő bizottsági ülésre hívná be a minisztert.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T17:13:02.000Z",
-   "reports": [
-    {
-     "outlet": "dk-dr",
-     "title": "Kulturminister Zenia Stampe kritiseres for at skrive usandt på Facebook",
-     "url": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook",
-     "published": "2026-12-27T17:13:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8a6206ec15",
-   "titleHu": "A motionsfradrag bevezetése plusz munkaerőt igényel a Skattestyrelsenél",
-   "summaryHu": "A kormány motionsfradrága extra erőforrásokat követel a Skattestyrelsenektől, amely vikarokat is alkalmaz.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-27T13:02:03.000Z",
-   "reports": [
-    {
-     "outlet": "dk-politiken",
-     "title": "Motionsfradrag kræver to årsværk",
-     "url": "https://politiken.dk/danmark/art11112841/Motionsfradrag-kr%C3%A6ver-to-%C3%A5rsv%C3%A6rk",
-     "published": "2026-12-27T13:02:03.000Z"
-    },
-    {
-     "outlet": "dk-borsen",
-     "title": "Motionsfradrag koster Skattestyrelsen to årsværk",
-     "url": "https://borsen.dk/nyheder/politik/motionsfradrag-koster-skattestyrelsen-to-arsvaerk",
-     "published": "2026-12-27T12:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fe9d34c41c",
-   "titleHu": "A Fødevarestyrelsen dolgozói bírálják a hivatal kezelését a Danish Agro-ügyben",
-   "summaryHu": "A Fødevarestyrelsen alkalmazottai független vizsgálatot követelnek a hivatal Danish Agro-ügyben nyújtott kezeléséről, mivel a jelenlegi vizsgálat elégtelen.",
-   "topic": "Társadalom",
-   "latest": "2026-12-27T12:25:41.000Z",
-   "reports": [
-    {
-     "outlet": "dk-politiken",
-     "title": "»Der er en kultur, hvor man vægter hensynet til de store virksomheder højere end fødevaresikkerheden«",
-     "url": "https://politiken.dk/danmark/art11112497/%C2%BBDer-er-en-kultur-hvor-man-v%C3%A6gter-hensynet-til-de-store-virksomheder-h%C3%B8jere-end-f%C3%B8devaresikkerheden%C2%AB",
-     "published": "2026-12-27T12:25:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f866d5151b",
-   "titleHu": "Jens-Frederik Nielsen négyszer visszautasította Donald Trumpot",
-   "summaryHu": "Grönland kormányfője négyszer utasította el, hogy beszéljen az Amerikai Egyesült Államok elnökével a feszült helyzetben.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T10:31:47.000Z",
-   "reports": [
-    {
-     "outlet": "dk-borsen",
-     "title": "Grønlands regeringsleder har afvist Trump fire gange",
-     "url": "https://borsen.dk/nyheder/politik/gronlands-regeringsleder-har-afvist-trump-fire-gange",
-     "published": "2026-12-27T10:31:47.000Z"
-    },
-    {
-     "outlet": "dk-politiken",
-     "title": "Jens-Frederik Nielsen: Jeg har afvist samtale med Trump fire gange",
-     "url": "https://politiken.dk/internationalt/art11082299/Jens-Frederik-Nielsen-Jeg-har-afvist-samtale-med-Trump-fire-gange",
-     "published": "2026-12-27T09:38:37.000Z"
     }
    ]
   }
