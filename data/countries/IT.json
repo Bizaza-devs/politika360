@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IT",
- "generatedAt": "2026-12-29T02:21:51.166Z",
- "translatedAt": "2026-12-29T02:21:51.166Z",
+ "generatedAt": "2026-12-29T23:28:47.172Z",
+ "translatedAt": "2026-12-29T23:28:47.172Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -88,6 +88,136 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-16b45dea3c",
+   "titleHu": "A szenátus bizalmi szavazással elfogadta a 2027-es költségvetési törvényt",
+   "topic": "Belpolitika",
+   "latest": "2026-12-29T22:10:29.000Z",
+   "reports": [
+    {
+     "outlet": "it-agi",
+     "title": "Scontro tra Meloni e Renzi sulla manovra. La premier: \"Tagli alla Sanità? Falso\"",
+     "url": "https://www.agi.it/politica/news/2026-12-29/manovra-meloni-renzi-40715354/",
+     "published": "2026-12-29T15:05:23.000Z"
+    },
+    {
+     "outlet": "it-corriere",
+     "title": "Le scintille in Aula per la Manovra: Giorgetti scuote la testa e scherza sui contanti",
+     "url": "https://roma.corriere.it/notizie/politica/26_dicembre_29/le-scintille-in-aula-per-la-manovra-giorgetti-scuote-la-testa-e-scherza-sui-contanti-822d84c3-dbc3-46a4-a839-32f8ea389xlk.shtml",
+     "published": "2026-12-29T22:10:29.000Z"
+    },
+    {
+     "outlet": "it-rainews",
+     "title": "Tutte le misure della Manovra 2027. Dalla pensione a 64 anni al taglio Irpef",
+     "url": "https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-2027-dalla-pensione-a-64-anni-al-taglio-irpef-103bd647-abe3-4767-9852-7957557dc1c1.html",
+     "published": "2026-12-29T16:19:00.000Z"
+    },
+    {
+     "outlet": "it-ilpost",
+     "title": "La legge di bilancio è stata approvata definitivamente",
+     "url": "https://www.ilpost.it/2026/12/29/legge-bilancio-2027-approvata-senato/",
+     "published": "2026-12-29T13:13:55.000Z"
+    },
+    {
+     "outlet": "it-linkiesta",
+     "title": "Il Senato voterà la legge di bilancio 2027 senza aver avuto il tempo di esaminarla",
+     "url": "https://www.linkiesta.it/2026/12/senato-legge-bilancio-2027-tempo/",
+     "published": "2026-12-29T07:14:50.000Z"
+    },
+    {
+     "outlet": "it-ansa",
+     "title": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
+     "published": "2026-12-29T17:55:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9796075f3b",
+   "titleHu": "Összecsapások volt Vicenzában a kubai amerikai bázis előtti tüntetésen",
+   "summaryHu": "Tűzijátékokat, petárdákat és füstbombákat dobtak az amerikai Ederle bázis bejáratához a tüntetők Vicenzában.",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T20:13:19.000Z",
+   "reports": [
+    {
+     "outlet": "it-fatto",
+     "title": "Idranti contro la manifestazione per Cuba davanti alla base Usa di Vicenza. Fuochi d’artificio sulla Ederle",
+     "url": "https://www.ilfattoquotidiano.it/2026/12/29/manifestazione-cuba-vicenza-base-ederle-notizie/8615652/",
+     "published": "2026-12-29T20:13:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-42a85dabbb",
+   "titleHu": "Holtan találtak egy fiatal nőt Bologna központjában",
+   "summaryHu": "Egy részben megégett holttestű fiatal nőt találtak egy San Vitale utcai lakásban Bolognában. Az ügyészség gyilkosság miatt nyomoz.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T19:30:04.000Z",
+   "reports": [
+    {
+     "outlet": "it-askanews",
+     "title": "Bologna, trovata morta giovane donna. Il corpo in parte carbonizzato",
+     "url": "https://askanews.it/2026/12/29/bologna-trovata-morta-giovane-donna-il-corpo-in-parte-carbonizzato/",
+     "published": "2026-12-29T19:30:04.000Z"
+    },
+    {
+     "outlet": "it-fatto",
+     "title": "Giovane donna trovata morta in un appartamento a Bologna: ipotesi omicidio. Una parte del corpo è carbonizzata",
+     "url": "https://www.ilfattoquotidiano.it/2026/12/29/omicidio-bologna-donna-morta-notizie/8615614/",
+     "published": "2026-12-29T19:03:34.000Z"
+    },
+    {
+     "outlet": "it-today",
+     "title": "Bologna, ragazza trovata morta in casa con il volto tumefatto e il corpo parzialmente carbonizzato",
+     "url": "https://www.today.it/cronaca/bologna-ragazza-trovata-morta-casa.html",
+     "published": "2026-12-29T18:43:10.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a2667111d9",
+   "titleHu": "A minisztertanács jóváhagyta az ukrajnai fegyverszállításokról szóló rendeletet",
+   "topic": "Külpolitika",
+   "latest": "2026-12-29T17:50:50.000Z",
+   "reports": [
+    {
+     "outlet": "it-ilpost",
+     "title": "Il governo ha approvato il decreto sulle armi all’Ucraina, con un nuovo compromesso",
+     "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/",
+     "published": "2026-12-29T13:41:33.000Z"
+    },
+    {
+     "outlet": "it-sole24ore",
+     "title": "Ucraina, via libera al nuovo decreto aiuti. Salvini: c’è l’impegno di Meloni a non inviare nuove armi entro fine legislatura",
+     "url": "https://www.ilsole24ore.com/art/ucraina-via-libera-nuovo-decreto-aiuti-salvini-c-e-l-impegno-meloni-non-inviare-nuove-armi-entro-fine-legislatura-AJxSBqzC",
+     "published": "2026-12-29T13:16:00.000Z"
+    },
+    {
+     "outlet": "it-linkiesta",
+     "title": "Meloni tratta con Salvini per prorogare gli aiuti all’Ucraina senza inviare nuove armi",
+     "url": "https://www.linkiesta.it/2026/12/decreto-ucraina-aiuti-militari-meloni-salvini/",
+     "published": "2026-12-29T06:59:15.000Z"
+    },
+    {
+     "outlet": "it-repubblica",
+     "title": "Sì al decreto Kiev, Salvini resta fuori dal Cdm: \"Niente armi fino al voto, promessa di Meloni\"",
+     "url": "https://www.repubblica.it/politica/2026/12/29/news/decreto_armi_ucraina_salvini_fuori_dal_cdm-425833683/?rss",
+     "published": "2026-12-29T16:38:06.000Z"
+    },
+    {
+     "outlet": "it-adnkronos",
+     "title": "Ucraina, dal Cdm ok al decreto con proroga degli aiuti a Kiev",
+     "url": "https://www.adnkronos.com/politica/ucraina-cdm-ok-aiuti-kiev_6SB2H8LvJBdjHwqRHn5Yyk",
+     "published": "2026-12-29T13:24:00.000Z"
+    },
+    {
+     "outlet": "it-ansa",
+     "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+     "published": "2026-12-29T17:50:50.000Z"
+    }
+   ]
+  },
   {
    "id": "s-3cd455d3a4",
    "titleHu": "A kormány bizalmat szavazott a költségvetésről a Szenátusban",
@@ -250,131 +380,6 @@
      "title": "Una legge per inserire nei programmi il costo delle promesse elettorali: inedito asse FdI-Azione-Pd",
      "url": "https://www.repubblica.it/politica/2026/12/27/news/legge_costo_proposte_elettorali_programma_fdi_azione_pd_garavaglia-425828237/?rss",
      "published": "2026-12-27T10:34:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-29b2712fad",
-   "titleHu": "Az iskolai tankönyvek árengedményét 2028-ra halasztották",
-   "summaryHu": "A digitális könyvek kedvezményét a Milleproroghe rendeletbe illesztett módosítással halasztották el, hogy elkerüljék a frakciók vitáit.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-26T19:02:07.000Z",
-   "reports": [
-    {
-     "outlet": "it-repubblica",
-     "title": "Libri digitali, vittoria dei Berlusconi: per le scuole lo sconto slitta al 2028",
-     "url": "https://www.repubblica.it/politica/2026/12/26/news/scuole_sconto_slitta_2028_libri_digitali_vittoria_berlusconi-425827337/?rss",
-     "published": "2026-12-26T19:02:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-faecab5628",
-   "titleHu": "Két egyiptomi férfit fogtak el a római Termini állomásnál történt késelés miatt",
-   "summaryHu": "A 28 és 30 éves gyanúsított ügye a hatóságok előtt van egy 19 éves diák kirablása és megsebesítése ügyében.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-26T18:38:22.000Z",
-   "reports": [
-    {
-     "outlet": "it-open",
-     "title": "Roma, 19enne accoltellato e rapinato con la fidanzata davanti alla stazione Termini: fermati due giovani",
-     "url": "https://www.open.online/2026/12/26/roma-termini-10enne-rapina-accoltellamento/",
-     "published": "2026-12-26T18:38:22.000Z"
-    },
-    {
-     "outlet": "it-secolo",
-     "title": "Aggressione a Termini, fermati due uomini per l’accoltellamento dello studente 19enne: uno ha precedenti",
-     "url": "https://www.secoloditalia.it/2026/12/aggressione-a-termini-fermati-due-uomini-per-laccoltellamento-dello-studente-19enne-uno-ha-precedenti/",
-     "published": "2026-12-26T18:12:56.000Z"
-    },
-    {
-     "outlet": "it-domani",
-     "title": "Roma, ricoverato in codice rosso lo studente 19enne rapinato e accoltellato vicino Termini",
-     "url": "https://www.editorialedomani.it/fatti/roma-termini-rapinato-accoltellato-giovane-19enne-sk1h32gg",
-     "published": "2026-12-26T16:35:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8f6b881f21",
-   "titleHu": "Börtönben maradt a Pescara közelében meggyilkolt lány apja",
-   "summaryHu": "A 22 éves Fatiha El Haouzit több késszúrással ölték meg Città Sant'Angélóban, az apja letartóztatását a bíróság jóváhagyta.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-26T18:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "it-today",
-     "title": "Fatiha è stata uccisa con 10 coltellate: \"Colpita con accanimento\". Il gip: \"Il padre voleva assoggettarla\", convalidato l'arresto",
-     "url": "https://www.today.it/cronaca/autopsia-fatiha-uccisa-padre-10-coltellate.html",
-     "published": "2026-12-26T18:30:00.000Z"
-    },
-    {
-     "outlet": "it-open",
-     "title": "«Fatiha El Haouzi colpita con accanimento», l’autopsia sulla 22enne. Il gip conferma il carcere per il padre: «Voleva assoggettarla perché donna»",
-     "url": "https://www.open.online/2026/12/26/femminicidio-fatiha-el-haouzi-autopsia-fermo-convalidato-padre/",
-     "published": "2026-12-26T17:41:18.000Z"
-    },
-    {
-     "outlet": "it-secolo",
-     "title": "Fatiha massacrata a coltellate dal padre, l’autopsia choc. Il gip: «Voleva dominarla perché donna»",
-     "url": "https://www.secoloditalia.it/2026/12/fatiha-massacrata-a-coltellate-dal-padre-lautopsia-choc-il-gip-voleva-dominarla-perche-donna/",
-     "published": "2026-12-26T17:02:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ebe575a2e2",
-   "titleHu": "Az Olasz Társadalmi Mozgalom alapításáról emlékezett meg a szenátus elnöke",
-   "summaryHu": "Ignazio La Russa közösségi oldalán osztott meg egy emlékvignettát a szervezet megalakulásának évfordulóján.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-26T18:29:57.000Z",
-   "reports": [
-    {
-     "outlet": "it-ansa",
-     "title": "La Russa ricorda la fondazione del Msi: 'Una storia meravigliosa'",
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html",
-     "published": "2026-12-26T14:16:42.000Z"
-    },
-    {
-     "outlet": "it-secolo",
-     "title": "80 anni del Msi, De Corato replica al dem Sensi: «Orgogliosi della nostra storia. E voi del Pci?»",
-     "url": "https://www.secoloditalia.it/2026/12/80-anni-del-msi-de-corato-replica-al-dem-sensi-orgogliosi-della-nostra-storia-e-voi-del-pci/",
-     "published": "2026-12-26T18:29:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3becbb278c",
-   "titleHu": "A hazai filmek vezetik a karácsonyi jegypénztárak listáját",
-   "topic": "Társadalom",
-   "latest": "2026-12-26T16:16:23.000Z",
-   "reports": [
-    {
-     "outlet": "it-secolo",
-     "title": "Box office, “Bentornati al Sud” è il film più visto di Natale: Bisio e Siani e la risata made in Italy battono Avengers e woke in salsa kolossal",
-     "url": "https://www.secoloditalia.it/2026/12/box-office-bentornati-al-sud-e-il-film-piu-visto-di-natale-bisio-e-siani-e-la-risata-made-in-italy-battono-avengers-e-woke-in-salsa-kolossal/",
-     "published": "2026-12-26T14:00:58.000Z"
-    },
-    {
-     "outlet": "it-fatto",
-     "title": "Bentornati al Sud sbanca al box office di Natale: Bisio e Siani conquistano il primo posto con oltre 2,1 milioni",
-     "url": "https://www.ilfattoquotidiano.it/2026/12/26/bentornati-al-sud-box-office-natale-notizie/8613258/",
-     "published": "2026-12-26T16:16:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fdd7b4657c",
-   "titleHu": "Petardák robbanása miatt vesztette el a kezét egy fiú Nápoly közelében",
-   "summaryHu": "A 13 éves fiatal karácsony napján sérült meg Tufinóban, amikor földről felvett egy pirotechnikai eszközt.",
-   "topic": "Társadalom",
-   "latest": "2026-12-26T13:41:00.000Z",
-   "reports": [
-    {
-     "outlet": "it-today",
-     "title": "Raccoglie un petardo da terra, poi l'esplosione: ragazzino di 13 anni perde una mano",
-     "url": "https://www.today.it/citta/raccoglie-petardo-esplode-perde-mano-13-anni-tufino.html",
-     "published": "2026-12-26T13:41:00.000Z"
     }
    ]
   }

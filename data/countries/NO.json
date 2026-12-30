@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NO",
- "generatedAt": "2026-12-28T08:00:21.319Z",
- "translatedAt": "2026-12-28T08:00:21.319Z",
+ "generatedAt": "2026-12-29T10:00:36.918Z",
+ "translatedAt": "2026-12-29T10:00:36.918Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,203 @@
    "url": "https://www.thelocal.no"
   }
  ],
- "failed": [],
+ "failed": [
+  "no-e24",
+  "no-thelocalnorway"
+ ],
  "stories": [
+  {
+   "id": "s-8067ed494d",
+   "titleHu": "Egyéves gyermek halt meg Rogalandban, egy embert gyanúsítanak",
+   "summaryHu": "Egy egyéves gyermek meghalt egy stavangeri kórházban egy rogalandi esemény után. A rendőrség gyanúsítottként hallgatott ki egy embert.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T09:58:04.000Z",
+   "reports": [
+    {
+     "outlet": "no-stavangeraftenblad",
+     "title": "NRK: Ettåring døde – en person er siktet",
+     "url": "https://www.aftenbladet.no/lokalt/i/r8WxK3/nrk-ettaaring-doede-en-person-er-siktet?utm_medium=rss",
+     "published": "2026-12-29T09:58:04.000Z"
+    },
+    {
+     "outlet": "no-nettavisen",
+     "title": "Én siktet etter at ettåring døde i Rogaland",
+     "url": "https://www.nettavisen.no/nyheter/nrk-n-siktet-etter-at-ettaring-dode-i-rogaland/s/80-95-374197",
+     "published": "2026-12-29T09:56:46.000Z"
+    },
+    {
+     "outlet": "no-aftenposten",
+     "title": "NRK: Én siktet etter at ettåring døde i Rogaland",
+     "url": "https://www.aftenposten.no/norge/i/3B6AgA/nrk-en-siktet-etter-at-ettaaring-doede-i-rogaland?utm_medium=rss",
+     "published": "2026-12-29T09:56:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-87908b6a36",
+   "titleHu": "Három embert gyanúsítanak prostituáltak kirablásával Kristiansandban",
+   "summaryHu": "Három személyt gyanúsítanak két külföldi prostituált kirablásával Kristiansandban. Az egyik gyanúsított 18 év alatti.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T09:55:10.000Z",
+   "reports": [
+    {
+     "outlet": "no-nettavisen",
+     "title": "Tre siktet for ran av prostituerte i Kristiansand",
+     "url": "https://www.nettavisen.no/nyheter/tre-siktet-for-ran-av-prostituerte-i-kristiansand/s/80-95-374128",
+     "published": "2026-12-29T09:55:10.000Z"
+    },
+    {
+     "outlet": "no-aftenposten",
+     "title": "Tre siktet for ran av prostituerte i Kristiansand",
+     "url": "https://www.aftenposten.no/norge/i/aGWz0E/tre-siktet-for-ran-av-prostituerte-i-kristiansand?utm_medium=rss",
+     "published": "2026-12-29T09:42:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1472f3681a",
+   "titleHu": "Közel 100 milliárd koronát költöttek új autókra Norvégiában az idén",
+   "summaryHu": "Soha korábban nem adtak el ennyi új személyautót egy év alatt Norvégiában. A vásárlók összesen közel 100 milliárd koronát költöttek ezekre.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-29T09:42:28.000Z",
+   "reports": [
+    {
+     "outlet": "no-nettavisen",
+     "title": "Nordmenn har brukt nesten 100 milliarder på nye biler i år",
+     "url": "https://www.nettavisen.no/nyheter/nordmenn-har-brukt-nesten-100-milliarder-pa-nye-biler-i-ar/s/80-95-374053",
+     "published": "2026-12-29T09:42:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-54303dca9e",
+   "titleHu": "Norvégia elítéli az Egyesült Államok kubai támadását",
+   "summaryHu": "A norvég kormány közölte, hogy nem támogatja az Egyesült Államok Kuba elleni éjszakai támadását. A parlamenti ellenzék vezetői szintén elutasítják a katonai akciót.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-29T09:07:18.000Z",
+   "reports": [
+    {
+     "outlet": "no-newsinenglish",
+     "title": "Norway blasts US attack on Cuba",
+     "url": "https://www.newsinenglish.no/2026/12/28/norway-blasts-us-attack-on-cuba/",
+     "published": "2026-12-28T18:31:06.000Z"
+    },
+    {
+     "outlet": "no-tv2",
+     "title": "Fordømmer USAs angrep på Cuba",
+     "url": "https://www.tv2.no/a/19570327",
+     "published": "2026-12-29T05:37:07.000Z"
+    },
+    {
+     "outlet": "no-klassekampen",
+     "title": "Ber Barth Eide mekle mellom USA og Cuba",
+     "url": "https://klassekampen.no/artikkel/2026-12-29/ber-barth-eide-mekle-mellom-usa-og-cuba",
+     "published": "2026-12-28T23:01:00.000Z"
+    },
+    {
+     "outlet": "no-aftenposten",
+     "title": "Miliband: – Kan ikke støtte USAs angrep mot Cuba",
+     "url": "https://www.aftenposten.no/verden/i/4EzpvE/miliband-kan-ikke-stoette-usas-angrep-mot-cuba?utm_medium=rss",
+     "published": "2026-12-29T09:07:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b8840e70f4",
+   "titleHu": "Norvégiába kérné átszállítását a brit bíróság által elítélt 19 éves",
+   "summaryHu": "Az októberben Nagy-Britanniában gyilkossági összekeverés miatt elítélt 19 éves norvég állampolgár ügyvédje útján kérelmezte, hogy büntetéséből a hátralévő időt Norvégiában tölthesse le.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-29T07:58:28.000Z",
+   "reports": [
+    {
+     "outlet": "no-document",
+     "title": "Johannes Natland søker overføring til Norge",
+     "url": "https://www.document.no/2026/12/29/johannes-natland-soker-overforing-til-norge",
+     "published": "2026-12-29T07:58:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3945473ec8",
+   "titleHu": "Bevonják a patkánymérget a magánszemélyektől Norvégiában",
+   "summaryHu": "Nyáron betiltották a patkányméreg árusítását, pénntől kezdve pedig a magánszemélyek sem használhatják azt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-29T07:19:51.000Z",
+   "reports": [
+    {
+     "outlet": "no-bergenstidende",
+     "title": "Slutt på musegift for landets hus- og hytteeiere",
+     "url": "https://www.bt.no/innenriks/i/0v4RQ6/slutt-paa-musegift-for-landets-hus-og-hytteeiere?utm_medium=rss",
+     "published": "2026-12-29T06:59:29.000Z"
+    },
+    {
+     "outlet": "no-document",
+     "title": "Slutt på musegift for landets hus- og hytteeiere",
+     "url": "https://www.document.no/2026/12/29/slutt-pa-musegift-for-landets-hus-og-hytteeiere",
+     "published": "2026-12-29T07:19:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2282295637",
+   "titleHu": "Nem kényszerít összevonásokat a norvég egészségügyi miniszter",
+   "summaryHu": "Jan Christian Vestre egészségügyi miniszter nem akarja kikényszeríteni a önkormányzatok egyesülését az egészségügyi reform keretében.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-29T06:30:50.000Z",
+   "reports": [
+    {
+     "outlet": "no-stavangeraftenblad",
+     "title": "Vestre åpner for helsereform uten å endre kommunekartet",
+     "url": "https://www.aftenbladet.no/lokalt/i/oM6rWW/vestre-aapner-for-helsereform-uten-aa-endre-kommunekartet?utm_medium=rss",
+     "published": "2026-12-29T06:30:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-14b35065d6",
+   "titleHu": "Adóegyezésre törekszik a norvég pénzügyminiszter",
+   "summaryHu": "Jens Stoltenberg pénzügyminiszter folytatja a munkát az ellenzékkel kötendő adóegyezés érdekében. Az őszi költségvetési javaslat már tartalmazott adócsökkentéseket az 1,2 millió korona feletti jövedelműek számára is.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-28T23:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "no-klassekampen",
+     "title": "Skatteforlik",
+     "url": "https://klassekampen.no/artikkel/2026-12-29/leder4",
+     "published": "2026-12-28T23:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c79e610062",
+   "titleHu": "A klímaváltozás miatt zsugorodik a norvég őz",
+   "summaryHu": "A melegebb klíma évente fél kilóval csökkenti a norvégiai őzek testtömegét. Ezt norvég biológusok friss kutatása mutatja ki.",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T23:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "no-klassekampen",
+     "title": "Klimaendringer krymper norsk elg",
+     "url": "https://klassekampen.no/artikkel/2026-12-29/klimaendringer-krymper-norsk-elg",
+     "published": "2026-12-28T23:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2dfedb770b",
+   "titleHu": "Három jogszabálysértést tárt fel az állami felügyelet egy ügyben",
+   "summaryHu": "A szülők régóta bírálták fiuk ellátását, a Statsforvalteren pedig három jogszabálysértést talált az ügyben.",
+   "topic": "Társadalom",
+   "latest": "2026-12-28T19:06:18.000Z",
+   "reports": [
+    {
+     "outlet": "no-tv2",
+     "title": "Kjemper for sønnens framtid: – Man føler seg hjelpeløs",
+     "url": "https://www.tv2.no/a/19475758",
+     "published": "2026-12-28T19:06:18.000Z"
+    }
+   ]
+  },
   {
    "id": "s-62db25c268",
    "titleHu": "Lakóépület omlott össze Németországban",
@@ -169,63 +364,6 @@
      "title": "Hizbollah bekrefter at gruppens militære stabssjef er drept i israelsk angrep",
      "url": "https://www.aftenposten.no/verden/i/ezPgeR/hizbollah-bekrefter-at-gruppens-militaere-stabssjef-er-drept-i-israelsk-angrep?utm_medium=rss",
      "published": "2026-12-27T06:03:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-90f1e9cd99",
-   "titleHu": "Meghalt egy ember egy lakástűzben Møre og Romsdalban",
-   "summaryHu": "Halálos tüzet regisztráltak egy többlakásos épületben Hustadvika településen. A rendőrség tájékoztatása szerint a hozzátartozókat értesítették.",
-   "topic": "Társadalom",
-   "latest": "2026-12-26T05:55:20.000Z",
-   "reports": [
-    {
-     "outlet": "no-document",
-     "title": "En person bekreftet omkommet i boligbrann i Møre og Romsdal",
-     "url": "https://www.document.no/2026/12/26/en-person-bekreftet-omkommet-i-boligbrann-i-more-og-romsdal",
-     "published": "2026-12-26T04:16:44.000Z"
-    },
-    {
-     "outlet": "no-aftenposten",
-     "title": "En person bekreftet omkommet i boligbrann i Møre og Romsdal",
-     "url": "https://www.aftenposten.no/norge/i/yz7dzE/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
-     "published": "2026-12-26T05:55:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0177f536b3",
-   "titleHu": "Orosz katonai repülőgép sérthette meg a finn légteret",
-   "summaryHu": "A gyanú szerint egy orosz katonai repülőgép hatolt be a finn légtérbe a Finn-öbölben, Porvoo közelében.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-25T20:58:23.000Z",
-   "reports": [
-    {
-     "outlet": "no-tv2",
-     "title": "Mistenker at russisk militærfly krenket finsk luftrom",
-     "url": "https://www.tv2.no/a/19565302",
-     "published": "2026-12-25T20:58:23.000Z"
-    },
-    {
-     "outlet": "no-adresseavisen",
-     "title": "Finlands forsvarsdepartement: Mistanke om at russisk militærfly krenket finsk luftrom",
-     "url": "https://www.adressa.no/nyheter/utenriks/i/g30nPk/finlands-forsvarsdepartement-mistenker-at-russisk-militaerfly-krenket-finsk-luftrom",
-     "published": "2026-12-25T20:36:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-be855aff75",
-   "titleHu": "Elutasították Karlsøy turisztikai adóra vonatkozó kérelmét",
-   "summaryHu": "Karlsøy az országban elsőként kapott elutasító választ a minisztériumtól a turisztikai adó bevezetésére. Az önkormányzat újabb kérelmet nyújt be.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-25T11:37:07.000Z",
-   "reports": [
-    {
-     "outlet": "no-itromso",
-     "title": "Fikk turistskatt-nei som de første i landet: – Uheldig",
-     "url": "https://www.itromso.no/nyheter/n/KLpAKy/fikk-turistskatt-nei-som-de-foerste-i-landet-uheldig",
-     "published": "2026-12-25T11:37:07.000Z"
     }
    ]
   }
