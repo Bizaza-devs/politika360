@@ -9,7 +9,7 @@ test.describe("globe", () => {
     const panel = page.locator("[data-globe-panel]");
     await page.locator('[data-pin="ukrajna"]').focus();
     await page.keyboard.press("Enter");
-    await expect(panel.getByRole("heading")).toHaveText("Orosz–ukrán háború");
+    await expect(panel.getByRole("heading", { level: 2 })).toHaveText("Orosz–ukrán háború");
     await expect(panel.getByRole("link").first()).toHaveAttribute("href", /^https:/);
     await panel.getByRole("button", { name: "Bezárás" }).click();
     await page.locator('[data-alliance="nato"]').click();
