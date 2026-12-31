@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PL",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -81,8 +81,100 @@
    "url": "https://krytykapolityczna.pl"
   }
  ],
- "failed": [],
+ "failed": [
+  "pl-tvn24"
+ ],
  "stories": [
+  {
+   "id": "s-e61fbef989",
+   "titleHu": "A gazeta.pl és a Wyborcza kiadója perli a Metát",
+   "summaryHu": "Az Agora leányvállalatai tisztességtelen verseny miatt 181,26 millió zloty megfizetését követelik a Meta Platforms Irelandtól és a Facebook Polandtól a Sąd Okręgowy w Warszawiében.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T07:47:00.000Z",
+   "reports": [
+    {
+     "outlet": "pl-bankier",
+     "title": "Polski gigant mediowy pozywa właściciela Facebooka. Chodzi o 181 mln zł",
+     "url": "https://www.bankier.pl/wiadomosc/polski-gigant-mediowy-pozywa-wlasciciela-facebooka-chodzi-o-181-mln-zl-9244776.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+     "published": "2026-12-31T07:47:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5c3383e2e2",
+   "titleHu": "Konrad Berkowicz kilép a Konfederációból",
+   "summaryHu": "Krzysztof Bosak sajnálatát fejezte ki Konrad Berkowicz távozása miatt, aki szerinte a párt alapítójaként velük kellene, hogy dolgozzon.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T07:43:21.000Z",
+   "reports": [
+    {
+     "outlet": "pl-onet",
+     "title": "Konrad Berkowicz odchodzi z Konfederacji. Krzysztof Bosak zabrał głos. \"Niedoceniany intelektualnie\"",
+     "url": "https://wiadomosci.onet.pl/kraj/konrad-berkowicz-odchodzi-z-konfederacji-krzysztof-bosak-zabral-glos/w048z2d",
+     "published": "2026-12-31T07:43:21.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-41b9ea48c6",
+   "titleHu": "Minisztériumi vizsgálat a LOT állami légitársasági B2B ajánlata miatt",
+   "summaryHu": "A Polskie Linie Lotnicze LOT B2B szerződések alkalmazásáról szóló álláshirdetése nyomán Agnieszka Dziemianowicz-Bąk miniszter bejelentette a Munkaügyi Minisztérium fellépését.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T07:20:00.000Z",
+   "reports": [
+    {
+     "outlet": "pl-bankier",
+     "title": "LOT pod lupą PIP. Oferta pracy na B2B wywołała reakcję ministerstwa",
+     "url": "https://www.bankier.pl/wiadomosc/lot-pod-lupa-pip-oferta-pracy-na-b2b-wywolala-reakcje-ministerstwa-9244775.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+     "published": "2026-12-31T07:20:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4693fb60b6",
+   "titleHu": "A Nemzeti Egészség Alap és a Társadalombiztosítási Intézet felszámolását ígéri Marek Woch",
+   "summaryHu": "Marek Woch, a Bezpartyjni Samorządowcy vezetője bejelentette indulását a Szejm-választásokon az NFZ és a ZUS megszüntetésének programjával.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T06:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "pl-bankier",
+     "title": "Od memów Tuska do list wyborczych. Marek Woch idzie do Sejmu zlikwidować NFZ i ZUS",
+     "url": "https://www.bankier.pl/wiadomosc/od-memow-tuska-do-list-wyborczych-marek-woch-idzie-do-sejmu-zlikwidowac-nfz-i-zus-9244772.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+     "published": "2026-12-31T06:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c7394861df",
+   "titleHu": "Bogdan Święczkowski távozásra szólította fel az Alkotmánybíróság illetéktelen személyeit",
+   "summaryHu": "Bogdan Święczkowski felszólította Anna Korwin-Piotrowskát és a többi jogosulatlan személyt az Alkotmánybíróság épületének és eszközeinek elhagyására.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-30T21:50:00.000Z",
+   "reports": [
+    {
+     "outlet": "pl-polsat",
+     "title": "Święczkowski pisze do Korwin-Piotrowskiej. Nowy ruch w sprawie TK",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/swieczkowski-pisze-do-korwin-piotrowskiej-nowy-ruch-w-sprawie-tk/",
+     "published": "2026-12-30T21:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5b88a9e735",
+   "titleHu": "A jogi ombudsman vitatja Małgorzata Manowska legfelsőbb bírósági státuszát",
+   "summaryHu": "Sylwia Gregorczyk-Abram kérelmet nyújtott be az Alkotmánybírósághoz Małgorzata Manowska kinevezésének törvényességének vizsgálatára.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-30T17:42:03.000Z",
+   "reports": [
+    {
+     "outlet": "pl-oko",
+     "title": "RPO podważa legalność neosędzi SN Manowskiej. Chce by jej status ocenił Trybunał Konstytucyjny",
+     "url": "https://oko.press/rpo-podwaza-legalnosc-neosedzi-sn-manowskiej-chce-by-jej-status-ocenil-trybunal-konstytucyjny",
+     "published": "2026-12-30T17:42:03.000Z"
+    }
+   ]
+  },
   {
    "id": "s-18b29f9dca",
    "titleHu": "Orosz támadás Ukrajna ellen és riasztások Lengyelországban",
@@ -122,6 +214,21 @@
      "title": "\"Ktoś tu kłamie\". Pałac żąda protokołu z posiedzenia rządu",
      "url": "https://wiadomosci.wp.pl/ktos-tu-klamie-palac-zada-protokolu-posiedzenia-rzadu-7367163557915040a",
      "published": "2026-12-30T11:36:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9dccc04e7b",
+   "titleHu": "Távozik a kormányból egy lengyel miniszterhelyettes",
+   "summaryHu": "Władysław Teofil Bartoszerskinek 13 millió zlotyt kell visszafizetnie, mert a bíróság helybenhagyta a sikkasztás miatt ellene hozott ítéletet.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T11:23:48.000Z",
+   "reports": [
+    {
+     "outlet": "pl-notes",
+     "title": "Polish deputy minister leaves government after losing appeal against lawsuit",
+     "url": "https://notesfrompoland.com/2026/12/30/polish-deputy-minister-leaves-government-after-losing-appeal-against-lawsuit/",
+     "published": "2026-12-30T11:23:48.000Z"
     }
    ]
   },
@@ -322,66 +429,6 @@
      "title": "Polish foreign minister denies government dispute over costs of planned US military base",
      "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base/",
      "published": "2026-12-28T13:42:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ce9a24f5d1",
-   "titleHu": "Új szabályok: az adóhivatalok távollétben is kiszabhatnak bírságot",
-   "summaryHu": "December 26-án léptek hatályba a büntető adótörvénykönyv azon módosításai, amelyek alapján a hatóságok a cselekmény elkövetőjének jelenléte nélkül is kiadhatnak bírságot, akár külföldön tartózkodó személyekre is.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T07:53:29.000Z",
-   "reports": [
-    {
-     "outlet": "pl-rp",
-     "title": "Urzędy skarbowe mogą wystawiać mandaty zaoczne. Nowe przepisy właśnie weszły w życie",
-     "url": "https://www.rp.pl/podatki/art45687211-urzedy-skarbowe-moga-wystawiac-mandaty-zaoczne-nowe-przepisy-wlasnie-weszly-w-zycie",
-     "published": "2026-12-28T07:53:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-65977a60df",
-   "titleHu": "A Munkaügyi Felügyelőség ellenőrizni fogja az egyszemélyes B2B szerződéseket",
-   "summaryHu": "2027. január 1-jétől a Państwowa Inspekcja Pracy rendszeres ellenőrzéseket indít a ZUS és az adóhivatal adatai alapján kiszűrt vállalkozások körében.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T07:19:44.000Z",
-   "reports": [
-    {
-     "outlet": "pl-businessinsiderpolsk",
-     "title": "Masz B2B i jednego klienta? PIP może zapukać do twoich drzwi",
-     "url": "https://businessinsider.com.pl/prawo/praca/jedna-faktura-moze-sciagnac-kontrole-pip-b2b-pod-lupa/ewjtbzk",
-     "published": "2026-12-28T07:19:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cb59b31483",
-   "titleHu": "Változatlanul magas árak a lengyelországi üzemanyagtöltő állomásokon",
-   "summaryHu": "Az Energiaügyi Minisztérium közleménye alapján a maximális üzemanyagárak továbbra is a korábbi, emelkedett szinteken maradtak.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T05:55:35.000Z",
-   "reports": [
-    {
-     "outlet": "pl-radiomaryja",
-     "title": "W poniedziałek maksymalne ceny paliw na stacjach wyższe niż przed Wigilią",
-     "url": "https://www.radiomaryja.pl/informacje/w-poniedzialek-maksymalne-ceny-paliw-na-stacjach-wyzsze-niz-przed-wigilia/",
-     "published": "2026-12-28T05:55:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d74f9c0614",
-   "titleHu": "Állandó amerikai katonai bázis jöhet létre Lengyelországban",
-   "summaryHu": "A munkálatok lezárultak, a döntés Donald Trump jóváhagyására vár, amelyre a januári davosi csúcstalálkozón kerülhet sor.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T21:53:00.000Z",
-   "reports": [
-    {
-     "outlet": "pl-polsat",
-     "title": "Stała baza USA w Polsce. \"Wszystko jest dopięte\", czekają na decyzję Trumpa",
-     "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/stala-baza-usa-w-polsce-wszystko-jest-dopiete-czekaja-na-decyzje-trumpa/",
-     "published": "2026-12-27T21:53:00.000Z"
     }
    ]
   }

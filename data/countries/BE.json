@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BE",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,10 +71,86 @@
    "url": "https://www.lavenir.net"
   }
  ],
- "failed": [
-  "be-lecho"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-b2a943cbfc",
+   "titleHu": "Több tucat fiatalnak tiltotta meg a belváros látogatását Ninove polgármestere szilveszterkor",
+   "summaryHu": "Guy D’haeseleer, Ninove polgármestere huszonkilenc fiatalnak tiltotta meg, hogy legalább egy hónapig belépjenek a városközpontba. Az intézkedéssel a szilveszteri rendbontásokat kívánják megelőzni.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T07:50:43.000Z",
+   "reports": [
+    {
+     "outlet": "be-knack",
+     "title": "Guy D’haeseleer bant 29 mensen een maand uit centrum Ninove: ‘Uitzonderlijk instrument’",
+     "url": "https://www.knack.be/nieuws/belgie/politiek/guy-dhaeseleer-bant-29-mensen-een-maand-uit-centrum-ninove-uitzonderlijk-instrument/",
+     "published": "2026-12-31T04:00:00.000Z"
+    },
+    {
+     "outlet": "be-vrt",
+     "title": "Ouders uit Antwerpen-Noord kritisch voor samenscholingsverbod: \"Ook onschuldige jongeren worden gestraft\"",
+     "url": "https://vrtnws.be/p.oLqW5kvnq",
+     "published": "2026-12-31T07:50:43.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dcaaec6e8c",
+   "titleHu": "Csökkent a bűnözés a brüsszeli tömegközlekedésben",
+   "summaryHu": "Felére esett vissza a rablások száma a tömegközlekedési eszközökön egy év alatt. A fegyveres cselekmények harmincnyolc, míg a kábítószerrel kapcsolatos esetek huszonkét százalékkal csökkentek a szövetségi kormány adatai szerint.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T07:43:17.000Z",
+   "reports": [
+    {
+     "outlet": "be-lavenir",
+     "title": "La criminalité en recul dans les transports à Bruxelles, grâce aux militaires ? Bernard Quintin et Theo Francken le laissent penser",
+     "url": "https://www.lavenir.net/regions/bruxelles/2026/12/31/la-criminalite-en-recul-dans-les-transports-a-bruxelles-grace-aux-militaires-bernard-quintin-et-theo-francken-le-laissent-penser-MB4YSDLMHBC5XAM4AN3U6OXUDI/",
+     "published": "2026-12-31T07:43:17.000Z"
+    },
+    {
+     "outlet": "be-bruzz",
+     "title": "Criminaliteit op het Brusselse openbaar vervoer met 15 procent gedaald",
+     "url": "https://www.bruzz.be/actua/veiligheid/criminaliteit-op-het-brusselse-openbaar-vervoer-met-15-procent-gedaald-2026-12-30",
+     "published": "2026-12-30T17:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-33cf12efb9",
+   "titleHu": "Elhalasztják a Belfius részleges privatizációját",
+   "summaryHu": "Nem valósul meg 2027 előtt a Belfius részleges privatizációja. A 2026-os költségvetésbe feltételként betervezett félmilliárd eurós osztalékot sem fizetik ki a részvényeseknek.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T06:43:46.000Z",
+   "reports": [
+    {
+     "outlet": "be-7sur7",
+     "title": "La privatisation partielle de Belfius reportée... faute de propositions “alléchantes”",
+     "url": "https://www.7sur7.be/economie/la-privatisation-partielle-de-belfius-reportee-faute-de-propositions-allechantes~a67914ab/",
+     "published": "2026-12-31T05:59:00.000Z"
+    },
+    {
+     "outlet": "be-hln",
+     "title": "Gedeeltelijke privatisering van Belfius uitgesteld tot 2027",
+     "url": "https://www.hln.be/economie/gedeeltelijke-privatisering-van-belfius-uitgesteld-tot-2027~aa0fa416/",
+     "published": "2026-12-31T06:43:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-520c8a9a85",
+   "titleHu": "Csalás és hűtlen kezelés miatt vád alá helyeztek két helyi politikust Herstalban",
+   "summaryHu": "Csalás és hűtlen kezelés gyanújával vád alá helyezték Vanessa Therert, a herstali önkormányzati képviselőtestület frakcióvezetőjét és férjét, Fabian Bokot.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-30T19:34:49.000Z",
+   "reports": [
+    {
+     "outlet": "be-lalibre",
+     "title": "Deux mandataires MR à Herstal inculpés pour escroquerie et abus de confiance",
+     "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/30/deux-mandataires-mr-a-herstal-inculpes-pour-escroquerie-et-abus-de-confiance-WLV5IYRN7NFGZEZB4FUFKOGCUA/",
+     "published": "2026-12-30T19:34:49.000Z"
+    }
+   ]
+  },
   {
    "id": "s-980bf6be11",
    "titleHu": "Csalás és hűtlen kezelés miatt letartóztattak egy herstali politikust és férjét",
@@ -418,180 +494,6 @@
      "title": "De Lijn va augmenter ses tarifs dès le mois de février : voici combien un ticket vous coûtera désormais",
      "url": "https://www.dhnet.be/actu/belgique/2026/12/28/de-lijn-va-augmenter-ses-tarifs-des-le-mois-de-fevrier-voici-combien-un-ticket-vous-coutera-desormais-FEEN6MDKKFA5XA34JSHUFYXUE4/",
      "published": "2026-12-28T16:35:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1841a0d79a",
-   "titleHu": "Autó hajtott a rendőri szakszervezetek szűrőpontjába a charleroi-i repülőternél",
-   "summaryHu": "Két könnyebb sérültet jelentettek, miután egy gépkocsi áttörni próbálta a blokádot a charleroi-i repülőtér közelében.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:51:10.000Z",
-   "reports": [
-    {
-     "outlet": "be-rtbf",
-     "title": "Les syndicats policiers forment un barrage filtrant aux abords de l'aéroport de Charleroi : une voiture tente de forcer le passage, deux blessés légers",
-     "url": "https://www.rtbf.be/article/les-syndicats-policiers-forment-un-barrage-filtrant-aux-abords-de-l-aeroport-de-charleroi-une-voiture-tente-de-forcer-le-passage-deux-blesses-legers-11835206",
-     "published": "2026-12-28T07:32:30.000Z"
-    },
-    {
-     "outlet": "be-lalibre",
-     "title": "Que se passe-t-il devant l'aéroport de Charleroi? Un rassemblement provoque des perturbations, des blessés signalés",
-     "url": "https://www.lalibre.be/belgique/mobilite/2026/12/28/que-se-passe-t-il-devant-laeroport-de-charleroi-un-rassemblement-provoque-des-perturbations-des-blesses-signales-JS7ZI7TZOBFWDOJEPY4PWC3LL4/",
-     "published": "2026-12-28T07:51:10.000Z"
-    },
-    {
-     "outlet": "be-7sur7",
-     "title": "Une voiture force un barrage filtrant des syndicats policiers à l’aéroport de Charleroi: plusieurs blessés",
-     "url": "https://www.7sur7.be/belgique/une-voiture-force-un-barrage-filtrant-des-syndicats-policiers-a-laeroport-de-charleroi-plusieurs-blesses~ab5bc34c5/",
-     "published": "2026-12-28T07:10:00.000Z"
-    },
-    {
-     "outlet": "be-hln",
-     "title": "Twee lichtgewonden nadat bestuurder inrijdt op stakingsactie aan luchthaven Charleroi: politie zoekt automobilist",
-     "url": "https://www.hln.be/binnenland/twee-lichtgewonden-nadat-bestuurder-inrijdt-op-stakingsactie-aan-luchthaven-charleroi-politie-zoekt-automobilist~adf116e4/",
-     "published": "2026-12-28T06:55:00.000Z"
-    },
-    {
-     "outlet": "be-lavenir",
-     "title": "Un automobiliste fonce sur un barrage filtrant en pleine grève à l'aéroport de Charleroi: plusieurs policiers renversés",
-     "url": "https://www.lavenir.net/regions/charleroi/2026/12/28/un-automobiliste-fonce-sur-un-barrage-filtrant-en-pleine-greve-a-laeroport-de-charleroi-plusieurs-policiers-renverses-GEHQGQQW5VCLLJJMUQHVGVK5OA/",
-     "published": "2026-12-28T07:21:18.000Z"
-    },
-    {
-     "outlet": "be-vrt",
-     "title": "2 gewonden nadat auto is ingereden op vakbondsactie aan luchthaven Charleroi",
-     "url": "https://vrtnws.be/p.VLNRPZyPA",
-     "published": "2026-12-28T07:02:25.000Z"
-    },
-    {
-     "outlet": "be-rtlinfo",
-     "title": "Une voiture blesse blesse policiers et voyageurs à Charleroi",
-     "url": "http://www.rtl.be/page-videos/une-voiture-blesse-blesse-policiers-et-voyageurs-charleroi/2026-12-28/video/811195",
-     "published": "2026-12-28T07:25:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1a40f18385",
-   "titleHu": "Halálos tüzet jelentettek egy herstali vállalatnál",
-   "summaryHu": "Egy ember életét vesztette a liège-i province-ban található Herstalban lévő Mecaspring cégnél éjszaka kiütött tűzben.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T07:45:55.000Z",
-   "reports": [
-    {
-     "outlet": "be-rtlinfo",
-     "title": "Incendie mortel dans une entreprise liégeoise : une personne perd la vie à Herstal",
-     "url": "http://www.rtl.be/actu/regions/liege/incendie-mortel-dans-une-entreprise-liegeoise-une-personne-perd-la-vie-herstal/2026-12-28/article/811198",
-     "published": "2026-12-28T07:45:55.000Z"
-    },
-    {
-     "outlet": "be-7sur7",
-     "title": "Une personne perd la vie dans l’incendie d’une entreprise à Herstal",
-     "url": "https://www.7sur7.be/belgique/une-personne-perd-la-vie-dans-lincendie-dune-entreprise-a-herstal~a8135245/",
-     "published": "2026-12-28T06:58:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-de02a109c9",
-   "titleHu": "Tízéves mélyponton van a frankofón belgák jóléti mutatója",
-   "summaryHu": "A Solidaris barométere szerint a jóléti index 2026-ban 51,3 pontra esett vissza a 2015-ös 56,9 pontról.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T07:17:03.000Z",
-   "reports": [
-    {
-     "outlet": "be-lalibre",
-     "title": "Le bien-être des Belges francophones à son plus bas depuis 2015, selon Solidaris",
-     "url": "https://www.lalibre.be/belgique/societe/2026/12/28/le-bien-etre-des-belges-francophones-a-son-plus-bas-depuis-2015-selon-solidaris-LSU32UXDQJHBLPA3SDJF2OG6EA/",
-     "published": "2026-12-28T07:05:38.000Z"
-    },
-    {
-     "outlet": "be-levif",
-     "title": "L’indice bien-être n’avait plus été si bas depuis 10 ans: voici ce qui inquiète le plus les Belges francophones",
-     "url": "https://www.levif.be/societe/sante/lindice-bien-etre-navait-plus-ete-si-bas-depuis-10-ans-voici-ce-qui-inquiete-le-plus-les-belges-francophones/",
-     "published": "2026-12-28T07:17:03.000Z"
-    },
-    {
-     "outlet": "be-dh",
-     "title": "Pouvoir d'achat, confiance en l'état, foi en l'avenir: les Belges vont très mal !",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/28/pouvoir-dachat-confiance-en-letat-foi-en-lavenir-les-belges-vont-tres-mal-RGTOQNQ75ZFH7LHCGK4Z7FOZVI/",
-     "published": "2026-12-28T06:09:40.000Z"
-    },
-    {
-     "outlet": "be-7sur7",
-     "title": "Stress et fins de mois difficiles: pourquoi le moral des Belges francophones s’effondre",
-     "url": "https://www.7sur7.be/sante/stress-et-fins-de-mois-difficiles-pourquoi-le-moral-des-belges-francophones-seffondre~ad5c2d19/",
-     "published": "2026-12-28T05:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-df0ddb87eb",
-   "titleHu": "Kiberbiztonsági incidens érte a Francia Közösséget",
-   "summaryHu": "A Vallon-Brüsszel Föderáció súlyos informatikai incindens áldozata lett, amelyet vasárnap este jelentettek be.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:11:48.000Z",
-   "reports": [
-    {
-     "outlet": "be-bruzz",
-     "title": "Franse Gemeenschap getroffen door ernstig cyberincident",
-     "url": "https://www.bruzz.be/actua/samenleving/franse-gemeenschap-getroffen-door-ernstig-cyberincident-2026-12-28",
-     "published": "2026-12-28T07:11:48.000Z"
-    },
-    {
-     "outlet": "be-7sur7",
-     "title": "La Fédération Wallonie-Bruxelles touchée par un incident majeur de cybersécurité",
-     "url": "https://www.7sur7.be/belgique/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite~a2d4bf6c/",
-     "published": "2026-12-27T21:43:27.000Z"
-    },
-    {
-     "outlet": "be-dh",
-     "title": "La Fédération Wallonie-Bruxelles touchée par un incident majeur de cybersécurité : plusieurs services indisponibles ou perturbés",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/27/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-quelles-consequences-67U5CAJJDFDERM6P3HC62WQ32Q/",
-     "published": "2026-12-27T21:15:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-93223e608d",
-   "titleHu": "Börtönsztrájk kezdődött Belgiumban",
-   "summaryHu": "A börtönök személyzete sztrájkol, a tartományi kormányzók pedig intézkedéseket hoztak a minimális szolgáltatás biztosítására.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T05:46:07.000Z",
-   "reports": [
-    {
-     "outlet": "be-bruzz",
-     "title": "Staking gevangenissen: politie springt bij in Haren",
-     "url": "https://www.bruzz.be/actua/veiligheid/gouverneurs-vaardigen-dertigtal-vorderingen-uit-door-staking-2026-12-28",
-     "published": "2026-12-28T05:28:57.000Z"
-    },
-    {
-     "outlet": "be-rtbf",
-     "title": "Grève dans les prisons : une trentaine de réquisitions lundi parmi le personnel pour assurer le service minimum",
-     "url": "https://www.rtbf.be/article/greve-dans-les-prisons-une-trentaine-de-requisitions-lundi-parmi-le-personnel-pour-assurer-le-service-minimum-11835181",
-     "published": "2026-12-28T05:46:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d4b566ff7a",
-   "titleHu": "Újra elérhető a Blackboard oktatási platform",
-   "summaryHu": "Biztonsági incidens után fokozatosan indítják újra a rendszer működését.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T05:34:39.000Z",
-   "reports": [
-    {
-     "outlet": "be-bruzz",
-     "title": "Leerplatform Blackboard komt na beveiligingsincident stapsgewijs weer online",
-     "url": "https://www.bruzz.be/actua/onderwijs/leerplatform-blackboard-komt-na-beveiligingsincident-stapsgewijs-weer-online-2026-12-28",
-     "published": "2026-12-28T05:24:25.000Z"
-    },
-    {
-     "outlet": "be-rtbf",
-     "title": "La plateforme d'apprentissage Blackboard LMS initie un retour en ligne progressif",
-     "url": "https://www.rtbf.be/article/la-plateforme-d-apprentissage-blackboard-lms-initie-un-retour-en-ligne-progressif-11835190",
-     "published": "2026-12-28T05:34:39.000Z"
     }
    ]
   }

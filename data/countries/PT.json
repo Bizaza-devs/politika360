@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -82,10 +82,114 @@
   }
  ],
  "failed": [
-  "pt-visao",
-  "pt-negocios"
+  "pt-dn"
  ],
  "stories": [
+  {
+   "id": "s-abd4363596",
+   "titleHu": "Emelkednek az üzemanyagárak az év utolsó napján",
+   "summaryHu": "A kormány a különleges fogyasztási adó kedvezményének jelentős rész megszüntetéséről döntött.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T07:18:40.000Z",
+   "reports": [
+    {
+     "outlet": "pt-observador",
+     "title": "7h. Combustíveis. Último dia do ano com aumento do preço",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2609/",
+     "published": "2026-12-31T07:18:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-16c2e8e8d1",
+   "titleHu": "Elindult az Egységes Szociális Ellátás",
+   "summaryHu": "A támogatás fokozatosan mintegy 130 ezer háztartáshoz jut el. A felügyelet biztosítja, hogy szükség esetén újraértékelik az erőforrások átcsoportosítását a túlterhelt önkormányzati szolgálatok miatt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T07:15:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publico",
+     "title": "Prestação Social Única arranca. “Nenhum município sabe quantos processos vai receber”",
+     "url": "https://www.publico.pt/2026/12/31/sociedade/noticia/prestacao-social-unica-arranca-municipio-sabe-processos-vai-receber-2199892",
+     "published": "2026-12-31T07:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9ec2bc5b2f",
+   "titleHu": "Egészségügyi reformokat ígér a miniszter 2027-re",
+   "summaryHu": "A miniszter nyilatkozata szerint a következő év döntő lesz a megkezdett reformok megszilárdításában.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T06:45:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publico",
+     "title": "Fusões de serviços, regras para tarefeiros e mudanças no INEM: as promessas que a Saúde deixa para 2027",
+     "url": "https://www.publico.pt/2026/12/31/sociedade/noticia/fusoes-servicos-regras-tarefeiros-mudancas-inem-promessas-saude-deixa-2027-2199843",
+     "published": "2026-12-31T06:45:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c68d205632",
+   "titleHu": "Sztrájkok bénítják a közlekedést szilveszterkor",
+   "summaryHu": "A vasúti és a metróközlekedés is szünetel vagy korlátozottan működik az országban az év utolsó napján.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T06:26:13.000Z",
+   "reports": [
+    {
+     "outlet": "pt-observador",
+     "title": "6h. CP e Metros de Lisboa, Porto e Sul do Tejo em greve",
+     "url": "https://observador.pt/programas/noticiario/6h-cp-e-metros-de-lisboa-porto-e-sul-do-tejo-em-greve/",
+     "published": "2026-12-31T06:26:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9040653d68",
+   "titleHu": "Célokat teljesített az ország az európai alapok lehívásában",
+   "summaryHu": "Az év során intézkedéseket fogadtak el az uniós alapok végrehajtásának felgyorsítására, beleértve a kifizetések előlegezését is.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T00:01:03.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "Portugal cumpre metas do Portugal 2030 e evita perder fundos europeus",
+     "url": "https://www.publico.pt/2026/12/31/politica/noticia/portugal-cumpre-metas-portugal-2030-evita-perder-fundos-europeus-2199883",
+     "published": "2026-12-31T00:01:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e8560225bc",
+   "titleHu": "Bírálta a kormánynak a kubai támadással kapcsolatos álláspontját a párt",
+   "summaryHu": "A párt főtitkára arra buzdította a kormányt, hogy védje meg az Egyesült Nemzetek Alapokmányát és Kuba rezsimjét.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-30T21:01:48.000Z",
+   "reports": [
+    {
+     "outlet": "pt-rtp",
+     "title": "Paulo Raimundo volta a criticar posição do Governo no ataque a Cuba",
+     "url": "https://www.rtp.pt/noticias/politica/paulo-raimundo-volta-a-criticar-posicao-do-governo-no-ataque-a-cuba_v1788659",
+     "published": "2026-12-30T21:01:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-97079228ee",
+   "titleHu": "Lemondott a Vallásszabadság Bizottság vezetője",
+   "summaryHu": "A volt igazságügyi miniszter levélben tájékoztatta a kormánya illetékeseit, hogy nem kívánja folytatni a munkát a bizottság élén.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T15:46:38.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "Vera Jardim sai da Comissão da Liberdade Religiosa e já informou o Governo",
+     "url": "https://www.publico.pt/2026/12/30/politica/noticia/vera-jardim-sai-comissao-liberdade-religiosa-ja-informou-governo-2199824",
+     "published": "2026-12-30T15:46:38.000Z"
+    }
+   ]
+  },
   {
    "id": "s-ca0b711888",
    "titleHu": "Háromszázalékos inflációt mértek decemberben",
@@ -263,130 +367,6 @@
      "title": "Arquivado inquérito a contratos da Marinha durante a chefia de Gouveia e Melo",
      "url": "https://www.publico.pt/2026/12/28/politica/noticia/arquivado-inquerito-contratos-marinha-durante-chefia-gouveia-melo-2199585",
      "published": "2026-12-28T12:34:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-949f99f1ad",
-   "titleHu": "Újabb sztrájk kezdődött a lisszaboni köztisztasági dolgozók körében",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T07:37:58.000Z",
-   "reports": [
-    {
-     "outlet": "pt-expresso",
-     "title": "Trabalhadores da higiene urbana em Lisboa voltam a cumprir nova greve até ao final do ano",
-     "url": "https://expresso.pt/sociedade/2026-12-28-trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano-7e16b9aa",
-     "published": "2026-12-28T07:36:17.000Z"
-    },
-    {
-     "outlet": "pt-cnnportugal",
-     "title": "Greve na higiene urbana de Lisboa pode condicionar recolha do lixo até 3 de janeiro",
-     "url": "https://cnnportugal.iol.pt/greve-lisboa/higiene-urbana/greve-na-higiene-urbana-de-lisboa-pode-condicionar-recolha-do-lixo-ate-3-de-janeiro/20271228/6b3209170cf29f111c0f842d",
-     "published": "2026-12-28T07:00:39.000Z"
-    },
-    {
-     "outlet": "pt-jornaleconomico",
-     "title": "Trabalhadores da higiene urbana em Lisboa voltam a cumprir nova greve até ao final do ano",
-     "url": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano/",
-     "published": "2026-12-28T07:37:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0fc63f9a22",
-   "titleHu": "Amerikai katonai csapás Kuba ellen",
-   "summaryHu": "Donald Trump bejelentette, hogy az Egyesült Államok offenzívát indított Kuba ellen a drón- és rakétaprogram megszüntetése érdekében.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T07:36:15.000Z",
-   "reports": [
-    {
-     "outlet": "pt-eco",
-     "title": "Estados Unidos lançam \"ataque de precisão\" contra Cuba",
-     "url": "https://eco.sapo.pt/2026/12/28/eua-lancam-ataque-de-precisao-contra-cuba/",
-     "published": "2026-12-28T07:29:16.000Z"
-    },
-    {
-     "outlet": "pt-dn",
-     "title": "EUA lançam \"ataque de precisão\" contra Cuba, anuncia Trump",
-     "url": "https://www.dn.pt/internacional/eua-lanam-ataque-de-preciso-contra-cuba-anuncia-trump",
-     "published": "2026-12-28T07:36:15.000Z"
-    },
-    {
-     "outlet": "pt-cnnportugal",
-     "title": "Trump afirma que EUA lançaram ataque de precisão contra Cuba",
-     "url": "https://cnnportugal.iol.pt/ataque-a-cuba/donald-trump/trump-diz-que-eua-iniciaram-ataque-a-cuba/20271228/6b320d630cf294b9345ef4f2",
-     "published": "2026-12-28T07:18:59.000Z"
-    },
-    {
-     "outlet": "pt-expresso",
-     "title": "EUA atacam Cuba, Trump ameaça com ofensiva \"muito mais poderosa\"",
-     "url": "https://expresso.pt/eua/2026-12-28-eua-atacam-cuba-trump-ameaca-com-ofensiva-muito-mais-poderosa-24116424",
-     "published": "2026-12-28T07:35:34.000Z"
-    },
-    {
-     "outlet": "pt-observador",
-     "title": "Trump anuncia um \"ataque de precisão\" contra Cuba",
-     "url": "https://observador.pt/liveblogs/lavrov-diz-que-russia-nao-vai-aceitar-um-cessar-fogo-permanente-com-a-ucrania/",
-     "published": "2026-12-28T07:01:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b3a9e0480d",
-   "titleHu": "Ezer napja kormányoz a miniszterelnök",
-   "summaryHu": "Luís Montenegro a kormányzás ezer napját ünnepelte, kiemelve a pozitív eredményeket.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:17:15.000Z",
-   "reports": [
-    {
-     "outlet": "pt-observador",
-     "title": "7h. Primeiro-ministro assinala mil dias de governação da AD",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2606/",
-     "published": "2026-12-28T07:17:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4c0e3c25d4",
-   "titleHu": "Kétmillió eurós támogatást kapott a költségvetésből egy bevételek nélküli alap",
-   "summaryHu": "A távközlési szabályozó által kezelt alap tíz hónapja működési bevételek nélkül, a pénzügyminisztérium mégis pénzt különített el számára.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T07:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "pt-cnnportugal",
-     "title": "Orçamento do Estado. Governo atribui dois milhões de euros a um fundo sem receitas e em incumprimento há dez meses",
-     "url": "https://cnnportugal.iol.pt/orcamento-do-estado/oe2027/orcamento-do-estado-governo-atribui-dois-milhoes-de-euros-a-um-fundo-sem-receitas-e-em-incumprimento-ha-dez-meses/20271228/6b2917f70cf29f111c0f793b",
-     "published": "2026-12-28T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-66f877f1a6",
-   "titleHu": "Lezárták a haditengerészet szerződéseivel kapcsolatos ügyet",
-   "summaryHu": "Gouveia e Melo volt vezérkari főnök sajnálatát fejezte ki, amiért nevét politikai célokra használták fel az elnökválasztási kampányban.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T06:45:13.000Z",
-   "reports": [
-    {
-     "outlet": "pt-observador",
-     "title": "Gouveia e Melo: arquivado caso dos 57 contratos da Marinha",
-     "url": "https://observador.pt/liveblogs/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano/",
-     "published": "2026-12-28T06:45:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8847f59c36",
-   "titleHu": "Kiberbiztonsági válságstábot aktivált az ország",
-   "topic": "Társadalom",
-   "latest": "2026-12-27T18:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "pt-theportugalnews",
-     "title": "Portugal activates cybersecurity crisis unit amid surge in cyberattacks",
-     "url": "https://www.theportugalnews.com/news/2026-12-27/portugal-activates-cybersecurity-crisis-unit-amid-surge-in-cyberattacks/1136673",
-     "published": "2026-12-27T18:01:00.000Z"
     }
    ]
   }

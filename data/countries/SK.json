@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SK",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -78,6 +78,96 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-04828c54a9",
+   "titleHu": "Az uniós források lehívásának gyorsítását sürgeti az ellenzék",
+   "summaryHu": "A kohéziós pénzek elköltése jelentheti a legnagyobb kockázatot a szlovák versenyképességre 2027-ben.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T08:11:00.000Z",
+   "reports": [
+    {
+     "outlet": "sk-topky",
+     "title": "Truban varuje pred stratou eurofondov: Hrozí prepadnutie vyše piatich miliárd eur, chce zrýchliť čerpanie",
+     "url": "https://www.topky.sk/cl/10/9593711/Truban-varuje-pred-stratou-eurofondov--Hrozi-prepadnutie-vyse-piatich-miliard-eur--chce-zrychlit-cerpanie",
+     "published": "2026-12-31T08:11:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ca9065d58e",
+   "titleHu": "Szlovákiában a viharos szél és az eső is nehezítheti a szilvesztert",
+   "summaryHu": "Az országban az év utolsó napján a hegyekben akár a 160 kilométeres óránkénti sebességet is elérhetik a széllökések, több járásban pedig másodfokú riasztás érvényes.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T07:44:00.000Z",
+   "reports": [
+    {
+     "outlet": "sk-pravda",
+     "title": "Slovensko čaká divoký Silvester. Udrie víchrica s nárazmi do 160 km/h, na cestách hrozia komplikácie",
+     "url": "https://www.pravda.sk/spravy/domace/clanok/2107849-silvester-v-znameni-vichrice-a-vydatneho-dazda-vietor-moze-dosiahnut-160-kmh-na-certovici-vidiet-len-na-50-metrov?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+     "published": "2026-12-31T07:35:00.000Z"
+    },
+    {
+     "outlet": "sk-ujszo",
+     "title": "Riadót fújtak szilveszterre: hatalmas pusztítást végezhet az orkánerejű szél",
+     "url": "https://ujszo.com/regio/orkanereju-szellel-erkezik-szilveszter-akar-160-kmoras-szellokesek-is-lehetnek",
+     "published": "2026-12-30T18:24:19.000Z"
+    },
+    {
+     "outlet": "sk-tasrterazsk",
+     "title": "SHMÚ: Vietor na horách môže v niektorých okresoch dosiahnuť 160 km/h",
+     "url": "https://www.teraz.sk/slovensko/shmu-vietor-na-horach-moze-v-niekto/1019059-clanok.html",
+     "published": "2026-12-30T18:04:00.000Z"
+    },
+    {
+     "outlet": "sk-sme",
+     "title": "Vydali výstrahy pred vetrom na horách, v nárazoch môže dosiahnuť až 160 kilometrov za hodinu",
+     "url": "https://www.sme.sk/domov/c/vydali-vystrahy-pred-vetrom-na-horach-v-narazoch-moze-dosiahnut-az-160-kilometrov-za-hodinu?utm_source=rss&utm_medium=feed&utm_campaign=www-domov-rss-title",
+     "published": "2026-12-30T18:15:54.000Z"
+    },
+    {
+     "outlet": "sk-topky",
+     "title": "Silvester prinesie nebezpečné počasie: Meteorológovia varujú pred orkánom a lejakmi, hlásia už komplikácie",
+     "url": "https://www.topky.sk/cl/10/9593707/Silvester-prinesie-nebezpecne-pocasie--Meteorologovia-varuju-pred-orkanom-a-lejakmi--hlasia-uz-komplikacie",
+     "published": "2026-12-31T07:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-aade10e26f",
+   "titleHu": "Rendőrségi ügy lett egy politikusi szóváltásból Stupaván",
+   "summaryHu": "Ľubomír Galko volt védelmi minisztert egy szupermarketben szidalmazta és meglökte egy ismeretlen férfi, a politikus provokációra gyanakszik.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T07:20:00.000Z",
+   "reports": [
+    {
+     "outlet": "sk-pravda",
+     "title": "Obyčajný nákup sa zmenil na konflikt. Bývalý minister skončil na polícii, tuší provokáciu",
+     "url": "https://www.pravda.sk/spravy/domace/clanok/2107851-galkov-nakup-sa-skoncil-na-policii-muz-donho-mal-strcit-cely-konflikt-nakrucala-zena?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+     "published": "2026-12-31T07:20:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4968c9e983",
+   "titleHu": "Helyreállított egyes banki szolgáltatásokat a J&T Banka",
+   "summaryHu": "A pénzintézet december 25 óta szembesül kibertámadásokkal.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T20:20:43.000Z",
+   "reports": [
+    {
+     "outlet": "sk-tasrterazsk",
+     "title": "Slovenská pobočka J&T Banky obnovila niektoré bankové služby",
+     "url": "https://www.teraz.sk/slovensko/slovenska-pobocka-jt-banky-obnovila-n/1019047-clanok.html",
+     "published": "2026-12-30T16:46:00.000Z"
+    },
+    {
+     "outlet": "sk-postoj",
+     "title": "Kybernetické útoky pokračujú / Hekeri skúšajú samosprávy aj úrad vlády. Terčom sú aj banky, ľuďom z účtov miznú peniaze",
+     "url": "https://www.postoj.sk/205364/tercom-su-aj-banky-ludom-z-uctov-miznu-peniaze-heckeri-skusaju-samospravy-aj-urad-vlady",
+     "published": "2026-12-30T20:20:43.000Z"
+    }
+   ]
+  },
   {
    "id": "s-d6657e45a6",
    "titleHu": "Lavína temetett maga alá cseh turisztikai csoportot a Tátrában",
@@ -407,33 +497,6 @@
      "title": "Krúpa: Slovensko potrebuje nové tanky, buď Leopardy alebo K2",
      "url": "https://www.teraz.sk/slovensko/krupa-slovensko-potrebuje-nove-tanky/1018319-clanok.html",
      "published": "2026-12-28T07:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c2d7c6221a",
-   "titleHu": "Kibertámadás érte a J&T Bankát",
-   "summaryHu": "A pénzintézet a támadások miatt átmenetileg korlátozta az internetes és mobilbanki szolgáltatásait.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-27T18:23:25.000Z",
-   "reports": [
-    {
-     "outlet": "sk-pravda",
-     "title": "Ďalšia banka čelí kyberútokom. Obmedzila elektronické bankovníctvo aj spracovanie transakcií",
-     "url": "https://www.pravda.sk/spravy/domace/clanok/2105477-jt-banka-celi-kyberutokom-obmedzila-elektronicke-bankovnictvo-aj-spracovanie-transakcii?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-     "published": "2026-12-27T18:03:06.000Z"
-    },
-    {
-     "outlet": "sk-hlavnespravy",
-     "title": "J&T banka v dôsledku kybernetických útokov obmedzila niektoré služby",
-     "url": "https://www.hlavnespravy.sk/jt-banka-v-dosledku-kybernetickych-utokov-obmedzila-niektore-sluzby/4632290",
-     "published": "2026-12-27T17:54:25.000Z"
-    },
-    {
-     "outlet": "sk-ujszo",
-     "title": "Kibertámadások miatt korlátozta egyes szolgáltatásait a J&T Banka",
-     "url": "https://ujszo.com/kozelet/kibertamadasok-miatt-korlatozta-egyes-szolgaltatasait-jt-banka",
-     "published": "2026-12-27T18:23:25.000Z"
     }
    ]
   }

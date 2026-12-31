@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "GB",
- "generatedAt": "2026-12-30T03:43:48.638Z",
- "translatedAt": "2026-12-30T03:43:48.638Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,10 +106,161 @@
    "url": "https://unherd.com"
   }
  ],
- "failed": [
-  "gb-express"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-007112dc6f",
+   "titleHu": "Szennyvizet engedtek a népszerű újévi úszóhelyekre",
+   "summaryHu": "A Liberális Demokraták a skóciai fürdővizek monitoringjának bővítését követelik.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T07:00:52.000Z",
+   "reports": [
+    {
+     "outlet": "gb-thescotsman",
+     "title": "Sewage ‘dumped’ at popular New Year’s Day swim spots",
+     "url": "https://www.scotsman.com/news/environment/sewage-dumped-at-popular-new-years-day-swim-spots-9532448",
+     "published": "2026-12-31T04:00:59.000Z"
+    },
+    {
+     "outlet": "gb-mail",
+     "title": "Swimmers warned of sewage issues near popular beaches for New Year dooking",
+     "url": "https://www.dailymail.com/news/article-16402515/Swimmers-warned-sewage-issues-near-popular-beaches-New-Year-dooking.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "published": "2026-12-31T07:00:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a008934035",
+   "titleHu": "Nem vizsgálták ki egy bejelentő rákbiztonsági aggályait",
+   "summaryHu": "Egy felügyeleti szerv megállapította, hogy az NHS Lanarkshire megsértette a bejelentési szabványokat.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T05:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "gb-theherald",
+     "title": "Scottish health board failed to investigate whistleblower's cancer safety fears",
+     "url": "https://www.heraldscotland.com/news/26855060.nhs-lanarkshire-failed-investigate-cancer-patient-risks/?ref=rss",
+     "published": "2026-12-31T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-59bb43a5d9",
+   "titleHu": "Nem engedélyeztek egy életmeghosszabbító leukémiagyógyszert Skóciában",
+   "summaryHu": "A Skót Gyógyszerbizottság elutasította a pirtobrutinib alkalmazását a bizonytalan bizonyítékok miatt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T05:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "gb-theherald",
+     "title": "Leukaemia patients in Scotland denied life-extending drug available in rest of the UK",
+     "url": "https://www.heraldscotland.com/news/26848847.postcode-lottery-fears-pirtobrutinib-rejected-smc/?ref=rss",
+     "published": "2026-12-31T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3e914577cd",
+   "titleHu": "Negyvenötmillió fontos helyi adó leírása váltott ki bírálatot",
+   "summaryHu": "Az önkormányzatok finanszírozásának hiányát okolják a helyi adók leírásáért Skóciában.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T04:02:01.000Z",
+   "reports": [
+    {
+     "outlet": "gb-thescotsman",
+     "title": "SNP under fire over ‘savage cuts’ as £45m council tax write off revealed",
+     "url": "https://www.scotsman.com/news/politics/snp-local-authority-cuts-council-tax-9532906",
+     "published": "2026-12-31T04:02:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-187c476da2",
+   "titleHu": "Erősebb felmondási védelmet kapnak a munkavállalók",
+   "summaryHu": "Közel hatmillió dolgozó szerzi meg a szigorúbb védelmet a tisztességtelen elbocsátással szemben a foglalkoztatási jogok törvénye alapján.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T00:01:34.000Z",
+   "reports": [
+    {
+     "outlet": "gb-guardian",
+     "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+     "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+     "published": "2026-12-31T00:01:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e90c9da918",
+   "titleHu": "A Reform eladná a Channel 4-ot és eltörölné a BBC-adót",
+   "summaryHu": "Nigel Farage pártja megszüntetné a műsor-engedélydíjat, és csökkentené a BBC méretét egy ingyenes alapszolgáltatásra.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T22:20:36.000Z",
+   "reports": [
+    {
+     "outlet": "gb-bbc",
+     "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T22:00:12.000Z"
+    },
+    {
+     "outlet": "gb-express",
+     "title": "Nigel Farage vows to scrap £150 BBC tax and sell off Channel 4 in TV shake-up",
+     "url": "https://www.express.co.uk/news/politics/2277927/nigel-farage-reform-bbc-channel-4-sale",
+     "published": "2026-12-30T22:00:00.000Z"
+    },
+    {
+     "outlet": "gb-thesun",
+     "title": "Nigel Farage vows to AXE the BBC licence fee and sell off Channel 4 in dramatic broadcasting shake-up to save Brits £150",
+     "url": "https://www.thesun.co.uk/news/41568158/nigel-farage-axe-bbc-fee-sell-channel-4/",
+     "published": "2026-12-30T22:20:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3a68d71299",
+   "titleHu": "Félmillió alkalommal szponzoráltak külföldi munkavállalókat",
+   "summaryHu": "Az adatok szerint az önkormányzatok, az NHS, az egyetemek és a munkaügyi minisztérium is alkalmazott külföldi munkaerőt.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T19:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "gb-express",
+     "title": "Taxpayer-funded bodies sponsored foreign workers half a million times in a decade",
+     "url": "https://www.express.co.uk/news/politics/2277974/public-bodies-sponsored-foreign-workers-half-million",
+     "published": "2026-12-30T19:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7328574016",
+   "titleHu": "Vita alakult ki egy egymilliárd fontos beruházási állításról",
+   "summaryHu": "Danny Quinn, a DataVita vezetője cáfolta egy skót miniszter adatait, és bizonyítékot nyújtott be.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T16:05:03.000Z",
+   "reports": [
+    {
+     "outlet": "gb-theherald",
+     "title": "‘Staggering’: Data centre boss hits back at SNP minister over £1bn investment claim",
+     "url": "https://www.heraldscotland.com/news/26855671.datavita-boss-offers-proof-1bn-investment-loss-snp-row/?ref=rss",
+     "published": "2026-12-30T16:05:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0fa51638fb",
+   "titleHu": "Új tisztséget vállal a Reformnál egy önkormányzati képviselő",
+   "summaryHu": "Daniel Jellyman több mint egy évtized után lép le tisztségéből, hogy csatlakozzon a párthoz.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T14:53:41.000Z",
+   "reports": [
+    {
+     "outlet": "gb-bbc",
+     "title": "Councillor steps down to take new role with Reform",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T14:53:41.000Z"
+    }
+   ]
+  },
   {
    "id": "s-4041c27670",
    "titleHu": "Andy Burnham szerint az Egyesült Királyság nem támogatja az Egyesült Államok kubai csapásait",
@@ -272,209 +423,6 @@
      "title": "Britain’s biggest concern of 2026 revealed as one issue dominates list",
      "url": "https://www.express.co.uk/news/politics/2277502/britains-biggest-concern-2026-revealed",
      "published": "2026-12-28T13:32:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-63a1a98d95",
-   "titleHu": "Egy új közvélemény-kutatás szerint koalícióra kényszerülhet Andy Burnham",
-   "summaryHu": "Egy friss felmérés alapján a Munkáspárt 91 mandátumot veszítene, így a miniszterelnöknek a Liberális Demokrata Párt vezetőjének, Ed Daveynek a támogatására lenne szüksége a kormányzáshoz.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T00:11:52.000Z",
-   "reports": [
-    {
-     "outlet": "gb-thesun",
-     "title": "Blow to Burnham as new poll suggests he’d need Lib Dem boss Ed Davey to keep him in No10 if an election were held today",
-     "url": "https://www.thesun.co.uk/news/41530577/burnham-needs-ed-davey-power/",
-     "published": "2026-12-28T00:11:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6afb745a39",
-   "titleHu": "Bővült a fogvatartottak segélyezését elősegítő program",
-   "summaryHu": "A rabok Universal Credit kérelmét már a börtönben előkészítik a munkaügyi előadók, hogy a szabadulásuk napján benyújthassák az igénylést.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T00:04:59.000Z",
-   "reports": [
-    {
-     "outlet": "gb-thesun",
-     "title": "Fury as prisoners helped to claim benefits before they are released ‘in conveyor belt onto welfare’",
-     "url": "https://www.thesun.co.uk/news/41530482/prisoners-claim-benefits-before-release-welfare/",
-     "published": "2026-12-28T00:04:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4d9b1da141",
-   "titleHu": "Ed Milibandot zsidóellenes támadások ösztönzésével vádolják",
-   "summaryHu": "Keith Black, a Zsidó Vezetőtanács elnöke bírálta a külügyminisztert Izrael elleni új szankciók miatt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T17:49:55.000Z",
-   "reports": [
-    {
-     "outlet": "gb-gbnews",
-     "title": "Ed Miliband accused of fuelling ‘state-permitted’ attacks on Jews living in Britain",
-     "url": "https://www.gbnews.com/politics/ed-miliband-accused-fuelling-state-permitted-attacks-jews",
-     "published": "2026-12-27T17:49:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ec82998838",
-   "titleHu": "Találkozót követelnek a WASPI női kampányolói",
-   "summaryHu": "A nyugdíjkorhatár-változások által érintett nők a miniszterelnökkel való egyeztetést szorgalmazzák.",
-   "topic": "Társadalom",
-   "latest": "2026-12-27T17:09:00.000Z",
-   "reports": [
-    {
-     "outlet": "gb-express",
-     "title": "WASPI women issue urgent new demand to Andy Burnham",
-     "url": "https://www.express.co.uk/news/politics/2277340/waspi-andy-burnham-state-pension",
-     "published": "2026-12-27T17:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c94d910499",
-   "titleHu": "Makerfieldi választók elutasították a Brexit újranyitását",
-   "summaryHu": "Andy Burnham választói jelezték a miniszterelnöknek, hogy nem kérik a Brexit-vita újranyitását.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T16:57:32.000Z",
-   "reports": [
-    {
-     "outlet": "gb-gbnews",
-     "title": "Andy Burnham's Brexit U-turn dealt humiliating blow as 'disappointed' Makerfield voters REJECT reset",
-     "url": "https://www.gbnews.com/politics/andy-burnham-brexit-debate-makerfield-voters",
-     "published": "2026-12-27T16:57:32.000Z"
-    },
-    {
-     "outlet": "gb-express",
-     "title": "Andy Burnham's own Makerfield voters split over his push to reopen Brexit wounds",
-     "url": "https://www.express.co.uk/news/politics/2277309/andy-burnham-makerfield-voters-brexit-rejoin-eu",
-     "published": "2026-12-27T15:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2af50a6b12",
-   "titleHu": "Bírálat érte Andy Burnham lordok házának felszámolására irányuló tervét",
-   "summaryHu": "Matt Pound bírálta a miniszterelnök tervét, és veszélyesnek nevezte azt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T14:29:14.000Z",
-   "reports": [
-    {
-     "outlet": "gb-gbnews",
-     "title": "Andy Burnham’s plan to abolish House of Lords rebuked by Keir Starmer’s close ally",
-     "url": "https://www.gbnews.com/politics/andy-burnham-plan-abolish-house-of-lords-rebuked-ally-keir-starmer",
-     "published": "2026-12-27T14:29:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ac12d22512",
-   "titleHu": "Adatgyűjtési ügy miatt jelentették fel a Reform UK pártot",
-   "summaryHu": "A Reform UK-t az adatvédelmi hatóságnál jelentették fel online petíciók alatti adatok gyűjtése miatt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T14:00:54.000Z",
-   "reports": [
-    {
-     "outlet": "gb-guardian",
-     "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-     "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-     "published": "2026-12-27T14:00:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f73840cd39",
-   "titleHu": "Új közvélemény-kutatás mutatja a Munkáspárt és a Reform UK esélyeit",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T13:31:22.000Z",
-   "reports": [
-    {
-     "outlet": "gb-mirror",
-     "title": "'Nigel Farage's dream of No10 looks in tatters as he faces battle to stay relevant in 2027'",
-     "url": "https://www.mirror.co.uk/news/politics/nigel-farage-reform-labour-election-38015873",
-     "published": "2026-12-27T13:31:22.000Z"
-    },
-    {
-     "outlet": "gb-gbnews",
-     "title": "Andy Burnham faces losing nearly 100 seats as mega poll puts Labour bigwigs in striking distance of Nigel Farage's Reform",
-     "url": "https://www.gbnews.com/politics/andy-burnham-mega-poll-labour-bigwigs-striking-distance-nigel-farage-reform",
-     "published": "2026-12-27T08:17:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8abadba118",
-   "titleHu": "Gyorsítaná az orosz vagyon Kijevnek adását Andy Burnham",
-   "summaryHu": "A miniszterelnök szerint a 223 milliárd fontos szuverén alapok felszabadítása sorsfordító lehet Ukrajna számára.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T12:44:01.000Z",
-   "reports": [
-    {
-     "outlet": "gb-guardian",
-     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-     "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-     "published": "2026-12-27T12:44:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8cd8e16499",
-   "titleHu": "A nettó nullás katonai célok eltörlését ígéri a Reform UK",
-   "summaryHu": "Nigel Farage pártja közel hétmilliárd fontot csoportosítana át a frontvonali védelemre.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T10:05:28.000Z",
-   "reports": [
-    {
-     "outlet": "gb-gbnews",
-     "title": "Reform UK vows to scrap 'nonsense' Net Zero military targets",
-     "url": "https://www.gbnews.com/politics/reform-uk-vows-scrap-net-zero-military-targets",
-     "published": "2026-12-27T10:05:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8fe49e90dd",
-   "titleHu": "Az amerikai demokraták mintáját követné a Munkáspárt",
-   "summaryHu": "Bridget Phillipson szerint az amerikai félidős választások eredményei mintát adhatnak a pártnak.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T10:03:26.000Z",
-   "reports": [
-    {
-     "outlet": "gb-eveningstandard",
-     "title": "Labour looking to US Democrats for inspiration to win 2027 local elections",
-     "url": "https://www.standard.co.uk/news/politics/labour-bridget-phillipson-democrats-government-conservatives-b1310314.html",
-     "published": "2026-12-27T10:03:26.000Z"
-    },
-    {
-     "outlet": "gb-independent",
-     "title": "Labour inspired by US Democrat midterm election wins ahead of ‘tough’ 2027 local elections",
-     "url": "https://www.independent.co.uk/news/uk/politics/labour-local-elections-2027-democrats-b3108734.html",
-     "published": "2026-12-27T00:01:09.000Z"
-    },
-    {
-     "outlet": "gb-mirror",
-     "title": "Labour takes key lesson from US Democrats ahead of major elections test",
-     "url": "https://www.mirror.co.uk/news/politics/labour-bridget-phillipson-elections-burnham-38014186",
-     "published": "2026-12-27T00:01:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-71ffdb9308",
-   "titleHu": "Szigorúbb jogosítvány-elvonási jogokat kérnek a rendőri vezetők a drogvezetés ellen",
-   "summaryHu": "Az Országos Rendőrfőkapitányok Tanácsa helyszíni kábítószer-teszteket és azonnali jogosítvány-felfüggesztést szorgalmaz.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-27T07:00:46.000Z",
-   "reports": [
-    {
-     "outlet": "gb-guardian",
-     "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
-     "published": "2026-12-27T07:00:46.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SE",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,10 +106,74 @@
    "url": "https://proletaren.se"
   }
  ],
- "failed": [
-  "se-thelocal"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-87515a3a5e",
+   "titleHu": "Húszezer koronával nőhetnek egy svéd család kiadásai",
+   "summaryHu": "A SBAB számításai szerint egy házzal és benzinmotoros autóval rendelkező gyerekes család költségei több mint húszezer koronával emelkedhetnek a következő évben.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T07:24:29.000Z",
+   "reports": [
+    {
+     "outlet": "se-expressen",
+     "title": "SBAB: Så mycket dyrare blir 2027",
+     "url": "https://www.expressen.se/ekonomi/sbab-sa-mycket-dyrare-blir-2027/",
+     "published": "2026-12-31T07:24:29.000Z"
+    },
+    {
+     "outlet": "se-svd",
+     "title": "20 200 kronor dyrare för villafamiljen 2027",
+     "url": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala?utm_medium=rss",
+     "published": "2026-12-31T05:39:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-74342e5452",
+   "titleHu": "Több mint ötszáz új jogszabály lép hatályba Svédországban",
+   "summaryHu": "Az évfordulóval mintegy ötszáz új törvény, rendelet és szabálymódosítás lép hatályba az országban. Közel negyven jogszabály jelentős változásokat hoz a családok, a magánszemélyek és a vállalatok számára.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T05:25:55.000Z",
+   "reports": [
+    {
+     "outlet": "se-tv4nyheter",
+     "title": "Så kan nya lagarna påverka dig",
+     "url": "https://www.tv4.se/artikel/6qBDEaQwxN2IYKhrbeGx0a/haer-aer-nya-lagarna-som-infoers-efter-nyar-sa-kan-de-paverka-dig",
+     "published": "2026-12-31T05:25:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-60fb85d858",
+   "titleHu": "Nehezebben látogathatják szüleiket az Észtországba átszállított svédországi rabok gyermekei",
+   "summaryHu": "Az észt börtönökbe átszállított svédországi fogvatartottak gyermekei nehezebben tudják meglátogatni szüleiket a Bufff támogató szervezet szerint. Svédország idén augusztusban kezdett rabokat küldeni Észtországba a két ország közötti megállapodás alapján.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-30T13:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-radiosweden",
+     "title": "Children of Swedish prisoners sent to Estonia face difficulties visiting their parents",
+     "url": "https://www.sverigesradio.se/artikel/9373647",
+     "published": "2026-12-30T13:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8507c31009",
+   "titleHu": "Felére esett vissza az EU-n kívüli munkavállalási migráció Svédországba",
+   "summaryHu": "A Svédországba az Európai Unión kívülről érkező munkavállalók száma a felére csökkent 2022 és 2025 között a Statiska centralbyrån adatai szerint.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T10:16:00.000Z",
+   "reports": [
+    {
+     "outlet": "se-radiosweden",
+     "title": "Sharp drop in job migration to Sweden from outside the EU",
+     "url": "https://www.sverigesradio.se/artikel/9373448",
+     "published": "2026-12-30T10:16:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-b2685837db",
    "titleHu": "Két tizenéves fiút tartóztattak le a stockholmi kettős gyilkosság miatt",
@@ -233,87 +297,6 @@
      "title": "S-ledamoten Rose-Marie Carlsson har avlidit",
      "url": "https://www.altinget.se/artikel/s-ledamoten-rose-marie-carlsson-har-avlidit",
      "published": "2026-12-28T09:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1f15051378",
-   "titleHu": "Újabb gyanúsított a tallkrogeni kettős gyilkosság ügyében",
-   "summaryHu": "Egy harmadik személyt is őrizetbe vettek a tallkrogeni kettős gyilkosság ügyében. A bűncselekmény áldozata egy rendőrségi civil alkalmazott nő és a fia volt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T07:23:05.000Z",
-   "reports": [
-    {
-     "outlet": "se-expressen",
-     "title": "Tredje person anhållen för dubbelmordet",
-     "url": "https://www.expressen.se/nyheter/sverige/tredje-person--anhallen-for--dubbelmordet/",
-     "published": "2026-12-28T07:03:39.000Z"
-    },
-    {
-     "outlet": "se-tv4nyheter",
-     "title": "Tredje person anhållen för dubbelmordet i Tallkrogen",
-     "url": "https://www.tv4.se/artikel/5yIdi4dhlcH5lbPKoXBMrC/tredje-person-anhallen-foer-dubbelmordet-i-tallkrogen",
-     "published": "2026-12-28T07:23:05.000Z"
-    },
-    {
-     "outlet": "se-svd",
-     "title": "Tredje person anhållen efter dubbelmord",
-     "url": "https://www.svd.se/a/bkzPPq/tredje-person-anhallen-efter-dubbelmord?utm_medium=rss",
-     "published": "2026-12-28T07:08:09.000Z"
-    },
-    {
-     "outlet": "se-friatider",
-     "title": "Foxtrotspår utreds efter dubbelmordet i Tallkrogen",
-     "url": "https://www.friatider.se/foxtrotspar-utreds-efter-dubbelmordet-i-tallkrogen",
-     "published": "2026-12-27T18:20:46.000Z"
-    },
-    {
-     "outlet": "se-sr",
-     "title": "Ytterligare en person anhållen för dubbelmordet i Tallkrogen",
-     "url": "https://www.sverigesradio.se/artikel/9371999",
-     "published": "2026-12-28T06:29:00.000Z"
-    },
-    {
-     "outlet": "se-sydsvenskan",
-     "title": "Ytterligare en anhållen för dubbelmord",
-     "url": "https://www.sydsvenskan.se/sverige/ytterligare-en-anhallen-for-dubbelmord-i-stockholm/",
-     "published": "2026-12-28T07:03:13.000Z"
-    },
-    {
-     "outlet": "se-samnytt",
-     "title": "Mor och son ihjälskjutna i sitt hem - av gäng",
-     "url": "https://samnytt.se/en-av-de-doda-i-tallkrogen-var-polisanstalld-tva-anhallna-for-mord",
-     "published": "2026-12-27T14:32:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c9645b7f4a",
-   "titleHu": "Fkutatók figyelmeztetése a svéd önkormányzatok techfüggőségéről",
-   "summaryHu": "Több nagy techvállalat milliós nagyságrendű támogatást nyújt ösztöndíjakra, képzésekre és kutatásokra Svédországban.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T06:42:00.000Z",
-   "reports": [
-    {
-     "outlet": "se-sr",
-     "title": "Forskare varnar: Kommuner blir för beroende av techbolag",
-     "url": "https://www.sverigesradio.se/artikel/9371943",
-     "published": "2026-12-28T06:42:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-28f39046c7",
-   "titleHu": "Az ADHD-ellátás hiányosságai a svéd börtönökben",
-   "summaryHu": "A túlzsúfolt börtönök nehezítik az ADHD-val élők helyzetét, növelve a visszaesés kockázatát.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T04:42:37.000Z",
-   "reports": [
-    {
-     "outlet": "se-dn",
-     "title": "Överfulla fängelser drabbar intagna med adhd",
-     "url": "https://www.dn.se/sverige/overfulla-fangelser-drabbar-intagna-med-adhd/",
-     "published": "2026-12-28T04:42:37.000Z"
     }
    ]
   }

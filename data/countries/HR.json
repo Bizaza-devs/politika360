@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "HR",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T07:55:23.890Z",
+ "translatedAt": "2026-12-31T07:55:23.890Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -86,10 +86,83 @@
    "url": "https://h-alter.org"
   }
  ],
- "failed": [
-  "hr-halter"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-7cbe9cc303",
+   "titleHu": "Buje választás előtt: a korrupció miatt bukott az IDS",
+   "summaryHu": "Január 3-án tartják a polgármester-választás második fordulóját Bujén. Az előrehozott választásokat az IDS-es polgármester lemondása miatt írták ki.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T07:47:39.000Z",
+   "reports": [
+    {
+     "outlet": "hr-novilist",
+     "title": "HDZ na pragu da, uz četiri općine u Istri, osvoji i prvi grad. IDS-u presudila korupcija",
+     "url": "https://www.novilist.hr/novosti/hrvatska/hdz-na-pragu-da-uz-cetiri-opcine-u-istri-osvoji-i-prvi-grad-ids-u-presudila-korupcija/",
+     "published": "2026-12-31T07:47:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1d1f401e97",
+   "titleHu": "Politikai vita Zágrábban egy haláleset ügyében",
+   "summaryHu": "A zágrábi HDZ azzal vádolta Tomislav Tomašević polgármestert, hogy eltitkolta egy beteg halálának körülményeit a Szent Iván Pszichiátriai Klinikán.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T07:34:08.000Z",
+   "reports": [
+    {
+     "outlet": "hr-nacional",
+     "title": "OPTUŽBE Tomaševićev iskaz o smrti Periša naveo HDZ da postave jedno pitanje: ‘Javnosti to nije rekao’",
+     "url": "https://www.nacional.hr/optuzbe-tomasevicev-iskaz-o-smrti-perisa-naveo-hdz-da-postave-jedno-pitanje-javnosti-to-nije-rekao/",
+     "published": "2026-12-31T07:34:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7c6777bb38",
+   "titleHu": "Nem drágul a háztartási gáz március végéig",
+   "summaryHu": "Ante Šušnjar gazdasági miniszter bejelentette, hogy a négymillió eurós elosztási többletköltséget az állam vállalja át.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T07:26:52.000Z",
+   "reports": [
+    {
+     "outlet": "hr-dnevno",
+     "title": "Šušnjar odgovorio zlim jezicima i otkrio zašto je Penavi okrenuo leđa: ‘Ako je to izdaja’",
+     "url": "https://www.dnevno.hr/vijesti/hrvatska/susnjar-odgovorio-zlim-jezicima-i-otkrio-zasto-je-penavi-okrenuo-leda-ako-je-to-izdaja-3510829/",
+     "published": "2026-12-31T07:26:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8fa7c3cc58",
+   "titleHu": "750 új lakás építését tervezik Zágráb mellett",
+   "summaryHu": "A város közvitára bocsátotta a 2027-es megfizethető lakhatási programot, amelyre január 21-ig küldhetnek észrevételeket a polgárok.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T06:59:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-poslovni",
+     "title": "Građevinski bum pored Zagreba: Planira se fgradnja 750 novih stanova, evo kome su namijenjeni",
+     "url": "https://www.poslovni.hr/financije/gradevinski-bum-pored-zagreba-planira-se-fgradnja-750-novih-stanova-evo-kome-su-namijenjeni-11111533",
+     "published": "2026-12-31T06:59:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1f044e6bda",
+   "titleHu": "Dubrovnik turisztikai építkezések korlátozását tervezi",
+   "summaryHu": "Dubrovnik 2027-ben 185 építkezési telket minősít át zöld övezetté, és megkezdi a turisztikai célpontok kezelési tervének végrehajtását.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T06:43:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-index",
+     "title": "Dubrovnik želi zaustaviti turističku gradnju na više lokacija",
+     "url": "https://www.index.hr/vijesti/clanak/dubrovnik-zeli-zaustaviti-turisticku-gradnju-na-vise-lokacija/2874568.aspx",
+     "published": "2026-12-31T06:43:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-ec10efa5c8",
    "titleHu": "Nőtt Horvátország fejlettségi szintje az Eurostat adatai szerint",
@@ -287,36 +360,6 @@
      "title": "Mladi Hrvati, izgleda, prkose svim trendovima. Među najreligioznijima su u Europi",
      "url": "https://www.novilist.hr/novosti/hrvatska/mladi-hrvati-izgleda-prkose-svim-trendovima-medu-najreligioznijima-su-u-europi/",
      "published": "2026-12-29T09:09:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-664b72b321",
-   "titleHu": "Zágrábban több ezer nőnek nincs választott nőgyógyásza",
-   "summaryHu": "A fővárosban 68.006 nő maradt saját nőgyógyász nélkül, miközben 27 horvát városban egyáltalán nincs szerződött nőgyógyászati csapat.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T07:53:00.000Z",
-   "reports": [
-    {
-     "outlet": "hr-index",
-     "title": "U Zagrebu 68.000 žena nema svog ginekologa, a u ordinacijama ima mjesta",
-     "url": "https://www.index.hr/vijesti/clanak/u-zagrebu-68000-zena-nema-svog-ginekologa-a-u-ordinacijama-ima-mjesta/2873299.aspx",
-     "published": "2026-12-28T07:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-47b4f6a55a",
-   "titleHu": "Idősek otthona épül Kostrenán",
-   "summaryHu": "Az önkormányzat eddigi legnagyobb beruházásával 144 lakónak biztosítanak elhelyezést, a helyiek pedig előnyt élveznek.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T06:58:02.000Z",
-   "reports": [
-    {
-     "outlet": "hr-novilist",
-     "title": "Kostrena dobiva veliki dom za starije. Mještani će imati prednost, Općina će im sufinancirati smještaj",
-     "url": "https://www.novilist.hr/rijeka-regija/rijeka/kostrena-dobiva-veliki-dom-za-starije-mjestani-ce-imati-prednost-opcina-ce-im-sufinancirati-smjestaj/",
-     "published": "2026-12-28T06:58:02.000Z"
     }
    ]
   }
