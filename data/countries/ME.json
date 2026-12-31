@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "ME",
- "generatedAt": "2026-12-31T00:41:05.264Z",
- "translatedAt": "2026-12-31T00:41:05.264Z",
+ "generatedAt": "2026-12-31T22:09:24.900Z",
+ "translatedAt": "2026-12-31T22:09:24.900Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -28,6 +28,159 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-d3611e2869",
+   "titleHu": "Vita a hadsereg napjáról és a törvénymódosításokról",
+   "summaryHu": "Samardžić szerint a kérdés egy miniszteri rendelettel is megoldható a törvénymódosítások helyett.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T20:37:02.000Z",
+   "reports": [
+    {
+     "outlet": "me-aktuelno",
+     "title": "Samardžić poručuje Demokratama: Ako vam je zaista do Vučjeg dola, a ne do politike, Dan vojske možete odrediti jednim potpisom ministra",
+     "url": "https://www.aktuelno.me/clanak/samardzic-porucuje-demokratama-ako-vam-je-zaista-do-vucjeg-dola-a-ne-do-politike-dan-vojske-mozete-odrediti-jednim-potpisom-ministra",
+     "published": "2026-12-31T20:37:02.000Z"
+    },
+    {
+     "outlet": "me-vijesti",
+     "title": "Vojinović: Nećemo odustati od inicijative da 28. jul bude Dan...",
+     "url": "https://www.vijesti.me/vijesti/politika/844103/vojinovic-necemo-odustati-od-inicijative-da-28-jul-bude-dan-vojske-crne-gore",
+     "published": "2026-12-31T17:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b249c214ef",
+   "titleHu": "Traktoros tüntetések Montenegróban a kifizetetlen támogatások miatt",
+   "summaryHu": "A gazdák tüntetésekkel követelnek nagyobb támogatást és a kifizetetlen prémiumok rendezését.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T18:48:00.000Z",
+   "reports": [
+    {
+     "outlet": "me-vijesti",
+     "title": "Poljoprivrednici širom Crne Gore protestima zatražili veću podršku...",
+     "url": "https://www.vijesti.me/tv/emisije/844107/poljoprivrednici-sirom-crne-gore-protestima-zatrazili-vecu-podrsku-drzave-veci-agrobudzet-i-zastitu-domace-privrede",
+     "published": "2026-12-31T18:48:00.000Z"
+    },
+    {
+     "outlet": "me-mina",
+     "title": "Traktorima blokirali put kod tunela Budoš",
+     "url": "https://mina.news/article/traktorima-blokirali-put-kod-tunela-budo%C5%A1",
+     "published": "2026-12-31T12:50:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7fdbaa4609",
+   "titleHu": "Előzetes letartóztatásban marad Radunović",
+   "summaryHu": "A bíróság döntése értelmében a gyanúsított rács mögött marad a szökés veszélye, a tanúbefolyásolás és a bűncselekmény súlyossága miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T18:43:40.000Z",
+   "reports": [
+    {
+     "outlet": "me-aktuelno",
+     "title": "Radunović ostaje u pritvoru da ne bi pobjegao, uticao na svjedoke i zbog težine krivičnog djela",
+     "url": "https://www.aktuelno.me/clanak/radunovic-ostaje-u-pritvoru-da-ne-bi-pobjegao-uticao-na-svjedoke-i-zbog-tezine-krivicnog-djela",
+     "published": "2026-12-31T18:43:40.000Z"
+    },
+    {
+     "outlet": "me-vijesti",
+     "title": "Radunović ostaje u pritvoru da ne bi pobjegao, uticao na svjedoke...",
+     "url": "https://www.vijesti.me/vijesti/crna-hronika/844110/radunovic-ostaje-u-pritvoru-da-ne-bi-pobjegao-uticao-na-svjedoke-i-zbog-tezine-krivicnog-djela",
+     "published": "2026-12-31T18:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-eec24031ec",
+   "titleHu": "Adománygyűjtés Barič lakosságáért",
+   "summaryHu": "Több mint 78 ezer euró gyűlt össze a humanost.com platformon keresztül.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T17:42:29.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Preko platforme humanost.com prikupljeno preko 78 hiljada EUR za pomoć stanovništvu Bariča",
+     "url": "https://mina.news/article/preko-platforme-humanost.com-prikupljeno-preko-78-hiljada-eur-za-pomo%C4%87-stanovni%C5%A1tvu-bari%C4%8Da",
+     "published": "2026-12-31T17:42:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dee51a2005",
+   "titleHu": "Vádemelési javaslat egy rendőr ellen",
+   "summaryHu": "Az alapfokú államügyészség vádemelési javaslatot nyújtott be az igazgatóság egyik tisztviselője ellen.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T15:15:11.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Optužni predlog protiv policajca zbog neovlašćenog pristupa bazama podataka i držanja oružja",
+     "url": "https://mina.news/article/optu%C5%BEni-predlog-protiv-policajca-zbog-neovla%C5%A1%C4%87enog-pristupa-bazama-podataka-i-dr%C5%BEanja-oru%C5%BEja",
+     "published": "2026-12-31T15:15:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-90286bbeff",
+   "titleHu": "Andrija Mandić az ügyészségről",
+   "summaryHu": "A parlament elnöke szerint az ügyészség elszakadt részei félelmet keltenének a polgárokban.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T15:00:13.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Pregled vijesti do 16 sati",
+     "url": "https://mina.news/article/pregled-vijesti-do-16-sati8Qq",
+     "published": "2026-12-31T15:00:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e8edd8f2a5",
+   "titleHu": "Átadták az Oktoih-díjakat",
+   "summaryHu": "Az oktatási minisztérium bejelentette a 2026-os díjazottak nevét.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T12:35:41.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Vujičić, Burzan i SMŠ „Danilo Kiš“ dobitnici državne nagrade „Oktoih“",
+     "url": "https://mina.news/article/vuji%C4%8Di%C4%87-burzan-i-sm%C5%A1-danilo-ki%C5%A1-dobitnici-dr%C5%BEavne-nagrade-oktoih",
+     "published": "2026-12-31T12:35:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e02a44b1ea",
+   "titleHu": "A Tužilački savjet elítélte a közszereplők kijelentéseit",
+   "summaryHu": "A tanács szerint a nyilvános nyilatkozatok aláássák az államügyészség munkájába vetett bizalmat.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T12:11:52.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "TS: Nosioci javnih funkcija neprimjerenim izjavama podrivaju povjerenje u rad Državnog tužilaštva",
+     "url": "https://mina.news/article/ts-nosioci-javnih-funkcija-neprimjerenim-izjavama-podrivaju-povjerenje-u-rad-dr%C5%BEavnog-tu%C5%BEila%C5%A1tva",
+     "published": "2026-12-31T12:11:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1d8913cc60",
+   "titleHu": "Rekordösszegű költségvetés Tuzi községben",
+   "summaryHu": "A település 16,4 millió eurós büdzsével lép be a következő évbe.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T10:03:41.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Rekordan budžet Opštine Tuzi u narednoj godini",
+     "url": "https://mina.news/article/rekordan-bud%C5%BEet-op%C5%A1tine-tuzi-u-narednoj-godini",
+     "published": "2026-12-31T10:03:41.000Z"
+    }
+   ]
+  },
   {
    "id": "s-bc61eaf20f",
    "titleHu": "Több mint 102 ezer vendégéjszaka a kollektív szálláshelyeken novemberben",
@@ -236,147 +389,6 @@
      "title": "Usvojeno revidirano uputstvo školama za prevenciju i postupanje u slučajevima nasilja",
      "url": "https://mina.news/article/usvojeno-revidirano-uputstvo-%C5%A1kolama-za-prevenciju-i-postupanje-u-slu%C4%8Dajevima-nasilja",
      "published": "2026-12-29T11:12:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7a66694b18",
-   "titleHu": "Iskolaépület kap új funkciót Žabljakon",
-   "summaryHu": "Pályázatot írtak ki a Žabljak községhez tartozó viruki iskolaépület adaptációjára és átalakítására.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T18:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Školska zgrada u Virku na Žabljaku dobija novu namjenu u okviru projekta CENNA",
-     "url": "https://mina.news/article/%C5%A1kolska-zgrada-u-virku-na-%C5%BEabljaku-dobija-novu-namjenu-u-okviru-projekta-cenna",
-     "published": "2026-12-28T17:25:06.000Z"
-    },
-    {
-     "outlet": "me-vijesti",
-     "title": "Školska zgrada u Virku na Žabljaku dobija novu namjenu u okviru...",
-     "url": "https://www.vijesti.me/vijesti/drustvo/843672/skolska-zgrada-u-virku-na-zabljaku-dobija-novu-namjenu-u-okviru-projekta-cenna",
-     "published": "2026-12-28T18:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1c24c1be79",
-   "titleHu": "Fellebbez az ügyészség a felmentő ítélet ellen Podgoricában",
-   "summaryHu": "Az alapfokú államügyészség fellebbezést nyújt be Nemanja Zurovac, Mehmed Mekić és Vasilije Lakić ügyében a bírósági határozat ellen.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T17:49:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "ODT će se žaliti na oslobađajuću presudu Zurovcu, Mekiću i Lakiću",
-     "url": "https://mina.news/article/odt-%C4%87e-se-%C5%BEaliti-na-osloba%C4%91aju%C4%87u-presudu-zurovcu-meki%C4%87u-i-laki%C4%87u",
-     "published": "2026-12-28T17:37:37.000Z"
-    },
-    {
-     "outlet": "me-aktuelno",
-     "title": "ODT u Podgorici najavilo žalbu na oslobađajuću presudu Zurovcu, Mekiću i Lakiću",
-     "url": "https://www.aktuelno.me/clanak/odt-u-podgorici-najavilo-zalbu-na-oslobadajucu-presudu-zurovcu-mekicu-i-lakicu",
-     "published": "2026-12-28T17:31:02.000Z"
-    },
-    {
-     "outlet": "me-vijesti",
-     "title": "ODT će se žaliti na oslobađajuću presudu Zurovcu, Mekiću i Lakiću",
-     "url": "https://www.vijesti.me/vijesti/crna-hronika/843669/odt-ce-se-zaliti-na-oslobadjajucu-presudu-zurovcu-mekicu-i-lakicu",
-     "published": "2026-12-28T17:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-da91ba9f3e",
-   "titleHu": "Lemondott tisztségeiről és mandátumáról a Nova srpska demokratija egyik politikusa",
-   "summaryHu": "Strunjaš visszalépett a párt Fő- és Végrehajtó Bizottságának tagságától, valamint a tanácstermesi mandátumától.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T17:32:33.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Strunjaš podnio neopozivu ostavku na sve funkcije u NSD-u, vraća i odbornički mandat",
-     "url": "https://www.aktuelno.me/clanak/strunjas-podnio-neopozivu-ostavku-na-sve-funkcije-u-nsd-u-vraca-i-odbornicki-mandat",
-     "published": "2026-12-28T17:32:33.000Z"
-    },
-    {
-     "outlet": "me-vijesti",
-     "title": "Strunjaš podnio ostavku na funkcije u NSD-u, vratio im i...",
-     "url": "https://www.vijesti.me/vijesti/politika/843656/strunjas-podnio-ostavku-na-funkcije-u-nsd-u-vratio-im-i-odbornicki-mandat",
-     "published": "2026-12-28T16:38:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1d141a0e3a",
-   "titleHu": "Készpénztartalékot javasol a lakosságnak a Központi Bank",
-   "summaryHu": "A Montenegrói Központi Bank azt ajánlja az állampolgároknak, hogy kiberkockázatok esetére legalább 72 órára elegendő készpénzt biztosítsanak.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T16:05:03.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "CBCG preporučila da se obezbijedi dovoljno gotovine u slučaju sajber rizika",
-     "url": "https://mina.news/article/cbcg-preporu%C4%8Dila-da-se-obezbijedi-dovoljno-gotovine-u-slu%C4%8Daju-sajber-rizika",
-     "published": "2026-12-28T15:04:03.000Z"
-    },
-    {
-     "outlet": "me-aktuelno",
-     "title": "CBCG preporučila da se obezbijedi dovoljno gotovine u slučaju sajber rizika",
-     "url": "https://www.aktuelno.me/clanak/cbcg-preporucila-da-se-obezbijedi-dovoljno-gotovine-u-slucaju-sajber-rizika",
-     "published": "2026-12-28T16:05:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c69775c92a",
-   "titleHu": "A Médiaszindikátus az Euromodel alkalmazására szólítja fel a munkaadókat",
-   "summaryHu": "A szervezet adatai szerint legalább 80 munkavállalót ért el elbocsátás vagy szerződés nem megújítása a magánmédiákban.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T15:38:02.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "SMCG: Poslodavce iz medijskog sektora da bez izuzetka primijene Euromodel",
-     "url": "https://mina.news/article/smcg-poslodavce-iz-medijskog-sektora-da-bez-izuzetka-primijene-euromodel",
-     "published": "2026-12-28T14:19:46.000Z"
-    },
-    {
-     "outlet": "me-aktuelno",
-     "title": "SMCG: Najmanje 80 zaposlenih u privatnim medijima ostaje bez posla, poslodavci da bez izuzetka primijene Euromodel",
-     "url": "https://www.aktuelno.me/clanak/smcg-najmanje-80-zaposlenih-u-privatnim-medijima-ostaje-bez-posla-poslodavci-da-bez-izuzetka-primijene-euromodel",
-     "published": "2026-12-28T15:38:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ef8a3819e8",
-   "titleHu": "A Pokret Evropa sad nem támogatja az állami szimbólumokról szóló törvény módosítását",
-   "summaryHu": "A jelenlegi politikai kontextusban nincs meg a párt támogatása a törvénymódosítások mögött.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T14:59:49.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Pregled vijesti do 16 sati",
-     "url": "https://mina.news/article/pregled-vijesti-do-16-satiUIx",
-     "published": "2026-12-28T14:59:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-bc9366999b",
-   "titleHu": "Olcsóbbá válnak az azonnali fizetések Montenegróban",
-   "summaryHu": "A Központi Bank bejelentése szerint január 20-ától csökkennek az azonnali fizetések költségei a polgárok és a gazdaság számára.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T13:28:52.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "CBCG dodatno smanjuje troškove instant plaćanja za građane i privredu",
-     "url": "https://mina.news/article/cbcg-dodatno-smanjuje-tro%C5%A1kove-instant-pla%C4%87anja-za-gra%C4%91ane-i-privredu",
-     "published": "2026-12-28T13:28:52.000Z"
     }
    ]
   }

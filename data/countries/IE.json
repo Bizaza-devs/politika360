@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IE",
- "generatedAt": "2026-12-31T00:41:05.264Z",
- "translatedAt": "2026-12-31T00:41:05.264Z",
+ "generatedAt": "2026-12-31T22:09:24.900Z",
+ "translatedAt": "2026-12-31T22:09:24.900Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -69,6 +69,78 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-5e187cb042",
+   "titleHu": "Elutasította a koalíció a UCC terveit a kórház megvásárlására",
+   "summaryHu": "A kabinet elvetette a terveket, amelyek szerint a Corki Egyetemi Főiskola megvette volna a Mi Asszonyunk Kórházat második kampuszként.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T14:36:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-examiner",
+     "title": "State papers: Coalition rejected UCC plans to buy Our Lady's Hospital for use as second campus",
+     "url": "https://www.irishexaminer.com/news/spotlight/arid-41955373.html",
+     "published": "2026-12-31T14:36:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-696cc9e1b7",
+   "titleHu": "A szerencsejátékok online kaszinói a drogokhoz hasonlóan addiktívak",
+   "summaryHu": "Stewart Kenny, a Paddy Power társalapítója szerint az online kaszinók a szerencsejátékok kokainjai. A cégek egyre több függőséget okozó taktikát alkalmaznak.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T13:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimes",
+     "title": "Paddy Power cofounder describes online casinos as ‘crack cocaine’ of gambling",
+     "url": "https://www.irishtimes.com/ireland/2026/12/31/paddy-power-co-founder-describes-online-casinos-as-crack-cocaine-of-gambling/",
+     "published": "2026-12-31T13:00:00.000Z"
+    },
+    {
+     "outlet": "ie-rtenews",
+     "title": "Young people being lured into 'crack cocaine of gambling'",
+     "url": "https://www.rte.ie/news/2026/1231/1604406-online-casinos-young-people-lured-ireland/",
+     "published": "2026-12-31T11:58:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e0489bd9ce",
+   "titleHu": "Hó- és jégriadót adtak ki több megyére Újév napjára",
+   "summaryHu": "A Met Éireann sárga szintű figyelmeztetést adott ki Tipperaryre, Limerickre, valamint Cork és Waterford egyes részeire.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T11:36:27.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimes",
+     "title": "Snow and ice warning issued by Met Éireann for four counties on New Year’s Day",
+     "url": "https://www.irishtimes.com/ireland/2026/12/31/snow-and-ice-warning-issued-by-met-eireann-for-four-counties-on-new-years-day/",
+     "published": "2026-12-31T11:31:20.000Z"
+    },
+    {
+     "outlet": "ie-rtenews",
+     "title": "Snow and ice warnings issued for parts of the country",
+     "url": "https://www.rte.ie/news/2026/1231/1604404-status-yellow-snow-ice/",
+     "published": "2026-12-31T11:36:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c90034134c",
+   "titleHu": "Fegyveres incidenst követően tartóztattak le egy férfit Greystonesban",
+   "summaryHu": "Egy harmincas éveiben járó gyanúsítottat vettek őrizetbe a megyei vonalon történt eset után Co Wicklow-ban.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T09:51:15.000Z",
+   "reports": [
+    {
+     "outlet": "ie-irishtimes",
+     "title": "Man arrested after imitation firearm seized in Greystones",
+     "url": "https://www.irishtimes.com/crime-law/2026/12/31/man-arrested-after-imitation-firearm-seized-in-greystones/",
+     "published": "2026-12-31T09:51:15.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-d2aa69835a",
    "titleHu": "Írország átadja az EU-elnökséget Litvániának",
    "summaryHu": "Írország hat hónapos tanácsi elnöksége lejár.",
@@ -80,6 +152,21 @@
      "title": "Ireland to mark handover of EU Presidency to Lithuania",
      "url": "https://www.thejournal.ie/ireland-to-mark-handover-of-eu-presidency-to-lithuania-7271665-Dec2026/",
      "published": "2026-12-31T00:10:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7a8ec7abbc",
+   "titleHu": "Peter Robinson az Al-Kaidához hasonlította a Sinn Féint",
+   "summaryHu": "A 2006-os állami iratok szerint a DUP volt vezetője az iszlamista terrorszervezethez mérte a Sinn Féint egy amerikai delegációval folytatott találkozón.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T00:01:01.000Z",
+   "reports": [
+    {
+     "outlet": "ie-rte",
+     "title": "Robinson compared Sinn Féin to Al-Qaeda in 2006 meeting",
+     "url": "https://www.rte.ie/news/ireland/2026/1231/1604209-peter-robinson-sinn-fein/",
+     "published": "2026-12-31T00:01:01.000Z"
     }
    ]
   },
@@ -353,93 +440,6 @@
      "title": "Iran offered Brian Keenan help if Satanic Verses banned",
      "url": "https://www.rte.ie/news/2026/1229/1603437-state-papers-satanic-verses/",
      "published": "2026-12-29T00:01:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dd560520fc",
-   "titleHu": "Az Egyesült Államok kubai támadását bírálta a köztársasági elnök és a külügyminiszter is",
-   "summaryHu": "Catherine Connolly elnök a nemzetközi jog nyilvánvaló megsértésének nevezte a kubai katonai létesítmények elleni amerikai csapást, Helen McEntee külügyminiszter pedig mély aggodalmának adott hangot.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T18:02:06.000Z",
-   "reports": [
-    {
-     "outlet": "ie-extraie",
-     "title": "President Connolly and Helen McEntee slam US attack on Cuba",
-     "url": "https://extra.ie/2026/12/28/news/connolly-mcentee-slam-us-attack-on-cuba",
-     "published": "2026-12-28T16:32:00.000Z"
-    },
-    {
-     "outlet": "ie-irishtimes",
-     "title": "Irish in Cuba: ‘I genuinely don’t think there will be an active conflict’",
-     "url": "https://www.irishtimes.com/ireland/2026/12/28/irish-in-cuba-i-genuinely-dont-think-there-will-be-an-active-conflict/",
-     "published": "2026-12-28T18:02:06.000Z"
-    },
-    {
-     "outlet": "ie-irishtimespolitika",
-     "title": "Irish citizens advised to avoid non-essential travel to Cuba",
-     "url": "https://www.irishtimes.com/politics/2026/12/28/government-advises-citizens-to-avoid-non-essential-travel-to-cuba-in-light-of-us-threat/",
-     "published": "2026-12-28T10:24:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9264bd14c6",
-   "titleHu": "Stabil maradt a munkanélküliségi ráta az 2,9 milliós foglalkoztatottság mellett",
-   "summaryHu": "A munkanélküliségi ráta 4,7 százalékon maradt, miközben az országban közel 2,9 millió ember dolgozik.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T13:15:00.000Z",
-   "reports": [
-    {
-     "outlet": "ie-independent",
-     "title": "Nearly 2.9 million people employed in the State as unemployment holds at 4.7pc",
-     "url": "https://www.independent.ie/irish-news/nearly-2.9-million-people-employed-in-the-state-as-unemployment-holds-at-4.7pc/a/166804112.html",
-     "published": "2026-12-28T13:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f274c45cb1",
-   "titleHu": "Hatmillió-ötszázezer eurót fektet be a közmédia új ír nyelvű tartalmakba",
-   "summaryHu": "A TG4 bejelentette az új pénzösszeg elköltését a független producerek támogatására és a gaeltachi közösségek fejlesztésére.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T09:21:21.000Z",
-   "reports": [
-    {
-     "outlet": "ie-rtenews",
-     "title": "TG4 to invest €6.5m in new Irish-language content",
-     "url": "https://www.rte.ie/entertainment/2026/1228/1604158-tg4-to-invest-6-5m-in-new-irish-language-content/",
-     "published": "2026-12-28T09:21:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-867cb6371f",
-   "titleHu": "Száznyolcvanmillió eurót különítenek el a gyermekszegénység visszaszorítására",
-   "summaryHu": "A kormányfő ismertette a intézkedések részleteit, amelyekkel a gyermekszegénységi arányt három százalék alá kívánják csökkenteni 2027-ben.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T06:00:01.000Z",
-   "reports": [
-    {
-     "outlet": "ie-irishtimespolitika",
-     "title": "Funding totalling €180m earmarked to tackle child poverty in 2027",
-     "url": "https://www.irishtimes.com/politics/2026/12/28/funding-totalling-180m-earmarked-to-tackle-child-poverty-in-2027/",
-     "published": "2026-12-28T06:00:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2093e72235",
-   "titleHu": "Szigorúbb feltételekhez kötik az állampolgársági kérelmeket",
-   "summaryHu": "Az új szabályok bevezetésével nyolc év tartózkodási időt és nyelvtudási teszteket tesznek kötelezővé.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "ie-irishtimespolitika",
-     "title": "Tougher rules spark surge in citizenship applications",
-     "url": "https://www.irishtimes.com/politics/2026/12/28/citizenship-applications-surge-after-plan-revealed-to-make-process-tougher/",
-     "published": "2026-12-28T06:00:00.000Z"
     }
    ]
   }

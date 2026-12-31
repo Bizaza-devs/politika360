@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LU",
- "generatedAt": "2026-12-31T00:41:05.264Z",
- "translatedAt": "2026-12-31T00:41:05.264Z",
+ "generatedAt": "2026-12-31T22:09:24.900Z",
+ "translatedAt": "2026-12-31T22:09:24.900Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -63,6 +63,98 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-22a4afb8a9",
+   "titleHu": "Drágulnak a benzinfajták, csökken a dízel ára",
+   "summaryHu": "Péntek éjszakától emelkedik a két benzinváltozat literenkénti ára, míg a dízel és a fűtőolaj olcsóbb lesz.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T17:00:17.497Z",
+   "reports": [
+    {
+     "outlet": "lu-wort",
+     "title": "Zu Jahresbeginn: Beide Superbenzine werden leicht teurer",
+     "url": "https://www.wort.lu/luxemburg/zu-jahresbeginn-beide-superbenzine-werden-leicht-teurer/166934848.html",
+     "published": "2026-12-31T17:00:00.000Z"
+    },
+    {
+     "outlet": "lu-lessentiel2",
+     "title": "Luxemburg: Benzinsorten werden teurer – nur Diesel günstiger",
+     "url": "https://www.lessentiel.lu/de/story/luxemburg-benzinsorten-werden-teurer-nur-diesel-guenstiger-689153444205",
+     "published": "2026-12-31T17:00:17.497Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f6076c380c",
+   "titleHu": "A kormány törvényjavaslatai a 2027-es évre",
+   "summaryHu": "A kormány a munkaidőre, a gyermekgondozásra és a fiatalkorúak igazságszolgáltatására vonatkozó törvénytervezetekre fókuszál a 2028-as választások előtt.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:55:00.000Z",
+   "reports": [
+    {
+     "outlet": "lu-virgule",
+     "title": "Temps de travail, garde d’enfants, justice des mineurs: voici les projets du gouvernement en 2027",
+     "url": "https://www.virgule.lu/luxembourg/temps-de-travail-garde-denfants-justice-des-mineurs-voici-les-projets-du-gouvernement-en-2027/166714964.html",
+     "published": "2026-12-31T16:55:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4af43443e7",
+   "titleHu": "Aujeszky-betegség gyanúja miatt óvatosságra intik a kutyatulajdonosokat",
+   "summaryHu": "A vadászok felszólították az állattulajdonosokat a veszélyes vírus miatti óvatosságra, és az éjszakai vadászat mielőbbi engedélyezését kérik a környezetvédelmi minisztertől.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T14:35:51.581Z",
+   "reports": [
+    {
+     "outlet": "lu-rtl",
+     "title": "Verdacht op Aujeszky-Krankheet zu Lëtzebuerg: Jeeër fuerderen d'Hondsbesëtzer op, fir opzepassen",
+     "url": "https://www.rtl.lu/news/national/jeeer-fuerderen-dhondsbesetzer-op-fir-opzepassen-1869093898",
+     "published": "2026-12-31T14:23:40.000Z"
+    },
+    {
+     "outlet": "lu-lessentiel2",
+     "title": "Luxemburg: Aujeszky-Krankheit stellt große Gefahr für Hunde dar",
+     "url": "https://www.lessentiel.lu/de/story/luxemburg-aujeszky-krankheit-stellt-grosse-gefahr-fuer-hunde-dar-103694740",
+     "published": "2026-12-31T14:35:51.581Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8faf998b47",
+   "titleHu": "Madárinfluenza bukkant fel újra Luxemburgban",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T14:15:00.000Z",
+   "reports": [
+    {
+     "outlet": "lu-gouvernementlu",
+     "title": "Retour de la grippe aviaire au Luxembourg: confinement obligatoire pour les volailles",
+     "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-grippe-aviaire.html",
+     "published": "2026-12-31T09:27:39.000Z"
+    },
+    {
+     "outlet": "lu-luxtimes",
+     "title": "Bird flu makes comeback in Luxembourg",
+     "url": "https://www.luxtimes.lu/luxembourg/bird-flu-makes-comeback-in-luxembourg/166925619.html",
+     "published": "2026-12-31T14:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-07f4f8c321",
+   "titleHu": "Országos tesztet tart a LU-Alert lakossági riasztórendszer",
+   "summaryHu": "A kormány folytatja a lakossági riasztási és tájékoztatási rendszer tesztelési stratégiáját.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T11:21:36.000Z",
+   "reports": [
+    {
+     "outlet": "lu-gouvernementlu",
+     "title": "Test national du système d'alerte et d'information à la population \"LU-Alert\"",
+     "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/31-lu-alert.html",
+     "published": "2026-12-31T11:21:36.000Z"
+    }
+   ]
+  },
   {
    "id": "s-f25b6c1c71",
    "titleHu": "Februárban indulnak be a kamerák az A3-as autópálya autóbusz- és telekocsi-sávjánál",
@@ -219,42 +311,6 @@
      "title": "L’ALBA, autorité aux moyens encore flous",
      "url": "https://www.reporter.lu/luxembourg-lutte-anti-blanchiment-lalba-autorite-aux-moyens-encore-flous/",
      "published": "2026-12-29T04:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-94da84d260",
-   "titleHu": "Csődbe ment a Tsume Art",
-   "summaryHu": "Csődeljárás alá került a mangofiguráiról ismert sandweileri székhelyű Tsume vállalat.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T18:35:41.160Z",
-   "reports": [
-    {
-     "outlet": "lu-rtl",
-     "title": "Faillite vun Tsume Art : D'Enn vun enger Lëtzebuerger Erfollegsgeschicht",
-     "url": "https://www.rtl.lu/news/national/denn-vun-enger-letzebuerger-erfollegsgeschicht-708744569",
-     "published": "2026-12-28T16:33:59.000Z"
-    },
-    {
-     "outlet": "lu-lessentiel2",
-     "title": "Manga- und Anime-Welt: Luxemburger Sammlerfiguren-Hersteller Tsume ist pleite",
-     "url": "https://www.lessentiel.lu/de/story/manga-und-anime-welt-luxemburger-sammlerfiguren-hersteller-tsume-ist-pleite-103693102",
-     "published": "2026-12-28T18:35:41.160Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a239915194",
-   "titleHu": "Személyautó és autóbusz ütközött Gasperichben",
-   "summaryHu": "Két ember megsérült egy autó és egy busz ütközésében hétfő dél előtt Gasperichben.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T16:08:02.000Z",
-   "reports": [
-    {
-     "outlet": "lu-rtl",
-     "title": "CGDIS: Zwou Persoune bei Kollisioun tëscht Auto a Bus blesséiert",
-     "url": "https://www.rtl.lu/news/national/zwou-persoune-bei-kollisioun-tescht-auto-a-bus-blesseiert-35230247",
-     "published": "2026-12-28T16:08:02.000Z"
     }
    ]
   }

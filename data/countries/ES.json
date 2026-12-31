@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "ES",
- "generatedAt": "2026-12-31T00:41:05.264Z",
- "translatedAt": "2026-12-31T00:41:05.264Z",
+ "generatedAt": "2026-12-31T22:09:24.900Z",
+ "translatedAt": "2026-12-31T22:09:24.900Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -84,6 +84,74 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-aeb2eaa1aa",
+   "titleHu": "Megugrott az olajár az iráni háború miatt",
+   "summaryHu": "A márciusi szállítású Brent típusú kőolaj hordónkénti ára 7,13 százalékkal, 90,33 dollárra emelkedett csütörtökön az év utolsó ülésén.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T21:35:29.000Z",
+   "reports": [
+    {
+     "outlet": "es-theobjective",
+     "title": "El barril de petróleo sube un 7,13%, hasta los 90 dólares, en fin de año por la guerra de Irán",
+     "url": "https://theobjective.com/economia/energia/2026-12-31/barril-petroleo-90-dolares-guerra-iran/",
+     "published": "2026-12-31T21:35:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b488bb1582",
+   "titleHu": "A PSOE elnöke elmegy a tárgyalási körre, míg más pártok távol maradnak",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T18:09:51.000Z",
+   "reports": [
+    {
+     "outlet": "es-europapress",
+     "title": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
+     "published": "2026-12-31T17:07:16.000Z"
+    },
+    {
+     "outlet": "es-eldiario",
+     "title": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+     "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+     "published": "2026-12-31T12:04:22.000Z"
+    },
+    {
+     "outlet": "es-lavanguardia",
+     "title": "ERC, Junts, BNG y Compromís no acudirán a la cita con Feijóo antes de la investidura",
+     "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+     "published": "2026-12-31T08:30:04.000Z"
+    },
+    {
+     "outlet": "es-elmundo",
+     "title": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+     "published": "2026-12-31T18:09:51.000Z"
+    },
+    {
+     "outlet": "es-elconfidencial",
+     "title": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
+     "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/",
+     "published": "2026-12-31T09:46:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7d6b1fd43f",
+   "titleHu": "A Legfelsőbb Bíróság helybenhagyta Félix Bolaños szavait",
+   "summaryHu": "A polgári kamara elutasította egy ügyvéd keresetét a miniszter ellen, aki hamis bejelentésnek minősítette a kormány dominikai köztársasági számláiról szóló híreszteléseket.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T10:05:50.000Z",
+   "reports": [
+    {
+     "outlet": "es-eldiario",
+     "title": "El Supremo avala que Bolaños llamase \"denuncia falsa\" al bulo de las cuentas del Gobierno en República Dominicana",
+     "url": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html",
+     "published": "2026-12-31T10:05:50.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-ec12eee972",
    "titleHu": "A Legfelsőbb Bíróság elutasította a Carlos Mazón elleni panaszokat",
    "summaryHu": "A büntető kollégium elutasította a keresetet, mert a volt elnöknek nem voltak különleges jogi kötelezettségei a vészhelyzet idején.",
@@ -158,6 +226,21 @@
      "title": "La Justicia confirma 65 días de suspensión para Samuel Vázquez, el policía portavoz de Vox que rozó un escaño el 29N",
      "url": "https://www.eldiario.es/politica/justicia-confirma-65-dias-suspension-samuel-vazquez-policia-portavoz-vox-rozo-escano-29n_1_13765582.html",
      "published": "2026-12-30T14:40:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-799119d7c6",
+   "titleHu": "Letartóztatták a DGT rendszereit érintő kibertámadás gyanúsítottját",
+   "summaryHu": "A húszéves fiatal mesterséges intelligenciát használt a közlekedési hatóság biztonsági rendszerének kijátszására. A hatóságok már visszaállították a járművek regisztrációját.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-30T12:53:19.000Z",
+   "reports": [
+    {
+     "outlet": "es-elpais",
+     "title": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
+     "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+     "published": "2026-12-30T12:53:19.000Z"
     }
    ]
   },
@@ -263,69 +346,6 @@
      "title": "El Supremo avala las elecciones generales en Melilla y rechaza repetirlas como pedía Vox",
      "url": "https://www.infolibre.es/justicia/supremo-avala-elecciones-generales-melilla-rechaza-repetirlas-pedia-vox_1_2243650.html",
      "published": "2026-12-29T10:14:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-53cd2822a4",
-   "titleHu": "Semmissé nyilvánította a bíróság egy katalán önkormányzat egyezményeit",
-   "summaryHu": "A Katalóniai Felsőbíróság érvénytelenítette Sant Pol de Mar önkormányzatának együttműködési megállapodásait.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T18:28:30.000Z",
-   "reports": [
-    {
-     "outlet": "es-abc",
-     "title": "La Justicia anula, por primera vez, los acuerdos de un ayuntamiento catalán con el Consell de la República de Puigdemont",
-     "url": "https://www.abc.es/espana/cataluna/justicia-anula-primera-vez-acuerdos-ayuntamiento-catalan-20261228090408-nt.html",
-     "published": "2026-12-28T18:28:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7f3bc8f1db",
-   "titleHu": "Donald Trump bejelentette, hogy az Egyesült Államok támadást hajtott végre Kuba ellen",
-   "summaryHu": "Az Egyesült Államok elnöke precíziós támadást indított Kuba ellen a katonai programok felszámolására.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T17:31:36.000Z",
-   "reports": [
-    {
-     "outlet": "es-infolibre",
-     "title": "Trump anuncia que Estados Unidos ha lanzado un \"ataque de precisión\" contra Cuba",
-     "url": "https://www.infolibre.es/internacional/trump-anuncia-estados-unidos-lanzado-ataque-precision-cuba_1_2243539.html",
-     "published": "2026-12-28T08:02:00.000Z"
-    },
-    {
-     "outlet": "es-elindependiente",
-     "title": "Trump defiende que Cuba planteaba una \"amenaza directa y mortal\" para EEUU y que \"todas las opciones\" están sobre la mesa",
-     "url": "https://www.elindependiente.com/internacional/2026/12/28/trump-defiende-que-cuba-planteaba-una-amenaza-directa-y-mortal-para-eeuu-y-que-todas-las-opciones-estan-sobre-la-mesa/",
-     "published": "2026-12-28T15:36:02.000Z"
-    },
-    {
-     "outlet": "es-theobjective",
-     "title": "Trump ataca Cuba",
-     "url": "https://theobjective.com/internacional/2026-12-28/trump-ataca-cuba/",
-     "published": "2026-12-28T17:31:36.000Z"
-    },
-    {
-     "outlet": "es-europapress",
-     "title": "Expectación y preocupación entre los cubanos residentes en España por el ataque de EEUU: \"El pueblo no aguanta más\"",
-     "url": "https://www.europapress.es/nacional/noticia-expectacion-preocupacion-cubanos-residentes-espana-ataque-eeuu-pueblo-no-aguanta-mas-20261228150655.html",
-     "published": "2026-12-28T14:06:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d9c433369d",
-   "titleHu": "Helybenhagyta a Nemzeti Audiencia Zarrías ügyének vizsgálatát",
-   "summaryHu": "A bíróság elutasította a kifogásokat a Leire Díeznek teljesített kifizetések ügyében.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T16:36:47.000Z",
-   "reports": [
-    {
-     "outlet": "es-libertaddigital",
-     "title": "La Audiencia Nacional falla contra Zarrías: Pedraz podrá investigar sus pagos a Leire Díez",
-     "url": "https://www.libertaddigital.com/espana/2026-12-28/la-audiencia-nacional-falla-contra-zarrias-pedraz-podra-investigar-sus-pagos-a-leire-diez-7510501/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-     "published": "2026-12-28T16:36:47.000Z"
     }
    ]
   }
