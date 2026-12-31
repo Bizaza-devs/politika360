@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "RS",
- "generatedAt": "2026-12-30T19:29:26.443Z",
- "translatedAt": "2026-12-30T19:29:26.443Z",
+ "generatedAt": "2026-12-31T16:20:30.003Z",
+ "translatedAt": "2026-12-31T16:20:30.003Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -68,6 +68,122 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-801da81baa",
+   "titleHu": "A megválasztott elnök vagyoni helyzete",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:19:09.000Z",
+   "reports": [
+    {
+     "outlet": "rs-telegraf",
+     "title": "Prihodi i imovina izabranog predsednika Srbije: Koliko zarađuje i šta poseduje akademik Radomir Saičić",
+     "url": "https://www.telegraf.rs/4461497-prihodi-i-imovina-izabranog-predsednika-srbije-koliko-zaradjuje-i-sta-poseduje-akademik-radomir-saicic",
+     "published": "2026-12-31T16:19:09.000Z"
+    },
+    {
+     "outlet": "rs-politika",
+     "title": "Саичић пријавио приходе од 549.757 динара месечно",
+     "url": "https://www.politika.rs/scc/clanak/815960/saicic-prijavio-prihode-od-549-757-dinara-mesecno",
+     "published": "2026-12-31T16:19:00.000Z"
+    },
+    {
+     "outlet": "rs-kurir",
+     "title": "POLOVINA STANA I AUTOMOBIL! Ovo je imovinska karta izabranog predsednika Srbije Radomira Saičića: Evo kolika su mu mesečna primanja",
+     "url": "https://www.kurir.rs/vesti/politika/10207932/imovinska-karta-radomira-saicica",
+     "published": "2026-12-31T15:47:58.000Z"
+    },
+    {
+     "outlet": "rs-blic",
+     "title": "Imovinska karta Radomira Saičića: Evo koliko mesečno zarađuje, kakav stan ima i koji automobil vozi",
+     "url": "https://www.blic.rs/vesti/politika/imovinska-karta-radomira-saicica/s24z3h9",
+     "published": "2026-12-31T15:10:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1fb29a7e61",
+   "titleHu": "Szerb termékek bojkottjára szólított fel a koszovói miniszter",
+   "summaryHu": "Donika Gervala koszovói igazságügyi miniszter a szerbiai termékek bojkottjára hívta fel a polgárokat.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T16:16:12.000Z",
+   "reports": [
+    {
+     "outlet": "rs-n1",
+     "title": "Kosovo justice minister calls for boycott of Serbian goods",
+     "url": "https://n1info.rs/english/news/kosovo-justice-minister-calls-for-boycott-of-serbian-goods/",
+     "published": "2026-12-31T16:16:12.000Z"
+    },
+    {
+     "outlet": "rs-novosti",
+     "title": "BRUKA! Ministarka lažne države pozvala na bojkot srpskih proizvoda",
+     "url": "https://www.novosti.rs/vesti/politika/1686011/bruka-ministarka-lazne-drzave-pozvala-bojkot-srpskih-proizvoda",
+     "published": "2026-12-31T12:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a1d433cbb2",
+   "titleHu": "Korlátozás a közösségi hálókon a szomszédban",
+   "summaryHu": "A montenegrói parlament elfogadta a digitális térben történő gyermekvédelemről szóló törvényt, amely tilalmat vezet be a közösségi hálózatok használatára a 13 év alatti gyermekek számára.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T16:08:34.000Z",
+   "reports": [
+    {
+     "outlet": "rs-n1",
+     "title": "Crna Gora zabranila društvene mreže za decu mlađu od 13 godina",
+     "url": "https://n1info.rs/region/crna-gora-zabranila-drustvene-mreze-za-decu-mladju-od-13-godina/",
+     "published": "2026-12-31T16:08:34.000Z"
+    },
+    {
+     "outlet": "rs-novars",
+     "title": "Skupština usvojila zakon o zabrani korišćenja društvenih mreža deci mlađoj od 13 godina u Crnoj Gori",
+     "url": "https://nova.rs/vesti/svet/skupstina-usvojila-zakon-o-zabrani-koriscenja-drustvenih-mreza-deci-mladjoj-od-13-godina-u-crnoj-gori/",
+     "published": "2026-12-31T16:07:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2f4765351a",
+   "titleHu": "Miniszter hagyta el a kormányülést",
+   "summaryHu": "Novica Tončev tárca nélküli miniszter demonstratív módon elhagyta a szerb kormány ülését, miután Đuro Macut miniszterelnök nem fogadta el az 20 millió dináros javaslatát.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T14:25:15.000Z",
+   "reports": [
+    {
+     "outlet": "rs-vreme",
+     "title": "Tončev napustio sednicu Vlade zbog Macuta: „Pitao sam ga kako ga nije sramota“",
+     "url": "https://vreme.com/vesti/toncev-napustio-sednicu-vlade-macut-surdulica/",
+     "published": "2026-12-31T14:06:10.000Z"
+    },
+    {
+     "outlet": "rs-kurir",
+     "title": "\"NEPRIMERENO OBRAĆANJE ĐURU MACUTU\" Vlada u tehničkom mandatu odgovorila Novici Tončevu",
+     "url": "https://www.kurir.rs/vesti/politika/10207882/vlada-srbije-u-tehnickom-mandatu-odgovorila-novici-toncevu",
+     "published": "2026-12-31T14:25:15.000Z"
+    },
+    {
+     "outlet": "rs-blic",
+     "title": "\"Nisu prihvatljiv način komunikacije\": Oglasila se Vlada u tehničkom mandatu o napuštanju sednice ministra Tončeva",
+     "url": "https://www.blic.rs/vesti/politika/vlada-u-tehnickom-mandatu-predlozi-tonceva-nisu-ispunjavali-proceduralne-uslove/58qv55e",
+     "published": "2026-12-31T13:49:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1baa3ec0d7",
+   "titleHu": "Újabb feljelentés az ügyészségen",
+   "summaryHu": "Nenad Stefanović belgrádi főállami ügyész bűntetőfeljelentést nyújtott be kilenc ügyész ellen a Legfelsőbb Állami Ügyészség Bizottságának jelentése miatt.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T13:01:21.000Z",
+   "reports": [
+    {
+     "outlet": "rs-vreme",
+     "title": "Tužilački ringišpil, nova runda: Stefanović prijavio svih devet članova Komisije",
+     "url": "https://vreme.com/vesti/stefanovic-prijava-devet-clanova-komisija-vjt-vrjt/",
+     "published": "2026-12-31T13:01:21.000Z"
+    }
+   ]
+  },
   {
    "id": "s-1b04247f4f",
    "titleHu": "Izraeli elnök gratulált Radomir Saičićnak",
@@ -274,113 +390,6 @@
      "title": "Vlada donela odluku o privremenom finansiranju do marta",
      "url": "https://www.masina.rs/vlada-donela-odluku-o-privremenom-finansiranju-do-marta/",
      "published": "2026-12-29T14:59:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6d471af149",
-   "titleHu": "Radomir Saičić nyerte a szerbiai elnökválasztást",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:57:12.000Z",
-   "reports": [
-    {
-     "outlet": "rs-n1",
-     "title": "(BLOG) Srbija posle predsedničkih izbora: Saičić ubedljivo pobedio, izlaznost 33 odsto",
-     "url": "https://n1info.rs/vesti/rezultati-predsednickih-izbora-2026-saicic-pobedio-izlaznost-33-odsto-najnovije-vesti-blog/",
-     "published": "2026-12-28T07:57:12.000Z"
-    },
-    {
-     "outlet": "rs-politika",
-     "title": "Најмања излазност на председничкиом изборима од увођења вишестраначја",
-     "url": "https://www.politika.rs/scc/clanak/815156/najmanja-izlaznost-na-predsednickiom-izborima-od-uvodenja-visestranacja",
-     "published": "2026-12-28T07:57:00.000Z"
-    },
-    {
-     "outlet": "rs-blic",
-     "title": "Na predsedničkim izborima 2026. najmanja izlaznost od uvođenja višestranačja",
-     "url": "https://www.blic.rs/vesti/politika/izlaznost-na-predsednickim-izborima-2026-najmanja-od-uvodjenja-visestranacja/pgwjb8q",
-     "published": "2026-12-28T07:53:33.000Z"
-    },
-    {
-     "outlet": "rs-kurir",
-     "title": "OGLASIO SE RIK: Na osnovu 8.194 obrađena biračka mesta, Saičić osvojio 84,75 odsto glasova",
-     "url": "https://www.kurir.rs/vesti/politika/10204578/rik-na-osnovu-8-194-obradjena-biracka-mesta-saicic-osvojio-84-75-odsto-glasova",
-     "published": "2026-12-28T06:21:37.000Z"
-    },
-    {
-     "outlet": "rs-novosti",
-     "title": "SAIČIĆ DOBIO 560.000 MANjE NEGO STUDENTSKA LISTA PRE 2 MESECA: RIK objavio podatke na osnovu 8.195 obrađena biračka mesta",
-     "url": "https://www.novosti.rs/vesti/politika/1684854/saicic-dobio-560-000-manje-nego-studentska-lista-pre-2-meseca-rik-objavio-podatke-osnovu-8-195-obradjena-biracka-mesta",
-     "published": "2026-12-28T07:27:00.000Z"
-    },
-    {
-     "outlet": "rs-telegraf",
-     "title": "Na predsedničkim izborima najmanja izlaznost od uvođenja višestranačja",
-     "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459418-na-predsednickim-izborima-najmanja-izlaznost-od-uvodjenja-visestranacja",
-     "published": "2026-12-28T07:52:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-58abb09db8",
-   "titleHu": "Az Egyesült Államok hatalmas erővel válaszol minden kubai odmazdára",
-   "summaryHu": "Pit Hegset amerikai védelmi miniszter kijelentette, hogy az Egyesült Államok hatalmas erővel fog válaszolni Kuba minden esetleges válaszlépésére.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T07:56:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-telegraf",
-     "title": "Hegset zapretio Kubi nakon američkog napada: \"Svaka odmazda biće dočekana ogromnom silom\"",
-     "url": "https://www.telegraf.rs/vesti/svet/4459419-hegset-zapretio-kubi-nakon-americkog-napada-svaka-odmazda-bice-docekana-ogromnom-silom",
-     "published": "2026-12-28T07:54:27.000Z"
-    },
-    {
-     "outlet": "rs-politika",
-     "title": "Хегсет: На сваку одмазду Кубе одговорићемо надмоћном силом",
-     "url": "https://www.politika.rs/scc/clanak/815155/hegset-na-svaku-odmazdu-kube-odgovoricemo-nadmocnom-silom",
-     "published": "2026-12-28T07:56:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-988b83273d",
-   "titleHu": "Ma este hozza nyilvánosságra a RIK a választási eredményeket",
-   "summaryHu": "Tanasije Marinković, a Köztársasági Választási Bizottság tagja bejelentette, hogy a szervezet ma este hozza nyilvánosságra az elnökválasztás előzetes eredményeiről szóló jelentést.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:53:32.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novars",
-     "title": "Marinković: RIK će večeras objaviti preliminarni izveštaj o rezultatima predsedničkih izbora",
-     "url": "https://nova.rs/vesti/politika/marinkovic-rik-ce-veceras-objaviti-preliminarni-izvestaj-o-rezultatima-predsednickih-izbora/",
-     "published": "2026-12-28T07:50:34.000Z"
-    },
-    {
-     "outlet": "rs-danas",
-     "title": "Marinković: RIK će večeras objaviti preliminarni izveštaj o rezultatima predsedničkih izbora",
-     "url": "https://www.danas.rs/vesti/politika/izbori26/marinkovic-rik-ce-veceras-objaviti-preliminarni-izvestaj-o-rezultatima-predsednickih-izbora/",
-     "published": "2026-12-28T07:53:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2e96de9df7",
-   "titleHu": "Nyilvánosságra hozták Zagorka Dolovac vagyonbevallását",
-   "summaryHu": "Zagorka Dolovac legfőbb köztársasági ügyész három jövedelemforrást, két lakóingatlant és egy 2025-ös Audi A3-as személygépkocsit jelentett be a Korrupciómegelőzési Ügynökségnél.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:41:00.000Z",
-   "reports": [
-    {
-     "outlet": "rs-novosti",
-     "title": "PRIMANjA PREKO 760.000 DINARA MESEČNO: Objavljena imovinska karte Zagorke Dolovac",
-     "url": "https://www.novosti.rs/vesti/politika/1684858/primanja-preko-760-000-dinara-mesecno-objavljena-imovinska-karte-zagorke-dolovac",
-     "published": "2026-12-28T07:41:00.000Z"
-    },
-    {
-     "outlet": "rs-blic",
-     "title": "Primanja preko 760.000 dinara mesečno, dva stana i Audi A3: Ovo je imovinska karta Zagorke Dolovac",
-     "url": "https://www.blic.rs/vesti/politika/imovinska-karta-zagorke-dolovac-mesecno-prime-preko-760000-dinara-evo-sta-sve/sjyblkd",
-     "published": "2026-12-28T07:08:44.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "IS",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T16:20:30.003Z",
+ "translatedAt": "2026-12-31T16:20:30.003Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -46,13 +46,110 @@
    "url": "https://www.icelandreview.com"
   }
  ],
- "failed": [
-  "is-dv",
-  "is-icelandreview",
-  "is-reykjavikgrapevine",
-  "is-icelandreviewnews"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-a98442df3d",
+   "titleHu": "Romániába igazol Ármann Ingi Finnbogason",
+   "summaryHu": "A román élvonalbeli FCSB csapata megállapodott a Reykjavíki Víkingurral Ármann Ingi Finnbogason átigazolásáról.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:08:01.000Z",
+   "reports": [
+    {
+     "outlet": "is-dv",
+     "title": "Víkingur að selja Ármann Inga til Rúmeníu",
+     "url": "https://www.dv.is/433/2026/12/31/vikingur-ad-selja-armann-inga-til-rumeniu",
+     "published": "2026-12-31T16:08:01.000Z"
+    },
+    {
+     "outlet": "is-visir",
+     "title": "Steaua Búkarest að festa kaup á Ár­manni Inga",
+     "url": "https://www.visir.is/g/20262984196d/steaua-bukarest-ad-festa-kaup-a-armanni-inga",
+     "published": "2026-12-31T13:57:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-fadd091c87",
+   "titleHu": "A Luton Townhoz igazolt Óskar Borgþórsson",
+   "summaryHu": "Az angol Luton Town szerződtette Óskar Borgþórssont a Reykjavíki Víkingurtól.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:06:38.000Z",
+   "reports": [
+    {
+     "outlet": "is-visir",
+     "title": "Óskar Borgþórsson seldur til Luton Town",
+     "url": "https://www.visir.is/g/20262984226d/oskar-borgthorsson-seldur-til-luton-town",
+     "published": "2026-12-31T15:47:06.000Z"
+    },
+    {
+     "outlet": "is-dv",
+     "title": "Óskar Borgþórs mættur til Luton",
+     "url": "https://www.dv.is/433/2026/12/31/oskar-borgthors-maettur-til-luton",
+     "published": "2026-12-31T16:06:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ee24641aa1",
+   "titleHu": "Kínafuut látogat Kristrún Frostadóttir",
+   "summaryHu": "Kristrún Frostadóttir miniszterelnök január 5. és 11. között látogatást tesz Kínában, ahol találkozik Hszi Csin-ping elnökkel.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T13:00:51.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Kristrún to Meet Xi Jinping During January China Visit",
+     "url": "https://www.icelandreview.com/news/kristun-frostadottir-xi-jinping-china-visit-january-2027-dates/",
+     "published": "2026-12-31T13:00:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-15aee07344",
+   "titleHu": "Vizsgálják a hozzátartozók büntetlenségének eltörlését",
+   "summaryHu": "Az igazságügyi miniszter továbbra is vizsgálja, hogy eltöröljék-e a közeli hozzátartozók büntetőjogi mentességét a rendőrségi nyomozások akadályozása esetén.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T12:18:34.000Z",
+   "reports": [
+    {
+     "outlet": "is-ruv",
+     "title": "Afnám refsiundanþágu er enn til skoðunar",
+     "url": "https://www.ruv.is/frettir/innlent/2026-12-31-afnam-refsiundanthagu-er-enn-til-skodunar-497391/",
+     "published": "2026-12-31T12:18:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6f32c9ce44",
+   "titleHu": "Újabb repülőgépeket rendel az Icelandair",
+   "summaryHu": "A légitársaság négy darab új, nagy hatótávolságú Airbus A321XLR típusú repülőgépre adta le a megrendelést.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T07:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Icelandair Orders Four More Long-Range Airbus Jets",
+     "url": "https://www.icelandreview.com/news/icelandair-orders-four-more-airbus-a321xlr-aircraft/",
+     "published": "2026-12-31T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b420e308a8",
+   "titleHu": "Lakásvásárlási program indul Reykjavíkban",
+   "summaryHu": "A reykjavíki lakásügyletről szóló szándéknyilatkozat 254 lakásból legalább 110-et az első lakásukhoz jutóknak szán.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T19:00:48.000Z",
+   "reports": [
+    {
+     "outlet": "is-icelandreview",
+     "title": "Reykjavík Housing Deal Targets 110 Homes for First-Time Buyers",
+     "url": "https://www.icelandreview.com/news/reykjavik-orkureitur-housing-shared-equity-loans-2026/",
+     "published": "2026-12-30T19:00:48.000Z"
+    }
+   ]
+  },
   {
    "id": "s-4f3df4245e",
    "titleHu": "Nyugdíjpénztárak növelték részesedésüket a Kék Lagúnában",
@@ -200,135 +297,6 @@
      "title": "Verðandi forseti vann stórsigur",
      "url": "https://www.ruv.is/frettir/innlent/2026-12-28-verdandi-forseti-vann-storsigur-497133/",
      "published": "2026-12-28T20:44:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7bc03859dc",
-   "titleHu": "Több tízmillió koronás veszteséget könyvelt el a Függetlenség Pártja",
-   "summaryHu": "A Függetlenség Pártja 77 millió korona veszteséget szenvedett el tavaly a 2024-es választási év 97 millió koronás vesztesége után. A párt saját tőkéje meghaladja az 1,2 milliárd koronát.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T13:58:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-heimildin",
-     "title": "Sjálfstæðisflokkurinn tapaði 77 milljónum króna",
-     "url": "https://heimildin.is/6xak7/sjalfstaedisflokkurinn-tapadi-77-milljonum-krona/?utm_medium=rss",
-     "published": "2026-12-28T13:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f28ef2b5a3",
-   "titleHu": "Újabb gyanúsítottat vettek őrizetbe a stockholmi gyilkosság ügyében",
-   "summaryHu": "Svédországban őrizetbe vettek egy harmadik fiatalt is egy stockholmi bűncselekménnyel kapcsolatban, amelyben egy rendőrségi alkalmazott nő és a fia vesztette életét.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T07:54:47.000Z",
-   "reports": [
-    {
-     "outlet": "is-visir",
-     "title": "Þriðji drengurinn hand­tekinn",
-     "url": "https://www.visir.is/g/20262982805d/thridji-drengurinn-handtekinn",
-     "published": "2026-12-28T07:54:47.000Z"
-    },
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Hin myrtu voru mæðgin",
-     "url": "https://www.mbl.is/frettir/erlent/2026/12/27/hin_myrtu_voru_maedgin/",
-     "published": "2026-12-27T22:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-06382067b1",
-   "titleHu": "Két halálraítéltet végeztek ki Japánban",
-   "summaryHu": "A japán hatóságok felakasztottak két elítéltet, köztük a 2016-os szagamiharai mészárlás elkövetőjét, aki tizenkilenc embert ölt meg egy intézményben.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T06:18:47.000Z",
-   "reports": [
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Fjöldamorðingi tekinn af lífi í Japan",
-     "url": "https://www.mbl.is/frettir/erlent/2026/12/28/fjoldamordingi_tekinn_af_lifi_i_japan/",
-     "published": "2026-12-28T06:18:47.000Z"
-    },
-    {
-     "outlet": "is-ruv",
-     "title": "Tveir teknir af lífi með hengingu í Japan",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-28-tveir-teknir-af-lifi-med-hengingu-i-japan-497027/",
-     "published": "2026-12-28T03:46:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-59641c4d8a",
-   "titleHu": "Büntetőeljárás indult a Megaspeed ellen",
-   "summaryHu": "A vállalatot hamis adatok megadásával és mesterségesintelligencia-mikrocsipek Kínába történő eladásával gyanúsítják.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T06:14:34.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Málshöfðun gegn Megaspeed",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-28-malshofdun-gegn-megaspeed-497030/",
-     "published": "2026-12-28T06:14:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c85a640795",
-   "titleHu": "Amerikai törvényhozók ellenzik a katonai beavatkozást Kúbában",
-   "summaryHu": "Demokrata és republikánus párti politikusok egyaránt aggodalmukat fejezték ki amiatt, hogy az elnök újabb háborúba sodorhatja az országot.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Lýsa sig mótfallna hernaðaríhlutun á Kúbu",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-28-lysa-sig-motfallna-hernadarihlutun-a-kubu-497029/",
-     "published": "2026-12-28T05:43:17.000Z"
-    },
-    {
-     "outlet": "is-morgunbladid",
-     "title": "Bjóðast til að miðla málum",
-     "url": "https://www.mbl.is/frettir/erlent/2026/12/28/bjodast_til_ad_midla_malum/",
-     "published": "2026-12-28T06:00:00.000Z"
-    },
-    {
-     "outlet": "is-visir",
-     "title": "Vara gegn á­rás á Kúbu",
-     "url": "https://www.visir.is/g/20262982725d/vara-gegn-aras-a-kubu",
-     "published": "2026-12-27T21:32:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2d38ed73bb",
-   "titleHu": "Pénzküldési tilalmat vezet be Szomáliába az Amerikai Egyesült Államok",
-   "summaryHu": "Donald Trump bejelentése alapján elnöki rendelettel tiltják meg a Szomáliába irányuló átutalásokat a jóléti rendszerből eltulajdonított összegek miatt.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T22:08:57.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Trump hyggst banna peningasendingar til Sómalíu",
-     "url": "https://www.ruv.is/frettir/erlent/2026-12-27-trump-hyggst-banna-peningasendingar-til-somaliu-497021/",
-     "published": "2026-12-27T22:08:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dac5727cc1",
-   "titleHu": "Felbontották a raforkusamningi megállapodást a bakkai iparterületen",
-   "summaryHu": "A Landsvirkjun és a PCC Sílikon megszüntette villamosenergia-szerződését, így a felszabaduló energiáért megkezdődött a verseny.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-27T18:25:05.000Z",
-   "reports": [
-    {
-     "outlet": "is-ruv",
-     "title": "Orkukapphlaupið á Bakka stendur sem hæst",
-     "url": "https://www.ruv.is/frettir/innlent/2026-12-27-orkukapphlaupid-a-bakka-stendur-sem-haest-496810/",
-     "published": "2026-12-27T18:25:05.000Z"
     }
    ]
   }

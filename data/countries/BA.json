@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BA",
- "generatedAt": "2026-12-30T19:29:26.443Z",
- "translatedAt": "2026-12-30T19:29:26.443Z",
+ "generatedAt": "2026-12-31T16:20:30.003Z",
+ "translatedAt": "2026-12-31T16:20:30.003Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -76,8 +76,103 @@
    "url": "https://istraga.ba"
   }
  ],
- "failed": [],
+ "failed": [
+  "ba-srpskainfo"
+ ],
  "stories": [
+  {
+   "id": "s-654bbdd630",
+   "titleHu": "Drágul a Moja TV",
+   "summaryHu": "A havi díjak emelése miatt az érintett felhasználóknak joguk van felmondani a csomagra vonatkozó szerződést a BH Telecomnál.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T16:01:04.000Z",
+   "reports": [
+    {
+     "outlet": "ba-dnevniavaz",
+     "title": "Poskupljuje Moja TV: BH Telecom objavio koliko će korisnici plaćati od februara",
+     "url": "https://avaz.ba/vijesti/bih/1099463/poskupljuje-moja-tv-bh-telecom-objavio-koliko-ce-korisnici-placati-od-februara",
+     "published": "2026-12-31T16:01:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d329882e26",
+   "titleHu": "Üzemanyag-jelölési szerződést kötött a Holdina és a Petrol",
+   "summaryHu": "A Holdina szerződést írt alá az üzemanyag-jelölési konzorciummal, és ugyanezt tette a Petrol is.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T15:50:00.000Z",
+   "reports": [
+    {
+     "outlet": "ba-klix",
+     "title": "Holdina i Petrol potpisali ugovore o markiranju goriva s konzorcijem",
+     "url": "https://www.klix.ba/biznis/ekonomija/holdina-i-petrol-potpisali-ugovore-o-markiranju-goriva-s-konzorcijem/261231200",
+     "published": "2026-12-31T15:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-352fe7ba32",
+   "titleHu": "Nem tervezik eltávolítani Ratko Mladić falfestményét Višegradban",
+   "summaryHu": "Az Elektrodistribucija épületére festett új Ratko Mladić-falfestményt egyelőre nem távolítják el, a vállalat közlése szerint nem adtak beleegyezést a készítéséhez.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T15:48:41.000Z",
+   "reports": [
+    {
+     "outlet": "ba-detektor",
+     "title": "“Elektrodistribucija” ne planira ukloniti novi mural Ratka Mladića na njihovoj zgradi u Višegradu",
+     "url": "https://detektor.ba/2026/12/31/elektrodistribucija-ne-planira-ukloniti-novi-mural-ratka-mladica-na-njihovoj-zgradi-u-visegradu/",
+     "published": "2026-12-31T10:03:30.000Z"
+    },
+    {
+     "outlet": "ba-dnevniavaz",
+     "title": "Zbog murala posvećenog ratnom zločincu Mladiću u Višegradu: Udruženja žrtava razmatraju tužbu zbog povrede dostojanstva i duševne boli",
+     "url": "https://avaz.ba/vijesti/bih/1099457/zbog-murala-posvecenog-ratnom-zlocincu-mladicu-u-visegradu-udruzenja-zrtava-razmatraju-tuzbu-zbog-povrede-dostojanstva-i-dusevne-boli",
+     "published": "2026-12-31T15:48:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-080009d991",
+   "titleHu": "Meghibásodás miatt fűtés nélkül maradt Tuzla",
+   "summaryHu": "A tuzlai hőerőműben történt meghibásodás miatt szünetel a fűtásszolgáltatás a városban.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T15:21:00.000Z",
+   "reports": [
+    {
+     "outlet": "ba-fokus",
+     "title": "Tuzla ostala bez grijanja zbog kvara u Termoelektrani",
+     "url": "https://www.fokus.ba/vijesti/bih/tuzla-ostala-bez-grijanja-zbog-kvara-u-termoelektrani/3608176/",
+     "published": "2026-12-31T15:17:45.000Z"
+    },
+    {
+     "outlet": "ba-capital",
+     "title": "Praznični „poklon“ za građane TK: Kvar u Termoelektrani, obustava operacija na UKC Tuzla i blokada rudnika",
+     "url": "https://capital.ba/praznicni-poklon-za-gradjane-tk-kvar-u-termoelektrani-obustava-operacija-na-ukc-tuzla-i-blokada-rudnika/",
+     "published": "2026-12-31T11:28:59.000Z"
+    },
+    {
+     "outlet": "ba-radiosarajevo",
+     "title": "Tuzla posljednjeg dana 2026. godine bez grijanja: Kvar u Termoelektrani izazvao novi problem",
+     "url": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/tuzla-bez-grijanja-zbog-kvara-u-termoelektrani/667042",
+     "published": "2026-12-31T15:21:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0670db7b5d",
+   "titleHu": "További 6,9 millió márkát szánnak helikopterek beszerzésére",
+   "summaryHu": "Bosznia-Hercegovina Minisztertanácsa rendkívüli telefonos ülésén módosította a helikopterbeszerzési projektet.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T09:58:03.000Z",
+   "reports": [
+    {
+     "outlet": "ba-capital",
+     "title": "Za nabavku helikoptera dodatnih 6,9 miliona KM",
+     "url": "https://capital.ba/za-nabavku-helikoptera-dodatnih-69-miliona-km/",
+     "published": "2026-12-31T09:58:03.000Z"
+    }
+   ]
+  },
   {
    "id": "s-594f145c15",
    "titleHu": "Nermin Nikšić elutasította Milorad Dodik követeléseit",
@@ -197,22 +292,16 @@
   },
   {
    "id": "s-31bdea9dd7",
-   "titleHu": "Tizenöt év börtönre ítélték Nedim Uzunovićot",
-   "summaryHu": "A Bosznia-hercegovinai Bíróság fellebbezési tanácsa tizenöt év börtönbüntetésre ítélte Nedim Uzunovićot, a Bosnalijek volt igazgatóját. Az ügyészség fellebbezését elfogadva súlyosbították a korábbi elsőfokú ítéletet.",
+   "titleHu": "15 év börtönre ítélték Nedim Uzunovićot",
+   "summaryHu": "A Bosznia-hercegovinai Bíróság fellebbitési tanácsa jogerősen 15 év börtönre ítélte Nedim Uzunovićot, a Bosnalijek volt igazgatóját.",
    "topic": "Igazságügy",
-   "latest": "2026-12-30T14:57:03.000Z",
+   "latest": "2026-12-30T14:22:12.000Z",
    "reports": [
     {
      "outlet": "ba-istraga",
      "title": "Sud BiH povećao kaznu Nedimu Uzunoviću na 15 godina zatvora, pooštrene kazne i ostalim optuženima",
      "url": "https://istraga.ba/sud-bih-povecao-kaznu-nedimu-uzunovicu-na-15-godina-zatvora-poostrene-kazne-i-ostalim-optuzenima/",
      "published": "2026-12-30T14:22:12.000Z"
-    },
-    {
-     "outlet": "ba-detektor",
-     "title": "Nedim Uzunović i ostali osuđeni na gotovo 43 godine zatvora",
-     "url": "https://detektor.ba/2026/12/30/nedim-uzunovic-i-ostali-osudjeni-na-gotovo-43-godine-zatvora/",
-     "published": "2026-12-30T14:57:03.000Z"
     }
    ]
   },
@@ -315,111 +404,6 @@
      "title": "Prijevremeni lokalni izbori raspisani za 28. februar: CIK od Vijeća ministara zatražio sredstva za izborne tehnologije",
      "url": "https://istraga.ba/prijevremeni-lokalni-izbori-raspisani-za-28-februar-cik-od-vijeca-ministara-zatrazio-sredstva-za-izborne-tehnologije/",
      "published": "2026-12-29T10:45:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0d3296da9a",
-   "titleHu": "Elhagyta a börtönt Fadil Novalić",
-   "summaryHu": "Fadil Novalić, a Föderáció volt miniszterelnöke a börtönbüntetése kétharmadának letöltése után szabadult a vojkovići börtönből.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T10:53:13.000Z",
-   "reports": [
-    {
-     "outlet": "ba-istraga",
-     "title": "Litije za Fadila: Kako od dostojanstvenog napraviti nedostojnog čovjeka",
-     "url": "https://istraga.ba/litije-za-fadila-kako-od-dostojanstvenog-napraviti-nedostojnog-covjeka/",
-     "published": "2026-12-28T10:53:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c736f05ea8",
-   "titleHu": "Amerikai katonai csapás Kuba ellen",
-   "summaryHu": "Az Egyesült Államok katonai támadást hajtott végre Kuba ellen a drónprogram megsemmisítésére.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T07:57:34.000Z",
-   "reports": [
-    {
-     "outlet": "ba-buka",
-     "title": "Oglasio se Donald Trump: Napali smo!",
-     "url": "https://6yka.com/svijet/oglasio-se-donald-trump-napali-smo/",
-     "published": "2026-12-28T07:30:28.000Z"
-    },
-    {
-     "outlet": "ba-glassrpske",
-     "title": "Hegset: Kuba tajno nabavljala i testirala dronove za napade",
-     "url": "https://www.glassrpske.com/lat/novosti/svijet/hegset-kuba-tajno-nabavljala-i-testirala-dronove-za-napade/668768?utm_source=glassrpske&utm_medium=rss&utm_campaign=RSS%3A+Najnovije",
-     "published": "2026-12-28T07:57:34.000Z"
-    },
-    {
-     "outlet": "ba-radiosarajevo",
-     "title": "Rubio i Hegseth nakon napada na Kubu: \"Neka se ne pokušavaju odbraniti, zaslužuju slobodu\"",
-     "url": "https://radiosarajevo.ba/vijesti/svijet/rubio-i-hegseth-nakon-napada-na-kubu-zasluzeno-slobodu/666536",
-     "published": "2026-12-28T07:55:00.000Z"
-    },
-    {
-     "outlet": "ba-fokus",
-     "title": "Objavljeni snimci napada na Kubu, poznato šta je ciljano i pogođeno",
-     "url": "https://www.fokus.ba/vijesti/globus/objavljeni-snimci-napada-na-kubu-poznato-sta-je-ciljano-i-pogodjeno/3607240/",
-     "published": "2026-12-28T07:49:52.000Z"
-    },
-    {
-     "outlet": "ba-n1",
-     "title": "SAD napale Kubu: Trump zaprijetio još jačim udarima",
-     "url": "https://n1info.ba/svijet/sad-napale-kubu-trump-zaprijetio-jos-jacim-udarima/",
-     "published": "2026-12-28T07:26:48.000Z"
-    },
-    {
-     "outlet": "ba-srpskainfo",
-     "title": "(VIDEO) PRVI SNIMCI S KUBE NAKON AMERIČKOG UDARA Gust dim prekrio dio Havane, Tramp otkrio šta je uništeno",
-     "url": "https://srpskainfo.com/svijet/video-prvi-snimci-s-kube-nakon-americkog-udara-gust-dim-prekrio-dio-havane-tramp-otkrio-sta-je-unisteno/",
-     "published": "2026-12-28T07:53:43.000Z"
-    },
-    {
-     "outlet": "ba-klix",
-     "title": "Detalji američkih udara: Pogođena četiri skladišta u Havani, akcija izvedena izvan kubanskog zračnog prostora",
-     "url": "https://www.klix.ba/vijesti/svijet/detalji-americkih-udara-pogodena-cetiri-skladista-u-havani-akcija-izvedena-izvan-kubanskog-zracnog-prostora/261228047",
-     "published": "2026-12-28T07:45:00.000Z"
-    },
-    {
-     "outlet": "ba-vecernjilistbih",
-     "title": "VIDEO Pojavile se prve snimke nakon američkog napada na Kubu",
-     "url": "https://www.vecernji.ba/svijet/video-pojavile-se-prve-snimke-nakon-americkog-napada-na-kubu-2026217",
-     "published": "2026-12-28T07:45:00.000Z"
-    },
-    {
-     "outlet": "ba-faktor",
-     "title": "Amerika napala Kubu",
-     "url": "https://faktor.ba/svijet/svijet/amerika-napala-kubu/272586",
-     "published": "2026-12-28T07:25:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-72d9f51d0b",
-   "titleHu": "Ülésezik a Miniszterek Tanácsa",
-   "summaryHu": "A Miniszterek Tanácsa az Európai Unióval való roamingdíj-megállapodásról és a vámtarifákról tárgyal.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T07:45:26.000Z",
-   "reports": [
-    {
-     "outlet": "ba-fokus",
-     "title": "Vijeće ministara danas o ukidanju roaminga s Evropskom unijom, Carinskoj tarifi i pomoći NSBiH",
-     "url": "https://www.fokus.ba/vijesti/vijece-ministara-danas-o-ukidanju-roaminga-s-evropskom-unijom-carinskoj-tarifi-i-pomoci-nsbih/3607235/",
-     "published": "2026-12-28T07:35:30.000Z"
-    },
-    {
-     "outlet": "ba-sarajevotimes",
-     "title": "Council of Ministers of BiH schedules Session for Today",
-     "url": "https://sarajevotimes.com/council-of-ministers-of-bih-schedules-session-for-today/",
-     "published": "2026-12-28T06:45:00.000Z"
-    },
-    {
-     "outlet": "ba-dnevniavaz",
-     "title": "Vijeće ministara BiH danas o pokretanju pregovora s EU o ukidanju dodatnih roaming naknada",
-     "url": "https://avaz.ba/vijesti/bih/1098617/vijece-ministara-bih-danas-o-pokretanju-pregovora-s-eu-o-ukidanju-dodatnih-roaming-naknada",
-     "published": "2026-12-28T07:45:26.000Z"
     }
    ]
   }

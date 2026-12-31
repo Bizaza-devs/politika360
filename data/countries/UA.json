@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "UA",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T16:20:30.003Z",
+ "translatedAt": "2026-12-31T16:20:30.003Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,11 +106,191 @@
    "url": "https://www.karpatalja.ma"
   }
  ],
- "failed": [
-  "ua-europaipravda",
-  "ua-karpatinfo"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-251382ae46",
+   "titleHu": "Volodimir Zelenszkij és Ulf Kristersson az energiáról és a légvédelemről tárgyalt",
+   "summaryHu": "Az ukrán elnök és a svéd miniszterelnök az energetikai szféra igényeit, a légvédelmi eszközöket és a diplomáciai lépéseket egyeztette.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T16:14:58.000Z",
+   "reports": [
+    {
+     "outlet": "ua-interfaxukraine",
+     "title": "Зеленський та Крістерссон обговорили потреби України в енергетичній сфері, у засобах ППО та дипломатичні кроки",
+     "url": "https://interfax.com.ua/news/general/1260617.html",
+     "published": "2026-12-31T16:14:58.000Z"
+    },
+    {
+     "outlet": "ua-nv",
+     "title": "«Gripen будуть в нашому небі». Зеленський обговорив співробітництво з прем'єрами Швеції та Естонії",
+     "url": "https://nv.ua/ukr/world/geopolitics/viyskova-dopomoga-ukrajini-zelenskiy-proviv-rozmovi-z-liderami-shveciji-ta-estoniji-50672399.html",
+     "published": "2026-12-31T16:03:00.000Z"
+    },
+    {
+     "outlet": "ua-ukrinformen",
+     "title": "Zelensky discusses preparations for URC with Estonian PM",
+     "url": "https://www.ukrinform.net/rubric-polytics/4200732-zelensky-discusses-preparations-for-urc-with-estonian-pm.html",
+     "published": "2026-12-31T15:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-30fe23f0f0",
+   "titleHu": "Hétszáz ukrán katona tért haza az orosz fogságból év végén",
+   "summaryHu": "December 30-án és 31-én összesen hétszázan nyerték vissza szabadságukat, köztük három kárpátaljai katona.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:10:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-karpatiigazszo",
+     "title": "Összesen 700 ukrán katona tért haza az orosz fogságból",
+     "url": "https://kiszo.net/2026/12/31/osszesen-700-ukran-katona-tert-haza-az-orosz-fogsagbol/",
+     "published": "2026-12-31T14:02:55.000Z"
+    },
+    {
+     "outlet": "ua-ukrinformen",
+     "title": "Ukraine brings home 3,738 citizens from Russian captivity in 2026",
+     "url": "https://www.ukrinform.net/rubric-society/4200739-ukraine-brings-home-3738-citizens-from-russian-captivity-in-2026.html",
+     "published": "2026-12-31T16:10:00.000Z"
+    },
+    {
+     "outlet": "ua-nv",
+     "title": "Як в Україні зустрічали захисників, звільнених напередодні Нового року — фоторепортаж NV",
+     "url": "https://nv.ua/ukr/ukraine/events/obmin-polonenimi-350-ukrajinskih-viyskovih-povernulisya-dodomu-31-grudnya-fotoreportazh-50672390.html",
+     "published": "2026-12-31T15:49:00.000Z"
+    },
+    {
+     "outlet": "ua-karpataljama",
+     "title": "Bileckij: Három kárpátaljai katona is hazatért a fogságból",
+     "url": "https://karpatalja.ma/haboru/miroszlav_bileckij_fogolycsere_karpataljai_katonak_szabadulasa_szarrazfoldi_teruletvedelmi/",
+     "published": "2026-12-31T12:47:00.000Z"
+    },
+    {
+     "outlet": "ua-interfaxukraine",
+     "title": "Один боєць ОЗСП \"Азов\" повернувся з російського полону 31 грудня- Прокопенко",
+     "url": "https://interfax.com.ua/news/general/1260610.html",
+     "published": "2026-12-31T15:53:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3c027e690c",
+   "titleHu": "A hadsereg korpuszrendszerének stabilizálásáról számoltak be",
+   "summaryHu": "Pavlo Palisza elnökhelyettes szerint a csapaterősítések és a partnerekkel való együttműködés ellenére a régi problémák megoldását korai lenne kikiáltani.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:02:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-ukrinform",
+     "title": "Паліса підбив підсумки року в армії: Корпусна система стала стабільнішою, але ще є проблеми",
+     "url": "https://www.ukrinform.ua/rubric-polytics/4200748-palisa-pidbiv-pidsumki-roku-v-armii-korpusna-sistema-stala-stabilnisou-ale-problemi-se-e.html",
+     "published": "2026-12-31T16:02:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8a432351c3",
+   "titleHu": "Új törvényeket írt alá az elnök az infrastruktúráról és a vámról",
+   "summaryHu": "Az 5109-es számú jogszabály az uniós szabványokhoz közelíti az ukrajnai vámoroszág szabályait.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T16:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-lbua",
+     "title": "​Президент підписав низку законів, які стосуються податків, митниці, інфраструктури і культурної спадщини",
+     "url": "https://lb.ua/economics/2026/12/31/792368_prezident_pidpisav_nizku_zakoniv.html",
+     "published": "2026-12-31T16:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8c0b9370c9",
+   "titleHu": "Törökország nem árulja el, hova adta az Oroszországtól vett S-400-asokat",
+   "summaryHu": "A török védelmi minisztérium biztonsági okokra hivatkozva nem hozta nyilvánosságra, melyik ország kapta meg a rendszereket, és felszólította Washingtont a szankciók eltörlésére.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T15:59:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-ukrainszkapravda",
+     "title": "Туреччина пояснила, чому не розкриває, куди віддала російські С-400",
+     "url": "https://www.pravda.com.ua/news/2026/12/31/8070274/",
+     "published": "2026-12-31T15:59:00.000Z"
+    },
+    {
+     "outlet": "ua-europaipravda",
+     "title": "Туреччина пояснила, чому не розкриває, куди віддала російські С-400",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/31/7253114/",
+     "published": "2026-12-31T14:15:00.000Z"
+    },
+    {
+     "outlet": "ua-lbua",
+     "title": "​Туреччина відмовилася розкривати, кому передала російські С-400",
+     "url": "https://lb.ua/world/2026/12/31/792360_turechchina_vidmovilasya.html",
+     "published": "2026-12-31T15:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b6865d8f39",
+   "titleHu": "Három elektromos mozdonyt adott át Szlovákia Ukrajnának",
+   "summaryHu": "A szlovák fél 350-es osztályú mozdonyokkal támogatja a vasúti közlekedési kapacitást az orosz támadások közepette.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T15:13:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-ukrainskapravdaen",
+     "title": "Slovakia hands over three electric-powered locomotives to Ukraine",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070266/",
+     "published": "2026-12-31T15:13:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-169282516e",
+   "titleHu": "Jóváhagyták a 2027-es orvosi garanciák programját",
+   "summaryHu": "A kabinet több mint 225 milliárd hrivnya finanszírozássalhagyta jóvá az egészségügyi programot.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T15:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-ukrinformen",
+     "title": "Government approves 2027 Medical Guarantees Program with over UAH 225B in funding",
+     "url": "https://www.ukrinform.net/rubric-society/4200719-government-approves-2027-medical-guarantees-program-with-over-uah-225b-in-funding.html",
+     "published": "2026-12-31T15:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-71432324bd",
+   "titleHu": "Kilencszázalékes fizetésemelést kapnak a pedagógusok Ukrajnában",
+   "summaryHu": "Az ukrán kormány határozata értelmében január 1-jétől átlagosan kilenc százalékkal emelkedik az állami költségvetésből finanszírozott intézményekben dolgozók bére.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T14:57:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-karpatiigazszo",
+     "title": "Januártól ismét emelkedik a pedagógusok fizetése Ukrajnában",
+     "url": "https://kiszo.net/2026/12/31/januartol-ismet-emelkedik-a-pedagogusok-fizetese-ukrajnaban/",
+     "published": "2026-12-31T14:57:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-421a7eac11",
+   "titleHu": "Pénzt kapott Moldovába egy konfiskált vagyonból Svájcból",
+   "summaryHu": "Svájc mintegy hárommillió moldovai lejt utalt át egy pénzmosási ügyben külföldön elkobzott vagyon részeként.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T14:31:00.000Z",
+   "reports": [
+    {
+     "outlet": "ua-europaipravda",
+     "title": "Молдова вперше отримала частину вартості конфіскованого за кордоном майна",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/31/7253115/",
+     "published": "2026-12-31T14:31:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-375092eb16",
    "titleHu": "Vádalkut hagyott jóvá a bíróság az Izmaili kikötő ügyében",
@@ -405,174 +585,6 @@
      "title": "Az ukrán kormány felülvizsgálja a rendőrök behívás alóli mentességét",
      "url": "https://kiszo.net/2026/12/28/az-ukran-kormany-felulvizsgalja-a-rendorok-behivas-aloli-mentesseget/",
      "published": "2026-12-28T19:55:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-33d9aa1d9d",
-   "titleHu": "Több mint százharminc harci érintkezés történt a fronton egy nap alatt",
-   "summaryHu": "Az ukrán fegyveres erők és az orosz erők között 131 harci összecsapást regisztráltak, a legtöbb támadás a Gulyajpole-i iránynál történt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T20:57:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-ukrinform",
-     "title": "На фронті сталося 131 зіткнення, найгарячіший напрямок - Гуляйпільський",
-     "url": "https://www.ukrinform.ua/rubric-ato/4199433-na-fronti-stalosa-131-zitknenna-najgaracisij-napramok-gulajpilskij.html",
-     "published": "2026-12-27T20:57:00.000Z"
-    },
-    {
-     "outlet": "ua-ukrainszkapravda",
-     "title": "На фронті 131 зіткнення, найбільше на Гуляйпільському напрямку – Генштаб",
-     "url": "https://www.pravda.com.ua/news/2026/12/27/8069656/",
-     "published": "2026-12-27T20:40:00.000Z"
-    },
-    {
-     "outlet": "ua-lbua",
-     "title": "На фронті відбулося 131 боєзіткнення, найбільше - на Гуляйпільському напрямку",
-     "url": "https://lb.ua/society/2026/12/27/791422_fronti_vidbulosya_131.html",
-     "published": "2026-12-27T20:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-12bf1b7ce7",
-   "titleHu": "Zaporizzsjában a fel nem robbant drón segített megállítani az orosz rohamot",
-   "summaryHu": "Az 1. pilóta nélküli rendszerek központjának le nem detonált drónja megfigyelőpontként szolgált a Zaporizzsjai területen.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T20:55:51.000Z",
-   "reports": [
-    {
-     "outlet": "ua-rbkukrajina",
-     "title": "Нездетонований дрон став \"очима\" ЗСУ й зірвав штурм РФ на Запоріжжі (відео)",
-     "url": "https://www.rbc.ua/rus/news/nezdetonovaniy-dron-stav-ochima-zsu-y-zirvav-1798401351.html",
-     "published": "2026-12-27T20:55:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6ba345d2d1",
-   "titleHu": "Orosz dróntámadás ölt meg egy embert a volhyniai Kovelben",
-   "summaryHu": "Oroszország drónokkal támadta a volhyniai Kovelt, aminek következtében parkoló teherautók gyulladtak ki. Egy ember életét vesztette, egy másik megsérült.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T20:36:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-ukrinformen",
-     "title": "Russian drone attack kills one, injures another in Kovel; several trucks set ablaze",
-     "url": "https://www.ukrinform.net/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html",
-     "published": "2026-12-27T20:36:00.000Z"
-    },
-    {
-     "outlet": "ua-lbua",
-     "title": "Росіяни дронами атакували вантажівки у Ковелі на Волині: є загиблий і поранений",
-     "url": "https://lb.ua/society/2026/12/27/791424_rosiyani_dronami_atakuvali.html",
-     "published": "2026-12-27T20:31:00.000Z"
-    },
-    {
-     "outlet": "ua-kyivindependent",
-     "title": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
-     "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
-     "published": "2026-12-27T20:08:10.000Z"
-    },
-    {
-     "outlet": "ua-radioszvoboda",
-     "title": "Сили РФ атакували Ковель: загинула людина, загорілись вантажівки – ДСНС",
-     "url": "https://www.radiosvoboda.org/a/news-kovel-ataka-rosiya-viyna-dsns/33928768.html",
-     "published": "2026-12-27T20:32:07.000Z"
-    },
-    {
-     "outlet": "ua-ukrinform",
-     "title": "Росіяни дронами атакували вантажівки у Ковелі, є загиблий і поранений",
-     "url": "https://www.ukrinform.ua/rubric-regions/4199431-rosiani-dronami-atakuvali-vantazivki-u-koveli-e-zagiblij-i-poranenij.html",
-     "published": "2026-12-27T20:09:00.000Z"
-    },
-    {
-     "outlet": "ua-zaxid",
-     "title": "У Ковелі внаслідок російської атаки загинув чоловік, ще одна людина постраждала",
-     "url": "https://zaxid.net/u_koveli_vnaslidok_rosiyskoyi_ataki_zaginuv_cholovik_shhe_odna_lyudina_postrazhdala_n1653073",
-     "published": "2026-12-27T19:40:42.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fa6fd28b59",
-   "titleHu": "A korrupcióellenes ügyészség vezetője a „Karthágó” ügyről nyilatkozott",
-   "summaryHu": "Olekszandr Klimenko megerősítette az SZBU megbízott vezetőjének kapcsolatait az ügy kulcsfigurájával.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-27T20:35:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-dzerkalotizsnya",
-     "title": "Клименко: Поклад може стати свідком у справі «Карфаген»",
-     "url": "https://zn.ua/ukr/anticorruption/klimenko-poklad-mozhe-stati-svidkom-u-spravi-karfahen.html",
-     "published": "2026-12-27T20:35:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-735ba13b3d",
-   "titleHu": "Oroszország és Brazília fogolycserét hajtott végre",
-   "summaryHu": "Brazília Oroszországnak adta ki Szergej Cserkasov orosz ügynököt egy börtönbe zárt brazil strandlabdarúgó, Letícia Villar Pais ellenében.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T20:31:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-nv",
-     "title": "Росія обміняла бразильську зірку пляжного футболу на шпигуна, який намагався влаштуватись в Міжнародний кримінальний суд у Гаазі — WP",
-     "url": "https://nv.ua/ukr/world/geopolitics/braziliya-ekstraduvala-rosiyskogo-shpiguna-cherkasova-v-obmin-na-futbolistku-shcho-vidomo-50671255.html",
-     "published": "2026-12-27T20:31:00.000Z"
-    },
-    {
-     "outlet": "ua-ukrainskapravdaen",
-     "title": "Russia releases Brazilian beach soccer star in spy swap",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069646/",
-     "published": "2026-12-27T18:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f5d85a21f0",
-   "titleHu": "Szibiha Andrij az európai államok elleni orosz provokációk növekedéséről számolt be",
-   "summaryHu": "Az ukrán külügyminiszter kijelentette, hogy 2026-ban 106 orosz incidenst regisztráltak a NATO- és EU-tagállamok ellen.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T19:52:46.000Z",
-   "reports": [
-    {
-     "outlet": "ua-interfaxukraine",
-     "title": "Протягом 2026 року зафіксовано 106 російських інцидентів проти країн НАТО та ЄС, це цілеспрямовані військові операції – Сибіга",
-     "url": "https://interfax.com.ua/news/general/1258395.html",
-     "published": "2026-12-27T19:52:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1faf1bbe2e",
-   "titleHu": "Ukrán ballisztikus rakéta mért csapást oroszországi célpontra",
-   "summaryHu": "Volodimir Zelenszkij bejelentette, hogy először mértek csapást oroszországi célpontra kizárólag ukrán fejlesztésű ballisztikus rakétatechnológiával a brjanszki területen.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T18:00:14.000Z",
-   "reports": [
-    {
-     "outlet": "ua-karpatiigazszo",
-     "title": "Zelenszkij: ukrán ballisztikus rakéta csapott le oroszországi célpontra",
-     "url": "https://kiszo.net/2026/12/27/zelenszkij-ukran-ballisztikus-raketa-csapott-le-oroszorszagi-celpontra/",
-     "published": "2026-12-27T18:00:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cc8690736c",
-   "titleHu": "Belgium alkatrészhiánnyal magyarázza az ukrán F-16-osok javításának késését",
-   "summaryHu": "Theo Francken belga védelmi miniszter a motorok és a pótalkatrészek hiányára hivatkozva indokolta az ukrán F-16-osok szervizelésének csúszását.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-27T15:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "ua-kyivpost",
-     "title": "Belgium Cites Engine Shortage in Ukraine F-16 Delays",
-     "url": "https://www.kyivpost.com/post/94069",
-     "published": "2026-12-27T15:30:00.000Z"
     }
    ]
   }

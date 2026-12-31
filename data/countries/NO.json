@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NO",
- "generatedAt": "2026-12-30T11:48:36.212Z",
- "translatedAt": "2026-12-30T11:48:36.212Z",
+ "generatedAt": "2026-12-31T16:20:30.003Z",
+ "translatedAt": "2026-12-31T16:20:30.003Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,10 +71,95 @@
    "url": "https://www.thelocal.no"
   }
  ],
- "failed": [
-  "no-thelocalnorway"
- ],
+ "failed": [],
  "stories": [
+  {
+   "id": "s-85b0967285",
+   "titleHu": "Norvégia veszi át az EBESZ elnökségét",
+   "summaryHu": "Norvégia vezeti az Európai Biztonsági és Együttműködési Szervezetet a következő négy évben.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T16:12:36.000Z",
+   "reports": [
+    {
+     "outlet": "no-nettavisen",
+     "title": "Norge får formannsskapet i OSSE",
+     "url": "https://www.nettavisen.no/nyheter/norge-far-formannsskapet-i-osse/s/80-95-380418",
+     "published": "2026-12-31T16:12:36.000Z"
+    },
+    {
+     "outlet": "no-aftenposten",
+     "title": "Norge får formannskapet i OSSE",
+     "url": "https://www.aftenposten.no/verden/i/1v7m8q/norge-faar-formannskapet-i-osse?utm_medium=rss",
+     "published": "2026-12-31T16:09:29.000Z"
+    },
+    {
+     "outlet": "no-adresseavisen",
+     "title": "Norge får formannsskapet i OSSE",
+     "url": "https://www.adressa.no/nyheter/innenriks/i/QrxQKJ/norge-faar-formannsskapet-i-osse",
+     "published": "2026-12-31T16:08:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-22d5f91d6c",
+   "titleHu": "A Haladás Párt szigorítana a Nagy-Britanniába irányuló áramexporton",
+   "summaryHu": "Norvégia korábban csökkentette az exportkapacitást a britek ellen hozott intézkedésként, a párt azonban még tovább csökkentené azt.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T15:33:06.000Z",
+   "reports": [
+    {
+     "outlet": "no-nettavisen",
+     "title": "Strømeksport til Storbritannia: Frp krever ytterligere innstramming",
+     "url": "https://www.nettavisen.no/okonomi/stromeksport-til-storbritannia-frp-krever-ytterligere-innstramming/s/80-95-380343",
+     "published": "2026-12-31T15:33:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7797513c6b",
+   "titleHu": "Gyorsabban helyezkednek el az ukrán menekültek Norvégiában",
+   "summaryHu": "A 2022-ben érkezett ukrán menekültek csaknem hatvan százaléka dolgozott három évvel később.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T13:10:54.000Z",
+   "reports": [
+    {
+     "outlet": "no-stavangeraftenblad",
+     "title": "Ukrainske flyktninger kommer raskere i jobb enn andre flyktninger",
+     "url": "https://www.aftenbladet.no/lokalt/i/R1yvo8/ukrainske-flyktninger-kommer-raskere-i-jobb-enn-andre-flyktninger?utm_medium=rss",
+     "published": "2026-12-31T13:10:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b06b41ae8e",
+   "titleHu": "Héttel bővül a tűzoltók foglalkozási megbetegedéseinek listája",
+   "summaryHu": "A tűzoltók és kéményseprők hét rákbetegségét veszik fel a foglalkozási megbetegedések listájára az év végével.",
+   "topic": "Társadalom",
+   "latest": "2026-12-30T23:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "no-klassekampen",
+     "title": "Kreftsyke Nils øyner håp: – Dette er en seier",
+     "url": "https://klassekampen.no/artikkel/2026-12-31/kreftsyke-nils-oyner-hap-dette-er-en-seier",
+     "published": "2026-12-30T23:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7dcf0367ae",
+   "titleHu": "Bizonytalan sorsú menedékkérők Norvégiában",
+   "summaryHu": "Egy menedékkérő még a migránsszállón várakozik az interjújára, miközben a kormány elutasító döntést jelez előre számukra.",
+   "topic": "Társadalom",
+   "latest": "2026-12-30T23:01:00.000Z",
+   "reports": [
+    {
+     "outlet": "no-klassekampen",
+     "title": "Livet renner ut på et asylmottak i Norge",
+     "url": "https://klassekampen.no/artikkel/2026-12-31/livet-renner-ut-pa-et-asylmottak-i-norge",
+     "published": "2026-12-30T23:01:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-d1dbdef456",
    "titleHu": "Jens Stoltenberg nyitott arra, hogy nehéz években túllépjék az oljalap szabályait",
@@ -333,60 +418,6 @@
      "title": "Kjemper for sønnens framtid: – Man føler seg hjelpeløs",
      "url": "https://www.tv2.no/a/19475758",
      "published": "2026-12-28T19:06:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-62db25c268",
-   "titleHu": "Lakóépület omlott össze Németországban",
-   "summaryHu": "Hétfő hajnalban összeomlott egy lakóépület a németországi Leverkusenben. A tűzoltók tizenegy eltűnt személyt keresnek a romok alatt.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T07:11:09.000Z",
-   "reports": [
-    {
-     "outlet": "no-tv2",
-     "title": "Elleve savnet etter at boligblokk raste i Tyskland",
-     "url": "https://www.tv2.no/a/19568362",
-     "published": "2026-12-28T07:11:09.000Z"
-    },
-    {
-     "outlet": "no-bergenstidende",
-     "title": "Elleve savnet etter at boligblokk raste i Tyskland",
-     "url": "https://www.bt.no/utenriks/i/j3zeyq/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss",
-     "published": "2026-12-28T07:04:14.000Z"
-    },
-    {
-     "outlet": "no-aftenposten",
-     "title": "Elleve savnet etter at boligblokk raste i Tyskland",
-     "url": "https://www.aftenposten.no/verden/i/kM3grL/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss",
-     "published": "2026-12-28T06:13:48.000Z"
-    },
-    {
-     "outlet": "no-nettavisen",
-     "title": "Elleve savnet etter at boligblokk raste sammen i Tyskland",
-     "url": "https://www.nettavisen.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-sammen-i-tyskland/s/80-95-369988",
-     "published": "2026-12-28T06:52:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-27e3e642a4",
-   "titleHu": "Elnökválasztás Szerbiában",
-   "summaryHu": "A szerbiai parlamenti választást megnyerő diákmozgalom bejelentése szerint jelöltjük, Radomir Saicic győzött a vasárnapi elnökválasztáson.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T03:02:07.000Z",
-   "reports": [
-    {
-     "outlet": "no-tv2",
-     "title": "Han blir president i Serbia",
-     "url": "https://www.tv2.no/a/19568217",
-     "published": "2026-12-28T03:02:07.000Z"
-    },
-    {
-     "outlet": "no-dagbladet",
-     "title": "Mister støttespiller: Dette betyr det for Putin",
-     "url": "https://www.dagbladet.no/nyheter/brakseier-tror-ikke-russerne-er-bekymret/85595980",
-     "published": "2026-12-27T22:05:49.000Z"
     }
    ]
   }

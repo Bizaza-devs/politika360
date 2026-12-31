@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-30T19:29:26.443Z",
- "translatedAt": "2026-12-30T19:29:26.443Z",
+ "generatedAt": "2026-12-31T16:20:30.003Z",
+ "translatedAt": "2026-12-31T16:20:30.003Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,10 +62,144 @@
   }
  ],
  "failed": [
-  "bg-dnes",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-5c4c09f5d8",
+   "titleHu": "Változik a vonatok menetrendje január 4-étől",
+   "summaryHu": "A Bolgár Állami Vasutak módosítja a szerelvények menetrendjét az országban sebességkorlátozások miatt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T16:06:56.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "БДЖ ще въведе промени в разписанията на влаковете от 4 януари 2027 г.",
+     "url": "https://offnews.bg/obshtestvo/bdzh-shte-vavede-promeni-v-razpisaniata-na-vlakovete-ot-4-ianuari-2027-881343.html",
+     "published": "2026-12-31T16:06:56.000Z"
+    },
+    {
+     "outlet": "bg-focus",
+     "title": "От 4 януари: Промените в разписанията на влаковете",
+     "url": "https://www.focus-news.net/novini/Bylgaria/Ot-4-yanuari-Promenite-v-razpisaniyata-na-vlakovete-3079960",
+     "published": "2026-12-31T15:57:52.000Z"
+    },
+    {
+     "outlet": "bg-vestibg",
+     "title": "БДЖ въвежда промени в разписанията на влаковете от 4 януари",
+     "url": "https://www.vesti.bg/bulgaria/bdzh-vyvezhda-promeni-v-razpisaniiata-na-vlakovete-ot-4-ianuari-6280370",
+     "published": "2026-12-31T15:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-45914af3ba",
+   "titleHu": "Emberrablás miatt őrizetbe vettek két embert Szvistovban",
+   "summaryHu": "Egy nő és egy férfi láncra verve fogva tartott egy 53 éves férfit egy melléképületben.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T15:55:50.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Задържаха мъж и жена, държали в плен и били 53-годишен в Свищов",
+     "url": "https://offnews.bg/112/zadarzhaha-mazh-i-zhena-darzhali-v-plen-i-bili-53-godishen-v-svishtov-881338.html",
+     "published": "2026-12-31T13:15:10.000Z"
+    },
+    {
+     "outlet": "bg-fakti",
+     "title": "Обвиниха двама за държан с вериги мъж в Свищов",
+     "url": "https://fakti.bg/krimi/1116387-obviniha-dvama-za-darjan-s-verigi-maj-v-svishtov",
+     "published": "2026-12-31T15:55:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5cf691e3ab",
+   "titleHu": "Módosították a vádiratot egy gyermek fogászati kezelés utáni halála miatt",
+   "summaryHu": "Az ügyészség újra benyújtotta a vádiratot a teljes altatásban végzett beavatkozás után elhunyt 6 éves gyermek ügyében.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T15:25:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-24chasa",
+     "title": "Прокуратурата коригира обвинението за смъртта на Ангел от Белащица, делото тръгва през февруари",
+     "url": "https://www.24chasa.bg/bulgaria/article/24177363",
+     "published": "2026-12-31T15:25:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a9495509c6",
+   "titleHu": "Légi mentővel szállítottak át egy kisgyermeket Veliko Tarnovóból",
+   "summaryHu": "Kritikus állapotú, influenzaszövődménnyel kezelt másfél éves gyermeket szállítottak Burgaszba.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T14:51:02.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Въздушна линейка транспортира дете в критично състояние от Велико Търново до Бургас",
+     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/31/4996899_vuzdushna_lineika_transportira_dete_v_kritichno/?ref=rss",
+     "published": "2026-12-31T12:09:00.000Z"
+    },
+    {
+     "outlet": "bg-offnews",
+     "title": "Малко дете беше транспортирано с въздушна линейка от Велико Търново до Бургас",
+     "url": "https://offnews.bg/obshtestvo/malko-dete-beshe-transportirano-s-vazdushna-linejka-ot-veliko-tarnovo-881340.html",
+     "published": "2026-12-31T14:51:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d53ac1db12",
+   "titleHu": "Vonat ütközött autóval Graf Ignatievo állomás közelében",
+   "summaryHu": "Szünetel a vasúti közlekedés, miután egy gyorsvonat elütött egy síneken áthaladó autót.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T14:17:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Влак удари автомобил, спряха движението през гара Граф Игнатиево",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/31/4996904_vlak_udari_avtomobil_spriaha_dvijenieto_prez_graf/?ref=rss",
+     "published": "2026-12-31T13:17:00.000Z"
+    },
+    {
+     "outlet": "bg-vestibg",
+     "title": "Бърз влак удари кола край Граф Игнатиево",
+     "url": "https://www.vesti.bg/bulgaria/byrz-vlak-udari-kola-kraj-graf-ignatievo-6280362",
+     "published": "2026-12-31T14:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b1d050f405",
+   "titleHu": "Közel ötportiárd eurós költségvetési hiány november végén",
+   "summaryHu": "A pénzügyminisztérium adatai szerint a költségvetési deficit 4,98 milliárd euró volt november végén.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T12:42:53.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Дефицитът в бюджета е 4,98 млрд. евро към края на ноември",
+     "url": "https://offnews.bg/ikonomika/defitcitat-v-biudzheta-e-4-98-mlrd-evro-kam-kraia-na-noemvri-881336.html",
+     "published": "2026-12-31T12:42:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-bdf20eed76",
+   "titleHu": "Világbajnok lett a Sofix tőzsdeindex 2026-ban",
+   "summaryHu": "A bolgár tőzsde mutatója 95,8 százalékos éves növekedést ért el.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T10:05:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-kapital",
+     "title": "С 95.8% ръст индексът Sofix стана световен борсов шампион за 2026 г.",
+     "url": "https://www.capital.bg/moiat_capital/investments/2026/12/31/4994854_s_958_rust_indeksut_sofix_stana_svetoven_borsov/?ref=rss",
+     "published": "2026-12-31T10:05:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-ce38603fc7",
    "titleHu": "Növekednek a pedagógusbérek",
@@ -89,6 +223,36 @@
      "title": "Повишават със 7,5 процента учителските заплати от 1 януари",
      "url": "https://www.vesti.bg/bulgaria/povishavat-sys-75-procenta-uchitelskite-zaplati-ot-1-ianuari-6280304",
      "published": "2026-12-30T16:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c9ac8380ee",
+   "titleHu": "Az EU harmadik legmagasabb inflációját várják Bulgáriában 2027-re",
+   "summaryHu": "Az Európai Bizottság őszi előrejelzése szerint 3,9 százalékos infláció várható az országban.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T15:13:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Bulgaria Faces EU's Third-Highest Inflation Rate Forecast for 2027",
+     "url": "https://www.novinite.com/view_news.php?id=242263",
+     "published": "2026-12-30T15:13:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-489e58c4f6",
+   "titleHu": "Bojko Boriszov számonkérte az államadósság növekedését",
+   "summaryHu": "Bojko Boriszov bírálta a kormányt az államadósság és a költségvetési hiány emelkedése miatt, és magyarázatot követelt a kölcsönök felhasználására.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T13:23:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Borissov Demands Answers from Radev Over €6 Billion Debt Increase",
+     "url": "https://www.novinite.com/view_news.php?id=242258",
+     "published": "2026-12-30T13:23:00.000Z"
     }
    ]
   },
@@ -119,6 +283,21 @@
      "title": "Кабинетът одобри 88 млн. евро за противопожарни самолети и разузнавателни дронове",
      "url": "https://www.dnevnik.bg/bulgaria/2026/12/30/4996700_kabinetut_odobri_88_mln_evro_za_protivopojarni/?ref=rss",
      "published": "2026-12-30T12:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-cd0c45a1b8",
+   "titleHu": "Romlott a üzleti klíma Bulgáriában decemberben",
+   "summaryHu": "A szolgáltatási és az építőipari szektorban csökkent a bizalom a Nemzeti Statisztikai Intézet adatai szerint.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T12:07:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-novinite",
+     "title": "Bulgaria's Business Climate Slumps as Services Confidence Turns Negative",
+     "url": "https://www.novinite.com/view_news.php?id=242254",
+     "published": "2026-12-30T12:07:00.000Z"
     }
    ]
   },
