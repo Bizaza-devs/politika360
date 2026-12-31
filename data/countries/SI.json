@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SI",
- "generatedAt": "2026-12-29T17:57:21.653Z",
- "translatedAt": "2026-12-29T17:57:21.653Z",
+ "generatedAt": "2026-12-31T00:41:05.264Z",
+ "translatedAt": "2026-12-31T00:41:05.264Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -78,6 +78,98 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-24f8c2e02a",
+   "titleHu": "A kormány három hét után felmentette Aleksandra Spasojević államtitkárt",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T20:15:00.000Z",
+   "reports": [
+    {
+     "outlet": "si-n1",
+     "title": "Vlada po dobrih treh tednih razrešila državno sekretarko, ministrstvo brez pojasnil",
+     "url": "https://n1info.si/novice/slovenija/vlada-po-dobrih-treh-tednih-razresila-drzavno-sekretarko-ministrstvo-brez-pojasnil/",
+     "published": "2026-12-30T19:53:01.000Z"
+    },
+    {
+     "outlet": "si-zurnal",
+     "title": "Vlada po manj kot mesecu dni razrešila sekretarko, s pojasnili so skopi",
+     "url": "https://www.zurnal24.si/slovenija/vlada-po-manj-kot-mesecu-dni-razresila-sekretarko-s-pojasnili-so-skopi-470713",
+     "published": "2026-12-30T19:42:00.000Z"
+    },
+    {
+     "outlet": "si-delo",
+     "title": "Vlada po manj kot mesecu razrešila državno sekretarko v notranjem ministrstvu",
+     "url": "https://www.delo.si/novice/slovenija/vlada-po-manj-kot-mesecu-razresila-drzavno-sekretarko-v-notranjem-ministrstvu",
+     "published": "2026-12-30T19:37:00.000Z"
+    },
+    {
+     "outlet": "si-vecer",
+     "title": "Po manj kot mesecu dni vlada razrešila državno sekretarko pri Matozu",
+     "url": "https://vecer.com/slovenija/razresitev-drzavna-sekretarka-matoz-predalic-10504327",
+     "published": "2026-12-30T20:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3d9579d5d1",
+   "titleHu": "A versenyhivatal aggodalmát fejezte ki az államfő szavai miatt",
+   "summaryHu": "A Szlovén Köztársaság Versenyvédelmi Ügynöksége meglepődve hallotta Nataša Pirc Musar elnök bírálatait az N1 televízió ügyében, és a független szabályozóra nehezedő nyomásként értékelte a kijelentéseket.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-30T18:33:25.000Z",
+   "reports": [
+    {
+     "outlet": "si-nova24",
+     "title": "Na AVK zaskrbljeni nad pritiski Pirc Musarjeve",
+     "url": "https://nova24tv.si/na-avk-zaskrbljeni-nad-pritiski-pirc-musarjeve/",
+     "published": "2026-12-30T18:33:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0c8804c1fd",
+   "titleHu": "A gazdasági minisztérium szerint a kulturális tárcának kellene biztosítania a pénzt a médiafelvásárlások vizsgálatára",
+   "summaryHu": "A Szlovén Köztársaság Versenyvédelmi Ügynökségének új hatásköreihez a médiafelvásárlások vizsgálata terén a gazdasági minisztérium álláspontja szerint a kulturális minisztériumnak kell előteremtenie a forrásokat.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T17:08:22.000Z",
+   "reports": [
+    {
+     "outlet": "si-rtv",
+     "title": "Gospodarsko ministrstvo: Denar za presojo medijskih koncentracij naj zagotovi kulturno ministrstvo",
+     "url": "https://www.rtvslo.si/slovenija/gospodarsko-ministrstvo-denar-za-presojo-medijskih-koncentracij-naj-zagotovi-kulturno-ministrstvo/804762",
+     "published": "2026-12-30T17:08:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b78ea13f65",
+   "titleHu": "Új lakáskiadási korlátozások és elektronikus kategorizációs rendszer érkezik az új évben",
+   "summaryHu": "Januártól korlátozások lépnek életbe a lakások rövid távú bérbeadásával kapcsolatban, februárban pedig megújul a szálláshelyek regisztere és elindul az e-kategorizációs rendszer, ami meglepte a kiadókat.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T15:29:11.000Z",
+   "reports": [
+    {
+     "outlet": "si-rtv",
+     "title": "Z novim letom bo na voljo nadgrajeni register nastanitvenih obratov. Sobodajalci presenečeni.",
+     "url": "https://www.rtvslo.si/slovenija/z-novim-letom-bo-na-voljo-nadgrajeni-register-nastanitvenih-obratov-sobodajalci-preseneceni/804755",
+     "published": "2026-12-30T15:29:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-67ea3807e4",
+   "titleHu": "A RTV Slovenija vezetősége tizenötmillió eurót hiányol a nemzetiségi programok finanszírozásához",
+   "summaryHu": "Natalija Gorščak, a RTV Slovenija elnöke nyilatkozott a közszolgálati intézmény pénzügyi helyzetéről. Az állam azért nem utalta át a tizenötmillió eurót, mert hiányoznak a céltámogatások igazolásai.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-30T05:56:58.000Z",
+   "reports": [
+    {
+     "outlet": "si-portalplus",
+     "title": "“Če bi v tem trenutku imeli 15 milijonov, bi bilo naše poslovanje na pozitivni ničli”",
+     "url": "https://www.plusportal.si/2026/12/30/ce-bi-v-tem-trenutku-imeli-15-milijonov-bi-bilo-nase-poslovanje-na-pozitivni-nicli/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ce-bi-v-tem-trenutku-imeli-15-milijonov-bi-bilo-nase-poslovanje-na-pozitivni-nicli",
+     "published": "2026-12-30T05:56:58.000Z"
+    }
+   ]
+  },
   {
    "id": "s-64ba959a70",
    "titleHu": "A szlovén ombudsman szerint a demenciával élők sürgősségi ellátásának védenie kell a méltóságukat",
@@ -252,102 +344,6 @@
      "title": "Janša poskočil za kar pet mest, njegova vlada še nikoli v tem mandatu tako visoko! Kaj pa se dogaja z Golobom?",
      "url": "https://slovenskenovice.delo.si/novice/slovenija/jansa-poskocil-za-kar-pet-mest-njegova-vlada-se-nikoli-v-tem-mandatu-tako-visoko-kaj-pa-se-dogaja-z-golobom",
      "published": "2026-12-28T07:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d722700f7a",
-   "titleHu": "Aláírásokat gyűjtöttek az állatvédelmi törvény referendumához",
-   "summaryHu": "Az AniMa és a Lajka civil szervezet kétezer-ötszáz aláírást gyűjtött össze az állatvédelmi törvény novellájáról szóló népszavazási kezdeményezéshez.",
-   "topic": "Társadalom",
-   "latest": "2026-12-27T20:40:52.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "Nevladniki zbrali 2500 podpisov pod pobudo za referendum o zakonu o zaščiti živali",
-     "url": "https://www.rtvslo.si/slovenija/nevladniki-zbrali-2500-podpisov-pod-pobudo-za-referendum-o-zakonu-o-zasciti-zivali/804489",
-     "published": "2026-12-27T20:40:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6ed6d8c0cb",
-   "titleHu": "Három nagy gázszolgáltató emeli az árakat januártól",
-   "summaryHu": "Januárban az Energetika Ljubljana, a Gen-I és a Petrol is növeli a gáz árát, míg az Adriaplin a 2025. szeptemberi árakat tartja meg.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-27T08:57:00.000Z",
-   "reports": [
-    {
-     "outlet": "si-slovenskenovice",
-     "title": "Že kmalu nov udarec za slovenska gospodinjstva: trije veliki dobavitelji dražijo plin, toliko višje bodo položnice",
-     "url": "https://slovenskenovice.delo.si/novice/slovenija/januarja-nov-udarec-za-slovenska-gospodinjstva-trije-veliki-dobavitelji-drazijo-plin-toliko-visje-bodo-poloznice",
-     "published": "2026-12-27T08:57:00.000Z"
-    },
-    {
-     "outlet": "si-24ur",
-     "title": "Z novim letom dražji plin: koliko višje bodo položnice?",
-     "url": "https://www.24ur.com/novice/slovenija/z-novim-letom-drazji-plin-koliko-visje-bodo-poloznice.html",
-     "published": "2026-12-27T08:16:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-77e1650483",
-   "titleHu": "Módosították az állatvédelmi törvényt a parlamentben",
-   "summaryHu": "A kedd esti ülésen a kedvezőtlennek ítélt rendelkezések eltörléséről döntöttek a képviselők.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-27T08:29:17.000Z",
-   "reports": [
-    {
-     "outlet": "si-nova24",
-     "title": "Janševa vlada sprejela nov zakon o zaščiti živali, kaj se je spremenilo?",
-     "url": "https://nova24tv.si/o-janseva-vlada-sprejela-nov-zakon-o-zasciti-zivali-kaj-se-je-spremenilo/",
-     "published": "2026-12-27T08:29:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-01e007474d",
-   "titleHu": "Munkacsoport alakul a sport adókedvezményeinek kidolgozására",
-   "summaryHu": "Katja Koren államtitkár bejelentése szerint a sportágazat szponzorálását ösztönző rendszert alakítanak ki.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-27T07:00:41.000Z",
-   "reports": [
-    {
-     "outlet": "si-demokracija",
-     "title": "Katja Koren: Vzpostavljamo delovno skupino za davčne olajšave v športu",
-     "url": "https://demokracija.si/izjava-dneva/katja-koren-vzpostavljamo-delovno-skupino-za-davcne-olajsave-v-sportu/",
-     "published": "2026-12-27T07:00:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-10e7668efa",
-   "titleHu": "Felfüggesztették a kötelező temetésről szóló törvény végrehajtását",
-   "summaryHu": "Az alkotmánybírák határozata ideiglenesen megállította a háborús és forradalmi áldozatok ljubljana-i temetéséről szóló jogszabályt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-27T06:00:06.000Z",
-   "reports": [
-    {
-     "outlet": "si-demokracija",
-     "title": "Ustavne sodnice brez integritete",
-     "url": "https://demokracija.si/fokus/ustavne-sodnice-brez-integritete/",
-     "published": "2026-12-27T06:00:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dc1ec89938",
-   "titleHu": "Teljes körűen korszerűsítik a karintiai vasútvonalat",
-   "summaryHu": "A felújítás első lépéseként a Maribor és Ruše közötti szakaszt fejlesztik.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-26T20:30:33.000Z",
-   "reports": [
-    {
-     "outlet": "si-rtv",
-     "title": "Pred koroško železniško progo sta posodobitev in elektrifikacija",
-     "url": "https://www.rtvslo.si/slovenija/pred-korosko-zeleznisko-progo-sta-posodobitev-in-elektrifikacija/804438",
-     "published": "2026-12-26T20:30:33.000Z"
     }
    ]
   }
