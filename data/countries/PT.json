@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-01T11:48:11.751Z",
+ "translatedAt": "2027-01-01T11:48:11.751Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -82,9 +82,122 @@
   }
  ],
  "failed": [
-  "pt-dn"
+  "pt-negocios"
  ],
  "stories": [
+  {
+   "id": "s-a5a3bbf792",
+   "titleHu": "Hatályba lépett az új állampolgársági rendelet",
+   "summaryHu": "Az új szabályok értelmében a Portugáliában született külföldiek gyermekeinek kifejezetten ki kell jelenteniük, hogy portugál állampolgárok akarnak lenni. A szülőknek öt év törvényes tartózkodással kell rendelkezniük.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T10:50:41.000Z",
+   "reports": [
+    {
+     "outlet": "pt-eco",
+     "title": "Novo regulamento da Nacionalidade entra hoje em vigor",
+     "url": "https://eco.sapo.pt/2027/01/01/novo-regulamento-da-nacionalidade-entra-hoje-em-vigor/",
+     "published": "2027-01-01T10:50:41.000Z"
+    },
+    {
+     "outlet": "pt-portugalresident",
+     "title": "Portugal’s stricter nationality rules come into force today",
+     "url": "https://www.portugalresident.com/portugals-stricter-nationality-rules-come-into-force-today/",
+     "published": "2027-01-01T07:58:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c53217fb44",
+   "titleHu": "Négy euróra emelkedett az idegenforgalmi adó Funchalban",
+   "summaryHu": "A turisztikai adó emelését a városi végrehajtó bizottság hagyta jóvá.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T10:40:36.000Z",
+   "reports": [
+    {
+     "outlet": "pt-jornaleconomico",
+     "title": "Funchal passa a cobrar taxa turística de quatro euros a partir de hoje",
+     "url": "https://jornaleconomico.sapo.pt/noticias/funchal-passa-a-cobrar-taxa-turistica-de-quatro-euros-a-partir-de-hoje/",
+     "published": "2027-01-01T10:40:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d3085107ba",
+   "titleHu": "Luís Montenegro az egészségügyet és a lakhatást nevezte meg a kormány legfőbb tesztjének",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T10:39:14.000Z",
+   "reports": [
+    {
+     "outlet": "pt-rtp",
+     "title": "Primeiro-ministro elege saúde e habitação como principais testes do Governo em 2027",
+     "url": "https://www.rtp.pt/noticias/politica/primeiro-ministro-elege-saude-e-habitacao-como-principais-testes-do-governo-em-2027_a1788870",
+     "published": "2027-01-01T08:14:51.000Z"
+    },
+    {
+     "outlet": "pt-noticias",
+     "title": "\"Que 2027 seja ainda mais pujante\". Os desejos de Luís Montenegro",
+     "url": "https://www.noticiasaominuto.com/politica/3107418/que-2027-seja-ainda-mais-pujante-os-desejos-de-luis-montenegro#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+     "published": "2027-01-01T08:40:00.000Z"
+    },
+    {
+     "outlet": "pt-observador",
+     "title": "Montenegro deseja 2027 sem eleições",
+     "url": "https://observador.pt/2027/01/01/montenegro-deseja-2027-sem-eleicoes-e-admite-que-excedente-de-2026-pode-superar-as-previsoes/",
+     "published": "2027-01-01T10:39:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-135d670a25",
+   "titleHu": "A sürgősségi ellátás átfogó átalakítását ígéri az egészségügyi miniszter",
+   "summaryHu": "Ana Paula Martins egészségügyi miniszter ígéretet tett a sürgősségi szolgálatok átszervezésére az országban.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T08:17:39.000Z",
+   "reports": [
+    {
+     "outlet": "pt-portugalresident",
+     "title": "Health minister promises major overhaul of Portugal’s emergency services in 2027",
+     "url": "https://www.portugalresident.com/health-minister-promises-major-overhaul-of-portugals-emergency-services-in-2027/",
+     "published": "2027-01-01T08:17:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1f3c903e36",
+   "titleHu": "Kétszázmillió eurót költ a kormány lakhatási intézkedésekre",
+   "summaryHu": "A kabinet a frissített szegénységellenes nemzeti stratégia részeként növeli a lakbér-adókedvezményeket és támogatja a fiatalok első lakásszerzését.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T19:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-theportugalnews",
+     "title": "Portugal to spend €200 million on housing measures",
+     "url": "https://www.theportugalnews.com/news/2026-12-31/portugal-to-spend-200-million-on-housing-measures/1138807",
+     "published": "2026-12-31T19:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c5c0a4b5d5",
+   "titleHu": "A kormány egy napra emelte az üzemanyag-adót, a legnagyobb ellenzéki párt bírálta",
+   "summaryHu": "A pénzügyminisztérium az adóemelést a rugalmasság megőrzésével indokolta, miután a parlament elfogadta az adóemelési fékeket. A Szocialista Párt hűtlenséggel vádolta a kabinetet.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T17:34:32.000Z",
+   "reports": [
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "Governo agrava ISP por um dia para ganhar margem em 2027. PS acusa-o de “deslealdade”",
+     "url": "https://www.publico.pt/2026/12/31/politica/noticia/governo-agrava-isp-dia-ganhar-margem-2027-ps-acusao-deslealdade-2199914",
+     "published": "2026-12-31T13:50:03.000Z"
+    },
+    {
+     "outlet": "pt-noticias",
+     "title": "Aumentar ISP \"por um único dia\"? Chega exige explicação ao Governo",
+     "url": "https://www.noticiasaominuto.com/pais/3107301/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+     "published": "2026-12-31T17:34:32.000Z"
+    }
+   ]
+  },
   {
    "id": "s-abd4363596",
    "titleHu": "Emelkednek az üzemanyagárak az év utolsó napján",
@@ -280,93 +393,6 @@
      "title": "Chega quer voltar a desencadear revisão constitucional na quarta-feira",
      "url": "https://www.noticiasaominuto.com/politica/3106432/chega-quer-voltar-a-desencadear-revisao-constitucional-na-quarta-feira#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
      "published": "2026-12-29T18:45:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e69b476652",
-   "titleHu": "A Operáció Vórtex nyomán a Szocialista Párt felfüggesztette Miguel Reis párttagságát",
-   "summaryHu": "Az espinhoi ingatlanprojekt- és engedélyezési ügyekben elítélt volt polgármestert korrupció miatt ítélték el. A Szociáldemokrata Párt nem nyilatkozott a szintén elítélt Pinto Moreiráról.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T09:49:15.000Z",
-   "reports": [
-    {
-     "outlet": "pt-publicopolitika",
-     "title": "Operação Vórtex : Miguel Reis suspenso do PS, PSD mantém silêncio sobre Pinto Moreira",
-     "url": "https://www.publico.pt/2026/12/29/politica/noticia/operacao-vortex-miguel-reis-suspenso-ps-psd-mantem-silencio-pinto-moreira-2199507",
-     "published": "2026-12-29T06:33:00.000Z"
-    },
-    {
-     "outlet": "pt-observador",
-     "title": "Vórtex. PS suspende militância de Miguel Reis",
-     "url": "https://observador.pt/2026/12/29/vortex-ps-suspende-militancia-de-ex-autarca-de-espinho-miguel-reis-psd-em-silencio-sobre-pinto-moreira/",
-     "published": "2026-12-29T09:49:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-13a73331b3",
-   "titleHu": "A kormány és a szakszervezet megállapodása nyomán a törvényszéki orvosok is különleges orvosi karriert kapnak",
-   "summaryHu": "Az Igazságügyi Minisztérium és a Független Orvosok Szakszervezete megállapodást írt alá a törvényszéki orvosok integrálásáról.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T22:49:01.000Z",
-   "reports": [
-    {
-     "outlet": "pt-rtp",
-     "title": "Acordo entre Governo e sindicato integra médicos legistas na carreira especial médica",
-     "url": "https://www.rtp.pt/noticias/politica/acordo-entre-governo-e-sindicato-integra-medicos-legistas-na-carreira-especial-medica_n1788192",
-     "published": "2026-12-28T22:49:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4e8e755952",
-   "titleHu": "Öt napot kapott az IHRU az idős lisszaboni nő lakáskiürítési ügyének elemzésére",
-   "summaryHu": "A kormány öt napot adott a Lakásügyi és Városmegújítási Intézetnek a súlyos beteg idős ember ügyének vizsgálatára. A Livre és a PCP sürgős megoldást követelt.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T17:45:48.000Z",
-   "reports": [
-    {
-     "outlet": "pt-publicopolitika",
-     "title": "Despejo de idosa: Livre e PCP pedem solução, Governo dá cinco dias ao IHRU para avaliar o caso",
-     "url": "https://www.publico.pt/2026/12/28/politica/noticia/livre-pcp-querem-saber-vai-governo-evitar-idosa-fique-casa-lisboa-2199611",
-     "published": "2026-12-28T16:35:47.000Z"
-    },
-    {
-     "outlet": "pt-rtp",
-     "title": "IHRU tem cinco dias para analisar caso de idosa em risco de despejo",
-     "url": "https://www.rtp.pt/noticias/economia/ihru-tem-cinco-dias-para-analisar-caso-de-idosa-em-risco-de-despejo_n1788170",
-     "published": "2026-12-28T17:45:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0b44cb1520",
-   "titleHu": "Újabb madárinfluenza-járványt igazoltak, száztízezer fertőzött madár van Ferreira do Zézereben",
-   "summaryHu": "Az országos állategészségügyi hatóság Santarém régióban azonosította az újabb eseteket.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T16:54:30.000Z",
-   "reports": [
-    {
-     "outlet": "pt-portugalresident",
-     "title": "Two further bird flu outbreaks confirmed, 110,000 infected birds",
-     "url": "https://www.portugalresident.com/two-further-bird-flu-outbreaks-confirmed-110000-infected-birds/",
-     "published": "2026-12-28T16:54:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8831739d80",
-   "titleHu": "Archiválták a Gouveia e Melo parancsnoksága alatti haditengerészeti szerződések vizsgálatát",
-   "summaryHu": "A volt tengernagy politikai indíttatásúnak nevezte az ügy nyilvánosságra hozatalát.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T12:34:36.000Z",
-   "reports": [
-    {
-     "outlet": "pt-publicopolitika",
-     "title": "Arquivado inquérito a contratos da Marinha durante a chefia de Gouveia e Melo",
-     "url": "https://www.publico.pt/2026/12/28/politica/noticia/arquivado-inquerito-contratos-marinha-durante-chefia-gouveia-melo-2199585",
-     "published": "2026-12-28T12:34:36.000Z"
     }
    ]
   }

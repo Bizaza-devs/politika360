@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BE",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-01T11:48:11.751Z",
+ "translatedAt": "2027-01-01T11:48:11.751Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,136 @@
    "url": "https://www.lavenir.net"
   }
  ],
- "failed": [],
+ "failed": [
+  "be-lecho"
+ ],
  "stories": [
+  {
+   "id": "s-cd1be7d900",
+   "titleHu": "Tűz pusztított egy csűrben Meerben pirotechnikai eszköz miatt",
+   "summaryHu": "Egy lakóház melletti csűr égett le Meerben, a tüzet egy rosszul eloltott tűzijáték okozta. Senki sem sérült meg.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T11:35:17.000Z",
+   "reports": [
+    {
+     "outlet": "be-vrt",
+     "title": "Schuur in Meer brandt uit door slecht gedoofd vuurwerk",
+     "url": "https://vrtnws.be/p.Yb59QAKnR",
+     "published": "2027-01-01T11:35:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c01b26a0e3",
+   "titleHu": "Rave-party zajlik Doische korábbi lőporgyárának területén",
+   "summaryHu": "Rave-party zajlik a doischei egykori lőporgyár területén, a résztvevők péntek délben is a helyszínen tartózkodtak.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T11:28:42.000Z",
+   "reports": [
+    {
+     "outlet": "be-rtlinfo",
+     "title": "Une rave-party en cours sur le site de l’ancienne poudrerie de Doische",
+     "url": "http://www.rtl.be/page-videos/une-rave-party-en-cours-sur-le-site-de-lancienne-poudrerie-de-doische/2027-01-01/video/811637",
+     "published": "2027-01-01T11:28:42.000Z"
+    },
+    {
+     "outlet": "be-lavenir",
+     "title": "Une rave party rassemble 2 000 personnes aux anciennes Poudreries de Matagne-la-Grande",
+     "url": "https://www.lavenir.net/regions/namur/2027/01/01/une-rave-party-rassemble-2-000-personnes-aux-anciennes-poudreries-de-matagne-la-grande-AMMYJ343JVC5ZEUX7HYXCHLFBY/",
+     "published": "2027-01-01T11:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-15e883372c",
+   "titleHu": "Férfi holttestét találták meg Antwerpenben",
+   "summaryHu": "Egy harmincöt éves férfi holttestét találták meg egy deurnei épületben szilveszter este, erőszakos bűncselekmény áldozata lett. A helyi rendőrség elfogott egy negyven éves gyanúsítottat.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T10:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "be-hln",
+     "title": "Man (35) wellicht met geweld om het leven gebracht in Deurne, verdachte (40) opgepakt: “Onderzoeksrechter gevorderd voor moord”",
+     "url": "https://www.hln.be/deurne/man-35-wellicht-met-geweld-om-het-leven-gebracht-in-deurne-verdachte-40-opgepakt-onderzoeksrechter-gevorderd-voor-moord~abe05e18/",
+     "published": "2027-01-01T10:00:00.000Z"
+    },
+    {
+     "outlet": "be-7sur7",
+     "title": "Un corps sans vie retrouvé le soir du réveillon à Anvers, un suspect interpellé",
+     "url": "https://www.7sur7.be/belgique/un-corps-sans-vie-retrouve-le-soir-du-reveillon-a-anvers-un-suspect-interpelle~a35e32e3/",
+     "published": "2027-01-01T06:17:00.000Z"
+    },
+    {
+     "outlet": "be-dh",
+     "title": "\"La victime a probablement été tuée avec violence\" : un homme retrouvé sans vie le soir du réveillon à Anvers, une personne interpellée",
+     "url": "https://www.dhnet.be/actu/belgique/2027/01/01/la-victime-a-probablement-ete-tuee-avec-violence-un-homme-retrouve-sans-vie-le-soir-du-reveillon-a-anvers-une-personne-interpellee-DICUPELDJRCY5GMMNEJXOUJPTQ/",
+     "published": "2027-01-01T07:21:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ba6270c564",
+   "titleHu": "Aktívvá tették az 1722-es segélyhívószámot a vihar miatt",
+   "summaryHu": "A belga belügyminisztérium aktiválta az 1722-es segélyhívószámot, miután a Királyi Meteorológiai Intézet rossz időre vonatkozó figyelmeztetést adott ki az Eric vihar érkezése miatt.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T09:49:26.000Z",
+   "reports": [
+    {
+     "outlet": "be-dh",
+     "title": "Tempête Eric : le SPF Intérieur active le 1722 face au risque de mauvais temps",
+     "url": "https://www.dhnet.be/actu/belgique/2027/01/01/tempete-eric-le-spf-interieur-active-le-1722-face-au-risque-de-mauvais-temps-4DVIZZMH35CX7IQZQIDWK5I5SM/",
+     "published": "2027-01-01T09:49:26.000Z"
+    },
+    {
+     "outlet": "be-lalibre",
+     "title": "Pluie, rafales et jusqu'à 10cm de neige: gare à la tempête Eric ce vendredi, une province belge en état d'alerte",
+     "url": "https://www.lalibre.be/belgique/societe/2027/01/01/pluie-rafales-et-jusqua-10cm-de-neige-gare-a-la-tempete-eric-ce-vendredi-une-province-belge-en-etat-dalerte-IMJTLAF2HRAL5GMCW4LZVGSMD4/",
+     "published": "2027-01-01T07:58:33.000Z"
+    },
+    {
+     "outlet": "be-hln",
+     "title": "Noodnummer 1722 geactiveerd voor risico op storm of wateroverlast - Weerman David Dehenauw: “Tot 15 centimeter sneeuw in Ardennen mogelijk”",
+     "url": "https://www.hln.be/weernieuws/weerbericht~ac484c3e/",
+     "published": "2027-01-01T09:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8deb3966cc",
+   "titleHu": "Fokozott útfenntartási készültséget vezetnek be Vallóniában",
+   "summaryHu": "A Vallon Régió péntek reggel tíz órától fokozott útfenntartási készültségi fázisba lép az Ardennekben, valamint Liège és Luxembourg tartományokban várható havazás miatt.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T17:12:59.000Z",
+   "reports": [
+    {
+     "outlet": "be-7sur7",
+     "title": "Jusqu’à 10 cm de neige attendus: vigilance renforcée sur les routes wallonnes",
+     "url": "https://www.7sur7.be/belgique/jusqua-10-cm-de-neige-attendus-vigilance-renforcee-sur-les-routes-wallonnes~a676b7e3/",
+     "published": "2026-12-31T17:09:15.000Z"
+    },
+    {
+     "outlet": "be-lalibre",
+     "title": "Neige: la Wallonie en phase de vigilance renforcée routière dès vendredi matin",
+     "url": "https://www.lalibre.be/belgique/societe/2026/12/31/neige-la-wallonie-en-phase-de-vigilance-renforcee-routiere-des-vendredi-matin-QMKEU5YJMJCEFITSP3RIOEY2CA/",
+     "published": "2026-12-31T17:12:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-90a65440e7",
+   "titleHu": "Tűz volt egy liège-i szociális bérházban",
+   "summaryHu": "Súlyosan megsérült egy ember, tizennégy embert pedig kórházba szállítottak egy liège-i szociális bérházban csütörtök délután történt tűzeset után.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T16:17:00.000Z",
+   "reports": [
+    {
+     "outlet": "be-7sur7",
+     "title": "Incendie dans des logements sociaux à Angleur: une fillette s’accroche à une fenêtre pour échapper à la fumée",
+     "url": "https://www.7sur7.be/faits-divers/incendie-dans-des-logements-sociaux-a-angleur-une-fillette-saccroche-a-une-fenetre-pour-echapper-a-la-fumee~afff5ea5/",
+     "published": "2026-12-31T16:17:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-b2a943cbfc",
    "titleHu": "Több tucat fiatalnak tiltotta meg a belváros látogatását Ninove polgármestere szilveszterkor",
@@ -314,186 +442,6 @@
      "title": "Face aux «cow-boys» de la construction, les particuliers seront mieux protégés dès ce 1er janvier",
      "url": "https://www.levif.be/belgique/face-aux-cow-boys-de-la-construction-les-particuliers-seront-mieux-proteges-des-ce-1er-janvier/",
      "published": "2026-12-29T16:00:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-70ce25bcec",
-   "titleHu": "Engedélyt kapott az Európai Parlament brüsszeli épületének felújítása",
-   "summaryHu": "A Paul-Henri Spaak épületet napelemmel szerelik fel, és 2030-ra kibocsátásmentessé kell tenni.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T09:51:45.000Z",
-   "reports": [
-    {
-     "outlet": "be-vrt",
-     "title": "Europees Parlement in Brussel mag renoveren: Spaak-gebouw moet bijna uitstootvrij worden tegen 2030",
-     "url": "https://vrtnws.be/p.ew4VkaDkE",
-     "published": "2026-12-29T09:51:45.000Z"
-    },
-    {
-     "outlet": "be-bruzz",
-     "title": "Bouwvergunning afgeleverd voor renovatie halfrond van Europees Parlement in Brussel",
-     "url": "https://www.bruzz.be/actua/stedenbouw/bouwvergunning-afgeleverd-voor-renovatie-halfrond-van-europees-parlement-brussel-2026-12-29",
-     "published": "2026-12-29T09:28:45.000Z"
-    },
-    {
-     "outlet": "be-lavenir",
-     "title": "Feu vert pour rénover le Parlement européen à Bruxelles : le permis d’urbanisme a été délivré",
-     "url": "https://www.lavenir.net/regions/bruxelles/2026/12/29/feu-vert-pour-renover-le-parlement-europeen-a-bruxelles-le-permis-durbanisme-a-ete-delivre-TPU5J5YPUFCAVEZEUJMEKSVYWM/",
-     "published": "2026-12-29T09:30:50.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-900fb43164",
-   "titleHu": "Folytatódik a sztrájk a belga börtönökben",
-   "summaryHu": "A kormányzók 22 személyt köteleztek a minimális szolgáltatás biztosítására.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T09:33:07.000Z",
-   "reports": [
-    {
-     "outlet": "be-7sur7",
-     "title": "“Notre sécurité n’est pas une priorité pour ce gouvernement”: le mouvement de grève se poursuit dans les prisons",
-     "url": "https://www.7sur7.be/belgique/notre-securite-nest-pas-une-priorite-pour-ce-gouvernement-le-mouvement-de-greve-se-poursuit-dans-les-prisons~a9fad370/",
-     "published": "2026-12-29T09:33:07.000Z"
-    },
-    {
-     "outlet": "be-rtlinfo",
-     "title": "Grève dans les prisons belges : 22 agents réquisitionnés pour assurer le service minimum",
-     "url": "http://www.rtl.be/actu/belgique/societe/greve-dans-les-prisons-belges-22-agents-requisitionnes-pour-assurer-le-service/2026-12-29/article/811311",
-     "published": "2026-12-29T09:03:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-85242911ee",
-   "titleHu": "Jó évet zárt az SNCB az utazói elégedettség terén",
-   "summaryHu": "A Belga Vasutak bejelentése szerint a tíz év alatti egyik legjobb eredményt érték el.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T09:00:56.000Z",
-   "reports": [
-    {
-     "outlet": "be-dh",
-     "title": "Satisfaction des voyageurs, ponctualité, ... : la SNCB réussit une bonne année 2026, l'une des meilleures depuis 10 ans",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/29/satisfaction-des-voyageurs-ponctualite-la-sncb-reussit-une-bonne-annee-2026-lune-des-meilleures-depuis-10-ans-OZRHMLAGIVBW3BQICHOMCXVQOE/",
-     "published": "2026-12-29T09:00:36.000Z"
-    },
-    {
-     "outlet": "be-lalibre",
-     "title": "La SNCB affiche l'un de ses meilleurs scores de satisfaction depuis plus de dix ans",
-     "url": "https://www.lalibre.be/belgique/mobilite/2026/12/29/la-sncb-affiche-lun-de-ses-meilleurs-scores-de-satisfaction-depuis-plus-de-dix-ans-YBNCXSO5ZZHE3LIYME7VGZPIDI/",
-     "published": "2026-12-29T08:56:05.000Z"
-    },
-    {
-     "outlet": "be-rtlinfo",
-     "title": "La SNCB affiche l’un de ses meilleurs scores de satisfaction depuis plus de dix ans",
-     "url": "http://www.rtl.be/actu/belgique/la-sncb-affiche-lun-de-ses-meilleurs-scores-de-satisfaction-depuis-plus-de-dix/2026-12-29/article/811310",
-     "published": "2026-12-29T09:00:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-17e4aa8051",
-   "titleHu": "Bart De Wever új költségvetési javaslatot nyújtott be a Vooruitnak",
-   "summaryHu": "A leköszönő miniszterelnök új költségvetési táblázatot terjesztett elő a szövetségi kormány újraindítására.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T08:59:17.000Z",
-   "reports": [
-    {
-     "outlet": "be-levif",
-     "title": "Crise gouvernementale: en coulisses, Bart De Wever a soumis une nouvelle proposition à Vooruit",
-     "url": "https://www.levif.be/belgique/politique/crise-gouvernementale-en-coulisses-bart-de-wever-a-soumis-une-nouvelle-proposition-a-vooruit/",
-     "published": "2026-12-29T08:59:17.000Z"
-    },
-    {
-     "outlet": "be-dh",
-     "title": "Crise gouvernementale : De Wever présente une nouvelle proposition pour ramener Vooruit au gouvernement",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/28/crise-gouvernementale-de-wever-presente-une-nouvelle-proposition-pour-ramener-vooruit-au-gouvernement-OL3UF2NAUVERFMQ4MEF2P3DUVA/",
-     "published": "2026-12-28T20:26:47.000Z"
-    },
-    {
-     "outlet": "be-knack",
-     "title": "De Wever doet nieuw voorstel om Vooruit weer aan boord te krijgen",
-     "url": "https://www.knack.be/nieuws/belgie/politiek/live/verkiezingen-2024/de-wever-doet-nieuw-voorstel-om-vooruit-weer-aan-boord-te-krijgen-1269309/",
-     "published": "2026-12-28T20:14:13.000Z"
-    },
-    {
-     "outlet": "be-bruzz",
-     "title": "Premier De Wever doet nieuw voorstel om Vooruit toch weer aan boord te krijgen",
-     "url": "https://www.bruzz.be/actua/politiek/premier-de-wever-doet-nieuw-voorstel-om-vooruit-toch-weer-aan-boord-te-krijgen-2026-12-29",
-     "published": "2026-12-29T06:21:08.000Z"
-    },
-    {
-     "outlet": "be-lalibre",
-     "title": "Bart De Wever tente, à nouveau, de relancer l’Arizona",
-     "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/28/bart-de-wever-tente-a-nouveau-de-relancer-larizona-35DBFHLAKBEYNHOYFT2V2OEQIA/",
-     "published": "2026-12-28T20:37:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c95fe36bdf",
-   "titleHu": "Négyszeresére nőtt a dinitrogén-oxiddal tetten ért fiatalok száma",
-   "summaryHu": "A statisztikák szerint egy év alatt a négyszeresére emelkedett a nevetőgázzal lebukott fiatalok eseteinek száma.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T08:04:19.000Z",
-   "reports": [
-    {
-     "outlet": "be-7sur7",
-     "title": "L’utilisation de gaz hilarant explose chez les jeunes: comment l’expliquer et à quel point est-ce dangereux?",
-     "url": "https://www.7sur7.be/belgique/lutilisation-de-gaz-hilarant-explose-chez-les-jeunes-comment-lexpliquer-et-a-quel-point-est-ce-dangereux~a4feef8e/",
-     "published": "2026-12-29T08:04:19.000Z"
-    },
-    {
-     "outlet": "be-hln",
-     "title": "Politie betrapt in één jaar tijd vier keer meer jongeren met lachgas: hoe komt dat en hoe gevaarlijk is het?",
-     "url": "https://www.hln.be/binnenland/politie-betrapt-in-een-jaar-tijd-vier-keer-meer-jongeren-met-lachgas-hoe-komt-dat-en-hoe-gevaarlijk-is-het~a4feef8e/",
-     "published": "2026-12-29T05:01:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-72c0b3825c",
-   "titleHu": "Januártól az energetikai tanúsítványhoz kötik a vallon közlakások bérleti díját",
-   "summaryHu": "Mintegy harmincezer vallon háztartás fizet magasabb lakbért a rendszer miatt.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T05:12:00.000Z",
-   "reports": [
-    {
-     "outlet": "be-levif",
-     "title": "Logements publics: pourquoi 30.000 ménages wallons paieront plus pour y habiter à partir de janvier",
-     "url": "https://www.levif.be/economie/immo/pourquoi-30000-menages-wallons-payeront-plus-pour-habiter-un-logement-public-a-partir-de-janvier/",
-     "published": "2026-12-29T05:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fac654d84c",
-   "titleHu": "Tüntetés volt az amerikai nagykövetség előtt Brüsszelben",
-   "summaryHu": "Több százan gyűltek össze a havannai amerikai bombázás elleni tiltakozásul.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T18:35:48.000Z",
-   "reports": [
-    {
-     "outlet": "be-dh",
-     "title": "Des centaines de personnes rassemblées devant l'ambassade américaine à Bruxelles : \"Trump cherche un alibi pour justifier cette agression\"",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/28/des-centaines-de-personnes-rassemblees-devant-lambassade-americaine-a-bruxelles-trump-cherche-un-alibi-pour-justifier-cette-agression-6BE3JTWK4VHOLK4XKM5AGKBGBA/",
-     "published": "2026-12-28T18:35:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-24b7692484",
-   "titleHu": "Februártól emeli árait a De Lijn",
-   "summaryHu": "A busztársaság a növekvő költségekkel és a hálózat fejlesztési igényeivel indokolja a döntést.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T16:35:04.000Z",
-   "reports": [
-    {
-     "outlet": "be-dh",
-     "title": "De Lijn va augmenter ses tarifs dès le mois de février : voici combien un ticket vous coûtera désormais",
-     "url": "https://www.dhnet.be/actu/belgique/2026/12/28/de-lijn-va-augmenter-ses-tarifs-des-le-mois-de-fevrier-voici-combien-un-ticket-vous-coutera-desormais-FEEN6MDKKFA5XA34JSHUFYXUE4/",
-     "published": "2026-12-28T16:35:04.000Z"
     }
    ]
   }

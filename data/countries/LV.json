@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LV",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-01T11:48:11.751Z",
+ "translatedAt": "2027-01-01T11:48:11.751Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,166 @@
    "url": "https://www.zz.lv"
   }
  ],
- "failed": [],
+ "failed": [
+  "lv-jauns"
+ ],
  "stories": [
+  {
+   "id": "s-d8a91a802a",
+   "titleHu": "Megduplázták az idegenforgalmi adót Rigában",
+   "summaryHu": "A fővárosban érvénybe léptek a szálláshelyekre vonatkozó önkormányzati rendelet módosításai.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T11:28:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-tvnet",
+     "title": "Galvaspilsētā dubultota tūrisma nodeva",
+     "url": "https://www.tvnet.lv/8610688/galvaspilseta-dubultota-turisma-nodeva",
+     "published": "2027-01-01T11:28:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4c8b163e09",
+   "titleHu": "Internetes banki azonosítás nélkül kell belépni az adóhatóság rendszerébe",
+   "summaryHu": "Január elsejétől az Elektronikus Nyilatkozati Rendszerbe nem lehet internetbankon keresztül bejelentkezni az információs biztonság növelése érdekében.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T11:27:08.000Z",
+   "reports": [
+    {
+     "outlet": "lv-la",
+     "title": "Svarīgas izmaiņas VID sistēmā: no šodienas tūkstošiem iedzīvotāju ierastais pieslēgšanās veids vairs nedarbosies",
+     "url": "https://www.la.lv/svarigas-izmainas-vid-sistema-no-sodienas-tukstosiem-iedzivotaju-ierastais-pieslegsanas-veids-vairs-nedarbosies",
+     "published": "2027-01-01T11:27:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2a05cc8ca2",
+   "titleHu": "Megszűnt az orosz és a fehérorosz nyugdíjasok ingyenes utazása a rigai tömegközlekedésben",
+   "summaryHu": "A rigai önkormányzat döntése értelmében az érintettek a továbbiakban nem vehetik igénybe a díjmentes kedvezményt.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T11:24:51.000Z",
+   "reports": [
+    {
+     "outlet": "lv-apollo",
+     "title": "No šodienas Krievijas un Baltkrievijas pensionāri Rīgas sabiedriskajā transportā vairs nevarēs braukt bez maksas",
+     "url": "https://www.apollo.lv/8610682/no-sodienas-krievijas-un-baltkrievijas-pensionari-rigas-sabiedriskaja-transporta-vairs-nevares-braukt-bez-maksas",
+     "published": "2027-01-01T11:24:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d5f7ec83d8",
+   "titleHu": "Hatályba lépett az építészeti törvény",
+   "summaryHu": "Az új jogszabály célja az építészek és tájépítészek szerepének erősítése, valamint a minőségi környezet kialakítása.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T11:07:44.000Z",
+   "reports": [
+    {
+     "outlet": "lv-tvnet",
+     "title": "Stājas spēkā pretrunas raisījušais Arhitektūras likums",
+     "url": "https://sejas.tvnet.lv/8610679/stajas-speka-pretrunas-raisijusais-arhitekturas-likums",
+     "published": "2027-01-01T11:07:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a771f5fe54",
+   "titleHu": "A gyógyszertárakban is lehet oltatni és gyorstesztet végezni",
+   "summaryHu": "A kormányrendelet módosítása nyomán a felnőttek az patikákban is megkaphatják az influenza- és kullancsencefalitisz-vakcinát.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T11:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-tvnet",
+     "title": "Aptiekās ļaus vakcinēties pret gripu un ērču encefalītu, kā arī veikt eksprestestus",
+     "url": "https://www.tvnet.lv/8610677/aptiekas-laus-vakcineties-pret-gripu-un-ercu-encefalitu-ka-ari-veikt-eksprestestus",
+     "published": "2027-01-01T11:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-afcd110be8",
+   "titleHu": "A balti államok és Ukrajna bojkottálja a bécsi újévi koncertet",
+   "summaryHu": "A közszolgálati médiumok nem közvetítik a hangversenyt, mert az orosz karmester nem ítélte el egyértelműen az ukrajnai háborút.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-01T10:59:16.000Z",
+   "reports": [
+    {
+     "outlet": "lv-tvnet",
+     "title": "Baltijas valstis un Ukraina boikotē Vīnes filharmoniķu Jaungada koncertu Krievijas diriģenta vadībā",
+     "url": "https://sejas.tvnet.lv/8610673/baltijas-valstis-un-ukraina-boikote-vines-filharmoniku-jaungada-koncertu-krievijas-dirigenta-vadiba",
+     "published": "2027-01-01T10:59:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4b6724a926",
+   "titleHu": "Időszakos költségvetéssel indította az évet Lettország",
+   "summaryHu": "A technikai költségvetés biztosítja az állami és önkormányzati szervek működését az új büdzsé hatálybalépéséig.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T09:54:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-diena",
+     "title": "Latvija gadu sāk ar pagaidu jeb tehnisko budžetu",
+     "url": "https://diena.lv/raksts/latvija/zinas-71/latvija-gadu-sak-ar-pagaidu-jeb-tehnisko-budzetu?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2027-01-01T09:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-ab9ccd0b56",
+   "titleHu": "Befagyasztották az állami és önkormányzati tisztviselők alapbérét",
+   "summaryHu": "Hatályba léptek a törvénymódosítások, amelyek értelmében 2027-ben a tavalyi szinten maradtak a bázisbérek.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T09:49:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-diena",
+     "title": "Tiek iesaldētas valsts un pašvaldību amatpersonu bāzes mēnešalgas",
+     "url": "https://diena.lv/raksts/latvija/zinas-71/tiek-iesaldetas-valsts-un-pasvaldibu-amatpersonu-bazes-menesalgas?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2027-01-01T09:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a3135e6cff",
+   "titleHu": "Eltörlték a benzin és a gázolaj jövedéki adójának kedvezményét",
+   "summaryHu": "Január elsejétől megszűntek a dízeli és a benzin eddigi adókedvezményei. A drágulás ellensúlyozására február végéig nem számítják fel a tartalékszolgáltatási díjat és a késedelmi kamatot.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T09:17:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-delfi",
+     "title": "No 1. janvāra atceļ akcīzes nodokļa atvieglojumus benzīnam un dīzeļdegvielai",
+     "url": "https://www.delfi.lv/193/politics/120148380/no-1-janvara-atcel-akcizes-nodokla-atvieglojumus-benzinam-un-dizeldegvielai",
+     "published": "2027-01-01T07:52:56.000Z"
+    },
+    {
+     "outlet": "lv-diena",
+     "title": "Atceļ akcīzes nodokļa atvieglojumus dīzeļdegvielai un benzīnam",
+     "url": "https://diena.lv/raksts/latvija/zinas-71/atcel-akcizes-nodokla-atvieglojumus-dizeldegvielai-un-benzinam?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2027-01-01T09:17:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1659bd4211",
+   "titleHu": "Nyolcszázhúsz euróra emelkedett a minimálbér Lettországban",
+   "summaryHu": "Az év elejétől a normális munkaidőért járó minimális havi fizetés 780 euróról 820 euróra nőtt.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T08:52:00.000Z",
+   "reports": [
+    {
+     "outlet": "lv-diena",
+     "title": "Minimālā mēnešalga Latvijā paaugstināta līdz 820 eiro",
+     "url": "https://diena.lv/raksts/latvija/zinas-71/minimala-menesalga-latvija-paaugstinata-lidz-820-eiro?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "published": "2027-01-01T08:52:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-c52ab14a9b",
    "titleHu": "Változik a földhasználati díj számítása a megosztott tulajdonoknál",
@@ -286,170 +444,6 @@
      "title": "Latvijā sākusies gripas epidēmija",
      "url": "https://zz.lv/vietejas-zinas/latvija-sakusies-gripas-epidemija-6/",
      "published": "2026-12-29T15:55:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fe9bf00675",
-   "titleHu": "Megkezdődött a Norse Atlantic Airways Latvia likvidációja",
-   "summaryHu": "Elindult a norvég diszkont légitársaság lettországi leányvállalatának a felszámolási eljárása a Firmas.lv adatai szerint.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T14:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-dienasbizness",
-     "title": "Sākts aviokompānijas Norse Atlantic Airways Latvia likvidācijas process",
-     "url": "https://db.lv/zinas/sakts-aviokompanijas-inorse-atlantic-airways-latviai-likvidacijas-process",
-     "published": "2026-12-29T14:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-56318a7608",
-   "titleHu": "Német állampolgárt büntettek meg határőr megvesztegetési kísérletéért",
-   "summaryHu": "A terehovai határátkelőn a lett határőrök őrizetbe vettek egy német állampolgárt, aki 50 eurót ajánlott fel a sorban állás elkerüléséért.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T13:41:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-lsmen",
-     "title": "German citizen fined for attempted bribing of Latvian border guard",
-     "url": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-29T13:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e81c76d8e6",
-   "titleHu": "A Valsts robežsardze 40,4 millió eurót kap dronok beszerzésére",
-   "summaryHu": "Az Európai Bizottság jóváhagyta a Belügyminisztérium SkyShield elnevezésű projektjét. A pénzből drónokat és pretdrón rendszereket vásárolnak a határok védelmére.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T12:42:05.000Z",
-   "reports": [
-    {
-     "outlet": "lv-zemgaleszinas",
-     "title": "Robežsardzei piešķir 40,4 miljonus eiro dronu un pretdronu sistēmu iegādei",
-     "url": "https://zz.lv/vietejas-zinas/robezsardzei-pieskir-404-miljonus-eiro-dronu-un-pretdronu-sistemu-iegadei/",
-     "published": "2026-12-29T12:42:05.000Z"
-    },
-    {
-     "outlet": "lv-bnn",
-     "title": "Major investment in Latvia’s border security – State Border Guard allocated 40.4 million euros",
-     "url": "https://bnn-news.com/latvia/major-investment-in-latvia-s-border-security-state-border-guard-allocated-40-4-million-euros-uya5yg9",
-     "published": "2026-12-29T11:40:25.000Z"
-    },
-    {
-     "outlet": "lv-lsmen",
-     "title": "Drones and anti-drone systems to be bought for Latvia’s borders",
-     "url": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-29T11:53:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c97bb4041c",
-   "titleHu": "7,2 százalékkal nőttek a háztartások rendelkezésre álló jövedelmei tavaly",
-   "summaryHu": "A Központi Statisztikai Hivatal adatai szerint 2025-ben a háztartások rendelkezésre álló jövedelme 1018 eurót tett ki egy háztartás tagjára vetítve havonta, ami 68 eurós növekedést jelent.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T11:29:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-dienasbizness",
-     "title": "Latvijā mājsaimniecību rīcībā esošie ienākumi pērn pieauga par 7,2%",
-     "url": "https://db.lv/zinas/latvija-majsaimniecibu-riciba-esosie-ienakumi-pern-pieauga-par-72",
-     "published": "2026-12-29T11:01:00.000Z"
-    },
-    {
-     "outlet": "lv-lsmen",
-     "title": "Income gap narrows but at-risk-of-poverty rate rises in Latvia",
-     "url": "https://eng.lsm.lv/article/economy/economy/29.12.2026-income-gap-narrows-but-at-risk-of-poverty-rate-rises-in-latvia.a677942/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-29T11:29:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e1ec573985",
-   "titleHu": "Adatvédelmi incidens miatt vizsgálja az Impro ceļojumi ügynökséget az Adatvédelmi Állami Felügyelőség",
-   "summaryHu": "Az Adatvédelmi Állami Felügyelőség értékelni fogja az utazási iroda bejelentését a lehetséges személyes adatvédelmi jogsértésről.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T10:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-dienasbizness",
-     "title": "Papildināta -Datu valsts inspekcija vērtēs Impro ceļojumi datu incidentu",
-     "url": "https://db.lv/zinas/papildinata-datu-valsts-inspekcija-vertes-impro-celojumi-datu-incidentu",
-     "published": "2026-12-29T10:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-650760485c",
-   "titleHu": "Tovább támogatják az ukrán menekülteket",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T18:54:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-lsm",
-     "title": "Atbalstu Ukrainas bēgļiem plāno turpināt; saņēmēju loku taupības dēļ varētu sašaurināt",
-     "url": "https://www.lsm.lv/raksts/zinas/latvija/28.12.2026-atbalstu-ukrainas-begliem-plano-turpinat-sanemeju-loku-taupibas-del-varetu-sasaurinat.a677856/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-28T18:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-43af0d86aa",
-   "titleHu": "Drágulhat a parkolás Rigában",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T17:04:00.000Z",
-   "reports": [
-    {
-     "outlet": "lv-diena",
-     "title": "Rīgā plāno būtiski paaugstināt auto stāvēšanas maksu un gandrīz likvidēt elektroauto bezmaksas stāvēšanas iespējas",
-     "url": "https://diena.lv/raksts/latvija/riga/riga-plano-butiski-paaugstinat-auto-stavesanas-maksu-un-gandriz-likvidet-elektroauto-bezmaksas-stavesanas-iespejas?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "published": "2026-12-28T17:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-656c46b897",
-   "titleHu": "Adatszivárgás az utazási irodánál",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T15:04:04.000Z",
-   "reports": [
-    {
-     "outlet": "lv-bnn",
-     "title": "Thousands of travellers’ personal data fall into scammers’ hands – Latvian travel agency warns customers",
-     "url": "https://bnn-news.com/social/thousands-of-travellers-personal-data-fall-into-scammers-hands-latvian-travel-agency-warns-customers-f5s55ye",
-     "published": "2026-12-28T15:04:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1f9755bddd",
-   "titleHu": "Tilos a moszkvai idejű tűzijáték",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T12:40:31.000Z",
-   "reports": [
-    {
-     "outlet": "lv-bnn",
-     "title": "Riga once again bans New Year’s fireworks according to Moscow time",
-     "url": "https://bnn-news.com/social/riga-once-again-bans-new-year-s-fireworks-according-to-moscow-time-vcbfgbb",
-     "published": "2026-12-28T12:40:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-186e08843e",
-   "titleHu": "Kevesebb tagú felsőoktatási tanácsok",
-   "summaryHu": "Az Izglītības un zinātnes ministrija rosina visās valsts augstskolās padomju locekļu skaitu samazināt līdz trim.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T11:47:04.000Z",
-   "reports": [
-    {
-     "outlet": "lv-zemgaleszinas",
-     "title": "Taupības nolūkos rosina vēl vairāk samazināt valsts augstskolu padomju locekļu skaitu",
-     "url": "https://zz.lv/vietejas-zinas/taupibas-nolukos-rosina-vel-vairak-samazinat-valsts-augstskolu-padomju-loceklu-skaitu/",
-     "published": "2026-12-28T11:47:04.000Z"
     }
    ]
   }

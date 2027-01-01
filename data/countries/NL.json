@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NL",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-01T11:48:11.751Z",
+ "translatedAt": "2027-01-01T11:48:11.751Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -79,6 +79,90 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-f16ad33363",
+   "titleHu": "Országos bankkártyás fizetési hiba bénította meg az NS jegyautomatáit",
+   "summaryHu": "A vasúttársaság tájékoztatása szerint a hibát technikai probléma okozta, és nem áll kapcsolatban kiberbűnözéssel.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T11:26:44.000Z",
+   "reports": [
+    {
+     "outlet": "nl-hetparool",
+     "title": "Landelijke pinstoring bij kaartautomaten NS, is volgens NS ‘niet cybergerelateerd’",
+     "url": "https://www.parool.nl/nederland/landelijke-pinstoring-bij-kaartautomaten-ns-is-volgens-ns-niet-cybergerelateerd~bf28c4b0/",
+     "published": "2027-01-01T10:48:35.000Z"
+    },
+    {
+     "outlet": "nl-metro",
+     "title": "Landelijke pinstoring bij kaartautomaten NS",
+     "url": "https://www.metronieuws.nl/onderweg/ov/2027/01/ns-kaartautomaten-pin-storing-nederland-br/",
+     "published": "2027-01-01T10:26:44.000Z"
+    },
+    {
+     "outlet": "nl-nederlandsdagblad",
+     "title": "Landelijke pinstoring bij kaartautomaten NS",
+     "url": "https://www.nd.nl/varia/varia/1344439/landelijke-pinstoring-bij-kaartautomaten-ns",
+     "published": "2027-01-01T11:26:44.000Z"
+    },
+    {
+     "outlet": "nl-telegraaf",
+     "title": "Landelijke pinstoring bij kaartautomaten NS, is volgens NS ’niet cybergerelateerd’",
+     "url": "https://www.telegraaf.nl/binnenland/landelijke-pinstoring-bij-kaartautomaten-ns-is-volgens-ns-niet-cybergerelateerd/166945232.html",
+     "published": "2027-01-01T10:24:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-01cef461bb",
+   "titleHu": "Tovább csökkent a hollandiai önkormányzatok száma",
+   "summaryHu": "A közigazgatási átszervezések és egyesülések miatt 2027-ben már csak 341 önkormányzat működik az országban.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T10:00:01.000Z",
+   "reports": [
+    {
+     "outlet": "nl-fd",
+     "title": "Aantal gemeenten slinkt verder: in 2027 zijn er nog 341",
+     "url": "https://fd.nl/samenleving/1622374/aantal-gemeenten-slinkt-verder-in-2027-zijn-er-nog-341",
+     "published": "2027-01-01T10:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-53feb13aa3",
+   "titleHu": "Adatszivárgás érinthette ezer számra a hollandiai álláskeresőket",
+   "summaryHu": "A hackerek több tízezer ember személyes adatait szerezhették meg a jelentkezések során.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T09:42:09.000Z",
+   "reports": [
+    {
+     "outlet": "nl-dutchnews",
+     "title": "Hackers may have data on tens of thousands of job applicants",
+     "url": "https://www.dutchnews.nl/2027/01/hackers-may-have-data-on-tens-of-thousands-of-job-applicants/",
+     "published": "2027-01-01T09:42:09.000Z"
+    },
+    {
+     "outlet": "nl-hetparool",
+     "title": "TUI-klanten getroffen door datalek via extern reserveringssysteem, ook Nederlanders benaderd",
+     "url": "https://www.parool.nl/nederland/tui-klanten-getroffen-door-datalek-via-extern-reserveringssysteem-ook-nederlanders-benaderd~bdea37af1/",
+     "published": "2026-12-31T17:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4a0d76c0b2",
+   "titleHu": "Rekordszámú fenyegetés ért hollandiai újságírókat 2026-ban",
+   "summaryHu": "A sajtóbiztonsági adatok szerint soha ennyi megfélemlítés és erőszak nem irányult még a sajtómunkások ellen.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T13:59:17.000Z",
+   "reports": [
+    {
+     "outlet": "nl-dutchnews",
+     "title": "Journalists in NL report record threats and attacks in 2026",
+     "url": "https://www.dutchnews.nl/2026/12/journalists-in-nl-report-record-threats-and-attacks-in-2026/",
+     "published": "2026-12-31T13:59:17.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-67e4ef88a1",
    "titleHu": "Rekordszámú incidens érte a holland újságírókat 2026-ban",
    "summaryHu": "A PersVeilig alapítványhoz 332 fenyegetési vagy erőszakos esetet jelentettek 2026-ban, ami a legmagasabb szám 2021 óta.",
@@ -147,120 +231,6 @@
      "title": "Na omstreden opmerking Maarten van Rossem: OM buigt zich over aangifte FvD",
      "url": "https://www.ad.nl/binnenland/na-omstreden-opmerking-maarten-van-rossem-om-buigt-zich-over-aangifte-fvd~ae13a490/",
      "published": "2026-12-30T10:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1bc45eaa94",
-   "titleHu": "Finnország drónfelderítő radarokat vásárol egy holland cégtől",
-   "summaryHu": "Finnország a holland Robin Radar Systems vállalattól vásárol drónok észlelésére alkalmas radarrendszereket 80 millió euró értékben.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T08:48:20.000Z",
-   "reports": [
-    {
-     "outlet": "nl-nederlandsdagblad",
-     "title": "Finland koopt antidrone-radars van Nederlands bedrijf Robin Radar",
-     "url": "https://www.nd.nl/varia/varia/1344106/finland-koopt-antidrone-radars-van-nederlands-bedrijf-robin-radar",
-     "published": "2026-12-29T08:48:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5cf2a69f85",
-   "titleHu": "Négyszáz kiló illegális tűzijátékot találtak egy nueneni raktárban",
-   "summaryHu": "A rendőrség négyszáz kilogramm nehéz, illegális tűzijátékot foglalt le egy nueneni raktárban.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T02:36:26.000Z",
-   "reports": [
-    {
-     "outlet": "nl-dutchnews",
-     "title": "Police find 400 kilos of illegal fireworks in Nuenen warehouse",
-     "url": "https://www.dutchnews.nl/2026/12/police-find-400-kilos-of-illegal-fireworks-in-nuenen-warehouse/",
-     "published": "2026-12-29T02:36:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-491d513629",
-   "titleHu": "A holland parlament és a külügyminiszter elítélte az amerikai Kuba elleni támadást",
-   "summaryHu": "Tom Berendsen külügyminiszter szerint a Kuba elleni amerikai támadás nehezen egyeztethető össze a nemzetközi joggal.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T16:11:00.000Z",
-   "reports": [
-    {
-     "outlet": "nl-dutchnews",
-     "title": "Dutch MPs condemn “reckless” US strikes on Cuba",
-     "url": "https://www.dutchnews.nl/2026/12/dutch-mps-condemn-reckless-us-strikes-on-cuba/",
-     "published": "2026-12-28T16:02:50.000Z"
-    },
-    {
-     "outlet": "nl-ad",
-     "title": "Ongemak bij kabinet en Europese bondgenoten nu Trump wéér een land aanvalt",
-     "url": "https://www.ad.nl/politiek/ongemak-bij-kabinet-en-europese-bondgenoten-nu-trump-weer-een-land-aanvalt~a399073c/",
-     "published": "2026-12-28T16:11:00.000Z"
-    },
-    {
-     "outlet": "nl-trouw",
-     "title": "Kabinet reageert zeer terughoudend, wel kritiek uit de Tweede Kamer",
-     "url": "https://www.trouw.nl/politiek/kabinet-reageert-zeer-terughoudend-op-amerikaanse-aanval-op-cuba-wel-kritiek-uit-de-tweede-kamer~b630cd792/",
-     "published": "2026-12-28T13:12:00.000Z"
-    },
-    {
-     "outlet": "nl-ew",
-     "title": "LIVE | Tweede Kamer kritisch over Amerikaanse aanval op Cuba",
-     "url": "https://www.ewmagazine.nl/politiek/2026/04/politiek-nederland-live-1558739/",
-     "published": "2026-12-28T11:25:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1eb56503f0",
-   "titleHu": "Az ügyészség nyomozást indított a Top 2000 adásában megjelenő horogkereszt miatt",
-   "summaryHu": "A holland ügyészség vizsgálatot indított a televíziós műsorban felbukkanó horogkereszt ügyében.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-28T15:44:16.000Z",
-   "reports": [
-    {
-     "outlet": "nl-hetparool",
-     "title": "Openbaar Ministerie start onderzoek naar hakenkruis in beeld bij Top 2000",
-     "url": "https://www.parool.nl/nederland/openbaar-ministerie-start-onderzoek-naar-hakenkruis-in-beeld-bij-top-2000~b47fb618/",
-     "published": "2026-12-28T15:44:16.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c6cd777930",
-   "titleHu": "Hollanda csatlakozik a francia nukleáris együttműködéshez",
-   "summaryHu": "Hollanda csatlakozik egy új francia kezdeményezéshez, amely az Oroszország elleni nukleáris együttműködést erősíti.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T14:39:00.000Z",
-   "reports": [
-    {
-     "outlet": "nl-volkskrant",
-     "title": "Nieuwe nucleaire vuist richting Rusland: Nederland sluit zich aan bij Franse samenwerking",
-     "url": "https://www.volkskrant.nl/buitenland/nieuwe-nucleaire-vuist-richting-rusland-nederland-sluit-zich-aan-bij-franse-samenwerking~bec477210/",
-     "published": "2026-12-28T14:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3a3ea39db5",
-   "titleHu": "A hollandok többsége támogatja az országos tűzijátéktiltást",
-   "summaryHu": "A holland lakosság nagy többsége támogatja a tűzijátékok országos betiltását.",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T09:13:10.000Z",
-   "reports": [
-    {
-     "outlet": "nl-hetparool",
-     "title": "ANP: ruime meerderheid Nederlanders steunt vuurwerkverbod",
-     "url": "https://www.parool.nl/nederland/anp-ruime-meerderheid-nederlanders-steunt-vuurwerkverbod~b2e2ffa3/",
-     "published": "2026-12-28T06:40:55.000Z"
-    },
-    {
-     "outlet": "nl-dutchnews",
-     "title": "Almost two-thirds of Dutch back fireworks ban, poll finds",
-     "url": "https://www.dutchnews.nl/2026/12/almost-two-thirds-of-dutch-back-fireworks-ban-poll-finds/",
-     "published": "2026-12-28T09:13:10.000Z"
     }
    ]
   }

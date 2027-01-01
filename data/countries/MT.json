@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "MT",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-01T11:48:11.751Z",
+ "translatedAt": "2027-01-01T11:48:11.751Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -61,8 +61,149 @@
    "url": "https://www.illum.com.mt"
   }
  ],
- "failed": [],
+ "failed": [
+  "mt-shift",
+  "mt-gozo"
+ ],
  "stories": [
+  {
+   "id": "s-5342a3e63e",
+   "titleHu": "Ittsták a sofőröket újév éjszakáján Máltán",
+   "summaryHu": "A máltai rendőrség huszonhárom közúti ellenőrzést végzett Máltán és Gozón. Kilenc járművezető buktak meg az alkohol- vagy drogmintán.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T11:45:30.000Z",
+   "reports": [
+    {
+     "outlet": "mt-newsbook2",
+     "title": "Jitwaqqfu 700 vettura matul il-lejl: 9 pożittivi għad-droga jew alkoħol",
+     "url": "https://newsbook.com.mt/jitwaqqfu-700-vettura-matul-il-lejl-9-pozittivi-ghad-droga-jew-alkohol/",
+     "published": "2027-01-01T11:45:30.000Z"
+    },
+    {
+     "outlet": "mt-illum",
+     "title": "Il-Pulizija twaqqaf 668 vettura waqt iċ-ċelebrazzjonijiet tas-sena l-ġdida",
+     "url": "https://www.illum.com.mt/ahbarijiet/qrati_u_pulizija/76995/ilpulizija_twaqqaf_668_vettura_waqt_ielebrazzjonijiet_tassena_ldida",
+     "published": "2027-01-01T11:09:21.000Z"
+    },
+    {
+     "outlet": "mt-lovin",
+     "title": "Nine Drivers Test Positive For Alcohol Or Drugs Or Refuse Testing On New Year’s Eve",
+     "url": "https://lovinmalta.com/news/nine-drivers-test-positive-for-alcohol-or-drugs-or-refuse-testing-on-new-years-eve/",
+     "published": "2027-01-01T11:03:19.000Z"
+    },
+    {
+     "outlet": "mt-times",
+     "title": "18 fines, four charges issued to motorists by police on New Year's Eve",
+     "url": "https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336",
+     "published": "2027-01-01T11:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-eeb2595ce1",
+   "titleHu": "Kölcsönös tiszteletre buzdított az érsek újévi miséjén",
+   "summaryHu": "Charles Scicluna máltai érsek az egymás iránti tisztelet fontosságát hangsúlyozta az év első miséjén.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T11:25:02.000Z",
+   "reports": [
+    {
+     "outlet": "mt-newsbook",
+     "title": "Archbishop appeals for mutual respect in his first mass for 2027",
+     "url": "https://newsbook.com.mt/en/archbishop-appeals-for-mutual-respect-in-his-first-mass-for-2027/",
+     "published": "2027-01-01T11:25:02.000Z"
+    },
+    {
+     "outlet": "mt-newsbook2",
+     "title": "“Ma nistgħux inkunu xbieha sabiħa ta’ Alla jekk ma nurux imħabba u ħniena lejn xulxin”",
+     "url": "https://newsbook.com.mt/live-l-arcisqof-imexxi-quddiesa-mid-dar-tal-providenza/",
+     "published": "2027-01-01T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7e17590aad",
+   "titleHu": "Hetvenezren ünnepelték az újévet Vallettában",
+   "summaryHu": "Körülbelül hetvenezer ember gyűlt össze a fővárosban a hivatalos újévi rendezvényeken.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T10:01:06.000Z",
+   "reports": [
+    {
+     "outlet": "mt-illum",
+     "title": "Madwar 70,000 persuna laqgħu l-2027 fil-Belt Valletta u l-madwar",
+     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76993/madwar_70000_persuna_laqgu_l2027_filbelt_valletta_u_lmadwar",
+     "published": "2027-01-01T09:32:21.000Z"
+    },
+    {
+     "outlet": "mt-lovin",
+     "title": "Around 70,000 People Attend Malta’s National New Year’s Eve Celebrations",
+     "url": "https://lovinmalta.com/news/around-70000-people-attend-maltas-national-new-years-eve-celebrations/",
+     "published": "2027-01-01T09:34:14.000Z"
+    },
+    {
+     "outlet": "mt-times",
+     "title": "In pictures: VCA says 70,000 people usher in new year in Valletta",
+     "url": "https://timesofmalta.com/article/pictures-tens-thousands-usher-new-year-valletta.1139326",
+     "published": "2027-01-01T08:15:00.000Z"
+    },
+    {
+     "outlet": "mt-newsbook2",
+     "title": "Mas-70,000 persuna joħonqu l-Belt Valletta biex jilqgħu l-2027",
+     "url": "https://newsbook.com.mt/mas-70000-persuna-johonqu-l-belt-valletta-biex-jilqghu-l-2027/",
+     "published": "2027-01-01T10:01:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f5d7f750bd",
+   "titleHu": "Robert Abela: Országunk legszebb évei még hátravannak",
+   "summaryHu": "Újévi üzenetében a miniszterelnök kitrt a gyermekterápia teljes állami finanszírozására és új nemzeti parkok létesítésére.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T19:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "mt-illum",
+     "title": "“L-isbaħ snin ta’ pajjiżna għadhom ġejjin quddiemna” – Robert Abela fil-messaġġ għas-sena l-ġdida",
+     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76991/lisba_snin_ta_pajjina_gadhom_ejjin_quddiemna__robert_abela_filmessa_gassena_ldida",
+     "published": "2026-12-31T19:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-b5707d7569",
+   "titleHu": "Visszahívják a sajtos Twistees termékeket Máltán",
+   "summaryHu": "A gyártó cég ideiglenesen felfüggesztette a sajtos snack gyártását és visszahívta a piacon lévő csomagokat.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T14:15:50.000Z",
+   "reports": [
+    {
+     "outlet": "mt-newsbook",
+     "title": "All cheesy Twistees pulled from shelves, production suspended",
+     "url": "https://newsbook.com.mt/en/all-cheesy-twistees-pulled-from-shelves-production-suspended/",
+     "published": "2026-12-31T14:15:50.000Z"
+    },
+    {
+     "outlet": "mt-lovin",
+     "title": "All Cheese Twistees Packets Recalled As Company Temporarily Suspends Sales | Lovin Malta",
+     "url": "https://lovinmalta.com/news/local/all-cheese-twistees-packets-recalled-as-company-temporarily-suspends-sales/",
+     "published": "2026-12-31T13:59:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-16fc9fd03a",
+   "titleHu": "Elindult az Egyesült Államokból a második máltai összekötő kábel",
+   "summaryHu": "Az Interconnect Malta tájékoztatása szerint elindult Málta felé a Máltát Szicíliával másodszor összekötő tenger alatti kábel.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T11:18:00.000Z",
+   "reports": [
+    {
+     "outlet": "mt-themaltabusinessweek",
+     "title": "Malta-Italy Second Interconnector (IC2) cable leaves United States on its voyage to Malta",
+     "url": "https://maltabusinessweekly.com/malta-italy-second-interconnector-ic2-cable-leaves-united-states-on-its-voyage-to-malta/31336/",
+     "published": "2026-12-31T11:18:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-14daa55556",
    "titleHu": "A Bank of Valletta részben helyreállította fizetési rendszereit, az online bankolás szünetel",
@@ -290,156 +431,6 @@
      "title": "President appoints two new magistrates",
      "url": "https://newsbook.com.mt/en/president-appoints-two-new-magistrates-2/",
      "published": "2026-12-29T11:59:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-264550cb62",
-   "titleHu": "Visszatér a kormánypárti kabinetbe Frank Fabri volt állandó titkár",
-   "summaryHu": "Öt évvel azután, hogy lemondott az oktatási minisztériumi posztjáról egy korábbi vitatott szerződés miatt, Frank Fabri ismét állandó titkári tisztséget kapott.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T11:23:02.000Z",
-   "reports": [
-    {
-     "outlet": "mt-shift",
-     "title": "Robert Abela’s government brings disgraced permanent secretary back",
-     "url": "https://theshiftnews.com/2026/12/29/robert-abelas-government-brings-disgraced-permanent-secretary-back/",
-     "published": "2026-12-29T10:21:18.000Z"
-    },
-    {
-     "outlet": "mt-maltaceos",
-     "title": "New permanent secretaries for transport and tourism",
-     "url": "https://maltaceos.mt/new-permanent-secretaries-for-transport-and-tourism/",
-     "published": "2026-12-29T10:19:16.000Z"
-    },
-    {
-     "outlet": "mt-newsbook",
-     "title": "Frank Fabri reappointed permanent secretary, 5 years after resigning",
-     "url": "https://newsbook.com.mt/en/fabri-reappointed-permanent-secretary-5-years-after-resigning/",
-     "published": "2026-12-29T11:23:02.000Z"
-    },
-    {
-     "outlet": "mt-illum",
-     "title": "Frank Fabri jirritorna bħala Segretarju Permanenti; Bjorn Callus imur għat-Turiżmu",
-     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76954/frank_fabri_jirritorna_bala_segretarju_permanenti_bjorn_callus_imur_gatturimu",
-     "published": "2026-12-29T10:50:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-13e596fea2",
-   "titleHu": "A kubai amerikai támadás elítélésére szólította fel Máltát a Momentum",
-   "summaryHu": "A Momentum a nemzetközi jog megsértésének nevezte az Egyesült Államok egyoldalú katonai akcióját Kuba ellen.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T10:50:32.000Z",
-   "reports": [
-    {
-     "outlet": "mt-newsbook",
-     "title": "Momentum urges Malta to condemn US attack on Cuba",
-     "url": "https://newsbook.com.mt/en/momentum-urges-malta-to-condemn-us-attack-on-cuba/",
-     "published": "2026-12-29T10:50:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e6f9196a8d",
-   "titleHu": "Kihívást kapott az Enemalta a máltai-gozoi tenger alatti kábelprojekthez",
-   "summaryHu": "Egy görög konzorcium megtámadta az Enemalta döntését, amellyel egy kínai vállalatnak javasolták odaítélni a huszonegy millió eurós tenger alatti kábelmunkák kivitelezését.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T09:57:13.000Z",
-   "reports": [
-    {
-     "outlet": "mt-shift",
-     "title": "Enemalta challanged over €21 million Gozo cable works given to Chinese firm",
-     "url": "https://theshiftnews.com/2026/12/29/enemalta-challanged-over-e21-million-gozo-cable-works-given-to-chinese-firm/",
-     "published": "2026-12-29T09:57:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7028dcf2c1",
-   "titleHu": "A Bank of Valletta adatkiszivárgást erősített meg",
-   "summaryHu": "A Bank of Valletta biztonsági rendszerei gyanús tevékenységet észleltek, ami kiberbiztonsági incidensre utal. A bank megerősítette, hogy bizonyos ügyféladatok bizalmassága sérült.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T19:08:13.000Z",
-   "reports": [
-    {
-     "outlet": "mt-gozo",
-     "title": "BOV data breach: ”Confidentiality of certain customer information has been affected”",
-     "url": "https://gozo.news/129724/bov-data-breach-confidentiality-of-certain-customer-information-has-been-affected/",
-     "published": "2026-12-28T18:15:19.000Z"
-    },
-    {
-     "outlet": "mt-themaltabusinessweek",
-     "title": "BOV suspends certain banking services a ‘precautionary measure’",
-     "url": "https://maltabusinessweekly.com/bov-suspends-certain-banking-services-a-precautionary-measure/31484/",
-     "published": "2026-12-28T07:50:55.000Z"
-    },
-    {
-     "outlet": "mt-newsbook2",
-     "title": "L-MFSA qed tissorvelja l-attakki ċibernetiċi",
-     "url": "https://newsbook.com.mt/l-mfsa-qed-tissorvelja-l-attakki-cibernetici/",
-     "published": "2026-12-28T19:08:13.000Z"
-    },
-    {
-     "outlet": "mt-shift",
-     "title": "BOV suspends online banking for third time in five days",
-     "url": "https://theshiftnews.com/2026/12/28/bov-suspends-online-banking-for-third-time-in-five-days/",
-     "published": "2026-12-28T12:52:27.000Z"
-    },
-    {
-     "outlet": "mt-lovin",
-     "title": "BOV Confirms Customer Data Breach Following Suspected Cybersecurity Incident",
-     "url": "https://lovinmalta.com/news/bov-confirms-customer-data-breach-following-suspected-cybersecurity-incident/",
-     "published": "2026-12-28T15:49:41.000Z"
-    },
-    {
-     "outlet": "mt-newsbook",
-     "title": "BOV confirms customer data breach as online and mobile banking remain suspended",
-     "url": "https://newsbook.com.mt/en/bov-suspends-online-banking-again-following-cybersecurity-incident/",
-     "published": "2026-12-28T12:34:11.000Z"
-    },
-    {
-     "outlet": "mt-illum",
-     "title": "Informazzjoni ta’ klijenti tal-BOV kompromessa wara inċident ċibernetiku",
-     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76946/informazzjoni_ta_klijenti_talbov_kompromessa_wara_inident_ibernetiku",
-     "published": "2026-12-28T15:55:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-47295d3329",
-   "titleHu": "A máltai kormánynak külföldi szolgáltatókra kell nyomást gyakorolnia",
-   "summaryHu": "Clyde Caruana pénzügyminiszter közölte, hogy a Külügyminisztérium közbelép a szolgáltatások helyreállítása érdekében az újabb banki leállások után, miközben a kiberbűnözés elleni hatóságok fokozott készültségben vannak.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T18:25:00.000Z",
-   "reports": [
-    {
-     "outlet": "mt-illum",
-     "title": "Il-Gvern jagħmel pressjoni fuq fornituri barranin wara aktar interruzzjonijiet fis-servizzi bankarji",
-     "url": "https://www.illum.com.mt/ahbarijiet/kronaka/76945/ilgvern_jagmel_pressjoni_fuq_fornituri_barranin_wara_aktar_interruzzjonijiet_fisservizzi_bankarji",
-     "published": "2026-12-28T14:41:16.000Z"
-    },
-    {
-     "outlet": "mt-times",
-     "title": "Authorities on ' heightened alert' over cybersecurity threats: MFSA",
-     "url": "https://timesofmalta.com/article/authorities-heightened-alert-cybersecurity-threats-mfsa.1139169",
-     "published": "2026-12-28T18:25:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d9adee2d4c",
-   "titleHu": "Az APS Bank ideiglenesen korlátozta bizonyos online szolgáltatásait",
-   "summaryHu": "Az APS Bank ideiglenes korlátozásokat vezetett be az online számlafizetések terén, és korlátozta a külföldről történő hozzáférést a bankokat célzó fokozott kiberfenyegetések miatt.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T15:09:19.000Z",
-   "reports": [
-    {
-     "outlet": "mt-lovin",
-     "title": "APS Bank Suspends Online Bill Payments And Restricts Access From Outside Malta As A Precaution | Lovin Malta",
-     "url": "https://lovinmalta.com/news/aps-bank-suspends-online-bill-payments-and-restricts-access-from-outside-malta-as-a-precaution/",
-     "published": "2026-12-28T15:09:19.000Z"
     }
    ]
   }

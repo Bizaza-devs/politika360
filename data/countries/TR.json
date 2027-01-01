@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "TR",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-01T11:48:11.751Z",
+ "translatedAt": "2027-01-01T11:48:11.751Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -71,8 +71,180 @@
    "url": "https://medyascope.tv"
   }
  ],
- "failed": [],
+ "failed": [
+  "tr-dailysabah"
+ ],
  "stories": [
+  {
+   "id": "s-8e85c4ec3f",
+   "titleHu": "Ötvenezer fős személyi állományt vesz fel a Nemzetvédelmi Minisztérium",
+   "summaryHu": "A minisztérium bejelentése alapján a Kara Kuvvetleri Komutanlığıhoz 25 ezer szakmai tizedest és 25 ezer szerződéses katonát toboroznak.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T12:05:30.000Z",
+   "reports": [
+    {
+     "outlet": "tr-cnnturk",
+     "title": "MSB'den 50 bin personel alımı! Başvurular 4 Ocak'ta başlıyor",
+     "url": "https://www.cnnturk.com/video/turkiye/msbden-50-bin-personel-alimi-basvurular-4-ocakta-basliyor-3519646",
+     "published": "2027-01-01T12:05:30.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8b79da2a18",
+   "titleHu": "Törökországi felfedezés került a BBC listájának élére",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T11:16:34.000Z",
+   "reports": [
+    {
+     "outlet": "tr-hurriyet",
+     "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
+     "url": "https://www.hurriyet.com.tr/gundem/bbcnin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-43434432",
+     "published": "2027-01-01T10:31:00.000Z"
+    },
+    {
+     "outlet": "tr-haberturk",
+     "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
+     "url": "https://www.haberturk.com/yasam/bbc-nin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-3939412",
+     "published": "2027-01-01T11:16:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1833b9abf9",
+   "titleHu": "Harminchrom százalékkal drágult a Göcek alagút",
+   "summaryHu": "A személyautók áthaladási díja 100 lírára emelkedett a Göcek alagútban.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T11:03:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-evrensel",
+     "title": "Göcek Tüneli’ne yüzde 33 zam: Otomobil geçişi 100 liraya yükseldi",
+     "url": "https://www.evrensel.net/haber/6016468/gocek-tuneli-ne-yuzde-33-zam-otomobil-gecisi-100-liraya-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+     "published": "2027-01-01T11:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c5be1a1d06",
+   "titleHu": "Harminckét egész kilencvennyolc százalék volt az isztambuli infláció 2026-ban",
+   "summaryHu": "Az Isztambuli Kereskedelmi Kamara adatai szerint Isztambul 32,98 százalékos inflációval zárta a 2026-os évet.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T10:05:13.000Z",
+   "reports": [
+    {
+     "outlet": "tr-diken",
+     "title": "İTO: İstanbul'un 2026 enflasyonu yüzde 32,98",
+     "url": "https://www.diken.com.tr/ito-istanbulun-2026-enflasyonu-yuzde-3298/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ito-istanbulun-2026-enflasyonu-yuzde-3298",
+     "published": "2027-01-01T10:05:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-29df233b59",
+   "titleHu": "Az İYİ Parti bírálta a kormányt az S-400-asok ügyében",
+   "summaryHu": "Hakan Şeref Olgun, az İYİ Parti elnökhelyettese reakcióját fejezte ki amiatt, hogy a Nemzetvédelmi Minisztérium nem osztott meg információt az S-400-as légvédelmi rendszerek átadásáról.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T09:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "tr-cumhuriyet",
+     "title": "İYİ Parti'den iktidara S-400 göndermesi: 'Alırken bayram yapıyordunuz!'",
+     "url": "https://www.cumhuriyet.com.tr/siyaset/iyi-parti-den-iktidara-s-400-gondermesi-alirken-bayram-yapiyordunuz-2569790",
+     "published": "2027-01-01T09:22:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dc6180a59c",
+   "titleHu": "Emelkedtek az autópályák és a hidak díjai",
+   "summaryHu": "2027 első napján megdrágultak az autópálya- és hídhasználati díjak.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T08:34:45.000Z",
+   "reports": [
+    {
+     "outlet": "tr-diken",
+     "title": "Otoyol ve köprü geçiş ücretlerine zam geldi",
+     "url": "https://www.diken.com.tr/otoyol-ve-kopru-gecis-ucretlerine-zam-geldi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otoyol-ve-kopru-gecis-ucretlerine-zam-geldi",
+     "published": "2027-01-01T08:34:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-4d1cc84cca",
+   "titleHu": "Az elemi ellenzék vezetője előrehozott választást követelt 2027-re",
+   "summaryHu": "Özgür Özel újévi üzenetében 2027-re vonatkozóan előrehozott választásokat szorgalmazott.",
+   "topic": "Belpolitika",
+   "latest": "2026-12-31T15:12:15.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Turkish opposition leader calls for early elections in 2027",
+     "url": "https://www.turkishminute.com/2026/12/31/turkish-opposition-leader-calls-for-early-elections-in-2027/",
+     "published": "2026-12-31T15:12:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5f5593acbf",
+   "titleHu": "Kiterjeszti a közösségi média vállalatok elleni perét a minisztérium",
+   "summaryHu": "Yusuf Tekin oktatási miniszter nyilatkozata szerint a Meta ellen tervezett pert a YouTube-ra, a TikTokra és az X-re is kiterjesztik.",
+   "topic": "Társadalom",
+   "latest": "2026-12-31T14:55:44.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Turkey expands planned lawsuit against social media companies to YouTube, TikTok and X",
+     "url": "https://www.turkishminute.com/2026/12/31/turkey-expands-planned-lawsuit-against-social-media-companies-to-youtube-tiktok-and-x/",
+     "published": "2026-12-31T14:55:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6aa0f8e8c1",
+   "titleHu": "Az Egyesült Államok az Iránba tartó kereskedelmi járatok leállítását kérte",
+   "summaryHu": "Egy magas rangú amerikai tisztségviselőre hivatkozó jelentés szerint az USA arra kérte Törökországot, hogy szüntesse meg az Iránba irányuló és onnan érkező járatokat.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T14:53:01.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "US asks Turkey to halt all commercial flights to and from Iran: report",
+     "url": "https://www.turkishminute.com/2026/12/31/us-asks-turkey-to-halt-all-commercial-flights-to-and-from-iran-report/",
+     "published": "2026-12-31T14:53:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-89c91948d7",
+   "titleHu": "Harminc százalékkal nőtt Törökország külkereskedelmi hiánya novemberben",
+   "summaryHu": "A Török Statisztikai Intézet adatai szerint a külkereskedelmi hiány 10,4 milliárd dollárra emelkedett novemberben az import növekedése miatt.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T14:49:53.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Turkey’s trade deficit jumps 30 percent to $10.4 billion in November",
+     "url": "https://www.turkishminute.com/2026/12/31/turkeys-trade-deficit-jumps-30-percent-to-10-4-billion-in-november/",
+     "published": "2026-12-31T14:49:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3624e53af3",
+   "titleHu": "A lakosság túlnyomó többsége szerint rosszul irányítják a gazdaságot",
+   "summaryHu": "A MetroPOLL Research decemberi felmérése szerint a megkérdezettek több mint 80 százéka gondolja úgy, hogy rosszul vezetik a gazdaságot.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T14:38:26.000Z",
+   "reports": [
+    {
+     "outlet": "tr-turkishminute",
+     "title": "Over 80 pct of Turks think economy is poorly managed: survey",
+     "url": "https://www.turkishminute.com/2026/12/31/over-80-pct-of-turks-think-economy-is-poorly-managed-survey/",
+     "published": "2026-12-31T14:38:26.000Z"
+    }
+   ]
+  },
   {
    "id": "s-7f532315e6",
    "titleHu": "Türkiye'de işsizlik oranı yüzde 9,3'e yükseldi",
@@ -257,38 +429,6 @@
      "title": "Turkey jails Turkish Cypriot journalist over corruption reporting on pro-Ankara ex-PM",
      "url": "https://www.turkishminute.com/2026/12/29/turkey-jails-turkish-cypriot-journalist-over-corruption-reporting-on-pro-ankara-ex-pm/",
      "published": "2026-12-29T16:03:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-793ff5b28d",
-   "titleHu": "Kırşehir'de tır ile otomobil çarpıştı: Aynı aileden 4 kişi hayatını kaybetti",
-   "topic": "Társadalom",
-   "latest": "2026-12-28T18:48:11.000Z",
-   "reports": [
-    {
-     "outlet": "tr-yenisafak",
-     "title": "Kırşehir'de feci kaza: Aynı aileden dört kişi hayatını kaybetti",
-     "url": "https://www.yenisafak.com/gundem/kirsehirde-feci-kaza-ayni-aileden-dort-kisi-hayatini-kaybetti-4886755",
-     "published": "2026-12-28T18:48:11.000Z"
-    },
-    {
-     "outlet": "tr-ntv",
-     "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-     "url": "https://www.ntv.com.tr/turkiye/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti-1757671",
-     "published": "2026-12-28T16:58:43.000Z"
-    },
-    {
-     "outlet": "tr-hurriyet",
-     "title": "Kırşehir'de tır ile otomobil çarpıştı: 4 ölü",
-     "url": "https://www.hurriyet.com.tr/gundem/kirsehirde-tir-ile-otomobil-carpisti-4-olu-43430001",
-     "published": "2026-12-28T16:58:26.000Z"
-    },
-    {
-     "outlet": "tr-haberturk",
-     "title": "Kırşehir'de bir aileyi yıkan kaza",
-     "url": "https://www.haberturk.com/gundem/kirsehir-de-otomobil-ile-tirin-carpismasi-sonucu-ayni-aileden-4-kisi-oldu-3938476",
-     "published": "2026-12-28T17:04:43.000Z"
     }
    ]
   }
