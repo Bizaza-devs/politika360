@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2026-12-31T16:20:30.003Z",
- "translatedAt": "2026-12-31T16:20:30.003Z",
+ "generatedAt": "2027-01-01T19:46:07.652Z",
+ "translatedAt": "2027-01-01T19:46:07.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,9 +62,118 @@
   }
  ],
  "failed": [
+  "bg-dnes",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-b33e6d8338",
+   "titleHu": "Meghibásodások miatt több száz épület maradt fűtés nélkül Szófiában",
+   "summaryHu": "Kétszázhetvenegy hőközpont maradt fűtés nélkül a fővárosban. Ebből 244 a hálózat elégtelen nyomása, 27 pedig meghibásodások miatt.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T19:22:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "Нова авария в „Младост 1“ остави още блокове без парно",
+     "url": "https://www.vesti.bg/bulgaria/nova-avariia-v-mladost-1-ostavi-oshte-blokove-bez-parno-6280424",
+     "published": "2027-01-01T19:22:00.000Z"
+    },
+    {
+     "outlet": "bg-fakti",
+     "title": "271 абонатни станции в София са без топлоподаване",
+     "url": "https://fakti.bg/bulgaria/1116605-271-abonatni-stancii-v-sofia-sa-bez-toplopodavane",
+     "published": "2027-01-01T19:15:40.000Z"
+    },
+    {
+     "outlet": "bg-24chasa",
+     "title": "271 абонатни станции в София са без топлоподаване, нова авария остави без отопление „Младост\" 1",
+     "url": "https://www.24chasa.bg/bulgaria/article/24187488",
+     "published": "2027-01-01T18:16:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-cc88812c19",
+   "titleHu": "Változások a minimálbérben és az adókban az új év kezdetén",
+   "summaryHu": "Január 1-jétől 660 euró a minimálbér az országban. A családok nagyobb adókedvezményeket vehetnek igénybe.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T18:20:12.000Z",
+   "reports": [
+    {
+     "outlet": "bg-fakti",
+     "title": "Нови данъци и акцизи в България от 1 януари 2027 г.",
+     "url": "https://fakti.bg/bulgaria/1116601-novi-danaci-i-akcizi-v-balgaria-ot-1-anuari-2027-g",
+     "published": "2027-01-01T18:20:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6fca294bce",
+   "titleHu": "Horvátország vette át a Duna-stratégia vezetését",
+   "summaryHu": "Bulgária átadta a kezdeményezés szimbólumát, a hajókormányt. A stratégia 14 dunai régióbeli országot fog össze.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-01T18:08:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "Хърватия поема щафетата от България и оглавява Дунавската стратегия",
+     "url": "https://www.vesti.bg/sviat/hyrvatiia-poema-shtafetata-ot-bylgariia-i-oglaviava-dunavskata-strategiia-6280419",
+     "published": "2027-01-01T18:08:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7e278f0fa8",
+   "titleHu": "Több mint ezer ember tért vissza külföldről a kormányzati programmal",
+   "summaryHu": "Összesen 1186 ember tért vissza hazánya a kormányzati program révén. A kivándorlók közel 4,3 millió euró pénzügyi támogatást kaptak.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T18:04:55.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "1186 души са се върнали от чужбина по програма ''Избирам България''",
+     "url": "https://offnews.bg/obshtestvo/1186-dushi-sa-se-varnali-ot-chuzhbina-po-programa-izbiram-balgaria-881373.html",
+     "published": "2027-01-01T18:04:55.000Z"
+    },
+    {
+     "outlet": "bg-actualno",
+     "title": "\"Избирам България\": На колко души държавата плати за този избор и какво предстои",
+     "url": "https://www.actualno.com/economy/izbiram-bylgarija-na-kolko-dushi-dyrjavata-plati-za-tozi-izbor-i-kakvo-predstoi-news_2682485.html",
+     "published": "2027-01-01T16:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-80bc055b8f",
+   "titleHu": "Nullás jövedéki adót javasol a propán-butánra és a metánra a legnagyobb ellenzéki párt",
+   "summaryHu": "A propán-bután és a metán ára megdrágult. A pártvezető bejelentette, hogy törvényjavaslatot nyújtanak be a jövedéki adó eltörlésére.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T16:47:05.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Пропан-бутан и метан поскъпнаха, ГЕРБ предлага нулев акциз",
+     "url": "https://offnews.bg/ikonomika/propan-butan-i-metan-poskapnaha-gerb-predlaga-nulev-aktciz-881371.html",
+     "published": "2027-01-01T16:47:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7a40917f0e",
+   "titleHu": "Emelkedett a földgáz ára",
+   "summaryHu": "Az energetikai és vízügyi szabályozó bizottság jóváhagyta az új földgázárat. Januártól 3,4 százalékkal drágul a gáz.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T16:00:40.000Z",
+   "reports": [
+    {
+     "outlet": "bg-offnews",
+     "title": "Газът поскъпва с 3,4% от днес",
+     "url": "https://offnews.bg/ikonomika/gazat-poskapva-s-3-4-ot-dnes-881370.html",
+     "published": "2027-01-01T16:00:40.000Z"
+    }
+   ]
+  },
   {
    "id": "s-5c4c09f5d8",
    "titleHu": "Változik a vonatok menetrendje január 4-étől",
@@ -328,114 +437,6 @@
      "title": "МВнР предупреди българите за пътуванията до Русия",
      "url": "https://www.vesti.bg/bulgaria/mvnr-predupredi-bylgarite-za-pytuvaniiata-do-rusiia-6280228",
      "published": "2026-12-29T19:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-75c2a2a3d9",
-   "titleHu": "Az államadósság 110 milliárd euróra nőhet 2040-ben",
-   "summaryHu": "Stojan Pancsev közgazdász és Max Baklajan pénzügyi szakértő figyelmeztetett erre egy sajtótájékoztatón.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T19:13:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnevnik",
-     "title": "Според икономисти дългът на България може да скочи до 110 млрд. евро през 2040 г.",
-     "url": "https://www.dnevnik.bg/biznes/2026/12/29/4996598_spored_ikonomisti_dulgut_na_bulgariia_moje_da_skochi/?ref=rss",
-     "published": "2026-12-29T19:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cc58e84b6e",
-   "titleHu": "A külügyminisztérium figyelmeztetést adott ki a Kubában tartózkodó bulgáriaiaknak",
-   "summaryHu": "A tárca biztonsági ajánlásokat tett közzé a térségben kialakult helyzet miatt.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T18:32:11.000Z",
-   "reports": [
-    {
-     "outlet": "bg-offnews",
-     "title": "Външно със спешни насоки за българите в Куба",
-     "url": "https://offnews.bg/obshtestvo/vanshno-sas-speshni-nasoki-za-balgarite-v-kuba-881281.html",
-     "published": "2026-12-29T18:32:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-95dbd01b11",
-   "titleHu": "Megszüntették három haskovói önkormányzati képviselő mandátumát",
-   "summaryHu": "A helyi választási bizottság elfogadta a képviselők lemondását.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T18:17:05.000Z",
-   "reports": [
-    {
-     "outlet": "bg-offnews",
-     "title": "Избирателната комисия в Хасково прекрати пълномощията на трима общински съветници",
-     "url": "https://offnews.bg/politika/izbiratelnata-komisia-v-haskovo-prekrati-palnomoshtiata-na-trima-obsht-881280.html",
-     "published": "2026-12-29T18:17:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e0d2854ba2",
-   "titleHu": "Vizsgálat indult egy pleveni intézetben szexuális erőszak gyanúja miatt",
-   "summaryHu": "Az ügyészség a gyermekjogi ombudsman jelzése alapján lépett fel.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T16:29:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnevnik",
-     "title": "Прокуратурата започна проверки в интерната в Подем за сексуално насилие",
-     "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4996573_prokuraturata_zapochna_proverki_v_internata_v_podem_za/?ref=rss",
-     "published": "2026-12-29T16:29:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ac39a91ae0",
-   "titleHu": "Nőtt a halálos áldozatok száma az utakon",
-   "summaryHu": "December 28-ig 490 ember halt meg közúti balesetekben az év eleje óta. Ez 41-gyel több, mint a 2025-ös azonos időszakban.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T11:01:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "After Three Years of Decline, Bulgaria’s Road Deaths Rise Again to 490",
-     "url": "https://www.novinite.com/view_news.php?id=242239",
-     "published": "2026-12-29T11:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-ee7b6fc3fd",
-   "titleHu": "Kettős gyilkosság és öngyilkosság történt Burgaszban",
-   "summaryHu": "Egy 27 éves férfi megölte a nagymamáját és a 9 éves unokatestvérét Burgaszban, majd öngyilkosságot követett el. A holttesteket a Dolno Ezerovo negyed egyik házában találták meg.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T19:42:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "27-Year-Old Man Kills Grandmother and Young Cousin in Burgas",
-     "url": "https://www.novinite.com/view_news.php?id=242232",
-     "published": "2026-12-28T19:42:00.000Z"
-    },
-    {
-     "outlet": "bg-dnevnik",
-     "title": "Полицията разследва двойно убийство и самоубиство в Бургас",
-     "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996409_policiiata_zadurja_dvama_dushi_za_troino_ubiistvo_v/?ref=rss",
-     "published": "2026-12-28T16:22:00.000Z"
-    },
-    {
-     "outlet": "bg-offnews",
-     "title": "Тройно убийство на баба и внуците й в Бургас",
-     "url": "https://offnews.bg/112/trojno-ubijstvo-na-baba-i-vnutcite-j-v-burgas-881235.html",
-     "published": "2026-12-28T18:11:51.000Z"
-    },
-    {
-     "outlet": "bg-dnes",
-     "title": "Три тела в къща в Бургас: Разследващите работят по всички версии, няма задържани",
-     "url": "https://www.dnes.bg/a/1-bulgaria/747343-tri-tela-v-kashta-v-burgas-razsledvashtite-rabotyat-po-vsichki-versii-nyama-zadarzhani",
-     "published": "2026-12-28T19:39:55.000Z"
     }
    ]
   }

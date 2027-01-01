@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "FI",
- "generatedAt": "2026-12-31T16:20:30.003Z",
- "translatedAt": "2026-12-31T16:20:30.003Z",
+ "generatedAt": "2027-01-01T19:46:07.652Z",
+ "translatedAt": "2027-01-01T19:46:07.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -94,6 +94,87 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-c9133fcc24",
+   "titleHu": "Stubb: Oroszország a legnagyobb biztonsági fenyegetés",
+   "summaryHu": "Alexander Stubb köztársasági elnök újévi beszédében hangsúlyozta, hogy Oroszország jelentette a legnagyobb biztonsági kockázatot.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T18:07:07.000Z",
+   "reports": [
+    {
+     "outlet": "fi-hs",
+     "title": "Uudenvuodenpuhe | Stubb: Suurin uhkamme on Venäjä",
+     "url": "https://www.hs.fi/politiikka/art-2000012494358.html",
+     "published": "2027-01-01T10:22:00.000Z"
+    },
+    {
+     "outlet": "fi-ylepolitiikka",
+     "title": "Presidentti Stubb: Venäjä on Suomen suurin turvallisuusuhka, mutta suomalaisten ei pidä alistua pelolle",
+     "url": "https://yle.fi/a/74-20264685?origin=rss",
+     "published": "2027-01-01T09:30:35.000Z"
+    },
+    {
+     "outlet": "fi-hufvudstadsbladet",
+     "title": "Stubb i nyårstal: Ryssland är och förblir vårt största hot",
+     "url": "https://www.hbl.fi/finland/stubb-i-nyarstal-det-var-inte-battre-forr/",
+     "published": "2027-01-01T18:07:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a4547bdb45",
+   "titleHu": "Häkkänen: Vizsgálják az alas lőtt orosz rakéta célját",
+   "summaryHu": "Antti Häkkänen védelmi miniszter nyilatkozata szerint a hatóságok azt próbálják kideríteni, hova tartott a lelőtt rakéta.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T17:59:36.000Z",
+   "reports": [
+    {
+     "outlet": "fi-ylepolitiikka",
+     "title": "Antti Häkkänen alas ammutusta ohjuksesta: ”Nyt pyritään saamaan selville se, mihin ohjus oli matkalla”",
+     "url": "https://yle.fi/a/74-20264502?origin=rss",
+     "published": "2027-01-01T15:55:51.000Z"
+    },
+    {
+     "outlet": "fi-iltalehti",
+     "title": "Häkkäseltä kylmäävä arvio tulevasta vuodesta",
+     "url": "https://www.iltalehti.fi/politiikka/a/1d2782c8-469f-4b89-afa6-abc58d1287bf?utm_source=rss",
+     "published": "2027-01-01T15:19:01.000Z"
+    },
+    {
+     "outlet": "fi-is",
+     "title": "Häkkänen Putin-puhelusta: Suomi ei osta kaikkia tarinoita",
+     "url": "https://www.is.fi/politiikka/art-2000012514021.html",
+     "published": "2027-01-01T17:52:00.000Z"
+    },
+    {
+     "outlet": "fi-hufvudstadsbladet",
+     "title": "Häkkänen om robotincident: Finland söker svar från Ryssland",
+     "url": "https://www.hbl.fi/politik/hakkanen-om-robotincident-finland-soker-svar-fran-ryssland/",
+     "published": "2027-01-01T17:59:36.000Z"
+    },
+    {
+     "outlet": "fi-svenskayle",
+     "title": "Häkkänen: Nu analyserar vi vart roboten var på väg",
+     "url": "https://yle.fi/a/7-10111232?origin=rss",
+     "published": "2027-01-01T17:12:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e563e09429",
+   "titleHu": "Finnország csatlakozik a NATO lég- és rakétavédelméhez",
+   "summaryHu": "Antti Häkkänen védelmi miniszter szerint a lengyelországi és finnországi rakétaesemények is mutatják a légvédelem szükségességét.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T12:10:07.000Z",
+   "reports": [
+    {
+     "outlet": "fi-ylepolitiikka",
+     "title": "Suomi liittyy tänään Naton ilma- ja ohjuspuolustukseen – puolustusministeri kertoo, mikä muuttuu",
+     "url": "https://yle.fi/a/74-20264557?origin=rss",
+     "published": "2027-01-01T12:10:07.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-1930118d7f",
    "titleHu": "Svédország is lelőtte volna a finn légtérbe tévedt orosz rakétát",
    "summaryHu": "Ulf Kristersson svéd miniszterelnök szerint a december 23-án lelőtt orosz H-101-es cirkálórakéta Svédország felé tartott.",
@@ -110,60 +191,45 @@
   },
   {
    "id": "s-d26e548681",
-   "titleHu": "Adatszivárgás történt a Kelánál, a személyzeti adatok érintettek",
-   "summaryHu": "A Kela belső informatikai rendszerét bűnözők törték fel. Az eset csak a dolgozók adatait érinti, az ügyfelekét nem.",
+   "titleHu": "Adatszivárgás érte a Kela belső rendszerét",
+   "summaryHu": "A Kela tájékoztatása szerint belső informatikai rendszerét hackertámadás érte, amely során munkatársak adatai kerülhettek illetéktelen kezekbe.",
    "topic": "Belpolitika",
-   "latest": "2026-12-31T15:57:39.000Z",
+   "latest": "2026-12-31T15:36:35.000Z",
    "reports": [
     {
      "outlet": "fi-demokraatti",
      "title": "Kelan henkilökunnan tietoja päätyi verkkovarkaille",
      "url": "https://demokraatti.fi/kelan-henkilokunnan-tietoja-paatyi-verkkovarkaille/",
      "published": "2026-12-31T15:36:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-7559f32917",
+   "titleHu": "Petteri Orpo dataközponti jólági alapot javasol",
+   "summaryHu": "Petteri Orpo miniszterelnök újévi üzenetében egy olyan nemzeti alap létrehozását vetette fel, amelyből a finnek is részesülnének a dataközponti beruházások hasznéból.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T10:47:46.000Z",
+   "reports": [
+    {
+     "outlet": "fi-ylenews",
+     "title": "Finnish PM Orpo proposes national data centre wealth fund in New Year's message",
+     "url": "https://yle.fi/a/74-20264635?origin=rss",
+     "published": "2026-12-31T10:47:46.000Z"
     },
     {
-     "outlet": "fi-kauppalehti",
-     "title": "Kelan järjestelmään murtauduttiin – Nämä tiedot vaarantuneet",
-     "url": "https://www.kauppalehti.fi/uutiset/a/b31a054c-fccb-411d-9fb5-36b43351259e?utm_source=rss",
-     "published": "2026-12-31T15:55:00.000Z"
-    },
-    {
-     "outlet": "fi-hufvudstadsbladet",
-     "title": "Dataintrång hos Folkpensionsanstalten",
-     "url": "https://www.hbl.fi/finland/dataintrang-hos-folkpensionsanstalten/",
-     "published": "2026-12-31T15:39:44.000Z"
-    },
-    {
-     "outlet": "fi-verkkouutiset",
-     "title": "Kelan sisäiseen tietojärjestelmään tehty tietomurto",
-     "url": "https://www.verkkouutiset.fi/a/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto/",
-     "published": "2026-12-31T15:57:39.000Z"
-    },
-    {
-     "outlet": "fi-yle",
-     "title": "Kelan sisäiseen järjestelmään on tehty tietomurto",
-     "url": "https://yle.fi/a/74-20264703?origin=rss",
-     "published": "2026-12-31T15:13:20.000Z"
-    },
-    {
-     "outlet": "fi-svenskayle",
-     "title": "Dataintrång mot FPA:s personal",
-     "url": "https://yle.fi/a/7-10111217?origin=rss",
-     "published": "2026-12-31T15:43:08.000Z"
-    },
-    {
-     "outlet": "fi-ksml",
-     "title": "Kelaan kohdistui tietomurto, noin 8 000 työntekijän tiedot vaarantuivat – ei koske asiakkaita",
-     "url": "https://www.ksml.fi/uutissuomalainen/10084734",
-     "published": "2026-12-31T15:16:50.000Z"
+     "outlet": "fi-hs",
+     "title": "Pääministerin avaus | Petteri Orpo ehdottaa datakeskusten hyvinvointirahastoa",
+     "url": "https://www.hs.fi/politiikka/art-2000012512614.html",
+     "published": "2026-12-31T08:49:00.000Z"
     }
    ]
   },
   {
    "id": "s-1b623e40c1",
-   "titleHu": "Tízmillió euró futott be vissza a fejlesztési segélyekből",
-   "summaryHu": "Ville Tavio külkereskedelmi és fejlesztési miniszter bejelentette, hogy a S3i program helsinki irodájának kifizetett tízmillió euró visszakerült Suomiba.",
-   "topic": "Külpolitika",
+   "titleHu": "Tavio: Visszaérkezett a tízmillió eurós fejlesztési támogatás",
+   "summaryHu": "Ville Tavio külkereskedelmi és fejlesztési miniszter bejelentése szerint Finnország visszakapta a Helsinki irodának átutalt tízmillió eurót.",
+   "topic": "Gazdaság",
    "latest": "2026-12-31T09:45:02.000Z",
    "reports": [
     {
@@ -302,114 +368,6 @@
      "title": "Vahvistus tuli: Kohutut ”Rydmanin hinnat” voimaan heti ensi vuonna",
      "url": "https://www.iltalehti.fi/politiikka/a/a5622caa-3af5-4f8c-a73a-6a4824e0ef7e?utm_source=rss",
      "published": "2026-12-30T06:00:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a92cd2a30c",
-   "titleHu": "Új miniszteri bizottságot alapít a kormány a válságkezelésre",
-   "summaryHu": "Petteri Orpo vezetésével új állandó bizottság kezdi meg működését a felkészülési kérdések kezelésére.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T18:40:32.000Z",
-   "reports": [
-    {
-     "outlet": "fi-hs",
-     "title": "Turvallisuus | Hallitus pyrkii tehostamaan varautumista: Orpo uuden ryhmän johtoon",
-     "url": "https://www.hs.fi/politiikka/art-2000012508448.html",
-     "published": "2026-12-29T13:30:00.000Z"
-    },
-    {
-     "outlet": "fi-iltalehti",
-     "title": "Koviin uhkiin varaudutaan nyt ihan ylimmässä johdossa – Perjantaina aloittaa täysin uusi elin, jolla on tärkeä tehtävä",
-     "url": "https://www.iltalehti.fi/politiikka/a/a0b24ed7-b4e2-4a2f-919f-5efab11b4268?utm_source=rss",
-     "published": "2026-12-29T18:40:32.000Z"
-    },
-    {
-     "outlet": "fi-ylepolitiikka",
-     "title": "Uusi ministerivaliokunta saa tehtäväkseen poikkeusoloihin varautumisen",
-     "url": "https://yle.fi/a/74-20264363?origin=rss",
-     "published": "2026-12-29T13:12:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-58d6b961c4",
-   "titleHu": "Päivi Räsänen veszi át a kereszténydemokrata frakció vezetését",
-   "summaryHu": "A politikus visszatér a posztra, miután Peter Östman elhagyja a parlamentet.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T10:27:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-hs",
-     "title": "Eduskunta | Päivi Räsänen palaa merkittävään tehtävään kristillis­demokraateissa",
-     "url": "https://www.hs.fi/politiikka/art-2000012507876.html",
-     "published": "2026-12-29T10:27:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-6e9d63f6b7",
-   "titleHu": "Rekordot ért el a nők aránya a finn tőzsdei cégek vezetőségében",
-   "summaryHu": "A tőzsdei vállalatok vezetőségében a nők aránya a Kereskedelmi Kamara áttekintése szerint 34 százékra emelkedett a tavalyi 31 százalékról.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T08:53:53.000Z",
-   "reports": [
-    {
-     "outlet": "fi-demokraatti",
-     "title": "Pörssiyhtiöiden johtoryhmissä vaikuttaa nyt enemmän naisia kuin koskaan",
-     "url": "https://demokraatti.fi/porssiyhtioiden-johtoryhmissa-vaikuttaa-nyt-enemman-naisia-kuin-koskaan/",
-     "published": "2026-12-29T08:53:53.000Z"
-    },
-    {
-     "outlet": "fi-ksml",
-     "title": "Naisten osuus pörssiyhtiöiden johtoryhmissä kipusi yli kolmannekseen",
-     "url": "https://www.ksml.fi/uutissuomalainen/10077831",
-     "published": "2026-12-29T08:52:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b24b4aed01",
-   "titleHu": "Törvénymódosítást készít elő a finn parlament a sorozatos panaszosok ellen",
-   "summaryHu": "A jogszabály célja a közigazgatási és bírósági eljárásokat sorozatos fellebbezésekkel akadályozók megfékezése.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T08:01:35.000Z",
-   "reports": [
-    {
-     "outlet": "fi-yle",
-     "title": "Tampereen sarjavalittaja ei luovuta: jumiutti 26 miljoonan kaupat joulukuussa",
-     "url": "https://yle.fi/a/74-20263544?origin=rss",
-     "published": "2026-12-29T08:01:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d20c6a33fe",
-   "titleHu": "A NATO integrált lég- és rakétavédelmi rendszeréhez csatlakozik Finnország",
-   "summaryHu": "Finnország 2027 elejétől vesz részt a rendszerben.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T07:53:00.000Z",
-   "reports": [
-    {
-     "outlet": "fi-is",
-     "title": "Suomi liittyy Naton integroituun ilma- ja ohjus­puolustus­järjestelmään",
-     "url": "https://www.is.fi/politiikka/art-2000012507382.html",
-     "published": "2026-12-29T07:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4a4cd16cbf",
-   "titleHu": "Csökken a bérből élők adóterhe Finnországban",
-   "summaryHu": "A kormány adócsökkentései és a társadalombiztosítási járulékok mérséklődése miatt csökken a bérből élők adója jövőre.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T07:52:21.000Z",
-   "reports": [
-    {
-     "outlet": "fi-suomenuutiset",
-     "title": "Palkansaajien verotus kevenee jälleen – ostovoima vahvistuu",
-     "url": "https://www.suomenuutiset.fi/palkansaajien-verotus-kevenee-jalleen-ostovoima-vahvistuu/",
-     "published": "2026-12-29T07:52:21.000Z"
     }
    ]
   }

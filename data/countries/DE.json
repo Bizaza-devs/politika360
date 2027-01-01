@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DE",
- "generatedAt": "2026-12-31T16:20:30.003Z",
- "translatedAt": "2026-12-31T16:20:30.003Z",
+ "generatedAt": "2027-01-01T19:46:07.652Z",
+ "translatedAt": "2027-01-01T19:46:07.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -109,6 +109,105 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-31b770a086",
+   "titleHu": "A CSU csak az uniós gyártású elektromos autókat támogatná",
+   "summaryHu": "A CSU a hazai elektromos autók eladásának ösztönzése érdekében az állami támogatást a gyártási helyszínhez kötné.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T19:41:36.000Z",
+   "reports": [
+    {
+     "outlet": "de-tagesschau",
+     "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+     "published": "2027-01-01T19:41:36.000Z"
+    },
+    {
+     "outlet": "de-ntv",
+     "title": "\"Muss verpflichtend werden\": CSU fordert automatischen Ausgleich der kalten Progression",
+     "url": "https://www.n-tv.de/politik/CSU-fordert-automatischen-Ausgleich-der-kalten-Progression-id31694045.html",
+     "published": "2027-01-01T15:11:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-bd1953b6a1",
+   "titleHu": "Drasztikusan csökkentek a német pártok nagy adományai",
+   "summaryHu": "A 2025-ös szövetségi választási év után meredeken estek a pártok nagy adományokból származó bevételei. Különösen az AfD szenvedett el súlyos pénzügyi veszteségeket.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T19:24:40.000Z",
+   "reports": [
+    {
+     "outlet": "de-frankfurterrundschau",
+     "title": "Von 5,1 Millionen auf 150.000 Euro: Bei der AfD versiegt der Geldstrom – BSW verliert Gönner",
+     "url": "https://www.fr.de/politik/parteispenden-2026-grossspenden-brechen-ein-afd-verliert-zr-94661545.html",
+     "published": "2027-01-01T19:24:40.000Z"
+    },
+    {
+     "outlet": "de-merkur",
+     "title": "Von 5,1 Millionen auf 150.000 Euro: Bei der AfD versiegt der Geldstrom – BSW verliert Gönner",
+     "url": "https://www.merkur.de/politik/parteispenden-2026-grossspenden-brechen-ein-afd-verliert-zr-94661545.html",
+     "published": "2027-01-01T19:24:40.000Z"
+    },
+    {
+     "outlet": "de-faz",
+     "title": "Deutschland Liveblog: CDU geht von Cyberangriff auf internes Portal aus",
+     "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-internes-cdu-portal-offline-partei-geht-von-angriff-aus-faz-110093143.html",
+     "published": "2027-01-01T13:34:24.000Z"
+    },
+    {
+     "outlet": "de-wirtschaftswoche",
+     "title": "Parteifinanzen: Großspenden an Parteien gehen stark zurück",
+     "url": "https://www.wiwo.de/politik/deutschland/parteifinanzen-grossspenden-an-parteien-gehen-stark-zurueck/100281272.html",
+     "published": "2026-12-31T14:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-83e3a72543",
+   "titleHu": "A mesterséges intelligenciával támogatott kibertámadások veszélyére figyelmeztet a Verfassungsschutz",
+   "summaryHu": "A hackerek egyre gyakrabban vetnek be mesterséges intelligenciát a külföldi rendszerekbe való behatoláshoz. A hivatásos szolgálat a vállalatokat és az állami szerveket egyaránt fenyegetve látja.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T18:46:04.000Z",
+   "reports": [
+    {
+     "outlet": "de-tagesspiegel",
+     "title": "KI als Komplize: Verfassungsschutz warnt vor Cyberangriffen „in ungekanntem Ausmaß“",
+     "url": "https://www.tagesspiegel.de/politik/ki-als-komplize-verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-16474034.html",
+     "published": "2027-01-01T18:46:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d8de4cbecf",
+   "titleHu": "A Baloldal kaphatja a pénzügyi tárcát Berlinben",
+   "summaryHu": "Berlinben bemutatják a koalíciós szerződést, amely szerint a milliárdos költségvetési hiánnyal küzdő pénzügyi tárcát a Baloldal veszi át.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T17:02:00.000Z",
+   "reports": [
+    {
+     "outlet": "de-focus",
+     "title": "Erste Details: Berlins Linke stellt offenbar Finanzsenator",
+     "url": "https://www.focus.de/politik/deutschland/erste-details-berlins-linke-stellt-offenbar-finanzsenator_c84f9b63-67f6-4dd6-94e8-54c3273275e5.html",
+     "published": "2027-01-01T17:02:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-c4b97c221d",
+   "titleHu": "A hideg és inflációs adóteher automatikus ellensúlyozását követeli a CSU",
+   "summaryHu": "A CSU az infláció miatti adótöbbletek jövőbeli automatikus ellensúlyozását követeli.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T14:58:14.000Z",
+   "reports": [
+    {
+     "outlet": "de-zeit",
+     "title": "Kalte Progression: CSU fordert automatischen Ausgleich der kalten Progression",
+     "url": "https://www.zeit.de/politik/deutschland/2027-01/kalte-progression-csu-steuern-inflation-ausgleich-alexander-hoffmann-gxe",
+     "published": "2027-01-01T14:58:14.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-f3ba678798",
    "titleHu": "Lejár a benzines és dízel adókedvezménye Németországban",
    "summaryHu": "Éjfélkor véget ér a literenként mintegy 17 centes adócsökkentés, ami miatt sokan tankolnak előre, és torlódások alakulnak ki a kutaknál.",
@@ -147,45 +246,6 @@
      "title": "\"d-you\"-App: Nutzen und Risiken der digitalen Brieftasche",
      "url": "https://www.deutschlandfunk.de/d-you-app-eudi-wallet-sicherheitsluecken-nutzen-100.html",
      "published": "2026-12-31T15:42:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7cdfb97fbe",
-   "titleHu": "Merőben visszaestek a német pártoknak szánt nagyadományok 2026-ban",
-   "summaryHu": "A Bundestag-választás évét követően jelentősen csökkent a tízezer euró feletti támogatások összege, miközben a legtöbb pénzt a keresztény unió kapta.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-31T14:22:01.000Z",
-   "reports": [
-    {
-     "outlet": "de-ntv",
-     "title": "CDU erhält das meiste Geld: Großspenden an AfD brechen 2026 um 97 Prozent ein",
-     "url": "https://www.n-tv.de/politik/Grossspenden-an-AfD-brechen-2026-um-97-Prozent-ein-id31692098.html",
-     "published": "2026-12-31T13:46:41.000Z"
-    },
-    {
-     "outlet": "de-zeit",
-     "title": "Parteispenden: Großspenden an Parteien gingen 2026 deutlich zurück",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/parteispenden-grossspenden-cdu-bundestagswahl-unternehmen-gxe",
-     "published": "2026-12-31T14:18:07.000Z"
-    },
-    {
-     "outlet": "de-wirtschaftswoche",
-     "title": "Parteifinanzen: Großspenden an Parteien gehen stark zurück",
-     "url": "https://www.wiwo.de/politik/deutschland/parteifinanzen-grossspenden-an-parteien-gehen-stark-zurueck/100281272.html",
-     "published": "2026-12-31T14:14:00.000Z"
-    },
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "Union erhält weiter am meisten Geld: Deutlich weniger Großspenden für Parteien im Jahr 2026",
-     "url": "https://www.tagesspiegel.de/politik/dpa-union-erhalt-weiter-am-meisten-geld-deutlich-weniger-grossspenden-fur-parteien-im-jahr-2026-16471530.html",
-     "published": "2026-12-31T13:46:40.000Z"
-    },
-    {
-     "outlet": "de-stern",
-     "title": "Parteifinanzen: Großspenden an Parteien gehen stark zurück",
-     "url": "https://www.stern.de/politik/deutschland/parteifinanzen--grossspenden-an-parteien-gehen-stark-zurueck-38763060.html",
-     "published": "2026-12-31T14:22:01.000Z"
     }
    ]
   },
@@ -254,6 +314,21 @@
      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
      "published": "2026-12-30T23:00:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-43d771c338",
+   "titleHu": "Az SPD nem lát teret újabb üzemanyag-támogatásra",
+   "summaryHu": "Az év elejével megszűnik az úgynevezett tankrabatt, amellyel ismét jelentősen emelkednek az üzemanyagárak. Matthias Miersch SPD-frakcióvezető kizárta a támogatás megújítását.",
+   "topic": "Gazdaság",
+   "latest": "2026-12-31T11:09:00.000Z",
+   "reports": [
+    {
+     "outlet": "de-spiegel",
+     "title": "Spritpreise: Matthias Miersch sieht keinen Spielraum für neue Steuersenkung",
+     "url": "https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss",
+     "published": "2026-12-31T11:09:00.000Z"
     }
    ]
   },
@@ -371,186 +446,6 @@
      "title": "„Nicht in Einklang mit Völkerrecht“: Bundesregierung distanziert sich von US-Angriff auf Kuba",
      "url": "https://www.tagesspiegel.de/politik/dpa-nicht-in-einklang-mit-volkerrecht-bundesregierung-distanziert-sich-von-us-angriff-auf-kuba-16467640.html",
      "published": "2026-12-30T11:47:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2007718b53",
-   "titleHu": "Rekordmagas támogatottságot mért az AfD-nek Észak-Rajna-Vesztfáliában",
-   "summaryHu": "A legfrissebb felmérések szerint csökken a CDU előnye az észak-rajna-vesztfáliai tartományi választás előtt, az AfD pedig rekordértéket ér el.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T17:40:15.000Z",
-   "reports": [
-    {
-     "outlet": "de-jungefreiheit",
-     "title": "Rekordwert: AfD holt im NRW-Wahlkampf auf",
-     "url": "https://jungefreiheit.de/deutschland/rekordwert-afd-holt-im-nrw-wahlkampf-auf.html",
-     "published": "2026-12-29T17:40:15.000Z"
-    },
-    {
-     "outlet": "de-zeit",
-     "title": "Landtagswahl in NRW: CDU-Vorsprung auf AfD in Nordrhein-Westfalen schrumpft",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/landtagswahl-nrw-umfrage-cdu-afd-forsa",
-     "published": "2026-12-29T17:14:42.000Z"
-    },
-    {
-     "outlet": "de-ntv",
-     "title": "Landtagswahl im April: Vorsprung der CDU auf die AfD schrumpft in NRW",
-     "url": "https://www.n-tv.de/politik/Vorsprung-der-CDU-auf-die-AfD-schrumpft-in-NRW-id31687519.html",
-     "published": "2026-12-29T16:51:24.000Z"
-    },
-    {
-     "outlet": "de-focus",
-     "title": "NRW: CDU und Linke verlieren – AfD und SPD mit leichtem Plus",
-     "url": "https://www.focus.de/politik/deutschland/nrw-cdu-und-linke-verlieren-afd-und-spd-mit-leichtem-plus_e4b81ebb-aab5-4bce-abaf-5702c23ad4fe.html",
-     "published": "2026-12-29T16:26:00.000Z"
-    },
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "Vier Monate vor der Wahl: CDU-Vorsprung auf die AfD in Nordrhein-Westfalen schrumpft",
-     "url": "https://www.tagesspiegel.de/politik/vier-monate-vor-der-wahl-cdu-vorsprung-auf-die-afd-in-nordrhein-westfalen-schrumpft-16464339.html",
-     "published": "2026-12-29T16:41:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e06de10535",
-   "titleHu": "Új drónradart vásárol Finnország",
-   "summaryHu": "Egy orosz cirkálórakéta lelövése és légtérsértése után Finnország 80 millió euróért vásárol modern drónradarokat.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T17:20:33.000Z",
-   "reports": [
-    {
-     "outlet": "de-frankfurterrundschau",
-     "title": "Nach Abschuss und Luftraum-Verstoß: Finnland rüstet mit neuem Drohnen-Radar auf",
-     "url": "https://www.fr.de/politik/nach-russischem-marschflugkoerper-finnland-ruestet-radar-auf-zr-94658495.html",
-     "published": "2026-12-29T17:20:33.000Z"
-    },
-    {
-     "outlet": "de-merkur",
-     "title": "Nach Abschuss und Luftraum-Verstoß: Finnland rüstet mit neuem Drohnen-Radar auf",
-     "url": "https://www.merkur.de/politik/nach-russischem-marschflugkoerper-finnland-ruestet-radar-auf-zr-94658495.html",
-     "published": "2026-12-29T17:20:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2760455af8",
-   "titleHu": "Kétségeit fejezte ki a kelet-magyarországi miniszterelnöki konferenciával kapcsolatban a brandenburgi kormányfő",
-   "summaryHu": "Dietmar Woidke a magdeburgi AfD-kormány miattkérdőjelezi meg a tartományok eddigi egyeztetési fórumát.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T14:16:49.000Z",
-   "reports": [
-    {
-     "outlet": "de-faz",
-     "title": "Woidke zweifelt: Wie geht es weiter mit der MPK-Ost?",
-     "url": "https://www.faz.net/aktuell/politik/inland/dietmar-woidke-stellt-mpk-ost-wegen-afd-chef-siegmund-in-frage-accg-201812253.html",
-     "published": "2026-12-29T14:16:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c86e60737b",
-   "titleHu": "Az orvosi időpontok elosztásának diszkriminációmentességét követeli az SPD",
-   "summaryHu": "A szociáldemokrata parlamenti képviselők a magánbetegek előnyben részesítésének tiltását szorgalmazzák, a szabályt megszegőket pedig pénzbírsággal sújtanák.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T11:20:06.000Z",
-   "reports": [
-    {
-     "outlet": "de-zeit",
-     "title": "Medizinische Versorgung: SPD fordert Diskriminierungsverbot bei Vergabe von Arztterminen",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/bevorzugung-privatpatienten-arzttermine-spd-bundestag-gesetz-gxe",
-     "published": "2026-12-29T11:20:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9476989922",
-   "titleHu": "Rekordösszegű német rüstungsexportot hagytak jóvá 2026-ban",
-   "summaryHu": "A német szövetségi kormány 20,71 milliárd euró értékben engedélyezett fegyverkivitelt 2026-ban. A legtöbb fegyvert Ukrajna kapta.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-28T18:17:14.000Z",
-   "reports": [
-    {
-     "outlet": "de-tagesschau",
-     "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
-     "published": "2026-12-28T07:54:52.000Z"
-    },
-    {
-     "outlet": "de-faz",
-     "title": "Deutschland Liveblog: Sachsen-Anhalts Finanzminister will bei Vereinen sparen",
-     "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-sachsen-anhalts-finanzminister-will-bei-vereinen-sparen-faz-110093143.html",
-     "published": "2026-12-28T18:17:14.000Z"
-    },
-    {
-     "outlet": "de-zeit",
-     "title": "Waffenlieferungen: Bundesregierung genehmigt Rüstungsexporte in Rekordhöhe",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/ruestungsexporte-bundesregierung-20-milliarden-euro-rekord",
-     "published": "2026-12-28T04:24:51.000Z"
-    },
-    {
-     "outlet": "de-spiegel",
-     "title": "Rüstung: Exporte übersteigen Wert von 20 Milliarden Euro – neuer Rekord",
-     "url": "https://www.spiegel.de/politik/deutschland/deutsche-ruestungsexporte-uebersteigen-wert-von-20-milliarden-euro-neuer-rekord-a-0ed4a5b6-2a98-469c-b21b-5645d2fc5e4b#ref=rss",
-     "published": "2026-12-28T07:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-9e354d5b77",
-   "titleHu": "Utazási figyelmeztetést adott ki a német külügyminisztérium Kuba miatt",
-   "summaryHu": "A szövetségi kormány utazási figyelmeztetést adott ki Kuba számára az Egyesült Államok katonai csapása után. További katonai műveleteket sem zártak ki az országban.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T17:25:39.000Z",
-   "reports": [
-    {
-     "outlet": "de-zeit",
-     "title": "Reisen nach Kuba: Bundesregierung erlässt Reisewarnung für Kuba",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/usa-kuba-drohnenangriff-havanna-reisewarnung-gxe",
-     "published": "2026-12-28T16:07:33.000Z"
-    },
-    {
-     "outlet": "de-welt",
-     "title": "Auswärtiges Amt spricht Reisewarnung aus",
-     "url": "https://www.welt.de/politik/ausland/video6b32998ad4ca574e749cc9f4/nach-us-angriff-auf-kuba-auswaertiges-amt-spricht-reisewarnung-aus.html",
-     "published": "2026-12-28T17:25:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-aea1bd2086",
-   "titleHu": "Nemzetközi jogot sértőnek tartják a Kuba elleni amerikai támadást",
-   "summaryHu": "A nemzetközi jogászok a Kuba elleni amerikai támadást a ENSZ Alapokmányának világos megsértésének nevezik. A német szövetségi kormány szintén kétségeit fejezte ki a katonai csapás jogszerűségével kapcsolatban.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T17:11:35.000Z",
-   "reports": [
-    {
-     "outlet": "de-frankfurterrundschau",
-     "title": "Nach US-Angriff auf Kuba: Völkerrechtler rügen Rechtsbruch, Bundesregierung äußert Zweifel",
-     "url": "https://www.fr.de/politik/us-angriff-auf-kuba-voelkerrechtler-sehen-rechtsbruch-zr-94656993.html",
-     "published": "2026-12-28T17:11:35.000Z"
-    },
-    {
-     "outlet": "de-merkur",
-     "title": "Nach US-Angriff auf Kuba: Völkerrechtler rügen Rechtsbruch, Bundesregierung äußert Zweifel",
-     "url": "https://www.merkur.de/politik/us-angriff-auf-kuba-voelkerrechtler-sehen-rechtsbruch-zr-94656993.html",
-     "published": "2026-12-28T17:11:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-995b487e15",
-   "titleHu": "Orosz titkosszolgálati próbálkozások a tartományi választások befolyásolására",
-   "summaryHu": "Az orosz titkosszolgálat egyik részlege megpróbálta befolyásolni a kelet-németországi tartományi választásokat, de a német szervek felkészülten reagáltak.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-28T16:41:00.000Z",
-   "reports": [
-    {
-     "outlet": "de-wirtschaftswoche",
-     "title": "Geheimdienste: Wie Russlands Spione versuchten, die Landtagswahlen zu beeinflussen",
-     "url": "https://www.wiwo.de/politik/deutschland/wie-russlands-spione-versuchten-afd-und-bsw-bei-landtagswahlen-zu-staerken/100279841.html",
-     "published": "2026-12-28T16:41:00.000Z"
     }
    ]
   }

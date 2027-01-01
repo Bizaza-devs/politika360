@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "CH",
- "generatedAt": "2026-12-31T16:20:30.003Z",
- "translatedAt": "2026-12-31T16:20:30.003Z",
+ "generatedAt": "2027-01-01T19:46:07.652Z",
+ "translatedAt": "2027-01-01T19:46:07.652Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -63,6 +63,81 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-caf1c20a4b",
+   "titleHu": "Az Eric nevű vihar miatt adtak ki riasztást Svájcban",
+   "summaryHu": "Az óránkénti 150 kilométeres sebességet is elérő széllökések miatt utakat zártak le, és járatokat töröltek.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T19:44:16.000Z",
+   "reports": [
+    {
+     "outlet": "ch-srf",
+     "title": "Erste Böenspitzen von 150 km/h – Sturmtief «Eric»: Strassensperrungen, mehrere Flüge gestrichen",
+     "url": "https://www.srf.ch/news/schweiz/erste-boeenspitzen-von-150-km-h-sturmtief-eric-strassensperrungen-mehrere-fluege-gestrichen",
+     "published": "2027-01-01T19:44:16.000Z"
+    },
+    {
+     "outlet": "ch-tribunedegeneve",
+     "title": "Tempête «Eric»: Des vents atteignant jusqu’à 150 km/h en Suisse",
+     "url": "https://www.tdg.ch/direct-tempete-eric-le-chasseral-balaye-par-des-rafales-a-135-km-h-778643219343",
+     "published": "2027-01-01T15:51:42.000Z"
+    },
+    {
+     "outlet": "ch-rsi",
+     "title": "Tempesta Eric, nel Giura raffiche di vento oltre i 135 km/h",
+     "url": "https://www.rsi.ch/s/4354822",
+     "published": "2027-01-01T15:09:31.000Z"
+    },
+    {
+     "outlet": "ch-rts",
+     "title": "Forts vents, neige, coupures de courant et trains à l'arrêt: la tempête Eric touche la Suisse",
+     "url": "https://www.rts.ch/info/suisse/2027/article/tempete-eric-des-rafales-a-138-km-h-et-de-la-neige-en-suisse-29463862.html?rts_source=rss_t",
+     "published": "2027-01-01T17:35:00.000Z"
+    },
+    {
+     "outlet": "ch-letemps",
+     "title": "La tempête Eric va balayer la Suisse: des vents violents et chutes de neige massives sont attendus jusqu’à samedi",
+     "url": "https://www.letemps.ch/suisse/la-tempete-eric-va-balayer-la-suisse-des-vents-violents-et-chutes-de-neige-massives-sont-attendus-jusqu-a-samedi",
+     "published": "2026-12-31T13:38:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0e34916cf0",
+   "titleHu": "Két embert találtak holtan a ticinói Mezzovicóban",
+   "summaryHu": "A rendőrség egy késszúrásokkal megölt nő és férfi holttestére bukkant újév éjszakáján.",
+   "topic": "Igazságügy",
+   "latest": "2027-01-01T14:28:10.000Z",
+   "reports": [
+    {
+     "outlet": "ch-tribunedegeneve",
+     "title": "Drame au Tessin: Deux personnes tuées à l’arme blanche le soir du réveillon",
+     "url": "https://www.tdg.ch/tessin-un-homme-et-une-femme-retrouves-morts-a-mezzovico-594977455407",
+     "published": "2027-01-01T14:28:10.000Z"
+    },
+    {
+     "outlet": "ch-20minuten",
+     "title": "Zwei Leichen auf Strasse entdeckt: Polizei nimmt Mann (43) fest",
+     "url": "https://www.20min.ch/story/mezzovico-ti-junge-frau-und-mann-tot-auf-kantonsstrasse-gefunden-103695208",
+     "published": "2027-01-01T13:07:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-893b3d02a6",
+   "titleHu": "Közel százmillió frankot utalt át Svájc Franciaországnak",
+   "summaryHu": "Az egyszeri kifizetés az ingázók otthoni munkavégzéséhez kapcsolódik.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T11:24:08.000Z",
+   "reports": [
+    {
+     "outlet": "ch-blick",
+     "title": "Schweiz überweist Frankreich 100 Millionen Franken",
+     "url": "https://www.blick.ch/politik/schweiz-ueberweist-frankreich-100-millionen-franken/jetw23d",
+     "published": "2027-01-01T11:24:08.000Z"
+    }
+   ]
+  },
   {
    "id": "s-7e2c66bf03",
    "titleHu": "Egészségbiztosítási díjak, nyugdíjak és postai tarifák változnak az új évben",
@@ -321,155 +396,6 @@
      "title": "SVP-Nationalrat Huber tritt als Bauern-Vize ab, bleibt aber Nationalrat",
      "url": "https://www.blick.ch/politik/steuerschulden-alois-huber-gibt-amt-beim-bauernverband-ab/0lzt1k7",
      "published": "2026-12-30T07:57:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1eb3539abb",
-   "titleHu": "Bombafenyegetés miatt lezárták a lacheni jégpályát",
-   "summaryHu": "Egy ismeretlen hívó két robbanószerkezet elhelyezésével fenyegetőzött, és készpénzt követelt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T17:40:21.000Z",
-   "reports": [
-    {
-     "outlet": "ch-srf",
-     "title": "Drohung per Telefon – Eisfeld in Lachen SZ nach Bombendrohung vorübergehend gesperrt",
-     "url": "https://www.srf.ch/news/schweiz/drohung-per-telefon-eisfeld-in-lachen-sz-nach-bombendrohung-voruebergehend-gesperrt",
-     "published": "2026-12-29T17:40:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-382daebe5d",
-   "titleHu": "Szalmonellaveszély miatt hívott vissza csirkenyársakat a Migros",
-   "summaryHu": "A narancssárga óriásvállalat az Oriental termékcsaládhoz kapcsolódó egészségügyi kockázatra figyelmeztet.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T17:40:17.000Z",
-   "reports": [
-    {
-     "outlet": "ch-tribunedegeneve",
-     "title": "Risques de salmonellose: Migros rappelle des brochettes de poulet potentiellement contaminées",
-     "url": "https://www.tdg.ch/migros-ces-brochettes-peuvent-contenir-des-salmonelles-365149687367",
-     "published": "2026-12-29T17:40:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-637dd7eaa4",
-   "titleHu": "Harmincnyolc millió csomagot kézbesített a Posta november és karácsony között",
-   "summaryHu": "Naponta átlagosan egymillió csomagot szállított ki a Svájci Posta ebben az időszakban. Ez négy százalékkal több az előző évinél.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T16:13:08.000Z",
-   "reports": [
-    {
-     "outlet": "ch-rts",
-     "title": "La Poste a distribué 38 millions de colis entre novembre et Noël",
-     "url": "https://www.rts.ch/info/suisse/2026/article/la-poste-distribue-38-millions-de-colis-entre-novembre-et-noel-29461804.html?rts_source=rss_t",
-     "published": "2026-12-29T16:13:08.000Z"
-    },
-    {
-     "outlet": "ch-rsi",
-     "title": "La Posta, 38 milioni di pacchi distribuiti da novembre a Natale",
-     "url": "https://www.rsi.ch/s/4349326",
-     "published": "2026-12-29T10:07:38.000Z"
-    },
-    {
-     "outlet": "ch-tribunedegeneve",
-     "title": "Rush de Noël: La Poste a vécu un Noël de folie avec un million de colis chaque jour",
-     "url": "https://www.tdg.ch/la-poste-38-millions-de-colis-traites-avant-noel-en-suisse-536528095071",
-     "published": "2026-12-29T13:58:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-980787854c",
-   "titleHu": "Bírálta a sajtót és pártját a leváltott fribourgi kormányzó",
-   "summaryHu": "Philippe Demierre fribourgi állácstag hetekig tartó hallgatás után bírálta a médiát és szövetségeseit.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T16:09:11.000Z",
-   "reports": [
-    {
-     "outlet": "ch-nzz",
-     "title": "Vor laufenden Kameras erfuhr der Freiburger Regierungspräsident, dass er abgewählt worden war. Jetzt rechnet er ab",
-     "url": "https://www.nzz.ch/schweiz/ein-abgewaehlter-staatsrat-rechnet-ab-ld.10103742",
-     "published": "2026-12-29T16:09:11.000Z"
-    },
-    {
-     "outlet": "ch-letemps",
-     "title": "«J’ai eu le sentiment qu’on me mettait systématiquement la tête sous l’eau»: Philippe Demierre livre ses vérités avant de quitter le Conseil d’Etat fribourgeois",
-     "url": "https://www.letemps.ch/suisse/fribourg/j-ai-eu-le-sentiment-qu-on-me-mettait-systematiquement-la-tete-sous-l-eau-philippe-demierre-livre-ses-verites-avant-de-quitter-le-conseil-d-etat-fribourgeois",
-     "published": "2026-12-29T04:30:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-eab2c6059d",
-   "titleHu": "Enyhébb büntetéseket kaphatnak a bűnözők Svájcban, ha együttműködnek a hatóságokkal",
-   "summaryHu": "Beat Jans szövetségi tanácsos nyitott a szervezett bűnözés elleni hatékonyabb fellépés érdekében a megbánta bűnüket elkövetők kedvezőbb büntetésére.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T14:16:11.000Z",
-   "reports": [
-    {
-     "outlet": "ch-rts",
-     "title": "Beat Jans étudie la possibilité de collaborer avec des mafieux en échange de peines réduites",
-     "url": "https://www.rts.ch/info/suisse/2026/article/beat-jans-envisage-des-peines-reduites-pour-les-repentis-29461576.html?rts_source=rss_t",
-     "published": "2026-12-29T14:16:11.000Z"
-    },
-    {
-     "outlet": "ch-nzz",
-     "title": "Erhält die Schweiz bald doch eine Kronzeugenregelung? Die jüngsten Mafiafälle könnten zu einem Umdenken führen",
-     "url": "https://www.nzz.ch/schweiz/erhaelt-die-schweiz-bald-doch-eine-kronzeugenregelung-die-juengsten-mafiafaelle-koennten-zu-einem-umdenken-fuehren-ld.10087223",
-     "published": "2026-12-28T16:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-010057900b",
-   "titleHu": "Közvetítene Svájc az Egyesült Államok és Kuba között",
-   "summaryHu": "Miután Kuba megszakítaná a diplomáciai kapcsolatokat az Egyesült Államokkal, Svájc felajánlotta jó szolgálatait a közvetítésre.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T10:56:34.000Z",
-   "reports": [
-    {
-     "outlet": "ch-tagesanzeiger",
-     "title": "Angebot der Guten Dienste: Die Schweiz erklärt sich bereit, zwischen Kuba und den USA zu vermitteln",
-     "url": "https://www.tagesanzeiger.ch/kuba-schweiz-bietet-vermittlung-mit-usa-an-404016784139",
-     "published": "2026-12-29T10:56:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dddecac27c",
-   "titleHu": "Országos minimálbért követel a Szakszervezeti Szövetség Svájcban",
-   "summaryHu": "A szövetség arra figyelmeztet, hogy a jelenlegi rendszerben a minimálbérből élők száz frankos vásárlóerő-veszteséggel szembesülhetnek.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T10:25:09.000Z",
-   "reports": [
-    {
-     "outlet": "ch-blick",
-     "title": "«Kaufkraft sinkt um mehrere Hundert Franken»",
-     "url": "https://www.blick.ch/politik/abstimmungen/gewerkschaften-warnen-vor-neuem-mindestlohngesetz/gvwxjbm",
-     "published": "2026-12-29T10:25:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3a5bdb4f8c",
-   "titleHu": "A svájci politika követeléseket fogalmaz meg az Egyesült Államokkal szemben Kuba megtámadása miatt",
-   "topic": "Külpolitika",
-   "latest": "2026-12-28T17:53:27.000Z",
-   "reports": [
-    {
-     "outlet": "ch-20minuten",
-     "title": "Schweizer Politik fordert Konsequenzen für USA",
-     "url": "https://www.20min.ch/story/us-angriff-auf-kuba-sp-will-us-botschafterin-einbestellen-lassen-103692796",
-     "published": "2026-12-28T12:40:26.000Z"
-    },
-    {
-     "outlet": "ch-tribunedegeneve",
-     "title": "Attaque américaine à Cuba: En Suisse, des Cubains voient dans les frappes de Trump un «mal nécessaire»",
-     "url": "https://www.tdg.ch/cuba-la-diaspora-en-suisse-divisee-apres-les-frappes-de-trump-727435536192",
-     "published": "2026-12-28T17:53:27.000Z"
     }
    ]
   }
