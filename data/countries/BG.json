@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BG",
- "generatedAt": "2027-01-01T19:46:07.652Z",
- "translatedAt": "2027-01-01T19:46:07.652Z",
+ "generatedAt": "2027-01-02T15:48:34.914Z",
+ "translatedAt": "2027-01-02T15:48:34.914Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -62,10 +62,60 @@
   }
  ],
  "failed": [
-  "bg-dnes",
   "bg-dirbg"
  ],
  "stories": [
+  {
+   "id": "s-d9719e20da",
+   "titleHu": "A Köztársasági Tanács összehívásáról döntött Rumen Radev",
+   "summaryHu": "A miniszterelnök hívta össze a testületet a közel-keleti katonai cselekmények eszkalációja miatt.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T13:45:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "Премиерът Румен Радев свика извънредно заседание на Съвета по сигурността",
+     "url": "https://www.vesti.bg/bulgaria/premieryt-rumen-radev-svika-izvynredno-zasedanie-na-syveta-po-sigurnostta-6280452",
+     "published": "2027-01-02T13:45:00.000Z"
+    },
+    {
+     "outlet": "bg-actualno",
+     "title": "Заради ескалацията в Близкия изток: Радев свиква заседание на Съвета по сигурността",
+     "url": "https://www.actualno.com/asia/zaradi-eskalacijata-v-blizkija-iztok-radev-svikva-zasedanie-na-syveta-po-sigurnostta-news_2682745.html",
+     "published": "2027-01-02T13:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f498df7473",
+   "titleHu": "Az Egyesült Arab Emírségek elhagyására szólította fel a bolgárokat a külügy",
+   "summaryHu": "A tárca azt is kérte az állampolgároktól, hogy ne készítsenek felvételeket a katonai akciókról.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T13:27:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-vestibg",
+     "title": "МВнР предупреди българите да напуснат ОАЕ с всички възможни търговски полети",
+     "url": "https://www.vesti.bg/sviat/mvnr-predupredi-bylgarite-da-napusnat-oae-s-vsichki-vyzmozhni-tyrgovski-poleti-6280451",
+     "published": "2027-01-02T13:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-38396b3520",
+   "titleHu": "Szigorúbb ellenőrzéseket és hosszabb határidőt javasolnak az állampolgársági kérelmeknél",
+   "summaryHu": "A törvényjavaslat szerint harminc hónapra nőhet az idő, ameddig az állampolgárság megadásáról dönteni kell.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T11:13:00.000Z",
+   "reports": [
+    {
+     "outlet": "bg-dnevnik",
+     "title": "Законопроект: За българско гражданство ще се чака до 30 месеца и ще има по-строги проверки",
+     "url": "https://www.dnevnik.bg/bulgaria/2027/01/02/4997038_zakonoproekt_za_bulgarsko_grajdanstvo_shte_se_chaka_do/?ref=rss",
+     "published": "2027-01-02T11:13:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-b33e6d8338",
    "titleHu": "Meghibásodások miatt több száz épület maradt fűtés nélkül Szófiában",
@@ -332,111 +382,6 @@
      "title": "Повишават със 7,5 процента учителските заплати от 1 януари",
      "url": "https://www.vesti.bg/bulgaria/povishavat-sys-75-procenta-uchitelskite-zaplati-ot-1-ianuari-6280304",
      "published": "2026-12-30T16:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c9ac8380ee",
-   "titleHu": "Az EU harmadik legmagasabb inflációját várják Bulgáriában 2027-re",
-   "summaryHu": "Az Európai Bizottság őszi előrejelzése szerint 3,9 százalékos infláció várható az országban.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-30T15:13:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Bulgaria Faces EU's Third-Highest Inflation Rate Forecast for 2027",
-     "url": "https://www.novinite.com/view_news.php?id=242263",
-     "published": "2026-12-30T15:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-489e58c4f6",
-   "titleHu": "Bojko Boriszov számonkérte az államadósság növekedését",
-   "summaryHu": "Bojko Boriszov bírálta a kormányt az államadósság és a költségvetési hiány emelkedése miatt, és magyarázatot követelt a kölcsönök felhasználására.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-30T13:23:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Borissov Demands Answers from Radev Over €6 Billion Debt Increase",
-     "url": "https://www.novinite.com/view_news.php?id=242258",
-     "published": "2026-12-30T13:23:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-fab58c080e",
-   "titleHu": "Nem szólalt fel a parlamentben Bojko Boriszov és Deljan Peevski",
-   "summaryHu": "Bojko Boriszov és Deljan Peevski egyetlen alkalommal sem szólalt fel a parlamenti tribünről az elmúlt hét hónapban.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-30T13:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnevnik",
-     "title": "Едно наум: Борисов и Пеевски не са казали и дума от трибуната на парламента за седем месеца",
-     "url": "https://www.dnevnik.bg/bulgaria/2026/12/30/4996710_borisov_i_peevski_ne_sa_kazali_i_duma_ot_tribunata_na/?ref=rss",
-     "published": "2026-12-30T13:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-dcedf5f817",
-   "titleHu": "Tűzoltórepülőket és drónokat vásárol a kormány",
-   "summaryHu": "A kabinet jóváhagyott 88 millió eurót hat új kétéltű tűzoltórepülőgép és felderítő-csapásmérő drón beszerzésére.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-30T12:19:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-dnevnik",
-     "title": "Кабинетът одобри 88 млн. евро за противопожарни самолети и разузнавателни дронове",
-     "url": "https://www.dnevnik.bg/bulgaria/2026/12/30/4996700_kabinetut_odobri_88_mln_evro_za_protivopojarni/?ref=rss",
-     "published": "2026-12-30T12:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-cd0c45a1b8",
-   "titleHu": "Romlott a üzleti klíma Bulgáriában decemberben",
-   "summaryHu": "A szolgáltatási és az építőipari szektorban csökkent a bizalom a Nemzeti Statisztikai Intézet adatai szerint.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-30T12:07:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Bulgaria's Business Climate Slumps as Services Confidence Turns Negative",
-     "url": "https://www.novinite.com/view_news.php?id=242254",
-     "published": "2026-12-30T12:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-58f9777860",
-   "titleHu": "Bojko Boriszov jobb adóbehajtást kér a kormánytól",
-   "summaryHu": "A politikus szerint az ország évi 420 millió lejt veszít a beszedetlen adók miatt, és sürgette a szürkegazdaság elleni fellépést az adóemelések előtt.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T20:00:59.000Z",
-   "reports": [
-    {
-     "outlet": "bg-novinite",
-     "title": "Borissov Challenges Radev: Collect the Missing Millions Before Raising Taxes",
-     "url": "https://www.novinite.com/view_news.php?id=242240",
-     "published": "2026-12-29T20:00:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f715690cc4",
-   "titleHu": "Az oroszországi utazások kerülésére int a külügy",
-   "summaryHu": "A minisztérium felszólította az állampolgárokat, hogy tartózkodjanak az Oroszországba irányuló utazásoktól.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T19:49:00.000Z",
-   "reports": [
-    {
-     "outlet": "bg-vestibg",
-     "title": "МВнР предупреди българите за пътуванията до Русия",
-     "url": "https://www.vesti.bg/bulgaria/mvnr-predupredi-bylgarite-za-pytuvaniiata-do-rusiia-6280228",
-     "published": "2026-12-29T19:49:00.000Z"
     }
    ]
   }

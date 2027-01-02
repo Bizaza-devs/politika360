@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "CH",
- "generatedAt": "2027-01-01T19:46:07.652Z",
- "translatedAt": "2027-01-01T19:46:07.652Z",
+ "generatedAt": "2027-01-02T15:48:34.914Z",
+ "translatedAt": "2027-01-02T15:48:34.914Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -64,6 +64,48 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-5b3f7fdf3d",
+   "titleHu": "Autós rablás történt a zürichi Bahnhofstrasén",
+   "summaryHu": "Ismeretlen tettesek betörték a Piaget ékszerüzlet vitrinjét egy autóval Zürichben. A rablók a rendőrség kiérkezése előtt elmenekültek a helyszínről.",
+   "topic": "Igazságügy",
+   "latest": "2027-01-02T11:16:32.000Z",
+   "reports": [
+    {
+     "outlet": "ch-tribunedegeneve",
+     "title": "Casse sur la Bahnhofstrasse: Une voiture-bélier défonce la vitrine de Piaget à Zurich, les voleurs ont disparu",
+     "url": "https://www.tdg.ch/zurich-une-voiture-belier-eventre-la-bijouterie-piaget-259825182806",
+     "published": "2027-01-02T11:16:32.000Z"
+    },
+    {
+     "outlet": "ch-rsi",
+     "title": "Zurigo, colpo con auto-ariete in una gioielleria",
+     "url": "https://www.rsi.ch/s/4355560",
+     "published": "2027-01-02T08:41:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8cd643954e",
+   "titleHu": "Súlyos tüdőgyulladással kórházban volt Christoph Blocher",
+   "summaryHu": "Christoph Blocher volt szövetségi tanácsos tíz napot töltött kórházban súlyos tüdőgyulladás miatt. A nyolcvanhat éves politikus jelenleg egy rehabilitációs klinikán gyógyul.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T20:03:35.000Z",
+   "reports": [
+    {
+     "outlet": "ch-tagesanzeiger",
+     "title": "Zehn Tage im Spital: Schwere Lungenentzündung: So ernst stand es um Christoph Blocher",
+     "url": "https://www.tagesanzeiger.ch/christoph-blocher-lungen-entzuendung-war-sehr-ernst-929155367239",
+     "published": "2027-01-01T20:03:35.000Z"
+    },
+    {
+     "outlet": "ch-blick",
+     "title": "«Wollte noch selber zum Arzt fahren»",
+     "url": "https://www.blick.ch/politik/christoph-blocher-mit-schwerer-lungenentzuendung-im-spital/hs70p6p",
+     "published": "2027-01-01T14:10:12.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-caf1c20a4b",
    "titleHu": "Az Eric nevű vihar miatt adtak ki riasztást Svájcban",
    "summaryHu": "Az óránkénti 150 kilométeres sebességet is elérő széllökések miatt utakat zártak le, és járatokat töröltek.",
@@ -120,6 +162,21 @@
      "title": "Zwei Leichen auf Strasse entdeckt: Polizei nimmt Mann (43) fest",
      "url": "https://www.20min.ch/story/mezzovico-ti-junge-frau-und-mann-tot-auf-kantonsstrasse-gefunden-103695208",
      "published": "2027-01-01T13:07:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2f7e2e04c3",
+   "titleHu": "Olcsóbb egészségbiztosítási prémiumokat javasol egy nemzeti tanácsos",
+   "summaryHu": "Daniel Sormanni genfi nemzeti tanácsos az alacsony és közepes jövedelmű nyugdíjasok tehermentesítését szorgalmazza az egészségbiztosítási prémiumok terén. A javaslat szerint a költségeket a biztosítók tartalékaiból fedeznék.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T12:47:20.000Z",
+   "reports": [
+    {
+     "outlet": "ch-blick",
+     "title": "Dieser Nationalrat will billigere Prämien für Rentner",
+     "url": "https://www.blick.ch/politik/genfer-nationalrat-will-billigere-praemien-fuer-rentner/zg4hl5s",
+     "published": "2027-01-01T12:47:20.000Z"
     }
    ]
   },
@@ -315,87 +372,6 @@
      "title": "La Suisse se dit «prête» à offrir ses bons offices entre Cuba et les Etats-Unis, comme en 1961",
      "url": "https://www.letemps.ch/monde/ameriques/la-suisse-se-dit-prete-a-offrir-ses-bons-offices-entre-cuba-et-les-etats-unis-comme-en-1961",
      "published": "2026-12-30T17:07:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1b0f002b6f",
-   "titleHu": "A Szövetségi Bíróság elutasította a halálos balesetet szenvedett férfi családjának keresetét",
-   "summaryHu": "A bíróság nem látott megfelelő okozati összefüggést a katonai teherautó balesete és a haláleset között.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T15:40:30.000Z",
-   "reports": [
-    {
-     "outlet": "ch-tribunedegeneve",
-     "title": "Nord vaudois: Un homme percuté par un camion de l’armée, sa famille n’est pas indemnisée",
-     "url": "https://www.tdg.ch/tribunal-federal-il-rejette-le-recours-dune-famille-vaudoise-390705043844",
-     "published": "2026-12-30T15:40:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-62d09bf79c",
-   "titleHu": "Terjed a szezonális influenza Svájcban",
-   "summaryHu": "A Szövetségi Egészségügyi Hivatal adatai szerint az elmúlt héten 1406 új esetet jelentettek, ami 5,8 százalékos növekedést jelent.",
-   "topic": "Társadalom",
-   "latest": "2026-12-30T15:17:44.000Z",
-   "reports": [
-    {
-     "outlet": "ch-rts",
-     "title": "La grippe saisonnière progresse en Suisse, les cas de Covid-19 se stabilisent",
-     "url": "https://www.rts.ch/info/sante/2026/article/la-grippe-saisonniere-progresse-en-suisse-le-covid-19-stagne-29462533.html?rts_source=rss_t",
-     "published": "2026-12-30T15:17:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-74ae2d4596",
-   "titleHu": "A Szövetségi Bíróság nem talált elfogultságot a Vincenz-ügyben",
-   "summaryHu": "A zürichi vizsgálócsoport ellen felhozott panaszokat a bíróság elutasította.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T14:55:18.000Z",
-   "reports": [
-    {
-     "outlet": "ch-20minuten",
-     "title": "Fall Vincenz: Staatsanwaltschaft gilt nicht als befangen",
-     "url": "https://www.20min.ch/story/ex-raiffeisen-chef-fall-vincenz-staatsanwaltschaft-gilt-nicht-als-befangen-103694259",
-     "published": "2026-12-30T14:55:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-f5caad316e",
-   "titleHu": "Jobb szociális védelmet kapnak a gazdálkodók feleségei",
-   "summaryHu": "A közvetlen kifizetések teljes összegéhez 2027. január 1-jétől kötelező lesz a betegség- vagy balesetbiztosítási fedezet a partner számára.",
-   "topic": "Társadalom",
-   "latest": "2026-12-30T10:46:27.000Z",
-   "reports": [
-    {
-     "outlet": "ch-rts",
-     "title": "Les femmes d’agriculteurs bénéficieront d’une meilleure protection sociale dès le 1er janvier 2027",
-     "url": "https://www.rts.ch/info/suisse/2026/article/femmes-de-paysans-protection-sociale-obligatoire-des-2027-29462251.html?rts_source=rss_t",
-     "published": "2026-12-30T10:46:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5978e12a64",
-   "titleHu": "Lemondott a Svájci Gazdák Szövetségének alelnöke",
-   "summaryHu": "Alois Huber elnökségi alelnök az év végével távozik posztjáról eladósodása miatt, de nem hagyja ott a parlamentet.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-30T07:57:20.000Z",
-   "reports": [
-    {
-     "outlet": "ch-srf",
-     "title": "Wegen Verschuldung unter Druck – SVP-Nationalrat Alois Huber tritt aus Bauernverband zurück",
-     "url": "https://www.srf.ch/news/schweiz/wegen-verschuldung-unter-druck-svp-nationalrat-alois-huber-tritt-aus-bauernverband-zurueck",
-     "published": "2026-12-30T06:29:29.000Z"
-    },
-    {
-     "outlet": "ch-blick",
-     "title": "SVP-Nationalrat Huber tritt als Bauern-Vize ab, bleibt aber Nationalrat",
-     "url": "https://www.blick.ch/politik/steuerschulden-alois-huber-gibt-amt-beim-bauernverband-ab/0lzt1k7",
-     "published": "2026-12-30T07:57:20.000Z"
     }
    ]
   }

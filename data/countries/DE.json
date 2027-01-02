@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "DE",
- "generatedAt": "2027-01-01T19:46:07.652Z",
- "translatedAt": "2027-01-01T19:46:07.652Z",
+ "generatedAt": "2027-01-02T15:48:34.914Z",
+ "translatedAt": "2027-01-02T15:48:34.914Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -106,8 +106,136 @@
    "url": "https://www.merkur.de"
   }
  ],
- "failed": [],
+ "failed": [
+  "de-tagesschau"
+ ],
  "stories": [
+  {
+   "id": "s-46f8b8a52d",
+   "titleHu": "Donald Trump: Iránnak eddig nem látott erejű vegyi fegyverei vannak",
+   "summaryHu": "Az Egyesült Államok elnöke azzal indokolta az újabb támadásokat, hogy az iráni vezetés jóváhagyta ezen fegyverek bevetését az amerikai katonák ellen.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T15:30:49.000Z",
+   "reports": [
+    {
+     "outlet": "de-sz",
+     "title": "Krieg in Nahost: Trump: Iran hat chemische Waffen von nie dagewesener Wirkungskraft",
+     "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-tote-iran-usa-israel-luftangriffe-teheran-atomanlagen-chemiewaffen-li.3600447",
+     "published": "2027-01-02T15:30:49.000Z"
+    },
+    {
+     "outlet": "de-cicero",
+     "title": "US-Präsident über Offensive - Trump: Iran hat chemische Waffen von nie dagewesener Wirkungskraft",
+     "url": "https://www.cicero.de/aussenpolitik/us-prasident-uber-offensive-trump-iran-hat-chemische-waffen-von-nie-dagewesener-wirkungskraft",
+     "published": "2027-01-02T15:19:01.000Z"
+    },
+    {
+     "outlet": "de-stern",
+     "title": "Nahost-Konflikt: Trump zu Irankrieg: „Weitermachen, bis wir Ziele erreicht haben“",
+     "url": "https://www.stern.de/politik/ausland/trump-zu-iran--werden-weitermachen--bis-wir-ziele-erreicht-haben-38768644.html",
+     "published": "2027-01-02T15:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d7d652a033",
+   "titleHu": "A CSU kopftuchtilalmat követel a német iskolákban",
+   "summaryHu": "A Bundestagban ülő CSU-tartományi csoport az általános fejkendőtilalom bevezetését szorgalmazza a tizennégy év alatti gyermekek számára.",
+   "topic": "Társadalom",
+   "latest": "2027-01-02T15:29:00.000Z",
+   "reports": [
+    {
+     "outlet": "de-focus",
+     "title": "CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen",
+     "url": "https://www.focus.de/politik/deutschland/csu-landesgruppe-fordert-kopftuchverbot-an-deutschen-schulen_be6972a5-3e11-42f4-95d8-80075e7875da.html",
+     "published": "2027-01-02T15:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-89cadc0899",
+   "titleHu": "A német kormány tárgyalásokra szólította fel a konfliktus feleit Iránban",
+   "summaryHu": "Több párt politikusai is nemzetközi jogellenesnek bírálják az Egyesült Államok és Izrael támadásait. A nukleáris vészhelyzeti stáb jelenleg nem lát veszélyt Németországra nézve.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T14:49:53.000Z",
+   "reports": [
+    {
+     "outlet": "de-spiegel",
+     "title": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
+     "url": "https://www.spiegel.de/politik/deutschland/iran-bundesregierung-ruft-kriegsparteien-nach-angriffen-zu-verhandlungen-auf-a-fc2c25ba-d7fd-4ae6-a611-7bb4ab8fb2bb#ref=rss",
+     "published": "2027-01-02T11:46:00.000Z"
+    },
+    {
+     "outlet": "de-ntv",
+     "title": "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel",
+     "url": "https://www.n-tv.de/politik/Merz-beruft-Krisensitzung-ein-Berlin-vermeidet-Kritik-an-USA-und-Israel-id31695528.html",
+     "published": "2027-01-02T14:49:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-58bd9af828",
+   "titleHu": "Sahra Wagenknecht tiltaná az amerikai gépeket a német légtérben",
+   "summaryHu": "A politikus az Egyesült Államokkal folytatott katonai együttműködés követelményeit kérte számon, és újabb energiaár-sokkra figyelmeztetett.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T12:57:25.000Z",
+   "reports": [
+    {
+     "outlet": "de-berlinerzeitung",
+     "title": "„Staatsterrorismus aus dem Oval Office“: Wagenknecht will deutschen Luftraum für US-Jets sperren",
+     "url": "https://www.berliner-zeitung.de/article/wagenknecht-iran-krieg-deutscher-luftraum-us-jets-10752447",
+     "published": "2027-01-02T12:57:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d5a01d8346",
+   "titleHu": "Orosz csoportok befolyásolhatták a német tartományi választásokat",
+   "summaryHu": "Egy tanulmány szerint orosz titkosszolgálatok hamis videókkal és klónozott weboldalakkal avatkoztak be a választási folyamatokba.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T10:36:20.000Z",
+   "reports": [
+    {
+     "outlet": "de-frankfurterrundschau",
+     "title": "„Storm 1516“: Wie russische Gruppen mit Lügen die Landtagswahlen beeinflussen wollten",
+     "url": "https://www.fr.de/politik/storm-1516-russische-gruppen-wollten-landtagswahlen-beeinflussen-zr-94661751.html",
+     "published": "2027-01-02T10:36:20.000Z"
+    },
+    {
+     "outlet": "de-merkur",
+     "title": "„Storm 1516“: Wie russische Gruppen mit Lügen die Landtagswahlen beeinflussen wollten",
+     "url": "https://www.merkur.de/politik/storm-1516-russische-gruppen-wollten-landtagswahlen-beeinflussen-zr-94661751.html",
+     "published": "2027-01-02T10:36:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0d348d0d60",
+   "titleHu": "A Zöldek frakcióvezetője alkalmatlannak bírálta Friedrich Merzet",
+   "summaryHu": "Katharina Dröge dilettantizmussal vádolta a kancellárt. Egyúttal kizárta az előre hozott választások lehetőségét.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T08:42:19.000Z",
+   "reports": [
+    {
+     "outlet": "de-spiegel",
+     "title": "Friedrich Merz: Katharina Dröge (Die Grünen) wirft dem Kanzler Gestümper vor",
+     "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f#ref=rss",
+     "published": "2027-01-02T05:27:00.000Z"
+    },
+    {
+     "outlet": "de-faz",
+     "title": "Deutschland Liveblog: Grünen-Fraktionsvorsitzende wirft Merz „Gestümper“ vor",
+     "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-gruenen-fraktionsvorsitzende-droege-wirft-merz-gestuemper-im-kanzleramt-vor-faz-110093143.html",
+     "published": "2027-01-02T07:31:12.000Z"
+    },
+    {
+     "outlet": "de-tagesspiegel",
+     "title": "„Mach’ doch mal eine Weiterbildung, wie Regierungshandwerk geht“: Dröge wirft Merz „Gestümper“ im Kanzleramt vor",
+     "url": "https://www.tagesspiegel.de/politik/dpa-droge-wirft-merz-gestumper-im-kanzleramt-vor-16474553.html",
+     "published": "2027-01-02T08:42:19.000Z"
+    }
+   ]
+  },
   {
    "id": "s-31b770a086",
    "titleHu": "A CSU csak az uniós gyártású elektromos autókat támogatná",
@@ -416,36 +544,6 @@
      "title": "Berlin: Aktivisten besetzen seit über einer Woche Büro von Elif Eralp – und wollen bleiben",
      "url": "https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss",
      "published": "2026-12-30T16:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c9a309c480",
-   "titleHu": "A szövetségi kormány korábbi katonai ingatlanokat ad át civil használatra",
-   "summaryHu": "Egy moratórium lejárta után a szövetségi kormány 99 egykori katonai ingatlant szabadít fel. További 115 ingatlant tartanak meg tartalékként a Bundeswehr számára.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-30T15:24:07.000Z",
-   "reports": [
-    {
-     "outlet": "de-zeit",
-     "title": "Bundeswehr: Bund gibt ehemals militärische Liegenschaften für zivile Nutzung frei",
-     "url": "https://www.zeit.de/politik/deutschland/2026-12/bima-militaerische-liegenschaften-reserve-bundeswehr-moratorium-gxe",
-     "published": "2026-12-30T15:24:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c43a006a95",
-   "titleHu": "A német kormány elhatárolódik az USA kubai katonai akciójától",
-   "summaryHu": "A német kormány világosan elhatárolódott az Egyesült Államok karibi szigetország elleni katonai támadásától.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-30T11:47:17.000Z",
-   "reports": [
-    {
-     "outlet": "de-tagesspiegel",
-     "title": "„Nicht in Einklang mit Völkerrecht“: Bundesregierung distanziert sich von US-Angriff auf Kuba",
-     "url": "https://www.tagesspiegel.de/politik/dpa-nicht-in-einklang-mit-volkerrecht-bundesregierung-distanziert-sich-von-us-angriff-auf-kuba-16467640.html",
-     "published": "2026-12-30T11:47:17.000Z"
     }
    ]
   }

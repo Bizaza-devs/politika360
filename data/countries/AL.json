@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "AL",
- "generatedAt": "2027-01-01T19:46:07.652Z",
- "translatedAt": "2027-01-01T19:46:07.652Z",
+ "generatedAt": "2027-01-02T15:48:34.914Z",
+ "translatedAt": "2027-01-02T15:48:34.914Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -36,9 +36,39 @@
  ],
  "stories": [
   {
+   "id": "s-83f07c24e1",
+   "titleHu": "Az albán külügyminisztérium reagált Irán műveleteire",
+   "summaryHu": "Az albán Európa- és Külügyminisztérium nem lepte meg, hogy Albánia szerepel az amerikai jelentésben az iráni műveletek célpontjaként.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T14:24:58.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "Shqipëria në hartën e operacioneve të Iranit, MEPJ: Kujtesë e rreziqeve nga regjimi iranian",
+     "url": "https://ata.gov.al/2027/01/02/shqiperia-ne-harten-e-operacioneve-te-iranit-mepj-kujtese-e-rreziqeve-nga-regjimi-iranian/",
+     "published": "2027-01-02T14:24:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6aa1951426",
+   "titleHu": "Éves adót kell fizetni az elektromos autók után Albániában",
+   "summaryHu": "Az elektromos járművek használata évi 15 ezer lekes adófizetési kötelezettséggel jár 2027. január 1-jétől.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T12:59:48.000Z",
+   "reports": [
+    {
+     "outlet": "al-ata",
+     "title": "Automjetet elektrike, taksë vjetore 15 mijë lekë nga 1 janari 2027",
+     "url": "https://ata.gov.al/2027/01/02/automjetet-elektrike-takse-vjetore-15-mije-leke-nga-1-janari-2027/",
+     "published": "2027-01-02T12:59:48.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-53fe3a5893",
-   "titleHu": "A korrupció veszélyezteti Albánia európai integrációs céljait",
-   "summaryHu": "Albánia 26 nyitott fejezettel lépett be 2027-be az Európai Unióhoz csatlakozási tárgyalásokon. Az alapvető ügyek fejezetébe tartozik a korrupció elleni küzdelem.",
+   "titleHu": "A korrupció fenyegetheti Albánia uniós integrációs céljait",
+   "summaryHu": "Albánia 2027-ben 26 nyitott fejezettel kezdi meg az európai uniós csatlakozási tárgyalásokat.",
    "topic": "Külpolitika",
    "latest": "2027-01-01T08:00:28.000Z",
    "reports": [
@@ -194,51 +224,6 @@
      "title": "“Pyjet 2030”, 19 fidanishte të reja dhe pyllëzim inteligjent me dronë",
      "url": "https://ata.gov.al/2026/12/30/pyjet-2030-19-fidanishte-te-reja-dhe-pyllezim-inteligjent-me-drone/",
      "published": "2026-12-30T17:42:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-00f8bf18cd",
-   "titleHu": "A GJKKO elhalasztotta a döntést Ilir Beqaj indítványáról",
-   "summaryHu": "A SPAK ügyészei ismertették álláspontjukat a volt egészségügyi miniszter eljárásfelfüggesztési kérelméről.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T13:32:58.000Z",
-   "reports": [
-    {
-     "outlet": "al-reporteral",
-     "title": "GJJKO tërhiqet të vendosi për kërkesën e Ilir Beqaj për pezullimin e çështjes së sterilizimit",
-     "url": "https://www.reporter.al/2026/12/30/gjjko-terhiqet-te-vendosi-per-kerkesen-e-ilir-beqaj-per-pezullimin-e-ceshtjes-se-sterilizimit/",
-     "published": "2026-12-30T13:32:58.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0a296def07",
-   "titleHu": "Elítélték Asllan Dogjani volt parlamenti képviselőt",
-   "summaryHu": "A Különleges Elsőfokú Bíróság bűnösnek találta Asllan Dogjani volt parlamenti képviselőt egy lakás pénzügyi forrásának hamis bejelentése miatt.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T13:16:37.000Z",
-   "reports": [
-    {
-     "outlet": "al-reporteral",
-     "title": "GJKKO shpall fajtor ish-deputetin Asllan Dogjani për deklarim të rremë",
-     "url": "https://www.reporter.al/2026/12/30/gjkko-shpall-fajtor-ish-deputetin-asllan-dogjani-per-deklarim-te-rreme/",
-     "published": "2026-12-30T13:16:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-68454b5bac",
-   "titleHu": "Súlyosbította a bíróság a fier-i incenerátor ügyének büntetéseit",
-   "summaryHu": "A különleges fellebbviteli bíróság szigorúbb szabadságvesztést szabott ki az ügy vádlottaira.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T21:35:28.000Z",
-   "reports": [
-    {
-     "outlet": "al-reporteral",
-     "title": "Apeli ashpërson dënimet për disa prej të akuzuarve për inceneratorin e Fierit, rrëzon dhe pafajësitë",
-     "url": "https://www.reporter.al/2026/12/29/apeli-ashperson-denimet-per-disa-prej-te-akuzuarve-per-inceneratorin-e-fierit-rrezon-dhe-pafajesite/",
-     "published": "2026-12-29T21:35:28.000Z"
     }
    ]
   }

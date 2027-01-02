@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "BA",
- "generatedAt": "2027-01-01T19:46:07.652Z",
- "translatedAt": "2027-01-01T19:46:07.652Z",
+ "generatedAt": "2027-01-02T15:48:34.914Z",
+ "translatedAt": "2027-01-02T15:48:34.914Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -78,6 +78,87 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-c4c4183492",
+   "titleHu": "Emelkedik a Neretva vízszinte Mostarban",
+   "summaryHu": "A Neretva vízszinte nyolc óra alatt több mint két métert emelkedett Mostarban, és újabb esőzések várhatók.",
+   "topic": "Társadalom",
+   "latest": "2027-01-02T15:46:00.000Z",
+   "reports": [
+    {
+     "outlet": "ba-radiosarajevo",
+     "title": "Neretva naglo raste u Mostaru: Za osam sati vodostaj porastao za više od dva metra, stižu nove kiše",
+     "url": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/neretva-nagno-raste-u-mostaru-vodostaj-porastao-za-vise-od-dva-metra/667282",
+     "published": "2027-01-02T15:46:00.000Z"
+    },
+    {
+     "outlet": "ba-sarajevotimes",
+     "title": "Heavy Rainfall has been announced, there is a Risk of Flooding in the Neretva Basin",
+     "url": "https://sarajevotimes.com/heavy-rainfall-has-been-announced-there-is-a-risk-of-flooding-in-the-neretva-basin/",
+     "published": "2027-01-02T11:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-dd98b51ddc",
+   "titleHu": "A szarajevói repülőtér nem mondott le járatokat",
+   "summaryHu": "A szarajevói nemzetközi repülőtér tájékoztatása szerint jelenleg nincsenek bejelentések a légitársaságoktól a közel-keleti helyzet miatti járattörlésekről.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T15:31:00.000Z",
+   "reports": [
+    {
+     "outlet": "ba-klix",
+     "title": "Aerodrom Sarajevo zasad nema najava otkazivanja letova zbog napada na Bliskom istoku",
+     "url": "https://www.klix.ba/vijesti/bih/aerodrom-sarajevo-zasad-nema-najava-otkazivanja-letova-zbog-napada-na-bliskom-istoku/270102185",
+     "published": "2027-01-02T15:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e9a90d5e14",
+   "titleHu": "Nőtt a bruttó hazai termék Bosznia-Hercegovinában",
+   "summaryHu": "A bruttó hazai termék reálnövekedése 2,4 százalék volt a harmadik negyedévben Bosznia-Hercegovinában.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T15:23:46.000Z",
+   "reports": [
+    {
+     "outlet": "ba-fokus",
+     "title": "Realni rast BDP-a BiH u trećem kvartalu iznosio 2,4 posto",
+     "url": "https://www.fokus.ba/biznis/privreda/realni-rast-bdp-a-bih-u-trecem-kvartalu-iznosio-24-posto/3608411/",
+     "published": "2027-01-02T15:23:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-df6333bedd",
+   "titleHu": "A bosznia-hercegovinai közbeszerzések többségére csak egy ajánlat érkezett",
+   "summaryHu": "A nyilvános pályázatok útján odaítélt szerződések 58 százalékára mindössze egyetlen ajánlat futott be.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T14:20:40.000Z",
+   "reports": [
+    {
+     "outlet": "ba-capital",
+     "title": "Na 58 odsto tendera u BiH stigla samo jedna ponuda",
+     "url": "https://capital.ba/na-58-odsto-tendera-u-bih-stigla-samo-jedna-ponuda/",
+     "published": "2027-01-02T14:20:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-5aa85fd753",
+   "titleHu": "Biztonságban vannak az Iránban tartózkodó boszniai állampolgárok",
+   "summaryHu": "Nijaz Čardaklija, Bosznia-hercegovinai iráni nagykövete közölte, hogy az Iránban tartózkodó kevés számú boszniai állampolgár jól van, és nem kért segítséget a nagykövetségtől.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T12:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "ba-sarajevotimes",
+     "title": "Cardaklija: Citizens of BiH in Iran are fine and did not ask for Help from the Embassy",
+     "url": "https://sarajevotimes.com/cardaklija-citizens-of-bih-in-iran-are-fine-and-did-not-ask-for-help-from-the-embassy/",
+     "published": "2027-01-02T12:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-4389cc8647",
    "titleHu": "Villamosenergia-termelés az adatok szerint",
@@ -345,36 +426,6 @@
      "title": "REVIZIJA OTKRILA HAOS NA JAHORINI: Prikazali milion KM dobiti, a stvarni gubitak skoro DEVET MILIONA!",
      "url": "https://6yka.com/bih/revizija-otkrila-haos-na-jahorini-prikazali-milion-km-dobiti-a-stvarni-gubitak-skoro-devet-miliona/",
      "published": "2026-12-30T17:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-31bdea9dd7",
-   "titleHu": "15 év börtönre ítélték Nedim Uzunovićot",
-   "summaryHu": "A Bosznia-hercegovinai Bíróság fellebbitési tanácsa jogerősen 15 év börtönre ítélte Nedim Uzunovićot, a Bosnalijek volt igazgatóját.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T14:22:12.000Z",
-   "reports": [
-    {
-     "outlet": "ba-istraga",
-     "title": "Sud BiH povećao kaznu Nedimu Uzunoviću na 15 godina zatvora, pooštrene kazne i ostalim optuženima",
-     "url": "https://istraga.ba/sud-bih-povecao-kaznu-nedimu-uzunovicu-na-15-godina-zatvora-poostrene-kazne-i-ostalim-optuzenima/",
-     "published": "2026-12-30T14:22:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5635c4db9c",
-   "titleHu": "Vádemelést hagytak jóvá háborús bűnök miatt Kotor Varošban",
-   "summaryHu": "A Bosznia-hercegovinai Bíróság megerősítette a vádiratot Miro Božić, Marinko Božić, Ilija Kurušić és Čedo Blagojević ellen. A vádlottak ellen emberiség elleni bűncselekmények miatt indult eljárás.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T13:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "ba-sarajevotimes",
-     "title": "Confirmed Indictment against Four accused of War Crimes in Kotor Varos",
-     "url": "https://sarajevotimes.com/confirmed-indictment-against-four-accused-of-war-crimes-in-kotor-varos/",
-     "published": "2026-12-30T13:00:00.000Z"
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "CZ",
- "generatedAt": "2027-01-01T19:46:07.652Z",
- "translatedAt": "2027-01-01T19:46:07.652Z",
+ "generatedAt": "2027-01-02T15:48:34.914Z",
+ "translatedAt": "2027-01-02T15:48:34.914Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -108,6 +108,54 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-1c9427d14d",
+   "titleHu": "Meghalt Tomáš Hüner volt ipari és kereskedelmi miniszter",
+   "summaryHu": "Hatvanhét éves korában elhunyt Tomáš Hüner, aki 2017 decembere és 2018 júniusa között vezette a tárcát Andrej Babiš első kormányában.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T15:37:00.000Z",
+   "reports": [
+    {
+     "outlet": "cz-echo24",
+     "title": "Zemřel bývalý ministr průmyslu a obchodu Tomáš Hüner, bylo mu 67 let",
+     "url": "https://www.echo24.cz/a/H3XrY/zpravy-domov-zemrel-byvaly-ministr-prumyslu-a-obchodu-tomas-huner",
+     "published": "2027-01-02T15:37:00.000Z"
+    },
+    {
+     "outlet": "cz-lidovky",
+     "title": "Zemřel exministr Tomáš Hüner, působil v Babišově menšinové vládě",
+     "url": "https://www.lidovky.cz/domov/zemrel-tomas-huner-byvalemu-ministru-prumyslu-a-obchodu-bylo-67-let.A270102_152109_ln_domov_lval#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+     "published": "2027-01-02T14:21:00.000Z"
+    },
+    {
+     "outlet": "cz-novinky",
+     "title": "Zemřel exministr průmyslu a obchodu Tomáš Hüner",
+     "url": "https://www.novinky.cz/clanek/domaci-zemrel-exministr-prumyslu-a-obchodu-tomas-huner-40616465",
+     "published": "2027-01-02T14:19:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-59e26e5240",
+   "titleHu": "Összeül a külügyminisztérium válságstábja a közel-keleti helyzet miatt",
+   "summaryHu": "Petr Macinka külügyminiszter bejelentése szerint a tárca válságstábja hétfőn tárgyal a harcok felújulásáról a Közel-Keleten.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T13:49:00.000Z",
+   "reports": [
+    {
+     "outlet": "cz-ceskenoviny",
+     "title": "Kvůli Blízkému východu bude v pondělí jednat krizový štáb MZV, uvedl Macinka",
+     "url": "https://www.ceskenoviny.cz/zpravy/kvuli-blizkemu-vychodu-bude-v-pondeli-jednat-krizovy-stab-mzv-uvedl-macinka/2921900?utm_source=rss&utm_medium=feed",
+     "published": "2027-01-02T13:31:00.000Z"
+    },
+    {
+     "outlet": "cz-aktualne",
+     "title": "V pondělí se sejde krizový štáb ministerstva, informoval Macinka. Bude řešit Blízký východ",
+     "url": "https://zpravy.aktualne.cz/domaci/v-pondeli-se-sejde-krizovy-stab-ministerstva-informoval-macinka-bude-resit-blizky-vychod/r~aaa298b947402df27748921d5b7571a5/",
+     "published": "2027-01-02T13:49:00.000Z"
+    }
+   ]
+  },
   {
    "id": "s-24eb9e6531",
    "titleHu": "Baxa: Néhány politikus céltáblává tette az Alkotmánybíróságot",
@@ -491,42 +539,6 @@
      "title": "Návrat EET: Do úterý se registrovalo přes 200 tisíc podnikatelů, uvedlo ministerstvo",
      "url": "https://www.blesk.cz/clanek/zpravy-politika/855853/navrat-eet-do-utery-se-registrovalo-pres-200-tisic-podnikatelu-uvedlo-ministerstvo.html",
      "published": "2026-12-30T16:42:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-20c71bb693",
-   "titleHu": "Az Alkotmánybírósághoz fordult egy szankciós listára tett orosz vállalkozó",
-   "summaryHu": "Rosztyiszlav Zorikov orosz vállalkozó az Alkotmánybírósághoz fordult amiatt, hogy felkerült a cseh országos szankciós listára.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T13:46:00.000Z",
-   "reports": [
-    {
-     "outlet": "cz-ceskenoviny",
-     "title": "Ruský podnikatel Zorikov se kvůli zařazení na sankční seznam obrátil na ÚS",
-     "url": "https://www.ceskenoviny.cz/zpravy/rusky-podnikatel-zorikov-se-kvuli-zarazeni-na-sankcni-seznam-obratil-na-us/2920992?utm_source=rss&utm_medium=feed",
-     "published": "2026-12-30T13:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b50e543be5",
-   "titleHu": "Az Alkotmánybíróság januárban dönt Petr Pavel kompetencia-peréről",
-   "summaryHu": "Az Alkotmánybíróság szerdán, január 6-án hozza nyilvánosságra határozatát a NATO-csúcstalálkozókon való részvétel ügyében Petr Pavel elnök által benyújtott kompetencia-perben.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-30T11:05:00.000Z",
-   "reports": [
-    {
-     "outlet": "cz-lidovky",
-     "title": "Ústavní soud v lednu oznámí, jak rozhodl o Pavlově kompetenční žalobě",
-     "url": "https://www.lidovky.cz/domov/ustavni-soud-6-ledna-oznami-jak-rozhodl-o-kompetencni-zalobe-prezidenta-pavla-ve-sporu-o-ucast-na-su.A261230_120502_ln_domov_rkj#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
-     "published": "2026-12-30T11:05:00.000Z"
-    },
-    {
-     "outlet": "cz-ceskenoviny",
-     "title": "Ústavní soud 6. ledna vyhlásí, jak rozhodl o kompetenční žalobě Pavla",
-     "url": "https://www.ceskenoviny.cz/zpravy/ustavni-soud-6-ledna-vyhlasi-jak-rozhodl-o-kompetencni-zalobe-pavla/2918196?utm_source=rss&utm_medium=feed",
-     "published": "2026-12-30T10:43:00.000Z"
     }
    ]
   }
