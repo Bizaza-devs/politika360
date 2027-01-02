@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "LT",
- "generatedAt": "2026-12-31T22:09:24.900Z",
- "translatedAt": "2026-12-31T22:09:24.900Z",
+ "generatedAt": "2027-01-02T01:11:43.892Z",
+ "translatedAt": "2027-01-02T01:11:43.892Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -47,23 +47,95 @@
  ],
  "stories": [
   {
-   "id": "s-f2b9e9da13",
-   "titleHu": "Hazatér az Iránban őrizetbe vett két litván nő egyike",
-   "summaryHu": "Mindaugas Sinkevičius miniszterelnök csütörtöki bejelentése szerint hazatér az egyik litván nő, míg a másik engedélyezéséről folytatódnak a tárgyalások.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-31T17:22:27.000Z",
+   "id": "s-0e58373cc0",
+   "titleHu": "Meghalt a litván hadsereg egyik katonája",
+   "summaryHu": "Az év első napján elhunyt a litván fegyveres erők egyik katonája. Az esetet a Katonai Rendőrség vizsgálja.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T19:17:02.000Z",
    "reports": [
     {
-     "outlet": "lt-lrten",
-     "title": "One of two Lithuanians detained in Iran returning home, prime minister says",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3161286/one-of-two-lithuanians-detained-in-iran-returning-home-prime-minister-says",
-     "published": "2026-12-31T13:16:00.000Z"
+     "outlet": "lt-lrt",
+     "title": "Lietuvoje mirė karys, įvykį tiria Karo policija",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3162127/lietuvoje-mire-karys-ivyki-tiria-karo-policija",
+     "published": "2027-01-01T18:59:00.000Z"
     },
     {
      "outlet": "lt-15min",
-     "title": "Iš URM – žinia apie Irane kalinamą lietuvę",
-     "url": "https://www.15min.lt/naujiena/aktualu/lietuva/is-urm-zinia-apie-irane-kalinama-lietuve-56-2840100?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2026-12-31T17:22:27.000Z"
+     "title": "Mirus kariui, Karo policija imasi įvykio tyrimo",
+     "url": "https://www.15min.lt/naujiena/aktualu/lietuva/mirus-kariui-karo-policija-imasi-ivykio-tyrimo-56-2840392?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "published": "2027-01-01T19:17:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-8a4142c9d2",
+   "titleHu": "Kibertámadás érte az Elektronikus Kormányzati Kaput",
+   "summaryHu": "Kiberbűnözők 2,9 millió felhasználó adatait tulajdonították el az Elektronikus Kormányzati Kapu rendszeréből. Az adatszivárgás a Litván Földtani Szolgálat hálózatán keresztül történt.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T16:53:21.000Z",
+   "reports": [
+    {
+     "outlet": "lt-vz",
+     "title": "Kibernetiniai nusikaltėliai iš „Elektroninių valdžios vartų“ pasisavino 2,9 mln. naudotojų duomenis",
+     "url": "https://www.vz.lt/verslo-aplinka/2027/01/01/kibernetiniai-nusikalteliai-is-elektroniniu-valdzios-vartu-pasisavino-29-mln-naudotoju-duomenis-594859",
+     "published": "2027-01-01T16:53:21.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-6f6fb46223",
+   "titleHu": "Gitanas Nausėda és Volodimir Zelenszkij telefonon egyeztetett",
+   "summaryHu": "Az elnök újév napján telefonon beszélt az ukrán elnökkel. A felek a békemegállapodásokról, az EU-integrációról és a katonai támogatásról tárgyaltak.",
+   "topic": "Külpolitika",
+   "latest": "2027-01-01T15:41:36.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrt",
+     "title": "Nausėda ir Zelenskis per pokalbį telefonu aptarė taikos derybas ir tolesnę paramą Ukrainai",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3162097/nauseda-ir-zelenskis-per-pokalbi-telefonu-aptare-taikos-derybas-ir-tolesne-parama-ukrainai",
+     "published": "2027-01-01T15:00:00.000Z"
+    },
+    {
+     "outlet": "lt-vz",
+     "title": "G. Nausėda žadėjo V. Zelenskiui padėti Ukrainai siekti narystės ES",
+     "url": "https://www.vz.lt/verslo-aplinka/2027/01/01/g-nauseda-zadejo-v-zelenskiui-padeti-ukrainai-siekti-narystes-es-594858",
+     "published": "2027-01-01T15:41:36.000Z"
+    },
+    {
+     "outlet": "lt-15min",
+     "title": "Gitanas Nausėda telefonu kalbėjosi su Volodymyru Zelenskiu",
+     "url": "https://www.15min.lt/naujiena/aktualu/lietuva/gitanas-nauseda-telefonu-kalbejosi-su-volodymyru-zelenskiu-56-2840322?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+     "published": "2027-01-01T15:04:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9d10709b10",
+   "titleHu": "Új polgári védelmi szabályok léptek életbe Litvániában",
+   "summaryHu": "Hatályba léptek a válságkezelési és polgári védelmi törvény módosításai. Minden lakosnak fel kell készülnie arra, hogy vészhelyzet esetén önállóan átvészelje az első 72 órát.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T08:09:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-lrt",
+     "title": "Krizių valdymas ir civilinė sauga: gyventojai turės 3 paras išgyventi savarankiškai",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3162048/kriziu-valdymas-ir-civiline-sauga-gyventojai-tures-3-paras-isgyventi-savarankiskai",
+     "published": "2027-01-01T08:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a62f5a2a52",
+   "titleHu": "Életbe lépett az Oroszországból származó LNG uniós behozatali embargója",
+   "summaryHu": "Január 1-jétől hatályba lépett az Európai Unióban az Oroszországból származó cseppfolyósított földgáz behozatalának tilalma.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T08:05:00.000Z",
+   "reports": [
+    {
+     "outlet": "lt-vz",
+     "title": "Lūžio metai prasideda: nuo šiandien ES įsigalioja rusiškų SkGD importo embargas",
+     "url": "https://www.vz.lt/energetika/2027/01/01/luzio-metai-prasideda-nuo-siandien-es-isigalioja-rusisku-skgd-importo-embargas-594829",
+     "published": "2027-01-01T08:05:00.000Z"
     }
    ]
   },
@@ -90,34 +162,46 @@
   },
   {
    "id": "s-2517ee537c",
-   "titleHu": "Bírósághoz fordult az elbocsátott LRT-vezér",
-   "summaryHu": "Monika Garbačiauskaitė-Budrienė bíróságon támadta meg az LRT-tanács szerdai döntését a felmentéséről, és ideiglenes intézkedéseket kért.",
+   "titleHu": "Monika Garbačiauskaitė-Budrienė bíróságra vitte az elbocsátását",
+   "summaryHu": "A szerdán tisztségéből felmentett közszolgálati műsorszolgáltató vezetője bíróságon támadta meg a tanács határozatát. Ideiglenes biztosítási intézkedéseket is kért.",
    "topic": "Igazságügy",
-   "latest": "2026-12-31T16:35:02.000Z",
+   "latest": "2026-12-31T16:17:00.000Z",
    "reports": [
     {
      "outlet": "lt-lrt",
      "title": "Garbačiauskaitė-Budrienė apskundė LRT tarybos sprendimą ją atleisti",
      "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3161341/garbaciauskaite-budriene-apskunde-lrt-tarybos-sprendima-ja-atleisti",
      "published": "2026-12-31T16:17:00.000Z"
-    },
+    }
+   ]
+  },
+  {
+   "id": "s-e8d04f52a7",
+   "titleHu": "A bíróság helybenhagyta a parlamenti kancellár menesztését",
+   "summaryHu": "A Legfelsőbb Közigazgatási Bíróság csütörtöki bejelentése szerint a parlament két éve jogszerűen mentette fel Modestas Gelbūdát a kancellári tisztségből.",
+   "topic": "Igazságügy",
+   "latest": "2026-12-31T13:43:00.000Z",
+   "reports": [
     {
-     "outlet": "lt-vz",
-     "title": "M. Garbačiauskaitė-Budrienė kreipėsi į teismą, prašo grąžinti ją į pareigas iki bylos pabaigos",
-     "url": "https://www.vz.lt/verslo-aplinka/2026/12/31/m-garbaciauskaite-budriene-kreipesi-i-teisma-praso-grazinti-ja-i-pareigas-iki-bylos-pabaigos-594852",
-     "published": "2026-12-31T16:35:02.000Z"
-    },
+     "outlet": "lt-lrt",
+     "title": "LVAT: Modestas Gelbūda iš Seimo kanclerio pareigų atleistas teisėtai",
+     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3161292/lvat-modestas-gelbuda-is-seimo-kanclerio-pareigu-atleistas-teisetai",
+     "published": "2026-12-31T13:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f2b9e9da13",
+   "titleHu": "Hazatér az Iránban őrizetbe vett litván nők egyike",
+   "summaryHu": "Októberben Iránban őrizetbe vett két litván nő közül az egyik hazatér Litvániába. A másik nő szabadon bocsátásáról még zajlanak a diplomáciai tárgyalások.",
+   "topic": "Külpolitika",
+   "latest": "2026-12-31T13:16:00.000Z",
+   "reports": [
     {
      "outlet": "lt-lrten",
-     "title": "Dismissed LRT chief to challenge decision in court as broadcaster faces uncertainty",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3161079/dismissed-lrt-chief-to-challenge-decision-in-court-as-broadcaster-faces-uncertainty",
-     "published": "2026-12-31T07:32:00.000Z"
-    },
-    {
-     "outlet": "lt-15min",
-     "title": "Atleista LRT generalinė direktorė kreipėsi į teismą: „Padaviau prašymą“",
-     "url": "https://www.15min.lt/naujiena/aktualu/lietuva/atleista-lrt-generaline-direktore-kreipesi-i-teisma-padaviau-prasyma-56-2840080?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2026-12-31T16:02:40.000Z"
+     "title": "One of two Lithuanians detained in Iran returning home, prime minister says",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3161286/one-of-two-lithuanians-detained-in-iran-returning-home-prime-minister-says",
+     "published": "2026-12-31T13:16:00.000Z"
     }
    ]
   },
@@ -331,117 +415,6 @@
      "title": "KT: Seimas negali spręsti dėl religinių bendrijų pripažinimo",
      "url": "https://alkas.lt/2026/12/30/kt-seimas-negali-spresti-del-religiniu-bendriju-pripazinimo/",
      "published": "2026-12-30T01:25:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-d2bbf6f48f",
-   "titleHu": "Előfordulhat, hogy nem teljesül a társasági adó terve",
-   "summaryHu": "A VMI vezetője, Martynas Endrijaitis szerint az éves költségvetési bevételi terv teljesül, de a társasági adó bevételei 15 százalékkal elmaradnak a vártértől.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T17:11:37.000Z",
-   "reports": [
-    {
-     "outlet": "lt-vz",
-     "title": "VMI vadovas: pelno mokesčio planas gali būti neįvykdytas, svarstoma apie pataisas",
-     "url": "https://www.vz.lt/finansai/2026/12/29/vmi-vadovas-pelno-mokescio-planas-gali-buti-neivykdytas-svarstoma-apie-pataisas-594764",
-     "published": "2026-12-29T17:11:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-7c6f59cf8d",
-   "titleHu": "Csökkennek a földgázárak a lakossági fogyasztók számára",
-   "summaryHu": "A VERT jóváhagyta az Ignitis földgáztarifatáblázatának csökkentését 2027 első felére a nemzetközi piaci árak esése miatt.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T13:49:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-alkas",
-     "title": "VERT pavirtino mažesnes 2027 m. I pusm. gamtinių dujų kainas buitiniams vartotojams",
-     "url": "https://alkas.lt/2026/12/29/vert-pavirtino-mazesnes-2027-m-i-pusm-gamtiniu-duju-kainas-buitiniams-vartotojams/",
-     "published": "2026-12-29T13:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c7a3967e7a",
-   "titleHu": "Növekednek a kötelező egészségbiztosítási járulékok januártól",
-   "summaryHu": "Az önállóan dolgozók és a járulékot maguk fizető lakosok számára a minimális havi PSD-összeg megváltozik 2027-től.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T10:21:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-alkas",
-     "title": "Nuo sausio didėja PSD įmokos",
-     "url": "https://alkas.lt/2026/12/29/nuo-sausio-dideja-psd-imokos/",
-     "published": "2026-12-29T10:21:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4d32e0e078",
-   "titleHu": "Korrupciós kockázatokat talált a STT a jogi szolgáltatások közbeszerzéseiben",
-   "summaryHu": "Az önkormányzatok 2,9 millió eurót költöttek jogi szolgáltatásokra kivételes eljárással 2022 és 2025 között, amivel kapcsolatban a Különleges Nyomozószolgálat korrupciós kockázatokat azonosított.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T10:09:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrt",
-     "title": "STT: savivaldybės išleido 2,9 mln. eurų teisinėms paslaugoms išimties tvarka, yra rizikų",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3159157/stt-savivaldybes-isleido-2-9-mln-euru-teisinems-paslaugoms-isimties-tvarka-yra-riziku",
-     "published": "2026-12-29T10:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-be68d720de",
-   "titleHu": "Öt embert gyanúsítanak az Oroszországnak való segítségnyújtással",
-   "summaryHu": "Három orosz állampolgárt és két litván állampolgárt gyanúsítanak azzal, hogy egy idegen államnak segítettek Litvánia ellen cselekedni, valamint megsértették a nemzetközi szankciókat.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T09:05:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Five suspected of helping Russia evade sanctions and undermine Lithuania’s security",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3159125/five-suspected-of-helping-russia-evade-sanctions-and-undermine-lithuania-s-security",
-     "published": "2026-12-29T09:05:00.000Z"
-    },
-    {
-     "outlet": "lt-lrt",
-     "title": "Trys rusai ir du lietuviai įtariami padėję Rusijai veikti prieš Lietuvą, pažeidę sankcijas",
-     "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3159112/trys-rusai-ir-du-lietuviai-itariami-padeje-rusijai-veikti-pries-lietuva-pazeide-sankcijas",
-     "published": "2026-12-29T08:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-5c37a58aef",
-   "titleHu": "Hatodik százalék körüli inflációt mértek decemberben",
-   "summaryHu": "Az előzetes adatok szerint az éves infláció 6,2 százalék היה decemberben, míg a havi infláció 0,1 százalékot elért.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T08:41:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Lithuania faces another price shock in January, economist warns",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3159110/lithuania-faces-another-price-shock-in-january-economist-warns",
-     "published": "2026-12-29T08:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-37d68ff1a6",
-   "titleHu": "Hatósávosra bővíthetik az A1-es autópályát",
-   "summaryHu": "A Közlekedési és Hírközlési Minisztérium tervei szerint a Vilniusz és Kaunas közötti A1-es autópályát hatósávosra bővíthetik, a projekt becsült költsége mintegy egymilliárd euró.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T06:00:00.000Z",
-   "reports": [
-    {
-     "outlet": "lt-lrten",
-     "title": "Billion-euro project: Lithuania plans major motorway upgrade",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3158354/billion-euro-project-lithuania-plans-major-motorway-upgrade",
-     "published": "2026-12-29T06:00:00.000Z"
     }
    ]
   }

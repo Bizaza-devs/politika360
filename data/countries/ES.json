@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "ES",
- "generatedAt": "2026-12-31T22:09:24.900Z",
- "translatedAt": "2026-12-31T22:09:24.900Z",
+ "generatedAt": "2027-01-02T01:11:43.892Z",
+ "translatedAt": "2027-01-02T01:11:43.892Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -83,6 +83,139 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-1187e35369",
+   "titleHu": "Közös amerikai-izraeli támadás Irán ellen",
+   "topic": "Külpolitika",
+   "latest": "2027-01-02T00:48:00.000Z",
+   "reports": [
+    {
+     "outlet": "es-elespanol",
+     "title": "Estados Unidos e Israel lanzan un ataque \"sin precedentes\" contra Irán y la República Islámica responde con misiles",
+     "url": "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html",
+     "published": "2027-01-01T23:08:31.000Z"
+    },
+    {
+     "outlet": "es-20minutos",
+     "title": "Trump amenaza a Irán con \"aniquilar\" su energía y su economía si toma represalias",
+     "url": "https://www.20minutos.es/internacional/trump-amenaza-iran-con-aniquilar-su-energia-economia-infraestructuras-si-toma-represalias-ataque-eeuu-israel_7079713_0.html",
+     "published": "2027-01-02T00:48:00.000Z"
+    },
+    {
+     "outlet": "es-okdiario",
+     "title": "Trump y Eisenkot acordaron los ataques a Irán en su reunión en Mar-a-Lago un día antes de Nochebuena",
+     "url": "https://okdiario.com/internacional/trump-eisenkot-acordaron-ataques-reunion-mar-lago-dia-antes-nochebuena-21502575",
+     "published": "2027-01-02T00:19:14.000Z"
+    },
+    {
+     "outlet": "es-theobjective",
+     "title": "Irán responde al bombardeo con el lanzamiento de proyectiles hacia territorio israelí",
+     "url": "https://theobjective.com/internacional/2027-01-02/iran-responde-bombardeo-proyectiles-israel/",
+     "published": "2027-01-02T00:08:54.000Z"
+    },
+    {
+     "outlet": "es-ara",
+     "title": "Els Estats Units i Israel llancen una nova onada d’atacs contra l’Iran",
+     "url": "https://www.ara.cat/internacional/estats-units/explosions-teheran-enmig-nova-escalada-eua-l-iran_1_5958800.html",
+     "published": "2027-01-01T23:05:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-39fae4cf1d",
+   "titleHu": "A munkanélküli segély feltételeinek szigorítását ajánlja az OECD",
+   "summaryHu": "A Gazdasági Együttműködési és Fejlesztési Szervezet javaslatot tett a spanyolországi szabályok keményítésére.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T23:06:04.000Z",
+   "reports": [
+    {
+     "outlet": "es-elindependiente",
+     "title": "La OCDE recomienda endurecer las condiciones para cobrar el paro en España",
+     "url": "https://www.elindependiente.com/economia/2027/01/02/ocde-recomienda-endurecer-condiciones-cobrar-paro-espana/",
+     "published": "2027-01-01T23:06:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-72016097a9",
+   "titleHu": "Zendülés történt egy ceutai migránsközpontban",
+   "summaryHu": "Két őr megsebesült egy 300 női migránst befogadó központban történt zavargás során.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T21:50:46.000Z",
+   "reports": [
+    {
+     "outlet": "es-lavanguardia",
+     "title": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+     "url": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html",
+     "published": "2027-01-01T21:37:25.000Z"
+    },
+    {
+     "outlet": "es-20minutos",
+     "title": "Heridos dos vigilantes en Ceuta tras un motín en un centro de acogida de mujeres migrantes",
+     "url": "https://www.20minutos.es/ceuta/heridos-dos-vigilantes-ceuta-tras-un-motin-un-centro-acogida-mujeres-migrantes_7079703_0.html",
+     "published": "2027-01-01T21:50:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-29c0b9f8db",
+   "titleHu": "A PSOE részt vesz a Feijóo által indított tárgyalássorozatban",
+   "summaryHu": "A Néppárt vezetője minden parlamenti csoportot meghívott a találkozóra Bildu kivételével.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T17:42:38.000Z",
+   "reports": [
+    {
+     "outlet": "es-lavanguardia",
+     "title": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
+     "url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+     "published": "2027-01-01T17:42:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a0d1d9eb49",
+   "titleHu": "Felmentett a Legfelsőbb Bíróság egy katonai kapitányt",
+   "summaryHu": "A bíróság megsemmisítette a nyolc hónapos börtönbüntetést, miután a magatartását nem találta bűncselekménynek.",
+   "topic": "Igazságügy",
+   "latest": "2027-01-01T04:30:01.000Z",
+   "reports": [
+    {
+     "outlet": "es-elpais",
+     "title": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado",
+     "url": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
+     "published": "2027-01-01T04:30:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d9e09f0398",
+   "titleHu": "Bénulás a forgalmi ágazatban a DGT elleni kibertámadás miatt",
+   "summaryHu": "A december 21-én észlelt incidens miatt elhalasztották a járművek regisztrációját és a bírságok befizetését.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T04:30:01.000Z",
+   "reports": [
+    {
+     "outlet": "es-elpais",
+     "title": "El sector del tráfico entra en punto muerto tras el ciberataque a la DGT",
+     "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html",
+     "published": "2027-01-01T04:30:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-66f73643f4",
+   "titleHu": "Gép keresése a lefoglalt fegyverek megsemmisítéséhez",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T04:30:01.000Z",
+   "reports": [
+    {
+     "outlet": "es-elpais",
+     "title": "Interior busca una máquina para automatizar la destrucción de más de 80.000 armas almacenadas",
+     "url": "https://elpais.com/espana/2027-01-01/interior-busca-una-maquina-para-automatizar-la-destruccion-de-mas-de-80000-armas-almacenadas.html",
+     "published": "2027-01-01T04:30:01.000Z"
+    }
+   ]
+  },
   {
    "id": "s-aeb2eaa1aa",
    "titleHu": "Megugrott az olajár az iráni háború miatt",
@@ -256,96 +389,6 @@
      "title": "El Gobierno en funciones acusa a PP y Vox de negociar de forma “clandestina”",
      "url": "https://www.lavanguardia.com/politica/20261230/11719329/gobierno-funciones-acusa-pp-vox-negociar-forma-clandestina.html",
      "published": "2026-12-30T09:06:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-23d8af0652",
-   "titleHu": "Kínai hackert tartóztattak le Barcelonában a forgalmi hatóság elleni kibertámadás miatt",
-   "summaryHu": "A gyanúsított otthonában mesterséges intelligencia eszközeit és adatbázisokat találtak.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T20:51:28.000Z",
-   "reports": [
-    {
-     "outlet": "es-eldiario",
-     "title": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
-     "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
-     "published": "2026-12-29T20:51:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-2dc8a17552",
-   "titleHu": "Szabálytalanságokat talált a számvevőszék a fiatalok kulturális bónuszának felhasználásában",
-   "summaryHu": "A kiadások negyvennégy százalékát nem igazolták megfelelően.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T17:38:03.000Z",
-   "reports": [
-    {
-     "outlet": "es-elindependiente",
-     "title": "El coladero del Bono Cultural Joven de Sánchez: el Tribunal de Cuentas detecta un 44% de gasto sin justificar, productos prohibidos y compras con tarjetas caducadas",
-     "url": "https://www.elindependiente.com/espana/2026/12/29/el-coladero-del-bono-cultural-joven-de-sanchez-el-tribunal-de-cuentas-detecta-un-44-de-gasto-sin-justificar-productos-prohibidos-y-compras-con-tarjetas-caducadas/",
-     "published": "2026-12-29T17:38:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-1b56ec82f2",
-   "titleHu": "Több mint ötezer halálos áldozatot dokumentáltak a Spanyolország felé tartó migránsútvonalakon",
-   "summaryHu": "A kanári-szigeteki atlanti útvonal bizonyult a leghalálosabbnak.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T17:11:13.000Z",
-   "reports": [
-    {
-     "outlet": "es-lavanguardia",
-     "title": "La oenegé Caminando fronteras documenta 5.735 muertes en el viaje hacia España en el 2026",
-     "url": "https://www.lavanguardia.com/politica/20261229/11719008/oenege-caminando-fronteras-documenta-5-735-muertes-viaje-espana-2026.html",
-     "published": "2026-12-29T17:11:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4558544457",
-   "titleHu": "Újabb jogosulatlan adathozzáféréseket észlelt az adóhivatal a honlapján",
-   "summaryHu": "Az adóhatóság jelezte az adatszivárgást.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T17:08:54.000Z",
-   "reports": [
-    {
-     "outlet": "es-elindependiente",
-     "title": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
-     "url": "https://www.elindependiente.com/economia/2026/12/29/la-agencia-tributaria-alerta-de-una-nueva-brecha-de-seguridad-que-expone-datos-personales-de-contribuyentes/",
-     "published": "2026-12-29T17:08:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4c608aaa4e",
-   "titleHu": "További három vállalkozó megvádolását kéri a PSOE az Alvise pártjának finanszírozása miatt",
-   "summaryHu": "A szocialisták a Se Acabó la Fiesta finanszírozóinak megidézését szorgalmazzák a legfelsőbb bíróságon.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T14:28:41.000Z",
-   "reports": [
-    {
-     "outlet": "es-elpais",
-     "title": "El PSOE pide al Supremo que impute a otros tres empresarios por financiar ilegalmente al partido de Alvise",
-     "url": "https://elpais.com/espana/2026-12-29/el-psoe-pide-al-supremo-que-impute-a-otros-tres-empresarios-por-financiar-ilegalmente-al-partido-de-alvise.html",
-     "published": "2026-12-29T14:28:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-239d54ba71",
-   "titleHu": "Érvényesnek nyilvánította a melillai általános választás eredményét a legfelsőbb bíróság",
-   "summaryHu": "A testület elutasította a Vox kérelmét a szavazás megismétléséről.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-29T10:14:41.000Z",
-   "reports": [
-    {
-     "outlet": "es-infolibre",
-     "title": "El Supremo avala las elecciones generales en Melilla y rechaza repetirlas como pedía Vox",
-     "url": "https://www.infolibre.es/justicia/supremo-avala-elecciones-generales-melilla-rechaza-repetirlas-pedia-vox_1_2243650.html",
-     "published": "2026-12-29T10:14:41.000Z"
     }
    ]
   }

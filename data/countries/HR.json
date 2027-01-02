@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "HR",
- "generatedAt": "2026-12-31T07:55:23.890Z",
- "translatedAt": "2026-12-31T07:55:23.890Z",
+ "generatedAt": "2027-01-02T01:11:43.892Z",
+ "translatedAt": "2027-01-02T01:11:43.892Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -88,6 +88,87 @@
  ],
  "failed": [],
  "stories": [
+  {
+   "id": "s-08aaa59ee8",
+   "titleHu": "Iszapkezelés Benkovacon és ellenzéki kérdések a zágrábi szennyvízről",
+   "summaryHu": "A zagrábi szennyvíztisztító iszapját Benkovacon kezelik, míg egy volt képviselő az elszállított mennyiséggel kapcsolatban fogalmazott meg kérdéseket.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T21:53:00.000Z",
+   "reports": [
+    {
+     "outlet": "hr-24sata",
+     "title": "Mulj iz Zagreba oporabljuje se u Benkovcu, Petek: '480.000 tona je nestalo iz Pročistača'",
+     "url": "https://www.24sata.hr/news/mulj-iz-zagreba-oporabljuje-se-u-benkovcu-petek-480-000-tona-je-nestalo-iz-procistaca-1179579",
+     "published": "2027-01-01T21:53:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e1c502f4df",
+   "titleHu": "Nyolc kiskorú sérült meg pirotechnika miatt szilveszter éjjel",
+   "summaryHu": "A polgári védelem központjai nyolc bejelentést kaptak kiskorúak pirotechnikai eszköztől származó sérüléseiről a szilveszteri éjszakában.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T21:50:36.000Z",
+   "reports": [
+    {
+     "outlet": "hr-n1",
+     "title": "U novogodišnjoj noći osam dojava o ozljeđivanju maloljetnika od pirotehnike",
+     "url": "https://n1info.hr/vijesti/u-novogodisnjoj-noci-osam-dojava-o-ozljedjivanju-maloljetnika-od-pirotehnike/",
+     "published": "2027-01-01T21:50:06.000Z"
+    },
+    {
+     "outlet": "hr-novilist",
+     "title": "U novogodišnjoj noći osam dojava o ozljeđivanju maloljetnika od pirotehnike",
+     "url": "https://www.novilist.hr/novosti/crna-kronika/u-novogodisnjoj-noci-osam-dojava-o-ozljedivanju-maloljetnika-od-pirotehnike/",
+     "published": "2027-01-01T21:50:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3c26b4b299",
+   "titleHu": "Huszonöt éves az euró",
+   "summaryHu": "A Horvát Nemzeti Bank közleménye szerint az euró bevezetésének huszonötödik évfordulóját ünnepelik, amely ma huszonegy uniós tagállam hivatalos fizetőeszköze.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T21:31:08.000Z",
+   "reports": [
+    {
+     "outlet": "hr-novilist",
+     "title": "Euro slavi 25 godina od uvođenja euronovčanica i eurokovanica",
+     "url": "https://www.novilist.hr/novosti/gospodarstvo/euro-slavi-25-godina-od-uvodenja-euronovcanica-i-eurokovanica/",
+     "published": "2027-01-01T21:31:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-667175db53",
+   "titleHu": "Belga cég vásárolta meg a hazai klímadistribútort",
+   "summaryHu": "A belga IPCOM felvásárolta a horvát Frigo-Kor vállalatot, amely tíz-húsz százalékos piaci részesedéssel rendelkezik a hazai klímaberendezések piacán.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T19:05:12.000Z",
+   "reports": [
+    {
+     "outlet": "hr-poslovni",
+     "title": "Belgijski IPCOM preuzeo hrvatski Frigo-Kor, vodećeg domaćeg distributera klimatizacije",
+     "url": "https://www.poslovni.hr/kompanije/belgijski-ipcom-preuzeo-hrvatski-frigo-kor-vodeceg-domaceg-distributera-klimatizacije-11111477",
+     "published": "2027-01-01T19:05:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a719e43ee8",
+   "titleHu": "Magasabb jövedelmi határok az ingyenes kiegészítő egészségbiztosításhoz",
+   "summaryHu": "Horvátországban életbe léptek a magasabb jövedelmi cenzusok az állami költségvetés terhére járó kiegészítő egészségbiztosítás megszerzéséhez.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T18:21:22.000Z",
+   "reports": [
+    {
+     "outlet": "hr-index",
+     "title": "Hoće li vam država sad plaćati dopunsko? Provjerite ispunjavate li uvjete",
+     "url": "https://www.index.hr/vijesti/clanak/hoce-li-vam-drzava-sad-placati-dopunsko-provjerite-ispunjavate-li-uvjete/2875076.aspx",
+     "published": "2027-01-01T18:21:22.000Z"
+    }
+   ]
+  },
   {
    "id": "s-7cbe9cc303",
    "titleHu": "Buje választás előtt: a korrupció miatt bukott az IDS",
@@ -333,33 +414,6 @@
      "title": "Potrošnja u studenome porasla 2,2 posto",
      "url": "https://www.poslovni.hr/vijesti/potrosnja-u-studenome-porasla-22-posto-11111389",
      "published": "2026-12-30T10:56:50.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-661aaa158f",
-   "titleHu": "Az európai átlagnál vallásosabbak a fiatal horvát férfiak",
-   "summaryHu": "A horvátországi fiatal férfiak vallásossága megegyezik az idősebb korosztályéval, amivel az ország a negyedik helyen áll az Európai Unióban.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T09:45:13.000Z",
-   "reports": [
-    {
-     "outlet": "hr-index",
-     "title": "Mladići u Hrvatskoj religiozni su kao stariji. Četvrti su u EU",
-     "url": "https://www.index.hr/vijesti/clanak/mladici-u-hrvatskoj-religiozni-su-kao-stariji-cetvrti-su-u-eu/2873838.aspx",
-     "published": "2026-12-29T09:06:19.000Z"
-    },
-    {
-     "outlet": "hr-direktno",
-     "title": "Mladi Hrvati i Hrvatice prkose Europi: Ne odustaju od svoje vjere",
-     "url": "https://direktno.hr/eu-i-svijet/eu/mladi-hrvati-i-hrvatice-prkose-europi-ne-odustaju-od-svoje-vjere-411868/",
-     "published": "2026-12-29T09:45:13.000Z"
-    },
-    {
-     "outlet": "hr-novilist",
-     "title": "Mladi Hrvati, izgleda, prkose svim trendovima. Među najreligioznijima su u Europi",
-     "url": "https://www.novilist.hr/novosti/hrvatska/mladi-hrvati-izgleda-prkose-svim-trendovima-medu-najreligioznijima-su-u-europi/",
-     "published": "2026-12-29T09:09:12.000Z"
     }
    ]
   }
