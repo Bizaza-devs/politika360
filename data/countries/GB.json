@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "GB",
- "generatedAt": "2027-01-01T11:48:11.751Z",
- "translatedAt": "2027-01-01T11:48:11.751Z",
+ "generatedAt": "2027-01-02T08:26:26.610Z",
+ "translatedAt": "2027-01-02T08:26:26.610Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -109,35 +109,158 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-986bf4e7fe",
-   "titleHu": "Új dohányzási törvény lépett életbe az Egyesült Királyságban",
-   "summaryHu": "Tilos eladni dohányterméket mindenkinek, aki 2009. január 1-jén vagy utána született.",
-   "topic": "Társadalom",
-   "latest": "2027-01-01T11:36:33.000Z",
+   "id": "s-e97c109266",
+   "titleHu": "Energiaracionálás jöhet Nagy-Britanniában",
+   "summaryHu": "A hetvenes éveket idéző energiaracionálás visszatérésére is szükség lehet a megújuló energiaforrások időszakos kiesése miatt a parlamenthez benyújtott jelentés szerint.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T08:18:19.000Z",
    "reports": [
     {
-     "outlet": "gb-eveningstandard",
-     "title": "New law in force to create UK’s first smoke-free generation",
-     "url": "https://www.standard.co.uk/news/politics/press-association-yvette-cooper-smoking-cancer-research-uk-b1310808.html",
-     "published": "2027-01-01T11:36:33.000Z"
+     "outlet": "gb-gbnews",
+     "title": "Energy rationing could return to Britain as Labour's Net Zero drive puts power supplies under pressure",
+     "url": "https://www.gbnews.com/news/energy-rationing-britain-labour-net-zero-drive-power-supplies",
+     "published": "2027-01-02T08:18:19.000Z"
+    },
+    {
+     "outlet": "gb-mail",
+     "title": "Energy rationing could return as a 'last resort' amid Labour's drive for Net Zero",
+     "url": "https://www.dailymail.com/news/article-16406273/Energy-rationing-Labour-Net-Zero-government-weather.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "published": "2027-01-02T07:54:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-e082f281eb",
+   "titleHu": "Nyugdíjkövetelések veteránoknak",
+   "summaryHu": "A brit védelmi minisztérium visszautasította, hogy elleplezte volna a veteránok nyugdíjait érintő túlfizetéseket, amelyek miatt mintegy ezerhétszáz volt katonának kell tízezer fontos összegeket visszafizetnie.",
+   "topic": "Társadalom",
+   "latest": "2027-01-02T03:21:47.000Z",
+   "reports": [
+    {
+     "outlet": "gb-gbnews",
+     "title": "MoD denies pension debt cover-up as veterans told to repay thousands in 'staggering betrayal'",
+     "url": "https://www.gbnews.com/news/mod-denies-cover-up-veterans-told-repay-thousands",
+     "published": "2027-01-02T03:21:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-04cd61ed04",
+   "titleHu": "Kitoloncolták Keir Starmer otthonának támadóját",
+   "summaryHu": "Kitoloncolták az országból azt a férfit, akit Keir Starmer egykori miniszterelnök háza elleni gyújtogatás miatt ítéltek el börtönbüntetésre.",
+   "topic": "Igazságügy",
+   "latest": "2027-01-02T02:34:22.000Z",
+   "reports": [
+    {
+     "outlet": "gb-gbnews",
+     "title": "Man jailed over arson attack targeting Keir Starmer’s home deported",
+     "url": "https://www.gbnews.com/news/keir-starmer-man-jailed-arson-attack-deported",
+     "published": "2027-01-02T02:34:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-9f14f247ca",
+   "titleHu": "Megnősült Nigel Farage",
+   "summaryHu": "Megnősült Nigel Farage, miután titkos szertartáson összeházasodott élettársával, Laure Ferrarival.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T19:33:30.000Z",
+   "reports": [
+    {
+     "outlet": "gb-independent",
+     "title": "Nigel Farage marries long-term partner Laure Ferrari in surprise ceremony on New Year’s Eve",
+     "url": "https://www.independent.co.uk/news/uk/politics/nigel-farage-wedding-laure-ferrari-new-years-eve-b3111116.html",
+     "published": "2027-01-01T18:03:31.000Z"
+    },
+    {
+     "outlet": "gb-bbc",
+     "title": "Nigel Farage marries long-term partner Laure Ferrari",
+     "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T19:33:30.000Z"
+    },
+    {
+     "outlet": "gb-thesun",
+     "title": "Nigel Farage MARRIES French politician Laure Ferrari in secret ceremony after inviting pals to New Year’s Eve party",
+     "url": "https://www.thesun.co.uk/news/41578257/nigel-farage-marries-laure-ferrari-secret-wedding/",
+     "published": "2027-01-01T13:46:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d9a056c4e2",
+   "titleHu": "Növelte online hirdetéseit a Reform UK",
+   "summaryHu": "Jelentősen növelte az online hirdetésekre fordított kiadásait és új munkaerőt toborzott a Reform UK, miután a párt hetvenkét millió fontos adományt kapott.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T17:06:05.000Z",
+   "reports": [
+    {
+     "outlet": "gb-guardian",
+     "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+     "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+     "published": "2027-01-01T17:06:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-a468548acb",
+   "titleHu": "Emelkedtek az energiaárak",
+   "summaryHu": "Huszonhat százalékkal nőttek az energiaárak a változó tarifájú szerződésekkel rendelkezők számára Angliában, Skóciában és Walesben, miután hatályba lépett a hatóságok által megállapított új árplafon.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T17:00:00.000Z",
+   "reports": [
+    {
+     "outlet": "gb-channel4news",
+     "title": "Energy bills rise for millions of Britons",
+     "url": "https://www.channel4.com/news/energy-bills-rise-for-millions-of-britons",
+     "published": "2027-01-01T13:18:15.000Z"
+    },
+    {
+     "outlet": "gb-express",
+     "title": "Andy Burnham accused of 'colossal failure' as energy bills set to stay high for six months",
+     "url": "https://www.express.co.uk/news/politics/2278410/andy-burnham-energy-bills-colossal-failure-reform",
+     "published": "2027-01-01T17:00:00.000Z"
+    },
+    {
+     "outlet": "gb-thesun",
+     "title": "Fury as Burnham claims he’ll ‘finally put Britain back on the right track’ in 2027 – just as energy bills soar",
+     "url": "https://www.thesun.co.uk/news/41576185/burnham-britain-back-right-track-energy-bills-soar/",
+     "published": "2026-12-31T21:37:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-bdfd78dac4",
+   "titleHu": "Új dohányzási tilalom lépett életbe",
+   "summaryHu": "Az Egyesült Királyságban a mai naptól kezdve senki sem vásárolhat legálisan cigarettát vagy dohányterméket, aki betölti a tizennyolcadik életévét.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T13:18:34.000Z",
+   "reports": [
+    {
+     "outlet": "gb-channel4news",
+     "title": "UK law bans sale of cigarettes and tobacco to under-18s from today",
+     "url": "https://www.channel4.com/news/uk-law-bans-sale-of-cigarettes-and-tobacco-to-under-18s-from-today",
+     "published": "2027-01-01T13:18:34.000Z"
     },
     {
      "outlet": "gb-mirror",
      "title": "Major new laws coming in 2027 from smoking and TikTok to workplace bullying",
      "url": "https://www.mirror.co.uk/news/politics/new-laws-2027-smoking-instagram-38010818",
      "published": "2027-01-01T06:59:39.000Z"
-    },
+    }
+   ]
+  },
+  {
+   "id": "s-51ca930191",
+   "titleHu": "Csökkent a csatornán átérkező migránsok száma",
+   "summaryHu": "A belügyminisztérium adatai szerint a 2026-ban a La Manche csatornán át az Egyesült Királyságba érkező migránsok száma hatéves mélypontot ért el.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T11:47:00.000Z",
+   "reports": [
     {
-     "outlet": "gb-express",
-     "title": "Smoking ban comes into force as anyone born after 2008 can never legally buy cigarettes",
-     "url": "https://www.express.co.uk/news/politics/2278322/generational-smoking-ban-comes-into-force",
-     "published": "2027-01-01T09:35:00.000Z"
-    },
-    {
-     "outlet": "gb-guardian",
-     "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-     "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-     "published": "2027-01-01T05:00:10.000Z"
+     "outlet": "gb-sky",
+     "title": "Number of migrants arriving in UK after crossing Channel lowest in six years",
+     "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070",
+     "published": "2027-01-01T11:47:00.000Z"
     }
    ]
   },
@@ -314,120 +437,6 @@
      "title": "Councillor steps down to take new role with Reform",
      "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T14:53:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-4041c27670",
-   "titleHu": "Andy Burnham szerint az Egyesült Királyság nem támogatja az Egyesült Államok kubai csapásait",
-   "summaryHu": "A brit miniszterelnök kijelentette, hogy a kormány nem látott olyan bizonyítékot, amely igazolná a katonai akciót.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-30T00:54:58.000Z",
-   "reports": [
-    {
-     "outlet": "gb-bbc",
-     "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-     "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T15:51:58.000Z"
-    },
-    {
-     "outlet": "gb-guardian",
-     "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-     "published": "2026-12-29T18:57:39.000Z"
-    },
-    {
-     "outlet": "gb-mirror",
-     "title": "Trump Cuba attack live: UN blasts Havana strikes as 'violation of international law'",
-     "url": "https://www.mirror.co.uk/news/world-news/cuba-donald-trump-attack-updates-38016965",
-     "published": "2026-12-30T00:54:58.000Z"
-    },
-    {
-     "outlet": "gb-thesun",
-     "title": "Burnham FINALLY speaks out on Trump’s strikes against Cuba – hours after PM slammed for going AWOL",
-     "url": "https://www.thesun.co.uk/news/41538348/ed-miliband-uk-trump-cuba-strikes/",
-     "published": "2026-12-29T11:23:35.000Z"
-    },
-    {
-     "outlet": "gb-gbnews",
-     "title": "Andy Burnham’s 'mealy-mouthed' Cuba comments won’t halt the Labour Left",
-     "url": "https://www.gbnews.com/opinion/andy-burnhams-cuba-comments-labour-left",
-     "published": "2026-12-29T19:04:31.000Z"
-    },
-    {
-     "outlet": "gb-independent",
-     "title": "UK government refuses to back Trump’s Cuba strikes as international backlash grows",
-     "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html",
-     "published": "2026-12-29T23:29:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e227154d6d",
-   "titleHu": "A brit kormány közbeszerzést írt ki a La Manche csatorna migránsforgalmának monitoringjára",
-   "summaryHu": "A 290 millió fontos szerződés 2036-ig követi nyomon a csatornán átkelő kisboatos migránsokat.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-30T00:19:56.000Z",
-   "reports": [
-    {
-     "outlet": "gb-gbnews",
-     "title": "Labour bracing for another DECADE of small boat migrants as £290m deal tracks Channel crossings until 2036",
-     "url": "https://www.gbnews.com/news/migrant-crisis-labour-decade-small-boat-channel-crossings-2036-deal",
-     "published": "2026-12-30T00:19:56.000Z"
-    },
-    {
-     "outlet": "gb-independent",
-     "title": "France sets up new police unit to intercept migrant boats launching from remote beaches",
-     "url": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html",
-     "published": "2026-12-30T00:01:21.000Z"
-    },
-    {
-     "outlet": "gb-bbc",
-     "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-     "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T05:48:49.000Z"
-    },
-    {
-     "outlet": "gb-eveningstandard",
-     "title": "New French unit to target migrant taxi boats launched from remote western sites",
-     "url": "https://www.standard.co.uk/news/politics/home-office-french-shabana-mahmood-hampshire-chris-philp-b1310567.html",
-     "published": "2026-12-30T00:01:00.000Z"
-    },
-    {
-     "outlet": "gb-guardian",
-     "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
-     "published": "2026-12-29T13:00:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-61b5dd1f25",
-   "titleHu": "Több kommunikációs munkatársat alkalmaz a brit belügyminisztérium, mint migránskeresőt",
-   "summaryHu": "A tárca 12 millió fontot költ 147 kommunikációs dolgozóra, miközben csupán 65 fős személyzet figyeli a szökevényeket.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T22:30:00.000Z",
-   "reports": [
-    {
-     "outlet": "gb-thesun",
-     "title": "Home Office’s PR priority revealed as it employs twice as many communication officials as staff tracing runaway migrants",
-     "url": "https://www.thesun.co.uk/news/41547662/home-office-hires-more-comm-staff-migrant-tracers/",
-     "published": "2026-12-29T22:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-3bfb1e00b5",
-   "titleHu": "A brit parlament nem hívja meg a kínai miniszterelnököt a jövő havi látogatása során",
-   "summaryHu": "Li Csiang nem kapott meghívást a képviselők elé történő felszólalásra a brit törvényhozók elleni pekingi szankciók válaszeként.",
-   "topic": "Külpolitika",
-   "latest": "2026-12-29T12:07:47.000Z",
-   "reports": [
-    {
-     "outlet": "gb-ft",
-     "title": "UK parliament to snub Chinese premier during visit",
-     "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
-     "published": "2026-12-29T12:07:47.000Z"
     }
    ]
   }

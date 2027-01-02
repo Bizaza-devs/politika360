@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "PT",
- "generatedAt": "2027-01-01T11:48:11.751Z",
- "translatedAt": "2027-01-01T11:48:11.751Z",
+ "generatedAt": "2027-01-02T08:26:26.610Z",
+ "translatedAt": "2027-01-02T08:26:26.610Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -82,9 +82,113 @@
   }
  ],
  "failed": [
-  "pt-negocios"
+  "pt-dn"
  ],
  "stories": [
+  {
+   "id": "s-7cb424bbd6",
+   "titleHu": "António José Seguro újévi üzenetében megegyezést sürgetett több területen",
+   "summaryHu": "A köztársasági elnök tartós megállapodásokat követelt az egészségügyben és a lakhatásban, valamint a gazdasági növekedést helyezte elnöksége középpontjába.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T08:25:49.000Z",
+   "reports": [
+    {
+     "outlet": "pt-jornaleconomico",
+     "title": "Seguro coloca criação de riqueza no centro da agenda presidencial e exige compromissos duradouros",
+     "url": "https://jornaleconomico.sapo.pt/noticias/seguro-coloca-criacao-de-riqueza-no-centro-da-agenda-presidencial-e-exige-compromissos-duradouros/",
+     "published": "2027-01-01T21:10:00.000Z"
+    },
+    {
+     "outlet": "pt-rtp",
+     "title": "Partidos concordam com diagnóstico de Seguro, mas divergem quanto a medidas a tomar",
+     "url": "https://www.rtp.pt/noticias/politica/partidos-concordam-com-diagnostico-de-seguro-mas-divergem-quanto-a-medidas-a-tomar_v1789051",
+     "published": "2027-01-02T08:25:49.000Z"
+    },
+    {
+     "outlet": "pt-publicopolitika",
+     "title": "“Sensível” ou “erro grave”: partidos dividem-se sobre mensagem de ano novo de Seguro",
+     "url": "https://www.publico.pt/2027/01/01/politica/noticia/sensivel-erro-grave-partidos-dividemse-mensagem-ano-novo-seguro-2199966",
+     "published": "2027-01-01T22:45:46.000Z"
+    },
+    {
+     "outlet": "pt-negocios",
+     "title": "Seguro pede “compromissos duradouros” em v�rias �reas. “Portugal pode e deve entender-se”",
+     "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se",
+     "published": "2027-01-01T21:09:00.000Z"
+    },
+    {
+     "outlet": "pt-eco",
+     "title": "Seguro dedica Presidência Aberta à criação de riqueza",
+     "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/",
+     "published": "2027-01-01T21:49:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-2370fe7629",
+   "titleHu": "Három év alatt 236 százalékkal nőtt a gazellavállalatok által teremtett munkahelyek száma",
+   "summaryHu": "Az Informa D&B elemzése szerint a növekedés évi átlagban 50 százalékos volt 2022 és 2025 között.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T08:24:00.000Z",
+   "reports": [
+    {
+     "outlet": "pt-jornaleconomico",
+     "title": "Emprego criado pelas empresas Gazela cresceu 236% em três anos",
+     "url": "https://jornaleconomico.sapo.pt/noticias/emprego-criado-pelas-empresas-gazela-cresceu-236-em-tres-anos/",
+     "published": "2027-01-02T08:24:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-3d1e9df6a9",
+   "titleHu": "Bizonytalan a sines-i felsőfokú iskola megépítése",
+   "summaryHu": "Egy évvel azután, hogy Fernando Alexandre miniszter biztosította a kormányzati finanszírozást, hiányoznak a források és a vállalatok vállalásai.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T01:46:17.000Z",
+   "reports": [
+    {
+     "outlet": "pt-eco",
+     "title": "Universidade em Sines sem avanço assegurado",
+     "url": "https://eco.sapo.pt/2027/01/02/universidade-em-sines-sem-avanco-assegurado-apesar-do-anuncio-do-governo/",
+     "published": "2027-01-02T01:46:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f8666be815",
+   "titleHu": "Kétezer GNR-katona előléptetését hagyta jóvá a kormány",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T00:20:29.000Z",
+   "reports": [
+    {
+     "outlet": "pt-jornaleconomico",
+     "title": "Governo autoriza promoção de 2.000 militares da GNR",
+     "url": "https://jornaleconomico.sapo.pt/noticias/governo-autoriza-promocao-de-2-000-militares-da-gnr/",
+     "published": "2027-01-02T00:20:29.000Z"
+    },
+    {
+     "outlet": "pt-negocios",
+     "title": "Governo autoriza promo��o de dois mil militares da GNR",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-autoriza-promocao-de-dois-mil-militares-da-gnr",
+     "published": "2027-01-01T20:33:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-0b3fa4fee8",
+   "titleHu": "Kétnapos országos sztrájkot hirdettek a bírósági dolgozók",
+   "summaryHu": "A szakszervezet január 29-re és február 1-re hirdetett munkabeszüntetést, amelyet részleges és határozatlan idejű sztrájkok követnek.",
+   "topic": "Társadalom",
+   "latest": "2027-01-01T17:36:28.000Z",
+   "reports": [
+    {
+     "outlet": "pt-portugalresident",
+     "title": "Court workers announce two-day national strike, following by partial, indefinite strikes ad infinitum",
+     "url": "https://www.portugalresident.com/court-workers-announce-two-day-national-strike-following-by-partial-indefinite-strikes-ad-infinitum/",
+     "published": "2027-01-01T17:36:28.000Z"
+    }
+   ]
+  },
   {
    "id": "s-a5a3bbf792",
    "titleHu": "Hatályba lépett az új állampolgársági rendelet",
@@ -122,32 +226,6 @@
    ]
   },
   {
-   "id": "s-d3085107ba",
-   "titleHu": "Luís Montenegro az egészségügyet és a lakhatást nevezte meg a kormány legfőbb tesztjének",
-   "topic": "Belpolitika",
-   "latest": "2027-01-01T10:39:14.000Z",
-   "reports": [
-    {
-     "outlet": "pt-rtp",
-     "title": "Primeiro-ministro elege saúde e habitação como principais testes do Governo em 2027",
-     "url": "https://www.rtp.pt/noticias/politica/primeiro-ministro-elege-saude-e-habitacao-como-principais-testes-do-governo-em-2027_a1788870",
-     "published": "2027-01-01T08:14:51.000Z"
-    },
-    {
-     "outlet": "pt-noticias",
-     "title": "\"Que 2027 seja ainda mais pujante\". Os desejos de Luís Montenegro",
-     "url": "https://www.noticiasaominuto.com/politica/3107418/que-2027-seja-ainda-mais-pujante-os-desejos-de-luis-montenegro#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2027-01-01T08:40:00.000Z"
-    },
-    {
-     "outlet": "pt-observador",
-     "title": "Montenegro deseja 2027 sem eleições",
-     "url": "https://observador.pt/2027/01/01/montenegro-deseja-2027-sem-eleicoes-e-admite-que-excedente-de-2026-pode-superar-as-previsoes/",
-     "published": "2027-01-01T10:39:14.000Z"
-    }
-   ]
-  },
-  {
    "id": "s-135d670a25",
    "titleHu": "A sürgősségi ellátás átfogó átalakítását ígéri az egészségügyi miniszter",
    "summaryHu": "Ana Paula Martins egészségügyi miniszter ígéretet tett a sürgősségi szolgálatok átszervezésére az országban.",
@@ -159,6 +237,21 @@
      "title": "Health minister promises major overhaul of Portugal’s emergency services in 2027",
      "url": "https://www.portugalresident.com/health-minister-promises-major-overhaul-of-portugals-emergency-services-in-2027/",
      "published": "2027-01-01T08:17:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-d3085107ba",
+   "titleHu": "Az egészségügyet és a lakhatást nevezte a kormány legfőbb próbájának a miniszterelnök",
+   "summaryHu": "Luís Montenegro otthonában adott interjút az év eleji kihívásokról.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T08:14:51.000Z",
+   "reports": [
+    {
+     "outlet": "pt-rtp",
+     "title": "Primeiro-ministro elege saúde e habitação como principais testes do Governo em 2027",
+     "url": "https://www.rtp.pt/noticias/politica/primeiro-ministro-elege-saude-e-habitacao-como-principais-testes-do-governo-em-2027_a1788870",
+     "published": "2027-01-01T08:14:51.000Z"
     }
    ]
   },
@@ -367,32 +460,6 @@
      "title": "President signs off on creation of massive marine nature reserve",
      "url": "https://www.portugalresident.com/president-signs-off-on-creation-of-massive-marine-nature-reserve/",
      "published": "2026-12-30T10:21:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c7e985aabd",
-   "titleHu": "Alkotmánymódosítási javaslatot nyújt be a Chega",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T22:32:14.000Z",
-   "reports": [
-    {
-     "outlet": "pt-rtp",
-     "title": "Ventura retoma processo de revisão da Constituição esta quarta-feira",
-     "url": "https://www.rtp.pt/noticias/politica/ventura-retoma-processo-de-revisao-da-constituicao-esta-quarta-feira_n1788473",
-     "published": "2026-12-29T22:32:14.000Z"
-    },
-    {
-     "outlet": "pt-publicopolitika",
-     "title": "Chega quer voltar a desencadear revisão constitucional na quarta-feira",
-     "url": "https://www.publico.pt/2026/12/29/politica/noticia/chega-quer-voltar-desencadear-revisao-constitucional-quartafeira-2199750",
-     "published": "2026-12-29T18:32:54.000Z"
-    },
-    {
-     "outlet": "pt-noticias",
-     "title": "Chega quer voltar a desencadear revisão constitucional na quarta-feira",
-     "url": "https://www.noticiasaominuto.com/politica/3106432/chega-quer-voltar-a-desencadear-revisao-constitucional-na-quarta-feira#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-     "published": "2026-12-29T18:45:22.000Z"
     }
    ]
   }

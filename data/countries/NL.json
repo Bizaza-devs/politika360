@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "NL",
- "generatedAt": "2027-01-01T11:48:11.751Z",
- "translatedAt": "2027-01-01T11:48:11.751Z",
+ "generatedAt": "2027-01-02T08:26:26.610Z",
+ "translatedAt": "2027-01-02T08:26:26.610Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -79,35 +79,53 @@
  "failed": [],
  "stories": [
   {
-   "id": "s-f16ad33363",
-   "titleHu": "Országos bankkártyás fizetési hiba bénította meg az NS jegyautomatáit",
-   "summaryHu": "A vasúttársaság tájékoztatása szerint a hibát technikai probléma okozta, és nem áll kapcsolatban kiberbűnözéssel.",
+   "id": "s-83eff76155",
+   "titleHu": "Több nitrogénengedélyt adtak ki a tartományok",
+   "summaryHu": "A 2026-os évben a holland tartományok gyakrabban adtak ki stikstof-kibocsátási engedélyeket a gazdáknak.",
    "topic": "Gazdaság",
-   "latest": "2027-01-01T11:26:44.000Z",
+   "latest": "2027-01-01T23:30:00.000Z",
+   "reports": [
+    {
+     "outlet": "nl-fd",
+     "title": "Provincies geven vaker felbegeerde stikstofvergunning af: ‘Het voelt nog heel precair’",
+     "url": "https://fd.nl/bedrijfsleven/1623885/provincies-geven-vaker-felbegeerde-stikstofvergunning-af-het-voelt-nog-heel-precair",
+     "published": "2027-01-01T23:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-f16ad33363",
+   "titleHu": "Országos kártyás fizetési zavar az NS jegyautomatáinál",
+   "summaryHu": "Országos szintű bankkártyás fizetési hiba lépett fel az NS jegyautomatáinál, ami a vasúttársaság szerint nem kiberfenyegetés eredménye.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T10:48:35.000Z",
    "reports": [
     {
      "outlet": "nl-hetparool",
      "title": "Landelijke pinstoring bij kaartautomaten NS, is volgens NS ‘niet cybergerelateerd’",
      "url": "https://www.parool.nl/nederland/landelijke-pinstoring-bij-kaartautomaten-ns-is-volgens-ns-niet-cybergerelateerd~bf28c4b0/",
      "published": "2027-01-01T10:48:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-03b8d68ef6",
+   "titleHu": "A Rabobank leállította az új takarékszámlák nyitását",
+   "summaryHu": "A Rabobank ügyfelei ideiglenesen nem tudnak takarékszámlát nyitni, módosítani vagy megszüntetni a fennálló kiberfenyegetettség miatt.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T10:12:12.000Z",
+   "reports": [
+    {
+     "outlet": "nl-dutchnews",
+     "title": "Rabobank halts new savings accounts as NIBC takes site offline",
+     "url": "https://www.dutchnews.nl/2027/01/rabobank-halts-new-savings-accounts-as-nibc-takes-site-offline/",
+     "published": "2027-01-01T09:56:46.000Z"
     },
     {
-     "outlet": "nl-metro",
-     "title": "Landelijke pinstoring bij kaartautomaten NS",
-     "url": "https://www.metronieuws.nl/onderweg/ov/2027/01/ns-kaartautomaten-pin-storing-nederland-br/",
-     "published": "2027-01-01T10:26:44.000Z"
-    },
-    {
-     "outlet": "nl-nederlandsdagblad",
-     "title": "Landelijke pinstoring bij kaartautomaten NS",
-     "url": "https://www.nd.nl/varia/varia/1344439/landelijke-pinstoring-bij-kaartautomaten-ns",
-     "published": "2027-01-01T11:26:44.000Z"
-    },
-    {
-     "outlet": "nl-telegraaf",
-     "title": "Landelijke pinstoring bij kaartautomaten NS, is volgens NS ’niet cybergerelateerd’",
-     "url": "https://www.telegraaf.nl/binnenland/landelijke-pinstoring-bij-kaartautomaten-ns-is-volgens-ns-niet-cybergerelateerd/166945232.html",
-     "published": "2027-01-01T10:24:11.000Z"
+     "outlet": "nl-hetparool",
+     "title": "Rabobank neemt maatregelen tegen cyberdreiging: tijdelijk geen nieuwe spaarrekeningen",
+     "url": "https://www.parool.nl/nederland/rabobank-neemt-maatregelen-tegen-cyberdreiging-tijdelijk-geen-nieuwe-spaarrekeningen~bebe16a4/",
+     "published": "2027-01-01T10:12:12.000Z"
     }
    ]
   },
@@ -128,9 +146,9 @@
   },
   {
    "id": "s-53feb13aa3",
-   "titleHu": "Adatszivárgás érinthette ezer számra a hollandiai álláskeresőket",
-   "summaryHu": "A hackerek több tízezer ember személyes adatait szerezhették meg a jelentkezések során.",
-   "topic": "Gazdaság",
+   "titleHu": "Adatszivárgás érinthette a hollandiai álláskeresőket",
+   "summaryHu": "Hackerek juthattak hozzá a Hollandiában állásra jelentkező emberek tízezreinek személyes adataihoz.",
+   "topic": "Társadalom",
    "latest": "2027-01-01T09:42:09.000Z",
    "reports": [
     {
@@ -138,12 +156,6 @@
      "title": "Hackers may have data on tens of thousands of job applicants",
      "url": "https://www.dutchnews.nl/2027/01/hackers-may-have-data-on-tens-of-thousands-of-job-applicants/",
      "published": "2027-01-01T09:42:09.000Z"
-    },
-    {
-     "outlet": "nl-hetparool",
-     "title": "TUI-klanten getroffen door datalek via extern reserveringssysteem, ook Nederlanders benaderd",
-     "url": "https://www.parool.nl/nederland/tui-klanten-getroffen-door-datalek-via-extern-reserveringssysteem-ook-nederlanders-benaderd~bdea37af1/",
-     "published": "2026-12-31T17:50:00.000Z"
     }
    ]
   },

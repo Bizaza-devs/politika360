@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "ME",
- "generatedAt": "2026-12-31T22:09:24.900Z",
- "translatedAt": "2026-12-31T22:09:24.900Z",
+ "generatedAt": "2027-01-02T08:26:26.610Z",
+ "translatedAt": "2027-01-02T08:26:26.610Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -26,8 +26,97 @@
    "url": "https://mina.news"
   }
  ],
- "failed": [],
+ "failed": [
+  "me-monitor"
+ ],
  "stories": [
+  {
+   "id": "s-54eb7e79ce",
+   "titleHu": "A Sindikat prosvjete elvárja a megállapodás betartását",
+   "summaryHu": "A Sindikat prosvjete elutasítja a felelősség áthárítását a minisztériumok között, és követeli, hogy az ágazati kollektív szerződés módosításai január 1-jétől lépjenek hatályba.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-02T08:25:03.000Z",
+   "reports": [
+    {
+     "outlet": "me-aktuelno",
+     "title": "Sindikat prosvjete ogorčen stavom Ministarstva finansija: Vlada da ispoštuje dogovor, izmjene GKU-a da važe od 1. januara",
+     "url": "https://www.aktuelno.me/clanak/sindikat-prosvjete-ogorcen-stavom-ministarstva-finansija-vlada-da-ispostuje-dogovor-izmjene-gku-a-da-vaze-od-1-januara",
+     "published": "2027-01-02T08:25:03.000Z"
+    },
+    {
+     "outlet": "me-vijesti",
+     "title": "Sindikat prosvjete: Vlada da ispoštuje dogovor, izmjene GKU-a da...",
+     "url": "https://www.vijesti.me/vijesti/drustvo/844214/sindikat-prosvjete-vlada-da-ispostuje-dogovor-izmjene-gku-a-da-vaze-od-1-januara",
+     "published": "2027-01-02T07:56:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-638f00d734",
+   "titleHu": "Csak egy bírságot szabott ki a piaci felügyelem",
+   "summaryHu": "A marzsok korlátozása óta a piaci felügyelem egyszer, 5,5 ezer eurós bírságot szabott ki egy cégre szabálytalanságok miatt.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-02T07:51:16.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Tržišna inspekcija izrekla samo jednu kaznu",
+     "url": "https://mina.news/article/tr%C5%BEi%C5%A1na-inspekcija-izrekla-samo-jednu-kaznu",
+     "published": "2027-01-02T07:51:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-61428087ee",
+   "titleHu": "Körforgalom épül Podgoricában",
+   "summaryHu": "A közlekedési igazgatóság 3,2 millió eurós tendert írt ki a Cetinjei és a Nikšiči út kereszteződésébe tervezett körforgalom megépítésére.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T21:15:03.000Z",
+   "reports": [
+    {
+     "outlet": "me-aktuelno",
+     "title": "Raspisan tender vrijedan 3,2 miliona eura za izgradnju kružnog toka na spoju Cetinjskog i Nikšićkog puta",
+     "url": "https://www.aktuelno.me/clanak/raspisan-tender-vrijedan-32-miliona-eura-za-izgradnju-kruznog-toka-na-spoju-cetinjskog-i-niksickog-puta",
+     "published": "2027-01-01T21:15:03.000Z"
+    },
+    {
+     "outlet": "me-mina",
+     "title": "Raspisan tender za kružni tok na spoju Cetinjskog i Nikšićkog puta",
+     "url": "https://mina.news/article/raspisan-tender-za-kru%C5%BEni-tok-na-spoju-cetinjskog-i-nik%C5%A1i%C4%87kog-puta%C2%A0",
+     "published": "2027-01-01T11:59:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-1123a69920",
+   "titleHu": "Nik Đeljošaj nem zárja ki az átmeneti kormány lehetőségét",
+   "summaryHu": "Nik Đeljošaj szerint a tárgyalási fejezetek be nem zárása a politikai szereplők felelősségét mutatja.",
+   "topic": "Belpolitika",
+   "latest": "2027-01-01T19:50:20.000Z",
+   "reports": [
+    {
+     "outlet": "me-aktuelno",
+     "title": "Đeljošaj: Ne treba isključiti mogućnost formiranja prelazne vlade",
+     "url": "https://www.aktuelno.me/clanak/deljosaj-ne-treba-iskljuciti-mogucnost-formiranja-prelazne-vlade",
+     "published": "2027-01-01T19:50:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "s-acccc32e89",
+   "titleHu": "Szigorúbb hitelfelvételi szabályokat vezet be a jegybank",
+   "summaryHu": "A Montenegrói Központi Bank új makroprudenciális intézkedései szigorúbb feltételeket és korlátozásokat szabnak meg a lakossági hitelezésben.",
+   "topic": "Gazdaság",
+   "latest": "2027-01-01T13:28:41.000Z",
+   "reports": [
+    {
+     "outlet": "me-mina",
+     "title": "Počinje primjena strožih pravila odobravanja kredita",
+     "url": "https://mina.news/article/po%C4%8Dinje-primjena-stro%C5%BEih-pravila-odobravanja-kredita",
+     "published": "2027-01-01T13:28:41.000Z"
+    }
+   ]
+  },
   {
    "id": "s-d3611e2869",
    "titleHu": "Vita a hadsereg napjáról és a törvénymódosításokról",
@@ -255,140 +344,6 @@
      "title": "EPCG: Račun cetinjskog Vodovoda deblokiran na dva mjeseca, dug skoro 15 miliona EUR",
      "url": "https://mina.news/article/epcg-na-dva-mjeseca-deblokiran-ra%C4%8Dun-cetinjskog-vodovoda-dug-skoro-15-miliona-eur",
      "published": "2026-12-30T13:34:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e84997681c",
-   "titleHu": "A dijaspora ellenzi a lakcímnyilvántartási törvény módosítását",
-   "summaryHu": "Külföldi diaszpóraegyesületek figyelmeztetnek a külföldön élők szavazati jogának korlátozására, és felszólítják a parlamentet a javaslat elutasítására.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T17:49:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "Udruženja dijaspore pozivaju poslanike da ne podrže izmjene Zakona...",
-     "url": "https://www.vijesti.me/vijesti/drustvo/843818/udruzenja-dijaspore-pozivaju-poslanike-da-ne-podrze-izmjene-zakona-o-registrima-prebivalista-i-boravista",
-     "published": "2026-12-29T17:49:00.000Z"
-    },
-    {
-     "outlet": "me-aktuelno",
-     "title": "Crna Gora ne bi smjela svoju dijasporu da posmatra isključivo kroz ekonomski doprinos, a da dovodi u pitanje njihova prava",
-     "url": "https://www.aktuelno.me/clanak/crna-gora-ne-bi-smjela-svoju-dijasporu-da-posmatra-iskljucivo-kroz-ekonomski-doprinos-a-da-dovodi-u-pitanje-njihova-prava",
-     "published": "2026-12-29T17:27:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-8295407eed",
-   "titleHu": "Koncentrációs kormány felállítását szorgalmazza a Civili Kezdeményezések Központja",
-   "summaryHu": "A szervezet szerint a jelenlegi többségnek nincs elég politikai ereje az uniós csatlakozási tárgyalások lezárásához.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T17:44:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "CGO: Otvoriti pitanje formiranja koncentracione vlade radi...",
-     "url": "https://www.vijesti.me/vijesti/politika/843817/cgo-otvoriti-pitanje-formiranja-koncentracione-vlade-radi-zavrsetka-pregovora-sa-eu",
-     "published": "2026-12-29T17:44:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-e565f31055",
-   "titleHu": "A bar-i képviselők az adriai-jón autópálya nyomvonalának módosítását kérik",
-   "summaryHu": "A helyi parlament egyhangúlag arra kéri a minisztériumot, hogy határozzon meg új útvonalat a város elkerülő útjához.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T17:40:03.000Z",
-   "reports": [
-    {
-     "outlet": "me-aktuelno",
-     "title": "Barski odbornici jednoglasni: Traže da država odredi drugu trasu zaobilaznice oko tog grada",
-     "url": "https://www.aktuelno.me/clanak/barski-odbornici-jednoglasni-traze-da-drzava-odredi-drugu-trasu-zaobilaznice-oko-tog-grada",
-     "published": "2026-12-29T17:40:03.000Z"
-    },
-    {
-     "outlet": "me-vijesti",
-     "title": "Barski odbornici jednoglasno za preispitivanje trase obilaznice i...",
-     "url": "https://www.vijesti.me/vijesti/ekonomija/843794/barski-odbornici-jednoglasno-za-preispitivanje-trase-obilaznice-i-izmjene-prostornog-plana-crne-gore",
-     "published": "2026-12-29T15:18:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-0bff107e45",
-   "titleHu": "Vitázik a kormánypárti tisztségviselő és az ellenzék a Možura-ügyről",
-   "summaryHu": "A Demokratikus Szocialisták Pártja azzal vádolja a miniszterelnök-helyettest, hogy a korrupciós gyanúk elől tereli el a figyelmet.",
-   "topic": "Belpolitika",
-   "latest": "2026-12-29T17:18:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "DPS: Koprivica aktuelizuje slučaj Možura pokušavajući da skrene pažnju sa sumnji na korupciju u Vladi",
-     "url": "https://mina.news/article/dps-koprivica-aktuelizuje-slu%C4%8Daj-mo%C5%BEura-poku%C5%A1avaju%C4%87i-da-skrene-pa%C5%BEnju-sa-sumnji-na-korupciju-u-vladi",
-     "published": "2026-12-29T17:00:27.000Z"
-    },
-    {
-     "outlet": "me-vijesti",
-     "title": "DPS: Koprivica ponovo aktuelizuje Možuru dok se ministri njegove...",
-     "url": "https://www.vijesti.me/vijesti/crna-hronika/843812/dps-koprivica-ponovo-aktuelizuje-mozuru-dok-se-ministri-njegove-vlade-privode-zbog-sumnji-na-visoku-korupciju",
-     "published": "2026-12-29T17:18:00.000Z"
-    },
-    {
-     "outlet": "me-aktuelno",
-     "title": "DPS: Koprivica ponovo iz naftalina vadi Možuru, dok zbog sumnji na visoku korupciju hapse ministre njegove Vlade",
-     "url": "https://www.aktuelno.me/clanak/dps-koprivica-ponovo-iz-naftalina-vadi-mozuru-dok-zbog-sumnji-na-visoku-korupciju-hapse-ministre-njegove-vlade",
-     "published": "2026-12-29T16:14:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-787a1f889d",
-   "titleHu": "Jelentősen csökkenti a vallási közösségek támogatását Budva",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T15:22:00.000Z",
-   "reports": [
-    {
-     "outlet": "me-vijesti",
-     "title": "Nema više miliona za vjerske zajednice: Opština Budva odlučila da...",
-     "url": "https://www.vijesti.me/vijesti/drustvo/843795/nema-vise-miliona-za-vjerske-zajednice-opstina-budva-odlucila-da-drasticno-smanji-sredstva",
-     "published": "2026-12-29T15:22:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-c7332b8a4e",
-   "titleHu": "Január 31-ig nyújthatók be az átalányadózási kérelmek",
-   "summaryHu": "Az adóhatóság emlékeztetett az átalányadózás igénybevételének határidejére.",
-   "topic": "Gazdaság",
-   "latest": "2026-12-29T15:04:02.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Rok za podnošenje zahtjeva za paušalno oporezivanje 31. januar",
-     "url": "https://mina.news/article/rok-za-podno%C5%A1enje-zahtjeva-za-pau%C5%A1alno-oporezivanje-31.-januar8zV",
-     "published": "2026-12-29T14:19:52.000Z"
-    },
-    {
-     "outlet": "me-aktuelno",
-     "title": "Rok za podnošenje zahtjeva za paušalno oporezivanje 31. januar",
-     "url": "https://www.aktuelno.me/clanak/rok-za-podnosenje-zahtjeva-za-pausalno-oporezivanje-31-januar",
-     "published": "2026-12-29T15:04:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-a9171ecef3",
-   "titleHu": "Ugyanúgy új szabályokat fogadtak el az iskolai erőszak megelőzésére",
-   "summaryHu": "Az Oktatási Nemzeti Tanács jóváhagyta az iskolai erőszak és vandalizmus megelőzéséről szóló módosított útmutatót.",
-   "topic": "Társadalom",
-   "latest": "2026-12-29T11:12:24.000Z",
-   "reports": [
-    {
-     "outlet": "me-mina",
-     "title": "Usvojeno revidirano uputstvo školama za prevenciju i postupanje u slučajevima nasilja",
-     "url": "https://mina.news/article/usvojeno-revidirano-uputstvo-%C5%A1kolama-za-prevenciju-i-postupanje-u-slu%C4%8Dajevima-nasilja",
-     "published": "2026-12-29T11:12:24.000Z"
     }
    ]
   }

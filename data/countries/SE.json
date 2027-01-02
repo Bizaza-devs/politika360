@@ -1,8 +1,8 @@
 {
  "version": 1,
  "code": "SE",
- "generatedAt": "2027-01-01T11:48:11.751Z",
- "translatedAt": "2027-01-01T11:48:11.751Z",
+ "generatedAt": "2027-01-02T08:26:26.610Z",
+ "translatedAt": "2027-01-02T08:26:26.610Z",
  "model": "gemini-3.5-flash-lite",
  "outlets": [
   {
@@ -109,6 +109,27 @@
  "failed": [],
  "stories": [
   {
+   "id": "s-c4e7638a06",
+   "titleHu": "Közel ötven embert ítéltek el a Foxtrot bűnözői hálózat ellen",
+   "summaryHu": "A vádlottakra összesen mintegy kétszáznegyven év börtönbüntetést szabtak ki.",
+   "topic": "Igazságügy",
+   "latest": "2027-01-02T08:20:27.000Z",
+   "reports": [
+    {
+     "outlet": "se-aftonbladet",
+     "title": "Nära 50 personer dömda i insats mot Foxtrot",
+     "url": "https://www.aftonbladet.se/nyheter/a/9BEjJp/nara-50-personer-domda-i-insats-mot-foxtrot?utm_medium=rss",
+     "published": "2027-01-02T08:13:36.000Z"
+    },
+    {
+     "outlet": "se-sydsvenskan",
+     "title": "Nära 50 personer dömda i insats mot Foxtrot",
+     "url": "https://www.sydsvenskan.se/sverige/nara-50-personer-domda-i-insats-mot-foxtrot/",
+     "published": "2027-01-02T08:20:27.000Z"
+    }
+   ]
+  },
+  {
    "id": "s-3fcfec98a2",
    "titleHu": "Az első 14 évest helyezték letartóztatásba az új törvény alapján",
    "topic": "Igazságügy",
@@ -138,8 +159,8 @@
   },
   {
    "id": "s-edf2a1ae5b",
-   "titleHu": "Új hatóság kezdte meg működését, hármat pedig megszüntettek",
-   "summaryHu": "Pénteken elkezdi tevékenységét a svéd külföldi hírszerző szolgálat titkos címen. Ezzel egy időben három másik hatóságot is felszámolnak összevonások miatt.",
+   "titleHu": "Új svéd hírszerző ügynökség kezdte meg működését",
+   "summaryHu": "Pénteken elindult a külföldi hírszerzéssel foglalkozó új hivatal titkos címen, miközben három másik hatóságot megszüntettek.",
    "topic": "Belpolitika",
    "latest": "2027-01-01T04:00:00.000Z",
    "reports": [
@@ -214,33 +235,6 @@
      "title": "Sharp drop in job migration to Sweden from outside the EU",
      "url": "https://www.sverigesradio.se/artikel/9373448",
      "published": "2026-12-30T10:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "s-b2685837db",
-   "titleHu": "Két tizenéves fiút tartóztattak le a stockholmi kettős gyilkosság miatt",
-   "summaryHu": "A rendőrség két tizenéves fiút vett őrizetbe a stockholmi Tallkrogenben elkövetett kettős gyilkosság ügyében. Az áldozatok között volt egy rendőrségnél dolgozó nő is.",
-   "topic": "Igazságügy",
-   "latest": "2026-12-30T08:02:00.000Z",
-   "reports": [
-    {
-     "outlet": "se-radiosweden",
-     "title": "Two teenage boys remanded over Tallkrogen double shooting",
-     "url": "https://www.sverigesradio.se/artikel/9373084",
-     "published": "2026-12-29T15:50:00.000Z"
-    },
-    {
-     "outlet": "se-friatider",
-     "title": "Tallkrogen-häktad försattes på fri fot före dubbelmordet",
-     "url": "https://www.friatider.se/tallkrogen-haktad-forsattes-pa-fri-fot-fore-dubbelmordet",
-     "published": "2026-12-30T08:02:00.000Z"
-    },
-    {
-     "outlet": "se-svt",
-     "title": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
-     "url": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna",
-     "published": "2026-12-29T21:12:09.000Z"
     }
    ]
   }
